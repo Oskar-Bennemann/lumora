@@ -1,0 +1,81 @@
+# Nimmt fehlende oder geänderte Tonspuren auf (scripts/sprache.py) und legt sie auf den Zweig „aufnahmen“.
+# Nur von Hand: Actions -> Aufnahmen. Läuft auf den kostenlosen Rechnern für öffentliche Projekte.
+name: Aufnahmen
+on:
+  workflow_dispatch:
+    inputs:
+      art: { description: 'erklaert oder vorlesen', type: choice, options: [erklaert, vorlesen], default: erklaert }
+      lektionen: { description: 'nur diese Lektionen (leer: alle offenen)', default: '' }
+permissions:
+  contents: read
+concurrency: { group: aufnahmen }
+env:
+  LLAMA: 0376b39f91ade6d482b3a863771cb18114c6fa9e
+  VOX: 7ea3060b0878d56dc14325b24daadd18de7a943c
+  OHR: 0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf
+jobs:
+  werkzeug:
+    if: ${{ !github.event.repository.private }}
+    runs-on: ubuntu-latest
+    steps:
+      - id: c
+        uses: actions/cache@v4
+        with: { path: studio, key: studio-3 }
+      - if: steps.c.outputs.cache-hit != 'true'
+        run: |
+          mkdir -p studio/ohr llama && cd llama && git init -q && git fetch -q --depth 1 https://github.com/ggml-org/llama.cpp $LLAMA && git checkout -q FETCH_HEAD && cd ..
+          cmake -S llama -B b -DCMAKE_BUILD_TYPE=Release -DGGML_NATIVE=OFF -DBUILD_SHARED_LIBS=OFF -DLLAMA_BUILD_TESTS=OFF >/dev/null
+          cmake --build b --target llama-server -j 4 | tail -1
+          cp b/bin/llama-server studio/
+          H=https://huggingface.co
+          curl -sfL --retry 5 -o studio/vox.gguf $H/ggml-org/VoxCPM2-GGUF/resolve/$VOX/VoxCPM2-Q8_0.gguf
+          curl -sfL --retry 5 -o studio/mm.gguf $H/ggml-org/VoxCPM2-GGUF/resolve/$VOX/mmproj-VoxCPM2-BF16.gguf
+          for f in config.json model.bin tokenizer.json preprocessor_config.json vocabulary.json; do curl -sfL --retry 5 -o studio/ohr/$f $H/mobiuslabsgmbh/faster-whisper-large-v3-turbo/resolve/$OHR/$f; done
+          ls -la studio studio/ohr
+  aufnehmen:
+    needs: werkzeug
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    strategy:
+      fail-fast: false
+      matrix: { teil: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20] }
+    env: { TEIL: '${{ matrix.teil }}', MINUTEN: '320', WHISPER: '${{ github.workspace }}/studio/ohr', ART: '${{ inputs.art }}', NUR: '${{ inputs.lektionen }}' }
+    steps:
+      - uses: actions/checkout@v4
+      - name: Schon fertige Aufnahmen holen
+        run: git fetch -q --depth 1 origin aufnahmen && git checkout -q FETCH_HEAD -- public/media src/content || echo 'noch keine'
+      - uses: actions/cache/restore@v4
+        with: { path: studio, key: studio-3, fail-on-cache-miss: true }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: pip install -q faster-whisper==1.2.1 num2words soundfile numpy && sudo apt-get install -y -qq ffmpeg >/dev/null
+      - run: |
+          studio/llama-server -m studio/vox.gguf -mm studio/mm.gguf -t 4 -np 1 --port 8091 >server.log 2>&1 &
+          for i in $(seq 60); do curl -sf http://127.0.0.1:8091/health >/dev/null && break; sleep 2; done
+          touch /tmp/start
+          rc=0
+          if [ -z "$NUR" ]; then python scripts/sprache.py "$ART" --teil "$TEIL/20" || rc=$?
+          elif [ "$TEIL" = 1 ]; then python scripts/sprache.py "$ART" $NUR || rc=$?; fi
+          mkdir -p fertig && find public/media src/content bericht -newer /tmp/start -type f 2>/dev/null | tar cf fertig/teil.tar -T -
+          tail -3 server.log; exit $rc
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: 'teil-${{ matrix.teil }}', path: fertig, retention-days: 3, if-no-files-found: ignore }
+  sammeln:
+    needs: aufnehmen
+    if: ${{ always() && needs.werkzeug.result != 'skipped' }}
+    runs-on: ubuntu-latest
+    permissions: { contents: write }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { path: /tmp/teile, pattern: 'teil-*' }
+      - run: |
+          mkdir /tmp/z && cd /tmp/z
+          git -C "$GITHUB_WORKSPACE" fetch -q --depth 1 origin aufnahmen && git -C "$GITHUB_WORKSPACE" archive FETCH_HEAD | tar x || echo neu
+          rm -rf bericht
+          for t in /tmp/teile/*/teil.tar; do tar xf "$t"; done
+          git init -q -b aufnahmen . && git add -A
+          git -c user.name=github-actions -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -qm 'Aufnahmen'
+          git -c http.extraheader="AUTHORIZATION: basic $(echo -n "x-access-token:${{ github.token }}" | base64 -w0)" push -qf "https://github.com/${{ github.repository }}" aufnahmen
+          find public -name '*.mp3' | wc -l

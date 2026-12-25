@@ -3,3 +3,5 @@ dist
 .DS_Store
 *.log
 tests/e2e/shots
+bericht
+__pycache__
