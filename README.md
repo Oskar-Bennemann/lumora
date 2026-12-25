@@ -6,6 +6,8 @@ Persönliche Lern-App für Klasse 10 am Gymnasium in Sachsen, Schuljahr 2026/27,
 
 - **Lektionen** nach dem sächsischen Lehrplan, mit Erklärung, Modellen, Zusammenfassung und Aufgaben mit Lösungsweg
 - **Modelle und Simulationen** in 2D und 3D, die mit den Formeln aus der Lektion rechnen
+- **Hören:** zu jeder Lektion eine frei gesprochene Erklärung mit Text zum Mitlesen, dazu „Seite vorlesen“ mit der Stimme des Geräts
+- **Üben** mit Karteikarten und gemischten Aufgaben
 - **BLF-Bereich** mit Ablauf, Terminen, Lektionen, Probeprüfungen mit Zeitmessung und Teil-A-Training mit immer neuen Aufgaben
 - **Lernkalender**, der offene BLF-Lektionen auf die Wochen bis zur Prüfung verteilt
 - **Mein Bereich** mit Fortschritt, Favoriten, Merksätzen, Notizen, Markierungen und Verlauf

@@ -92,7 +92,7 @@ Das dichte, heiße Gas der unteren Photosphäre sendet Licht aller Wellenlängen
 Jedes chemische Element hat sein eigenes Linienmuster, vergleichbar mit einem Strichcode. Vergleicht man die Linien eines Sterns mit Messungen im Labor, erkennt man die Elemente in seiner Photosphäre. Im Sonnenspektrum heißen die dunklen Linien **Fraunhofer’sche Linien**. Auf ähnliche Weise wurde das Helium entdeckt: 1868 fand man im Licht vom Sonnenrand eine helle Linie, die zu keinem bekannten Stoff passte. Das Element erhielt seinen Namen nach griechisch *helios*, Sonne.
 
 :::merke Spektralanalyse
-Die Lage der dunklen Linien verrät, welche Elemente in der Photosphäre vorkommen. Farbe und Stärke der Linien verraten die Photosphärentemperatur.
+Die Lage der dunklen Linien verrät, welche Elemente in der Photosphäre vorkommen. Die Farbe des Sterns und die Stärke der Linien verraten die Photosphärentemperatur.
 :::
 
 ## Die Farbe: Temperatur der Photosphäre

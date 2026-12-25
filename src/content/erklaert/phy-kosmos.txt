@@ -1,0 +1,45 @@
+## Warum fällt der Mond nicht herunter?
+Ein Apfel löst sich vom Ast und fällt. Der Mond hängt auch da oben, und niemand hält ihn fest. Trotzdem kracht er nicht auf uns herab. Das ist keine Kinderfrage. Wer sie beantworten kann, hat verstanden, was das Sonnensystem zusammenhält.
+
+Bis wir dort sind, machen wir einen kleinen Umweg. Erst schauen wir zur Sonne, dann in den Nachthimmel, und dann treffen wir die Menschen, die unser Bild vom Weltall umgebaut haben.
+
+## Ein Kraftwerk aus Wasserstoff
+Die Sonne ist ein Stern, ein riesiger heißer Gasball. Ihr Licht ist gut acht Minuten zu uns unterwegs. Du siehst sie also immer so, wie sie vor acht Minuten war. Schau aber nie direkt hinein, denn die Netzhaut nimmt Schaden, ohne dass es wehtut.
+
+Woher kommt die Energie? Ein gewöhnliches Feuer wäre längst aus. Tief im Kern, bei rund fünfzehn Millionen Kelvin, verschmelzen Wasserstoffkerne zu Helium. Das heißt Kernfusion. Der fertige Heliumkern hat etwas weniger Masse als die vier Wasserstoffkerne vorher. Dieser winzige Unterschied, ungefähr sieben Tausendstel, wird als Energie frei. So wird die Sonne in jeder Sekunde um gut vier Millionen Tonnen leichter. Bei ihrer Größe fällt das kaum auf.
+
+Um sie herum kreisen acht Planeten. Innen die vier kleinen aus Gestein, Merkur, Venus, Erde und Mars. Außen die vier Riesen, Jupiter, Saturn, Uranus und Neptun. Sie leuchten nicht selbst, sie werfen nur Sonnenlicht zurück. Genauso ist es beim Mond.
+
+## Der Himmel dreht sich, oder wir?
+Setz dich an einem klaren Abend nach draußen und merk dir einen hellen Stern im Süden. Nach einer Stunde ist er ein Stück weiter nach Westen gerückt. In Wahrheit hat sich die Erde unter ihm weggedreht, fünfzehn Grad in jeder Stunde.
+
+Ein Stern macht fast nicht mit, der Polarstern. Er steht beinahe genau in der Verlängerung der Erdachse. Senkrecht unter ihm ist Norden. Und seine Höhe über dem Horizont verrät dir deine geografische Breite. In Sachsen steht er rund einundfünfzig Grad hoch. Wo müsstest du sein, damit er genau über deinem Kopf steht?
+
+[pause]
+
+Am Nordpol. Dort ist die Breite neunzig Grad, und neunzig Grad über dem Horizont ist senkrecht nach oben. Am Äquator läge er dagegen direkt am Horizont.
+
+Ein Irrtum hält sich hartnäckig, und er betrifft den Mond. Viele glauben, die Mondsichel entsteht durch den Schatten der Erde. Das stimmt nicht. Die Sonne beleuchtet immer eine Hälfte des Mondes. Wir sehen nur je nach Stellung mehr oder weniger von dieser hellen Hälfte. Der Erdschatten trifft den Mond nur bei einer Mondfinsternis, und die gibt es allein bei Vollmond.
+
+## Vom Mittelpunkt verdrängt
+Dass sich alles um uns dreht, sieht ja wirklich so aus. Der Gelehrte Ptolemäus machte daraus im zweiten Jahrhundert ein Rechenmodell mit der Erde in der Mitte. Es sagte die Orte der Planeten brauchbar voraus und hielt rund vierzehnhundert Jahre. Dumm war das also nicht.
+
+Kopernikus setzte fünfzehnhundertdreiundvierzig die Sonne in die Mitte. Auf einmal ließ sich leicht erklären, warum Mars manchmal rückwärts zu laufen scheint. Die schnellere Erde überholt ihn einfach, wie ein Auto ein langsameres. Später sah Galilei durch sein Fernrohr Monde, die um Jupiter kreisen. Nicht alles dreht sich also um die Erde.
+
+Blieb noch die Form der Bahnen. Kepler hatte sehr genaue Messungen vom Mars, und kein Kreis passte dazu. Die Lösung war eine Ellipse, ein leicht gestreckter Kreis, bei dem die Sonne etwas neben der Mitte steht. Nahe der Sonne läuft ein Planet schneller, weit weg langsamer. Und je weiter außen er kreist, desto länger braucht er, und zwar mehr als im gleichen Verhältnis. Ein Himmelskörper im vierfachen Erdabstand braucht nicht vier Jahre, sondern acht.
+
+## Der Mond fällt doch
+Kepler wusste, wie sich Planeten bewegen. Warum sie das tun, erklärte Newton. Alle Körper ziehen sich gegenseitig an, einfach weil sie Masse haben. Doppelte Masse heißt doppelte Kraft. Beim Abstand ist es strenger. Stell dir vor, zwei Körper ziehen sich mit achtzig Newton an. Du verdoppelst ihren Abstand. Wie groß ist die Kraft dann noch?
+
+[pause]
+
+Zwanzig Newton. Der Abstand geht mit dem Quadrat ein, also bleibt bei doppeltem Abstand nur ein Viertel. Wer vierzig sagt, hat das Quadrat vergessen. Das ist hier der häufigste Fehler.
+
+Und jetzt der Mond. Ohne Anziehung flöge er geradeaus davon, weil er träge ist. Die Erde zieht ihn ständig von dieser geraden Linie zu sich herüber. Er fällt also wirklich, die ganze Zeit. Aber er ist seitwärts so schnell, dass er immer an der Erde vorbeifällt. Der Apfel und der Mond gehorchen demselben Gesetz. Der Apfel hat nur keinen Schwung zur Seite.
+
+## Unser Platz im Ganzen
+Auch die Sonne steht nicht in der Mitte des Weltalls. Sie ist ein Stern unter mindestens hundert Milliarden in der Milchstraße, und solche Galaxien gibt es viele Milliarden. Die fernen unter ihnen entfernen sich von uns, denn der Raum dehnt sich aus. Rechnet man das zurück, landet man vor rund dreizehn Komma acht Milliarden Jahren beim Urknall.
+
+Halten wir fest. Die Sonne gewinnt ihre Energie aus Kernfusion. Der tägliche Lauf der Gestirne kommt von der Drehung der Erde. Und die Gravitation hält Mond und Planeten auf ihren Bahnen, weil sie dauernd fallen und dabei seitwärts fliegen.
+
+Probier jetzt das Modell zu Kepler aus. Stelle eine deutlich gestreckte Bahn ein und vergleiche das Tempo ganz nah an der Sonne und ganz weit weg. Danach passt die Aufgabe mit dem dreifachen Abstand.

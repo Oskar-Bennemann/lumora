@@ -1,0 +1,51 @@
+## Welches Spiel würdest du spielen?
+Ich biete dir zwei Spiele an. Beide kosten einen Euro Einsatz. Beim ersten werfe ich eine Münze. In der Hälfte der Fälle machst du einen Euro Gewinn, sonst ist dein Euro weg. Beim zweiten gewinnst du nur in einem von hundert Fällen. Dann machst du aber neunundneunzig Euro Gewinn.
+
+Welches ist besser? Vielleicht reizt dich die große Summe. Vielleicht magst du es lieber ruhig. Gleich siehst du, dass beide auf lange Sicht genau gleich gut sind. Und trotzdem hat dein Gefühl recht, wenn es sie verschieden findet.
+
+Was beim nächsten Mal passiert, kann dir niemand sagen. Was bei sehr vielen Versuchen herauskommt, dagegen ziemlich gut. Um diesen Unterschied geht es heute.
+
+## Zufall in Zahlen fassen
+Wirf in Gedanken zwei Münzen. Mich interessiert nur, wie oft Wappen fällt. Das kann nullmal, einmal oder zweimal sein. Eine solche Zahl, die vom Zufall abhängt, heißt Zufallsgröße.
+
+Nun die Frage, die viele aufs Glatteis führt. Es gibt drei mögliche Werte. Hat also jeder die Wahrscheinlichkeit ein Drittel?
+[pause]
+Nein. Zähl die Ergebnisse einzeln. Zahl und Zahl. Zahl und Wappen. Wappen und Zahl. Wappen und Wappen. Das sind vier gleich wahrscheinliche Fälle. Einmal Wappen kommt in zweien davon vor, also mit der Wahrscheinlichkeit ein halb. Nullmal und zweimal haben jeweils ein Viertel.
+
+Damit kennst du die Wahrscheinlichkeitsverteilung. Sie sagt zu jedem Wert, wie wahrscheinlich er ist. Und sie hat eine eingebaute Kontrolle. Alles zusammen muss eins ergeben. Ein Viertel plus ein halb plus ein Viertel ist eins. Passt.
+
+Merk dir den Gedanken. Verschiedene Möglichkeiten sind nicht automatisch gleich wahrscheinlich. Mit einem Lottoschein gewinnst du auch entweder den Hauptpreis oder nicht. Fünfzig zu fünfzig steht es trotzdem nicht.
+
+## Der Umweg, der Arbeit spart
+Oft wird nach mindestens einem Treffer gefragt. Zum Beispiel, wie wahrscheinlich bei zwei Münzen mindestens ein Wappen ist. Du könntest die Fälle einmal und zweimal addieren. Bei zwei Münzen geht das schnell, bei zehn Würfen wird es lang.
+
+Frag lieber nach dem Gegenteil. Das Gegenteil von mindestens einem ist keins. Kein Wappen hat die Wahrscheinlichkeit ein Viertel. Also bleiben für mindestens eins drei Viertel. Man nennt das Gegenereignis.
+
+Achte genau auf die Wörter. Was ist wohl das Gegenteil von mindestens drei?
+[pause]
+Höchstens zwei. Viele sagen höchstens drei, aber dann wäre die Drei auf beiden Seiten dabei. Ereignis und Gegenereignis dürfen sich nie überschneiden.
+
+## Der Durchschnitt der Zukunft
+Zurück zu unseren Spielen. Um sie zu vergleichen, spielen wir in Gedanken jedes hundertmal. Beim Münzspiel gewinnst du ungefähr fünfzigmal einen Euro und verlierst ungefähr fünfzigmal einen Euro. Unterm Strich bleibt null.
+
+Beim zweiten Spiel gewinnst du im Schnitt einmal neunundneunzig Euro. In den anderen neunundneunzig Runden verlierst du jeweils einen Euro. Auch das ergibt zusammen null.
+
+Diese Zahl heißt Erwartungswert. Du nimmst jeden möglichen Wert mal seine Wahrscheinlichkeit und addierst alles. Heraus kommt der Durchschnitt, der bei sehr vielen Wiederholungen zu erwarten ist. Ist er beim Gewinn null, nennt man ein Spiel fair.
+
+Der Name führt leider in die Irre. Beim normalen Würfel ist der Erwartungswert drei Komma fünf. Das heißt nicht, dass du eine Drei Komma fünf erwarten kannst. Die gibt es gar nicht. Es ist nur der Durchschnitt vieler Würfe.
+
+Noch eine Falle steckt im Wort Gewinn. Zieh immer den Einsatz ab. Wer zwei Euro zahlt und acht Euro herausbekommt, hat sechs Euro Gewinn gemacht. Vergisst du das, sieht jedes Spiel besser aus, als es ist.
+
+## Gleich gut, aber nicht gleich ruhig
+Beide Spiele haben also den Erwartungswert null. Woher kommt dann dein Gefühl, dass sie verschieden sind? Vom Risiko. Beim Münzspiel liegt jedes Ergebnis nur einen Euro von der Mitte entfernt. Beim zweiten verlierst du meist und bekommst selten einen gewaltigen Ausschlag.
+
+Diese Streuung misst man in drei Schritten. Du schaust, wie weit jeder Wert vom Erwartungswert weg ist, und quadrierst diesen Abstand. So können sich Plus und Minus nicht aufheben. Dann bildest du den Durchschnitt dieser Quadrate, wieder mit den Wahrscheinlichkeiten. Das ist die Varianz. Zuletzt ziehst du die Wurzel und erhältst die Standardabweichung.
+
+Beim Münzspiel ist sie ein Euro, beim zweiten fast zehn Euro. Derselbe Erwartungswert, aber fast zehnmal so viel Risiko. Darum ist auch eine Versicherung nicht unsinnig, obwohl sie im Schnitt mehr kostet, als sie auszahlt. Du bezahlst dafür, dass ein seltener, sehr teurer Schaden dich nicht ruiniert.
+
+## Der Zufall hat kein Gedächtnis
+Eine letzte Situation. Beim Roulette kam fünfmal hintereinander Rot. Jemand flüstert, jetzt muss doch Schwarz kommen. Nein. Die Kugel weiß nichts von den Runden davor. Die Wahrscheinlichkeit ist jedes Mal dieselbe. Auf lange Sicht gleicht der Zufall alte Serien nicht aus. Sie fallen nur zwischen den vielen neuen Runden kaum noch ins Gewicht.
+
+Nimm dir also Folgendes mit. Eine Verteilung nennt alle Werte mit ihren Wahrscheinlichkeiten, und die Summe ist eins. Der Erwartungswert ist der Durchschnitt auf lange Sicht. Die Standardabweichung zeigt, wie stark die Werte darum herum streuen.
+
+Probier jetzt in der Lektion das Würfelmodell aus. Nimm einen Würfel, würfle erst zehnmal und dann mehrmals tausendmal. Schau zu, wie sich der Mittelwert der Drei Komma fünf nähert. Danach löst du die Aufgabe mit den zwei Münzen, die ersten Schritte davon kennst du schon.

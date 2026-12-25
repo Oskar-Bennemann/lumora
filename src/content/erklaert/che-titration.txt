@@ -1,0 +1,49 @@
+## Zählen im Dunkeln
+Stell dir einen dunklen Saal vor. Darin sind Leute, die alle jemanden zum Tanzen suchen. Du sollst herausfinden, wie viele es sind, darfst aber kein Licht machen. Was tust du?
+
+Du schickst nacheinander Tanzpartner hinein und zählst mit. Jeder, der hineingeht, findet sofort jemanden und bleibt drin. Irgendwann kommt der Erste wieder heraus und sagt, dass niemand mehr frei ist. Hast du bis dahin sechzehn hineingeschickt, waren sechzehn Leute im Saal.
+
+Genau so funktioniert eine Titration. Der Saal ist ein Kolben mit Säure. Du siehst der klaren Flüssigkeit nicht an, wie viel Säure darin steckt. Also gibst du Lauge dazu, bei der du genau weißt, wie viele Teilchen sie enthält. Du zählst mit, bis die Säure aufgebraucht ist.
+
+## Was in einem Liter steckt
+Damit das Zählen klappt, brauchen wir ein Maß für Teilchenmengen. Es heißt Stoffmenge und wird in Mol angegeben. Wie viel Mol in einem Liter Lösung stecken, sagt die Stoffmengenkonzentration. Du rechnest also Stoffmenge geteilt durch Volumen.
+
+Ein Beispiel. Du löst vier Gramm Natriumhydroxid. Ein Mol davon wiegt vierzig Gramm, also hast du ein Zehntel Mol. Füllst du auf einen Liter auf, ist die Konzentration null Komma eins Mol pro Liter.
+
+Achte auf das Wort auffüllen. In die Rechnung gehört das Volumen der fertigen Lösung. Du kippst also keinen vollen Liter Wasser dazu, du füllst bis zur Marke auf einen Liter auf. Diese Verwechslung kommt oft vor.
+
+## Der Moment, in dem es umschlägt
+Zurück in den Saal. Die Lauge kommt in ein langes Glasrohr mit Skala und Hahn, die Bürette. Im Kolben darunter ist die abgemessene Säure mit ein paar Tropfen Indikator, zum Beispiel Phenolphthalein. Der ist zunächst farblos.
+
+Jetzt tropfst du Lauge hinein. Jedes Hydroxid-Ion schnappt sich ein Oxonium-Ion, und beide werden zu Wasser. Lange passiert scheinbar nichts. Dann reicht auf einmal ein Tropfen, und die Lösung bleibt rosa. Das ist der Tanzpartner, der niemanden mehr gefunden hat.
+
+Der Punkt, an dem Säure und Lauge genau aufgehen, heißt Äquivalenzpunkt. Rund um ihn springt der p-H-Wert steil nach oben. Darum erkennt man ihn so scharf, und darum gibst du gegen Ende nur noch einzelne Tropfen zu.
+
+Rechnen wir das aus. Im Kolben waren zwanzig Milliliter Salzsäure. Verbraucht hast du sechzehn Milliliter Lauge mit null Komma eins Mol pro Liter. Sechzehn mal null Komma eins sind eins Komma sechs Millimol Lauge. Also waren auch eins Komma sechs Millimol Säure im Kolben. Geteilt durch zwanzig Milliliter ergibt das null Komma null acht Mol pro Liter.
+
+Ein schneller Test zeigt dir, ob das stimmen kann. Du hast weniger Lauge gebraucht, als Säure da war. Ist die Säure dann stärker oder schwächer konzentriert als die Lauge?
+
+[pause]
+
+Schwächer. Null Komma null acht ist kleiner als null Komma eins, das passt. Wer die beiden Volumen vertauscht, bekommt einen Wert über null Komma eins und merkt an dieser Stelle, dass etwas faul ist.
+
+## Was stört und was nicht
+Im Kolben war vor der Probe noch etwas destilliertes Wasser. Verfälscht das dein Ergebnis?
+
+[pause]
+
+Nein. Denk an den Saal. Wird der Raum größer, sind trotzdem genauso viele Leute darin. Das Wasser verdünnt die Säure, aber die Stoffmenge bleibt gleich.
+
+In der Bürette ist es anders. Ist sie noch nass, wird die Lauge verdünnt. Dann brauchst du mehr davon, und deine berechnete Konzentration wird zu groß. Zu groß wird sie auch, wenn du über den Umschlag hinaus tropfst. Darum gilt eine kräftig violette Lösung als schlechtes Zeichen.
+
+## Wenn man keine Farbe sieht
+Manchmal ist die Probe trüb oder gefärbt. Dann hilft ein Sensor für die elektrische Leitfähigkeit. Strom leiten in der Lösung die Ionen, und Oxonium-Ionen leiten besonders gut.
+
+Bei Salzsäure sinkt die Leitfähigkeit zuerst. Für jedes gut leitende Oxonium-Ion kommt ein schlechter leitendes Natrium-Ion. Nach dem Äquivalenzpunkt steigt sie wieder, weil nun Hydroxid-Ionen übrig bleiben. Der Knick dazwischen zeigt dir das gesuchte Volumen. Auf null fällt die Kurve übrigens nicht. Natrium-Ionen und Chlorid-Ionen sind ja noch da, das ist einfach Kochsalzlösung.
+
+Bei Essigsäure sieht der Anfang anders aus, denn dort liegen kaum Ionen vor. Die Leitfähigkeit steigt schon vor dem Knick und danach noch steiler. Verbraucht wird trotzdem gleich viel Lauge wie bei Salzsäure derselben Konzentration. Die Moleküle geben ihre Protonen eben nach und nach ab, bis alle erfasst sind.
+
+## Die drei Schritte zum Mitnehmen
+Aus Verbrauch und Konzentration berechnest du die Stoffmenge der Lauge. Bei einer Säure, die pro Molekül ein Proton abgibt, ist die Stoffmenge der Säure genauso groß. Dann teilst du durch das Volumen deiner Probe. Hattest du vorher verdünnt, rechnest du das am Ende wieder zurück, bei einer zehnfachen Verdünnung also mal zehn.
+
+Starte jetzt das Titrationsmodell in der Lektion mit Salzsäure. Gib erst große und dann kleine Mengen Lauge zu, bis die Lösung rosa bleibt. Schau danach noch einmal hin, wie wenig sich der p-H-Wert am Anfang bewegt und wie plötzlich er am Ende springt.

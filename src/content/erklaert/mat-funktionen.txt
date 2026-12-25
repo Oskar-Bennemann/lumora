@@ -1,0 +1,49 @@
+## Wer bin ich?
+Lass uns ein Ratespiel spielen. Ich beschreibe eine Funktion, und du überlegst, welche es ist. Man darf in mich nur positive Zahlen einsetzen. Ich wachse immer, aber quälend langsam. Und trotzdem erreiche ich jede Zahl, die du mir nennst.
+
+Falls dir jetzt nichts einfällt, ist das völlig in Ordnung. Die Auflösung kommt gleich. Solche Steckbriefe sind der Kern dieses Themas. Denn fast alle Funktionen, die dir in der Schule begegnen, sind mit sieben Grundfunktionen verwandt. Kennst du diese sieben gut, erkennst du auch ihre verschobenen und gestreckten Verwandten.
+
+## Drei Paare und ein Einzelgänger
+Wir gehen sie der Reihe nach durch, und zwar so, dass sie zusammenhängen. Dann musst du viel weniger auswendig lernen.
+
+Der einfachste Fall ist y gleich x. Was du hineingibst, kommt wieder heraus. Das Bild ist eine Gerade durch den Ursprung. Diese Gerade ist zugleich ein Spiegel, wie du sofort merkst.
+
+Nimm nämlich x Quadrat. Aus drei wird neun. Die Wurzel macht das rückgängig, aus neun wird wieder drei. Für Zahlen ab null sind beide also Gegenspieler. Zeichnest du sie, ist die eine Kurve das Spiegelbild der anderen, und gespiegelt wird genau an der Geraden y gleich x.
+
+Das zweite Paar funktioniert genauso. Es besteht aus e hoch x und dem natürlichen Logarithmus. Die Zahl e ist ungefähr zwei Komma sieben. Die Funktion e hoch x nimmt nur positive Werte an, wächst aber gewaltig. Beim Spiegeln tauschen Eingabe und Ausgabe die Rollen. Also darf man in den Logarithmus nur Positives einsetzen, dafür kommt jede beliebige Zahl heraus.
+
+Klingt das bekannt? Genau, der natürliche Logarithmus war die gesuchte Funktion vom Anfang.
+
+Das dritte Paar ist eher ein Gespann von Gegensätzen. Eins durch x wird klein, wenn x groß wird, und es wird riesig, wenn x nahe an null heranrückt. Der Sinus dagegen bleibt ganz ruhig. Er schwingt immer zwischen minus eins und eins und wiederholt sich. Der Einzelgänger ohne Partner ist damit die Gerade y gleich x, unser Spiegel.
+
+## Wo darf ich überhaupt einsetzen?
+Zu jedem Steckbrief gehört die Frage, welche Zahlen erlaubt sind. Das ist der Definitionsbereich. Du brauchst dafür fast immer nur drei Verbote. Teile nie durch null. Zieh keine Quadratwurzel aus einer negativen Zahl. Und gib dem Logarithmus nur positive Zahlen.
+
+Probier es aus. Unter einer Wurzel steht der ganze Ausdruck x minus drei. Welche Zahlen darfst du für x einsetzen?
+[pause]
+Alle Zahlen ab drei. Bei drei steht null unter der Wurzel, das ist erlaubt. Bei zwei stünde dort minus eins, das geht nicht.
+
+Das andere Ende der Funktion heißt Wertebereich. Er sagt, was herauskommen kann. Bei der Wurzel zum Beispiel nie etwas Negatives.
+
+Ein häufiger Irrtum betrifft eins durch x. Links von der Null fällt die Kurve, rechts davon auch. Also fällt sie überall? Nein. Bei minus eins ist der Wert minus eins, bei plus eins ist er plus eins. Von links nach rechts ist er also gestiegen. Über die Lücke bei null hinweg darfst du keine solche Aussage machen. Du merkst den Fehler, wenn du je eine Zahl von beiden Seiten testest.
+
+## Maschinen hintereinander
+Aus einfachen Funktionen kannst du neue bauen. Beim Verknüpfen rechnest du zwei Ergebnisse zusammen, zum Beispiel x plus Sinus von x.
+
+Beim Verketten schaltest du zwei Maschinen hintereinander. Die erste zählt drei dazu, die zweite quadriert. Wirf eine Zwei hinein. Zwei plus drei ist fünf, fünf Quadrat ist fünfundzwanzig.
+
+Jetzt vertausche die Maschinen. Erst quadrieren, dann drei dazuzählen, wieder mit der Zwei. Was kommt heraus?
+[pause]
+Zwei Quadrat ist vier, vier plus drei ist sieben. Also sieben statt fünfundzwanzig. Die Reihenfolge ist entscheidend. In der Formel steht die Maschine, die zuerst arbeitet, innen in der Klammer. Man liest solche Ausdrücke deshalb von innen nach außen.
+
+## Warum der Kreis nicht mitspielt
+Zum Schluss ein Außenseiter. Stell dir einen Kreis um den Ursprung vor, mit dem Radius drei. Geh in die Mitte, zu x gleich null. Wie hoch liegt der Kreis dort? Oben bei drei, aber auch unten bei minus drei. Eine Funktion muss zu jedem x genau einen Wert liefern. Der Kreis liefert zwei. Also ist er kein Funktionsgraph.
+
+Trotzdem lässt er sich elegant beschreiben. Denk an einen Punkt, der auf dem Kreis entlangläuft. Zu jedem Zeitpunkt ist er an genau einem Ort. Du gibst also nicht y abhängig von x an, sondern beide abhängig von der Zeit, oder genauer vom Drehwinkel.
+
+Die eine Koordinate ist drei mal Kosinus des Winkels, die andere drei mal Sinus des Winkels. So lässt auch ein Computerspiel eine Figur im Kreis laufen. In jedem Bild berechnet es beide Koordinaten neu.
+
+## Was hängen bleiben sollte
+Sieben Grundfunktionen reichen als Fundament. Quadrat und Wurzel sowie e hoch x und Logarithmus gehören jeweils als Umkehrung zusammen, wenn du beim Quadrat ab null startest. Beim Definitionsbereich achtest du auf Nenner, Wurzel und Logarithmus. Und beim Verketten entscheidet die Reihenfolge.
+
+Nimm dir jetzt ein Blatt und skizziere aus dem Kopf die Wurzelfunktion. Dann ruf sie in der Lektion im Modell auf und vergleiche. Mach das nach und nach mit den anderen. Danach passt die Aufgabe mit dem Steckbrief, denn deren Lösung kennst du nun schon gut.

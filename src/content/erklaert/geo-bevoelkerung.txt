@@ -1,0 +1,44 @@
+## Zu viele Kinder, zu wenige Kinder
+In Leipzig werden Schulen gebaut, weil die Klassenräume nicht reichen. Etwas mehr als eine Autostunde entfernt, in einem Dorf im Vogtland, zählt eine Bürgermeisterin die Kinder. Sie hofft, dass es für eine erste Klasse reicht. Beide Orte liegen in Sachsen. Wie kann das gleichzeitig passieren?
+
+Die Antwort ist überraschend berechenbar. Wer heute fünfzehn ist, wird in fünfzig Jahren fünfundsechzig sein. Darauf kann man sich verlassen. Bevölkerung ist also ein Thema, bei dem man ein Stück in die Zukunft schauen kann. Man muss nur wissen, wo das sicher ist und wo nicht.
+
+## Vier Türen für eine Stadt
+Denk dir eine Stadt als Haus mit vier Türen. Durch die erste kommen Neugeborene herein. Durch die zweite gehen Menschen, die sterben. Durch die dritte ziehen Leute ein, durch die vierte ziehen sie weg. Mehr Möglichkeiten gibt es nicht.
+
+Rechnen wir das einmal durch. In einem Jahr kommen vierhundertachtzig Kinder zur Welt, und siebenhundertdreißig Menschen sterben. Das sind zweihundertfünfzig zu wenig. Diesen Unterschied nennt man den natürlichen Saldo. Gleichzeitig ziehen zweitausendeinhundert Menschen zu und neunzehnhundertfünfzig weg. Das ergibt ein Plus von hundertfünfzig. Das ist der Wanderungssaldo. Wächst die Stadt oder schrumpft sie?
+
+[pause]
+
+Sie schrumpft um hundert Menschen. Die Zugezogenen gleichen nur einen Teil aus. Genau dieses Muster hat ganz Deutschland. Seit neunzehnhundertzweiundsiebzig sterben hier jedes Jahr mehr Menschen, als geboren werden. Gewachsen ist das Land trotzdem lange, und zwar durch Zuwanderung. Zweitausendfünfundzwanzig reichte auch sie nicht mehr aus.
+
+## Ein Diagramm als Geschichtsbuch
+Um das Alter einer Bevölkerung zu zeigen, stapelt man die Jahrgänge übereinander. Unten liegen die Babys, ganz oben die Hundertjährigen. Je breiter eine Schicht, desto mehr Menschen gehören dazu. Links stehen meist die Männer, rechts die Frauen.
+
+Werden viele Kinder geboren und sterben viele Menschen früh, entsteht eine Pyramide. Sind die Jahrgänge ähnlich stark, sieht der Stapel wie eine Glocke aus. Kommen wenige Kinder nach, wird er unten schmal und in der Mitte breit. Das ist die Urne. Deutschland ähnelt einer ziemlich zerzausten Urne.
+
+Zerzaust ist sie, weil jede Beule und jede Delle etwas erzählt. Die dicke Beule sind die Babyboomer aus den fünfziger und sechziger Jahren, die jetzt in Rente gehen. Nehmen wir nun eine Delle. Im Diagramm von zweitausendfünfundzwanzig fehlen in Sachsen viele Menschen, die einunddreißig Jahre alt sind. Wann wären sie geboren?
+
+[pause]
+
+Du rechnest Kalenderjahr minus Alter und landest bei neunzehnhundertvierundneunzig. Das war kurz nach der Wiedervereinigung. Viele wussten nicht, ob sie ihre Arbeit behalten, und zahlreiche junge Leute zogen weg. Die Zahl der Geburten halbierte sich in wenigen Jahren.
+
+Jetzt wird es spannend. Wer damals nicht geboren wurde, kann heute keine Familie gründen. Also werden wieder weniger Kinder geboren, selbst wenn jede Frau genauso viele bekommt wie zuvor. Die Delle wiederholt sich eine Generation später. Man nennt das demografisches Echo.
+
+## Alt werden ist nicht das Problem
+Dass Menschen länger leben, ist erst einmal eine gute Nachricht. Schwierig wird das Verhältnis. Fachleute messen es mit dem Altenquotienten. Der sagt, wie viele Menschen im Rentenalter auf hundert im Erwerbsalter kommen. In einem Landkreis mit sechzigtausend Menschen im Erwerbsalter und dreiunddreißigtausend im Rentenalter sind das fünfundfünfzig.
+
+Hilft Zuwanderung? Ja, denn Zugewanderte sind im Durchschnitt jünger. Sie bremst also das Schrumpfen und verlangsamt die Alterung. Umkehren kann sie das kaum, weil auch Zugewanderte älter werden. Achte auf diesen Unterschied. Bremsen ist nicht dasselbe wie lösen.
+
+Eine zweite Verwechslung passiert oft. Die Geburtenrate zählt Geburten je tausend Einwohner. Wie viele Kinder eine Frau durchschnittlich bekommt, ist eine andere Zahl, nämlich die zusammengefasste Geburtenziffer. Leben in einem Land viele Ältere, sinkt die Geburtenrate, ohne dass Familien kleiner werden müssen. Prüfe daher immer, auf wen sich eine Zahl bezieht.
+
+## Warum das Dorf doppelt verliert
+Gehen wir zurück ins Vogtland. Dort gab es viel Textilindustrie. Nach neunzehnhundertneunzig fielen zahlreiche Arbeitsplätze weg, und junge Menschen zogen fort. Mit ihnen gingen auch die Kinder, die sie später bekommen haben. Deshalb verliert das Dorf zweimal.
+
+Dann greift eins ins andere. Weniger Kinder, also schließt die Schule. Weniger Fahrgäste, also fährt der Bus seltener. Die Wege werden länger, und die nächste Familie überlegt, ob sie bleibt. In Leipzig läuft es umgekehrt. Studierende, Berufsanfänger und Zugewanderte kommen, und mit ihnen werden Wohnungen und Schulen knapp.
+
+Was kann die Bürgermeisterin tun? Sie kann sich anpassen, zum Beispiel mit Rufbussen und mobilen Läden. Oder sie steuert gegen, wirbt um Rückkehrer und sorgt für schnelles Internet. Meist braucht es beides, und das Geld reicht nicht für alles.
+
+Nimm Folgendes mit. Nur Geburten, Sterbefälle, Zuzüge und Wegzüge verändern eine Bevölkerung. Deutschland altert, weil wenige Kinder geboren werden und Menschen länger leben. Das Altern lässt sich gut vorausberechnen, Wanderungen dagegen kaum. Und Abwanderung verstärkt sich oft selbst.
+
+Übe jetzt die Aufgabe zum Rückgang in Sachsen. Ein Tipp dazu, geteilt wird durch den Anfangswert, nicht durch den heutigen.

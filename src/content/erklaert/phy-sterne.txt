@@ -1,0 +1,49 @@
+## Ein roter und ein blauer Stern
+An einem Winterabend siehst du das Sternbild Orion. Zwei seiner Sterne fallen besonders auf. Beteigeuze schimmert rötlich, Rigel eher bläulich weiß. Beide sind nur Lichtpunkte, selbst im Fernrohr. Hingeflogen ist nie jemand. Und trotzdem können wir sagen, wie heiß sie sind, und dass Beteigeuze ein echter Riese ist.
+
+Woher will man das wissen? Alles steckt im Licht. Man muss es nur geschickt befragen, und zwar mit drei Fragen. Wie weit bist du weg? Welche Farben hast du? Und wie viel strahlst du ab?
+
+## Der springende Daumen
+Fangen wir mit der Entfernung an. Streck einen Arm aus, halt den Daumen hoch und schau abwechselnd mit dem linken und dem rechten Auge. Der Daumen springt vor dem Hintergrund hin und her. Hol ihn näher heran, und er springt weiter. Dieser scheinbare Sprung heißt Parallaxe.
+
+Für Sterne ist der Abstand deiner Augen viel zu klein. Also nimmt man die Bahn der Erde. Man misst heute, wo ein Stern steht, und in einem halben Jahr noch einmal, von der anderen Seite der Sonne. Nahe Sterne haben sich dann ein kleines Stück gegen die fernen verschoben. Die Hälfte dieser Verschiebung ist die jährliche Parallaxe. Das Halbieren wird übrigens gern vergessen.
+
+Diese Winkel sind winzig. Man misst sie in Bogensekunden, und ein einziges Grad hat dreitausendsechshundert davon. Dafür ist das Rechnen angenehm. Bei einer Bogensekunde ist ein Stern drei Komma zwei sechs Lichtjahre entfernt. Was gilt für einen Stern mit nur einer Zehntel Bogensekunde?
+
+[pause]
+
+Er ist zehnmal so weit weg, also rund dreiunddreißig Lichtjahre. Je kleiner der Sprung, desto größer die Entfernung, wie beim Daumen. Irgendwann ist der Sprung so klein, dass man ihn nicht mehr messen kann. Dann braucht man andere Wege.
+
+## Was die Farben erzählen
+Nun zur zweiten Frage. Denk an ein Stück Eisen im Feuer. Erst glüht es dunkelrot, dann gelb, dann fast weiß. Je heißer, desto kürzer sind die Wellenlängen, bei denen es am stärksten strahlt. Bei Sternen ist es genauso. Beteigeuze ist rötlich, das heißt kühl, etwa dreitausendsechshundert Kelvin. Rigel ist bläulich und hat mehr als zehntausend. Die Sonne liegt mit ungefähr fünftausendachthundert dazwischen.
+
+Rot ist auf dem Wasserhahn die heiße Seite. Am Himmel ist es umgekehrt, und genau da verwechselt man es leicht.
+
+Zerlegt man das Sternenlicht ganz fein, tauchen im Farbband dunkle Linien auf. Kühleres Gas in den äußeren Schichten des Sterns nimmt dort bestimmte Wellenlängen auf. Jedes chemische Element hat sein eigenes Muster, wie ein Strichcode. So liest man ab, welche Stoffe dort vorkommen. Das Helium entdeckte man auf ähnliche Weise zuerst im Licht der Sonne. Sein Name kommt vom griechischen Wort für Sonne.
+
+## Kühl und trotzdem gewaltig hell
+Jetzt die dritte Frage, und mit ihr wird es spannend. Die gesamte Strahlung, die ein Stern abgibt, heißt Leuchtkraft. Sie ist etwas anderes als die Helligkeit am Himmel, denn die hängt auch von der Entfernung ab. Beteigeuze hat etwa die hunderttausendfache Leuchtkraft der Sonne. Aber er ist doch kühler. Wie passt das zusammen?
+
+[pause]
+
+Er muss riesig sein. Ein Quadratmeter seiner Oberfläche strahlt schwächer als ein Quadratmeter der Sonne. Dafür hat er unvorstellbar viele Quadratmeter. Heiß oder groß, das sind die beiden Wege zu einer hohen Leuchtkraft.
+
+Machen wir das mit einfachen Zahlen. Ein gedachter Stern ist halb so heiß wie die Sonne und hat die hundertfache Leuchtkraft. Die Temperatur wirkt sehr stark, sie geht mit der vierten Potenz ein. Halb so heiß heißt also, jeder Quadratmeter strahlt nur ein Sechzehntel. Er braucht darum nicht hundertmal, sondern sechzehnhundertmal so viel Oberfläche. Die Oberfläche wächst mit dem Quadrat des Radius, und vierzig mal vierzig ist sechzehnhundert. Sein Radius ist also vierzigmal so groß wie der der Sonne.
+
+Beteigeuze kommt auf ungefähr achthundert Sonnenradien. Stünde er an der Stelle der Sonne, würde er bis über die Marsbahn hinausreichen.
+
+## Eine Landkarte der Sterne
+Zwei Forscher, Hertzsprung und Russell, hatten um neunzehnhundertzehn eine gute Idee. Sie trugen Sterne in ein Diagramm ein, nach oben die Leuchtkraft, zur Seite die Temperatur. Achtung, die heißen Sterne stehen links. Die meisten Sterne liegen auf einem Band von oben links nach unten rechts, der Hauptreihe. Dort steht auch die Sonne. Oben rechts sitzen die kühlen Riesen wie Beteigeuze. Unten links sitzen die Weißen Zwerge, heiß, aber nur etwa so groß wie die Erde.
+
+Viele lesen die Hauptreihe wie einen Lebensweg, den ein Stern entlangwandert. Das ist falsch. Seinen Platz bekommt er durch seine Masse, und dort bleibt er den größten Teil seines Lebens. Erst wenn der Wasserstoff im Kern verbraucht ist, zieht er um. Die Sonne wird dann ein Roter Riese und am Ende ein Weißer Zwerg.
+
+Was glaubst du, wer lebt länger, ein schwerer Stern mit viel Brennstoff oder ein leichter mit wenig?
+
+[pause]
+
+Der leichte. Ein Stern mit zehnfacher Masse leuchtet einige tausendmal so stark. Er hat zehnmal so viel Vorrat, verbraucht ihn aber tausende Male so schnell. Solche schweren Sterne enden meist in einer gewaltigen Explosion, einer Supernova.
+
+## Was du aus Licht lesen kannst
+Die Parallaxe verrät die Entfernung. Farbe und Linien verraten die Temperatur und die Stoffe. Leuchtkraft und Temperatur zusammen verraten die Größe. Und die Masse entscheidet, wie lange ein Stern lebt und wie er endet.
+
+Öffne jetzt das Modell mit dem Diagramm und tippe Beteigeuze und Barnards Stern an. Beide sind kühl. Erkläre dir selbst laut, warum der eine ganz oben und der andere weit unten steht. Danach löst du die Aufgabe zu Sirius B, dem kleinen heißen Stern.

@@ -155,6 +155,18 @@ details.fold { background: var(--surface); border-radius: var(--r-m); box-shadow
 svg text { font-family: var(--sans); fill: var(--text-2); font-size: calc(13px * var(--k, 1)); } svg .strong { fill: var(--text); font-weight: 600; }
 
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
+/* Hören: Player über der Tableiste, gerade gesprochener Absatz hervorgehoben */
+.listen { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+.player { position: fixed; z-index: 29; inset: auto 0 calc(env(safe-area-inset-bottom) + 59px); display: grid; grid-template-columns: minmax(0, 1fr); gap: 4px; background: var(--surface); border-top: 1px solid var(--line); padding: 8px max(12px, env(safe-area-inset-right)) 8px max(16px, env(safe-area-inset-left)); }
+.player a { color: var(--text); overflow: hidden; } .player a b, .player a span { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; } .player a b { font-weight: 600; font-size: .95rem; } .player a span { font-size: .8rem; color: var(--text-2); }
+.player .iconbtn { width: 40px; } .play { width: 46px; height: 46px; flex: none; display: grid; place-items: center; border-radius: 50%; background: var(--c, var(--accent)); color: var(--surface); }
+.item .play { width: 44px; height: 44px; }
+.seek { display: flex; align-items: center; gap: 10px; font-size: .78rem; color: var(--text-2); } .seek input { height: 26px; flex: 1; min-width: 0; }
+[data-player] main { padding-bottom: calc(env(safe-area-inset-bottom) + 210px); }
+[data-spoken] { background: color-mix(in srgb, var(--c, var(--accent)) 15%, transparent); box-shadow: 0 0 0 6px color-mix(in srgb, var(--c, var(--accent)) 15%, transparent); border-radius: 4px; }
+.reading :is(p, li, h2, h3, blockquote) { cursor: pointer; }
+.transcript { display: grid; gap: 28px; max-width: 65ch; } .transcript button { text-align: left; line-height: 1.65; font-size: 1.0625rem; }
+@media (min-width: 820px) { .player { inset: auto 0 0 248px; padding: 10px 32px calc(env(safe-area-inset-bottom) + 10px); } [data-player] main { padding-bottom: 170px; } }
 @media print { .side, .tabs, .no-print { display: none !important; } }
 /* Lange Fachwörter brechen nur um, wenn sie sonst herausragen. */
 main { overflow-wrap: break-word; }

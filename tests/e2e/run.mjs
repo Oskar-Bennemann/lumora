@@ -1,12 +1,12 @@
 /**
  * Browsertest in Chromium mit iPhone- und iPad-Maßen. Voraussetzung: `npm run build`.
- * Aufruf: node tests/e2e/run.mjs [Verzeichnis] [Teil,Teil]   Teile: seiten, modelle, ablauf, pruefung, offline
+ * Aufruf: node tests/e2e/run.mjs [Verzeichnis] [Teil,Teil]   Teile: seiten, modelle, ablauf, pruefung, hoeren, offline
  */
 import { readdirSync, readFileSync } from 'node:fs'
 import { createRequire } from 'node:module'
 import { serve } from './server.mjs'
 const { chromium } = createRequire(import.meta.url)('playwright')
-const dist = process.argv[2] || 'dist', parts = (process.argv[3] || 'seiten,modelle,ablauf,pruefung,offline').split(',')
+const dist = process.argv[2] || 'dist', parts = (process.argv[3] || 'seiten,modelle,ablauf,pruefung,hoeren,offline').split(',')
 const srv = await serve(dist)
 const browser = await chromium.launch({ args: ['--use-gl=swiftshader', '--enable-unsafe-swiftshader'] })
 const fails = []; let count = 0
@@ -30,7 +30,7 @@ const SUBJ = ['bio', 'che', 'phy', 'mat', 'deu', 'eng', 'lat', 'ges', 'geo', 'gr
 
 const T = {
   async seiten() {
-    const routes = ['', 'faecher', ...SUBJ.map((s) => 'fach/' + s), 'blf', 'blf/deutsch', 'blf/englisch', 'blf/mathe', 'blf/mathe/training', 'kalender', 'ueben', 'ueben/karten', 'ueben/karten/che', 'ueben/karten/deu-faust', 'ueben/mix', 'suche', 'ich', 'modelle', 'einstellungen', 'quellen', ...LESSONS.map((l) => 'lektion/' + l)]
+    const routes = ['', 'faecher', ...SUBJ.map((s) => 'fach/' + s), 'blf', 'blf/deutsch', 'blf/englisch', 'blf/mathe', 'blf/mathe/training', 'kalender', 'ueben', 'ueben/karten', 'ueben/karten/che', 'ueben/karten/deu-faust', 'ueben/mix', 'hoeren', 'hoeren/bio-dna', 'suche', 'ich', 'modelle', 'einstellungen', 'quellen', ...LESSONS.map((l) => 'lektion/' + l)]
     await Promise.all(Object.keys(VP).flatMap((vp) => [0, 1].map(async (half) => {
       const p = await ctx(vp, { colorScheme: half ? 'dark' : 'light' })
       for (const [i, r] of routes.entries()) {
@@ -132,15 +132,55 @@ const T = {
       await p.context().close()
     }))
   },
+  async hoeren() {
+    const p = await ctx('iPhone'), bar = p.locator('.player')
+    // Erklärung: spielt, läuft beim Blättern weiter, merkt sich die Stelle
+    await open(p, 'lektion/bio-dna'); await p.getByRole('button', { name: /Erklär’s mir/ }).click()
+    await p.waitForFunction(() => +document.querySelector('.seek input')?.value >= 1, null, { timeout: 8000 }).catch(() => ok(false, 'Erklärung läuft nicht')); await fits(p, 'Player iPhone')
+    await open(p, 'hoeren/bio-dna'); ok(await bar.getByRole('button', { name: 'Pause' }).isVisible(), 'Erklärung läuft beim Blättern weiter')
+    await p.locator('#para-4').click(); await p.waitForFunction(() => document.querySelector('#para-4[data-spoken]'), null, { timeout: 4000 }).catch(() => ok(false, 'Sprung zum Absatz'))
+    const at = +await p.locator('.seek input').inputValue(); await bar.getByLabel('15 Sekunden vor').click(); await p.waitForTimeout(700); ok(+await p.locator('.seek input').inputValue() >= at + 14, '15 Sekunden vor')
+    await bar.getByLabel(/Tempo/).click(); ok(await bar.getByLabel('Tempo 1,15-fach, ändern').isVisible(), 'Tempo ändert sich')
+    await bar.getByRole('button', { name: 'Pause' }).click(); await bar.getByLabel('Player schließen').click(); await p.waitForTimeout(300); ok(await bar.count() === 0, 'Player schließt')
+    await p.reload(); await open(p, 'lektion/bio-dna'); ok(await p.getByRole('button', { name: /Weiterhören ab/ }).isVisible(), 'Stelle bleibt nach Neuladen')
+    await p.context().close()
+    // Vorlesen: mit nachgebildeter Gerätestimme, weil Chromium hier keine mitbringt
+    const q = await ctx('iPad quer')
+    await q.addInitScript(() => {
+      window.said = []; let cur = null
+      const fake = { speaking: false, pending: false, getVoices: () => [{ name: 'Anna', lang: 'de-DE', voiceURI: 'anna', localService: true }, { name: 'Daniel', lang: 'en-GB', voiceURI: 'daniel', localService: true }], addEventListener() {}, removeEventListener() {}, cancel() { const c = cur; cur = null; this.speaking = false; if (c) { clearTimeout(c.t); setTimeout(() => c.onerror?.({ error: 'canceled' })) } }, speak(u) { this.speaking = true; cur = u; window.said.push([u.text, u.voice?.name]); setTimeout(() => u.onstart?.(), 5); u.t = setTimeout(() => { if (cur === u) { cur = null; this.speaking = false; u.onend?.() } }, window.tempo ?? 60) } }
+      Object.defineProperty(window, 'speechSynthesis', { value: fake }); window.SpeechSynthesisUtterance = class { constructor(t) { this.text = t } }
+    })
+    await open(q, 'lektion/phy-bremsen'); await q.getByRole('button', { name: 'Seite vorlesen' }).click(); await q.waitForTimeout(900)
+    const said = () => q.evaluate(() => window.said), lit = () => q.locator('[data-spoken]').innerText()
+    ok((await said()).length > 5 && await q.locator('[data-spoken]').count() === 1, 'Vorlesen läuft und zeigt genau einen Absatz')
+    await q.evaluate(() => { window.tempo = 1e6 }); await q.waitForTimeout(200)
+    const b2 = q.locator('.player'), one = await lit(); await b2.getByLabel('Nächster Absatz').click(); await q.waitForTimeout(150); ok(await lit() !== one, 'nächster Absatz')
+    const target = q.locator('section[data-lesen]').nth(2).locator('p').first(); await target.click(); await q.waitForTimeout(200); ok(await target.getAttribute('data-spoken') !== null, 'Tippen springt zum Absatz')
+    await b2.getByRole('button', { name: 'Pause' }).click(); const n = (await said()).length; await q.waitForTimeout(200); ok((await said()).length === n, 'Pause hält an')
+    await b2.getByRole('button', { name: 'Abspielen' }).click(); await q.waitForTimeout(150); ok((await said()).at(-1)[0] === (await said()).at(-2)[0], 'setzt am selben Satz fort'); await fits(q, 'Player iPad')
+    await open(q, 'faecher'); ok(await b2.count() === 0, 'Vorlesen endet beim Verlassen')
+    // Alle Lektionen: kein Quelltext, keine leeren oder überlangen Stücke
+    await q.evaluate(() => { window.tempo = 0 })
+    for (const l of LESSONS.filter((_, i) => i % 4 === 0)) {
+      await open(q, 'lektion/' + l); await q.evaluate(() => { window.said = [] }); await q.getByRole('button', { name: 'Seite vorlesen' }).click()
+      await q.waitForFunction(() => !document.querySelector('.player'), null, { timeout: 20000 }).catch(() => ok(false, l + ': endet nicht'))
+      const t = await said(); ok(t.length > 30, `${l}: nur ${t.length} Stücke`)
+      const odd = t.find(([x]) => /\\[a-z]|undefined|\*\*|:::/.test(x) || x.length > 420); ok(!odd || l === 'inf-regex', `${l}: nicht sprechbar: ${odd?.[0]}`)
+      if (l === 'eng-literature') ok(t.some((x) => x[1] === 'Daniel') && t.some((x) => x[1] === 'Anna'), 'Englisch und Deutsch mit eigener Stimme')
+    }
+    await q.context().close()
+  },
   async offline() {
     const p = await ctx('iPhone', { serviceWorkers: 'allow' }); await open(p, ''); await p.evaluate(() => navigator.serviceWorker.ready)
     await p.waitForFunction(async () => (await caches.keys()).length > 0 && !(await navigator.serviceWorker.getRegistration()).installing)
     await p.reload(); await p.waitForFunction(() => !!navigator.serviceWorker.controller)
     const audio = readdirSync(dist + '/media').filter((f) => f.endsWith('.mp3'))
-    if (audio.length) { await open(p, 'einstellungen'); await p.getByText('Alle Hörtexte laden').click(); await p.waitForSelector('text=Hörtexte sind gespeichert', { timeout: 30000 }) }
+    if (audio.length) { await open(p, 'einstellungen'); await p.getByText('Englische Hörtexte laden').click(); await p.waitForSelector('text=Gespeichert', { timeout: 30000 }); await p.getByLabel('Erklärungen auswählen').selectOption('media/erklaert/bio-'); await p.getByText('Erklärungen laden').click(); await p.waitForFunction(() => [...document.querySelectorAll('button')].filter((b) => b.textContent === 'Gespeichert').length === 2, null, { timeout: 40000 }).catch(() => ok(false, 'Erklärungen laden')) }
     srv.close()
-    for (const r of ['', 'fach/phy', 'lektion/' + LESSONS[0], 'lektion/' + LESSONS.at(-1), 'modelle/dna', 'modelle/graph', 'suche', 'ueben/karten/phy', 'blf/mathe/training']) { await p.goto(srv.url + '#/' + r); await p.reload(); await p.waitForSelector('main h1', { timeout: 8000 }).catch(() => ok(false, 'offline: ' + r)); ok(!/nicht geladen/.test(await p.locator('main').innerText()), 'offline geladen: ' + r) }
-    if (audio.length) { const d = await p.evaluate((f) => new Promise((r) => { const a = new Audio('./media/' + f); a.onloadedmetadata = () => r(a.duration); a.onerror = () => r(0) }), audio[0]); ok(d > 20, 'Hörtext offline abspielbar') }
+    for (const r of ['', 'fach/phy', 'lektion/' + LESSONS[0], 'lektion/' + LESSONS.at(-1), 'modelle/dna', 'modelle/graph', 'suche', 'ueben/karten/phy', 'hoeren/bio-dna', 'blf/mathe/training']) { await p.goto(srv.url + '#/' + r); await p.reload(); await p.waitForSelector('main h1', { timeout: 8000 }).catch(() => ok(false, 'offline: ' + r)); ok(!/nicht geladen/.test(await p.locator('main').innerText()), 'offline geladen: ' + r) }
+    if (audio.length) { const d = await p.evaluate((f) => new Promise((r) => { const a = new Audio('./media/' + f); a.onloadedmetadata = () => r(a.duration); a.onerror = () => r(0) }), audio[0]); ok(d > 20, 'Hörtext offline abspielbar')
+      await open(p, 'lektion/bio-dna'); await p.getByRole('button', { name: /Erklär’s mir/ }).click(); await p.waitForFunction(() => +document.querySelector('.seek input')?.value >= 1, null, { timeout: 8000 }).catch(() => ok(false, 'Erklärung offline')); ok(await p.locator('.player .notice').count() === 0, 'keine Fehlermeldung offline') }
     await p.context().close()
   },
 }

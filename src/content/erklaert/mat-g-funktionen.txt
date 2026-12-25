@@ -1,0 +1,46 @@
+## Zwei Roller am Straßenrand
+Am Straßenrand stehen zwei Leihroller. Der erste kostet einen Euro beim Start und danach zwanzig Cent pro Minute. Der zweite kostet drei Euro beim Start, dafür nur zehn Cent pro Minute. Welchen nimmst du?
+
+Die ehrliche Antwort lautet, es kommt darauf an, wie lange du fährst. Der Preis hängt von der Zeit ab. Und genau dafür sind Funktionen da. Eine Funktion ordnet jedem erlaubten x genau ein y zu. Hier ist x die Fahrzeit und y der Preis. Zu einer Fahrzeit gehört ein einziger Preis, sonst gäbe es an der Kasse Streit. Umgekehrt dürfen verschiedene x denselben Wert haben.
+
+## Gleichmäßig nach oben
+Schauen wir uns den ersten Roller an. Mit jeder Minute kommen zwanzig Cent dazu, immer gleich viel. So eine Funktion heißt linear, und ihr Graph ist eine Gerade. Der Preis ist null Komma zwei mal x plus eins.
+
+Die beiden Zahlen haben feste Rollen. Die Zahl vor dem x ist der Anstieg. Er sagt, wie viel pro Schritt dazukommt. Die Zahl ohne x ist der Wert am Anfang, hier die Startgebühr. Dort schneidet die Gerade die y-Achse. In der Schule heißen sie m und n.
+
+Nun zur Frage vom Anfang. Der zweite Roller startet zwei Euro teurer, holt aber in jeder Minute zehn Cent auf. Nach wie vielen Minuten kosten beide gleich viel?
+
+[pause]
+
+Zwei Euro sind zwanzigmal zehn Cent. Also nach zwanzig Minuten. Mach die Probe. Der erste Roller kostet dann vier Euro plus einen Euro. Der zweite kostet zwei Euro plus drei Euro. Beide Male sind es fünf Euro. Fährst du kürzer, ist der erste günstiger, fährst du länger, der zweite.
+
+Hast du statt der Tarife nur zwei Punkte, bekommst du den Anstieg auch. Teile die Änderung von y durch die Änderung von x. Achte darauf, dass du beide Male in derselben Reihenfolge abziehst. Fällt die Gerade und dein Anstieg ist trotzdem positiv, dann hast du die Reihenfolge einmal vertauscht.
+
+## Wenn es einen höchsten Punkt gibt
+Manches wächst nicht gleichmäßig. Du hast vierzig Meter Zaun und möchtest ein rechteckiges Gehege bauen. Zwei benachbarte Seiten sind zusammen zwanzig Meter lang. Ist eine Seite x, dann ist die andere zwanzig minus x. Die Fläche ist also x mal, Klammer auf, zwanzig minus x, Klammer zu.
+
+Probier es im Kopf. Ist x fast null, ist das Gehege ein schmaler Schlitz ohne Fläche. Ist x fast zwanzig, passiert dasselbe. Irgendwo dazwischen wird die Fläche am größten. Wo?
+
+[pause]
+
+Genau in der Mitte, bei zehn Metern. Zehn mal zehn sind hundert Quadratmeter. Der Graph ist nämlich eine Parabel, und Parabeln sind spiegelsymmetrisch. Zwischen zwei Nullstellen liegt der Scheitelpunkt immer in der Mitte. Er ist hier der höchste Punkt, denn ausmultipliziert steht vor dem x Quadrat ein Minus. Die Parabel ist also nach unten geöffnet.
+
+## Verschieben klingt verkehrt
+Die einfachste Parabel ist y gleich x Quadrat. Ihr tiefster Punkt liegt im Ursprung. Schreibst du hinten plus zwei dazu, kommt zu jedem Wert zwei dazu. Die ganze Kurve rückt zwei nach oben. Das ist noch leicht.
+
+Jetzt kommt die Zwei zum x. Du nimmst also x plus zwei in einer Klammer und quadrierst die ganze Klammer. Wohin wandert die Parabel, nach rechts oder nach links?
+
+[pause]
+
+Nach links. Das klingt erst mal seltsam. Frag dich aber, wann die Klammer null wird. Das passiert bei x gleich minus zwei, und dort liegt der tiefste Punkt. Durch die zwei, die schon dabei sind, wird jeder Wert zwei Schritte früher erreicht. Früher heißt weiter links.
+
+Das ist der häufigste Fehler bei Parabeln. Bei der Zahl in der Klammer dreht sich das Vorzeichen um, bei der Zahl dahinter bleibt es. Nimm in einer Klammer x minus drei, quadriere die Klammer und zieh danach vier ab. Der Scheitelpunkt hat dann das x drei und das y minus vier. Wenn du unsicher bist, such einfach das x, das die Klammer zu null macht.
+
+## Potenzfunktionen und was du behältst
+Ein kurzer Blick auf die Verwandten. Bei x hoch vier sind links und rechts der y-Achse gleiche Werte, weil bei geraden Exponenten jedes Minus verschwindet. Bei x hoch drei bleibt das Minus erhalten. Dieser Graph ist deshalb punktsymmetrisch zum Ursprung.
+
+Und bei eins durch x fehlt die Null, denn durch null darf man nicht teilen. Je näher x an die Null rückt, desto größer werden die Beträge der Werte. Die Achsen werden zu Asymptoten. Das sind Geraden, denen sich der Graph beliebig nähert.
+
+Fassen wir zusammen. Bei einer Geraden ist m das Pro und n der Anfang. Bei einer Parabel ist der Scheitelpunkt der tiefste oder der höchste Punkt. Eine Zahl außen verschiebt nach oben oder unten, eine Zahl direkt beim x verschiebt waagerecht, und zwar andersherum als gedacht. In Teil A der B-L-F geht es ohne Rechner, da hilft dir dieses Ablesen sehr.
+
+Öffne in der Lektion das Modell zum Verschieben und Strecken. Stell dort e auf minus zwei. Sag aber vorher laut, in welche Richtung die Kurve wandern wird, und prüf dann, ob du recht hattest.

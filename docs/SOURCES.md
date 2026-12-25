@@ -47,6 +47,7 @@ Die Lehrpläne, die VwV zur BLF und die Terminübersicht wurden am 24.12.2026 im
 
 ## Werke und Software
 
+- [Supertonic 3](https://github.com/supertone-inc/supertonic), Supertone, Modell unter OpenRAIL-M. Computerstimme der gesprochenen Erklärungen. Die Texte sind selbst geschrieben. Verwendet in 0 Texten.
 - [Kokoro-82M](https://github.com/hexgrad/kokoro), hexgrad, Apache-Lizenz 2.0. Computerstimmen der englischen Hörtexte. Die Texte sind selbst geschrieben. Verwendet in 3 Texten.
 - [three.js](https://threejs.org), MIT-Lizenz. 3D-Darstellung. Verwendet in 0 Texten.
 - [KaTeX](https://katex.org), MIT-Lizenz. Formelsatz. Verwendet in 0 Texten.

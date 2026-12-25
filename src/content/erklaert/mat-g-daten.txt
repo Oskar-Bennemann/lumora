@@ -1,0 +1,51 @@
+## Ein verlockendes Gehalt
+In einer Stellenanzeige steht, das Durchschnittsgehalt in dieser kleinen Firma betrage viertausend Euro im Monat. Klingt gut. Im Gespräch erfährst du aber, dass alle vier Angestellten nur zweitausend Euro verdienen. Hat die Firma gelogen?
+
+Rechnen wir nach. Die vier Angestellten bekommen je zweitausend Euro, das sind achttausend. Die Chefin bekommt zwölftausend. Zusammen sind es zwanzigtausend Euro für fünf Personen. Zwanzigtausend geteilt durch fünf ist viertausend. Der Durchschnitt stimmt also, und trotzdem führt er in die Irre.
+
+## Welche Mitte ist gemeint?
+Was da berechnet wurde, heißt arithmetisches Mittel. Alle Werte zusammenzählen und durch die Anzahl teilen. Es behandelt die Gehälter wie einen großen Topf, der gleichmäßig verteilt wird. Ein einzelner riesiger Wert füllt den Topf fast allein. So ein Wert heißt Ausreißer.
+
+Es gibt eine zweite Mitte, den Median. Dafür stellst du alle der Größe nach in eine Reihe und fragst die Person genau in der Mitte. In unserer Firma ist das die dritte von fünf. Was verdient sie?
+
+[pause]
+
+Zweitausend Euro. Und das bliebe so, selbst wenn die Chefin eine Million bekäme. Beim Median zählt nur der Platz in der Reihe. Hier beschreibt er das typische Gehalt also besser.
+
+Der häufigste Fehler beim Median ist, das Sortieren zu vergessen. Nimm die Zahlen vier, neun und zwei. In der Mitte steht die Neun. Geordnet heißt es aber zwei, vier, neun, und der Median ist vier. Bei gerader Anzahl gibt es zwei mittlere Werte, dann nimmst du deren Mittelwert. Und fragst du nur nach dem häufigsten Wert, ist das der Modalwert.
+
+## Gleicher Schnitt, anderes Bild
+Eine Mitte allein erzählt nie die ganze Geschichte. Zwei Klassen haben beide den Durchschnitt drei. In der einen schreiben fast alle eine Drei. In der anderen gibt es viele Einsen und viele Fünfen. Der Unterschied heißt Streuung.
+
+Am schnellsten misst du sie mit der Spannweite, also größter Wert minus kleinster Wert. Genauer ist die Standardabweichung. Sie sagt, wie weit die Werte typischerweise vom Mittel entfernt liegen. Dafür nimmst du alle Abstände zum Mittel und quadrierst sie. Davon bildest du den Mittelwert, und am Ende ziehst du die Wurzel.
+
+Warum das Quadrieren? Ohne das Quadrat würden sich die Abweichungen nach oben und nach unten genau aufheben. Es käme immer null heraus.
+
+Klein heißt dabei nicht gut. Wenn alle eine Fünf schreiben, ist die Streuung null, und zufrieden ist trotzdem niemand. Sei ähnlich wachsam bei Diagrammen. Beginnt die Achse nicht bei null, sieht ein winziger Unterschied schnell riesig aus.
+
+## Was der Würfel nicht weiß
+Bis hierher ging es um Dinge, die schon passiert sind. Die Wahrscheinlichkeit schaut nach vorn. Sind alle Ergebnisse gleich wahrscheinlich, teilst du die Zahl der günstigen durch die Zahl aller möglichen Ergebnisse. Eine gerade Zahl beim Würfeln hat drei günstige von sechs möglichen Ergebnissen, also ein Halb.
+
+Nun wirfst du eine faire Münze, und fünfmal hintereinander kommt Kopf. Ist beim sechsten Wurf jetzt endlich Zahl fällig?
+
+[pause]
+
+Nein. Die Münze hat kein Gedächtnis. Die Wahrscheinlichkeit für Zahl ist wieder genau ein Halb. Auf lange Sicht pendelt sich der Anteil trotzdem bei der Hälfte ein. Das liegt nicht daran, dass die Münze etwas ausgleicht. Die fünf besonderen Würfe fallen unter Tausenden anderen einfach kaum noch ins Gewicht.
+
+## Schritt für Schritt durch den Baum
+Laufen mehrere Zufallsversuche nacheinander ab, hilft ein Baumdiagramm. In einem Beutel liegen zwei rote und zwei blaue Kugeln. Du ziehst zweimal und legst nichts zurück. Wie wahrscheinlich sind zwei rote?
+
+Beim ersten Zug sind zwei von vier Kugeln rot, das ist die Hälfte. Jetzt fehlt eine rote. Übrig sind drei Kugeln, und nur eine davon ist rot. Also ein Drittel. Du suchst ein Drittel von der Hälfte, und das ist ein Sechstel. Entlang eines Weges wird multipliziert.
+
+Wie steht es mit zwei gleichfarbigen Kugeln? Zweimal Blau hat hier ebenfalls ein Sechstel. Beide Wege gehören dazu, also addierst du sie. Zwei Sechstel sind ein Drittel. Bei verschiedenen Farben musst du auch an beide Reihenfolgen denken, erst rot, dann blau, oder umgekehrt. Wer eine vergisst, bekommt nur die Hälfte heraus.
+
+Für die Worte mindestens ein gibt es eine Abkürzung. Du wirfst eine Münze dreimal und möchtest mindestens einmal Kopf. Statt viele Wege zu sammeln, frag nach dem Gegenteil. Wie heißt es?
+
+[pause]
+
+Kein einziges Mal Kopf, also dreimal Zahl. Das ist ein Halb mal ein Halb mal ein Halb, zusammen ein Achtel. Alles andere ist günstig. Eins minus ein Achtel sind sieben Achtel.
+
+## Das bleibt hängen
+Bei Ausreißern beschreibt der Median die Gruppe besser als das arithmetische Mittel, und vor dem Median wird sortiert. Die Standardabweichung misst, wie weit die Werte streuen. Im Baum multiplizierst du entlang eines Weges und addierst verschiedene Wege. Und bei mindestens ein rechnest du über das Gegenteil.
+
+In der B-L-F lohnt es sich, jedes Ergebnis kurz zu deuten. Eine Wahrscheinlichkeit über eins kann nicht stimmen. Geh jetzt in der Lektion zur Aufgabe mit den vier roten und sechs blauen Kugeln. Zeichne dort zuerst den Baum und such beide Wege, bevor du rechnest.

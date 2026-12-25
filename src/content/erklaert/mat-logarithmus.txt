@@ -1,0 +1,51 @@
+## Wie schnell ist ein Gerücht?
+Montagfrüh kennt eine Person ein Gerücht. Nach einer Stunde kennen es zwei, nach zwei Stunden vier, dann acht. Jede Stunde verdoppelt sich die Zahl. An deiner Schule sind tausend Leute. Wann wissen es alle?
+
+Merkst du, was an dieser Frage anders ist? Normalerweise kennst du die Zeit und berechnest die Anzahl. Hier kennst du die Anzahl und suchst die Zeit. Du liest die Funktion rückwärts. Genau dafür gibt es den Logarithmus.
+
+Der Name schreckt viele ab. Dahinter steckt aber nur eine Frage in Alltagssprache. Zwei hoch wie viel ist tausend? Mehr ist es nicht.
+
+## Rückwärts geht nicht immer
+Bevor wir zählen, kurz zur Idee des Umkehrens. Eine Funktion ist wie eine Garderobe. Du gibst eine Jacke ab und bekommst eine Nummer. Beim Umkehren gibst du die Nummer hin und willst deine Jacke zurück. Das klappt nur, wenn jede Nummer zu genau einer Jacke gehört.
+
+Beim Quadrieren geht das schief. Drei Quadrat ist neun, aber minus drei Quadrat ist auch neun. Zur Nummer neun gehören also zwei Jacken. Erst wenn du dich auf Zahlen ab null beschränkst, ist die Sache eindeutig. Dann ist die Wurzel die Umkehrung.
+
+Bei einer Potenz wie zwei hoch x gibt es dieses Problem nicht. Die Werte steigen immer weiter, keiner kommt zweimal vor. Also lässt sie sich umkehren, und die Umkehrung heißt Logarithmus zur Basis zwei.
+
+Noch eine Warnung. Die Umkehrfunktion wird mit einem kleinen hoch minus eins hinter dem f geschrieben. Das sieht aus wie ein Kehrwert, ist aber keiner. Umkehren heißt rückgängig machen, nicht eins durch etwas rechnen.
+
+## Der Logarithmus ist ein Exponent
+Fangen wir klein an. Der Logarithmus von acht zur Basis zwei. Übersetz das sofort in die Frage. Zwei hoch wie viel ist acht? Zwei mal zwei mal zwei ist acht, also drei. Der Logarithmus ist drei.
+
+Jetzt du. Was ist der Logarithmus von hundert zur Basis zehn?
+[pause]
+Zwei. Denn zehn hoch zwei ist hundert. Falls du zehn gesagt hast, hast du vermutlich hundert durch zehn geteilt. Das ist der häufigste Ausrutscher. Gesucht ist immer ein Exponent, kein Quotient.
+
+Kann ein Logarithmus auch negativ sein? Ja. Zehn hoch minus eins ist ein Zehntel. Also ist der Logarithmus von einem Zehntel gleich minus eins. Was dagegen nicht geht, ist der Logarithmus von null oder von einer negativen Zahl. Eine positive Zahl hoch irgendetwas bleibt nämlich immer positiv.
+
+Und das Gerücht? Zwei hoch zehn ist tausendvierundzwanzig. Nach zehn Stunden hätten es also alle gehört, wenn das Verdoppeln wirklich so weiterginge. Das ist schneller, als die meisten schätzen.
+
+## Aus mal wird plus
+Logarithmen erben ihre Rechenregeln von den Potenzen. Vier ist zwei hoch zwei, acht ist zwei hoch drei. Vier mal acht ist zweiunddreißig, und das ist zwei hoch fünf. Zwei plus drei gleich fünf. Du hast malgenommen, und die Exponenten haben sich addiert.
+
+Für den Logarithmus heißt das, der Logarithmus eines Produkts ist die Summe der einzelnen Logarithmen. Vorsicht, umgekehrt gibt es keine Regel für eine Summe im Logarithmus. Der Logarithmus von u plus v lässt sich nicht auseinandernehmen.
+
+Am wichtigsten ist die Regel für Potenzen. Steht im Logarithmus eine Zahl hoch x, dann darf das x nach vorn wandern und wird zum Faktor. Das ist der Hebel für Gleichungen, bei denen die Unbekannte oben im Exponenten festsitzt.
+
+## Die Unbekannte herunterholen
+Nehmen wir drei hoch x gleich zwanzig. Im Kopf schätzen wir zuerst. Drei hoch zwei ist neun, drei hoch drei ist siebenundzwanzig. Wo muss x also liegen?
+[pause]
+Zwischen zwei und drei, und näher an der Drei. Für den genauen Wert nimmst du auf beiden Seiten den natürlichen Logarithmus. Das ist der Logarithmus zur Basis e, die ungefähr zwei Komma sieben beträgt.
+
+Jetzt wandert das x nach vorn. Links steht x mal Logarithmus von drei. Rechts steht der Logarithmus von zwanzig. Du teilst beide Seiten durch den Logarithmus von drei. Der Rechner liefert etwa zwei Komma sieben drei. Das passt genau zu unserer Schätzung.
+
+Ein Tipp für längere Gleichungen. Räum zuerst alles weg, was neben der Potenz steht. Bei fünf mal zwei hoch x gleich vierzig teilst du erst durch fünf. Dann steht da zwei hoch x gleich acht, und die Antwort drei siehst du ohne Rechner.
+
+So bestimmt man sogar das Alter von altem Holz. Darin zerfällt radioaktiver Kohlenstoff, und zwar halbiert er sich in rund fünftausendsiebenhundertdreißig Jahren. Man misst, wie viel noch da ist, und fragt rückwärts nach der Zeit.
+
+## Ein kurzer Blick zum Tangens
+In der Lektion wartet noch der Tangens. Er ist einfach Sinus geteilt durch Kosinus. Bei fünfundvierzig Grad sind beide gleich groß, also ist er eins. Bei neunzig Grad ist der Kosinus null, und durch null darf man nicht teilen. Darum hat der Tangens dort eine Lücke, und in ihrer Nähe schießen seine Werte ins Riesige.
+
+Das Wichtigste noch einmal. Der Logarithmus fragt nach dem Exponenten. Er ist die Umkehrung der Exponentialfunktion und verlangt eine positive Zahl. Und er holt die Unbekannte aus dem Exponenten nach unten.
+
+Lies dir als Nächstes die kleinen Beispiele zu den Logarithmen laut als Frage vor, immer mit den Worten, hoch wie viel. Danach löst du die Aufgabe mit den Logarithmen im Kopf.

@@ -1,0 +1,49 @@
+## Zwei Angebote für einen Ferienjob
+Du suchst einen Ferienjob und bekommst zwei Angebote. Beim ersten verdienst du jeden Tag hundert Euro. Beim zweiten gibt es am ersten Tag nur einen einzigen Cent. Dafür verdoppelt sich dein Lohn jeden Tag. Zwei Cent, vier Cent, acht Cent. Was nimmst du?
+
+Nach einer Woche sieht das zweite Angebot lächerlich aus. Am siebten Tag verdienst du damit vierundsechzig Cent. Aber warte ab. Am elften Tag sind es schon gut zehn Euro. Und am fünfzehnten Tag bekommst du über hundertsechzig Euro, für einen einzigen Tag.
+
+Unser Bauchgefühl ist schlecht darin, so etwas vorherzusehen. Deshalb schauen wir uns an, was da eigentlich wächst und wie du es sicher erkennst.
+
+## Immer plus oder immer mal
+Es gibt zwei Grundmuster. Beim linearen Wachstum kommt in jedem Schritt derselbe Betrag dazu. Jemand schenkt dir jedes Jahr zehn Euro. Aus zweihundert werden zweihundertzehn, dann zweihundertzwanzig. Immer plus zehn.
+
+Beim exponentiellen Wachstum wird in jedem Schritt mit derselben Zahl malgenommen. Diese Zahl heißt Wachstumsfaktor. Bei unserem Cent war der Faktor zwei. Je mehr schon da ist, desto mehr kommt dazu. Deshalb geht es am Anfang so langsam und später so schnell.
+
+Willst du wissen, welches Muster vorliegt, dann prüfe zwei Dinge. Ist der Unterschied zwischen benachbarten Werten immer gleich, ist es linear. Ist der Quotient immer gleich, ist es exponentiell.
+
+Teste es selbst. Achtzig, vierzig, zwanzig, zehn. Was ist das?
+[pause]
+Es ist exponentiell. Die Unterschiede sind vierzig, zwanzig, zehn, also verschieden. Aber jeder Wert ist die Hälfte des vorigen. Der Faktor ist ein halb. Exponentiell bedeutet also nicht automatisch, dass etwas größer wird. Liegt der Faktor unter eins, spricht man von Zerfall.
+
+## Vom Prozent zum Faktor
+Meistens bekommst du keinen Faktor, sondern Prozente. Ein Bestand wächst jedes Jahr um fünf Prozent. Dann sind nach einem Jahr noch alle hundert Prozent da, und fünf kommen hinzu. Zusammen hundertfünf Prozent. Der Faktor ist eins Komma null fünf.
+
+Und wenn etwas um zwanzig Prozent abnimmt?
+[pause]
+Dann bleiben achtzig Prozent übrig, der Faktor ist null Komma acht. Frag dich immer, wie viel danach noch da ist. Nicht, wie viel verschwindet. Wer hier mit null Komma zwei rechnet, lässt in einem Schritt fast alles verschwinden. Daran merkst du den Fehler auch. Ein Ergebnis, das nach einem Schritt völlig zusammenbricht, passt nicht zu zwanzig Prozent.
+
+Mit dem Faktor hast du zwei Wege. Du gehst Schritt für Schritt von einem Wert zum nächsten, das heißt rekursiv. Oder du springst direkt. Startwert mal Faktor hoch Anzahl der Schritte. Das heißt explizit.
+
+Ein Beispiel. Tausend Euro wachsen um zehn Prozent im Jahr. Der Faktor ist eins Komma eins. Nach zwei Jahren rechnest du tausend mal eins Komma eins mal eins Komma eins. Das sind erst elfhundert, dann tausendzweihundertzehn. Die zehn Euro extra sind der Zuwachs auf den Zuwachs.
+
+## Die Halbwertszeit und ihr Trugschluss
+Ein Medikament hat eine Halbwertszeit von zwei Stunden. Jonas sagt, nach vier Stunden ist es also komplett weg. Klingt logisch, erst die eine Hälfte, dann die andere.
+
+Aber die zweite Halbierung nimmt nicht die andere Hälfte weg. Sie halbiert nur das, was noch übrig ist. Von hundert Milligramm bleiben nach zwei Stunden fünfzig, nach vier Stunden fünfundzwanzig. Nach sechs Stunden zwölf Komma fünf. Jonas hat linear gedacht, wo es exponentiell zugeht.
+
+Genau deshalb berührt die Kurve einer Exponentialfunktion nie die Null. Die x-Achse ist ihre Asymptote. Das ist eine Gerade, der sich die Kurve beliebig nähert. Alle Kurven der Form a hoch x gehen außerdem durch denselben Punkt, denn jede erlaubte Basis hoch null ergibt eins.
+
+## Wenn es eine Grenze gibt
+Nichts wächst ewig. Du nimmst eine Limonade mit fünf Grad aus dem Kühlschrank. Im Zimmer sind es fünfundzwanzig Grad. Wärmer als das Zimmer wird sie nicht. Diese Grenze heißt Sättigungsgrenze.
+
+Interessant ist hier der Abstand zur Grenze. Am Anfang beträgt er zwanzig Grad. Alle zehn Minuten schrumpft er um zwanzig Prozent. Nach zehn Minuten sind es also noch sechzehn Grad Abstand. Die Limonade hat fünfundzwanzig minus sechzehn, das sind neun Grad.
+
+Schau, was da passiert. Der Abstand zerfällt exponentiell, und deshalb steigt die Temperatur erst schnell und dann immer langsamer. Das nennt man beschränktes Wachstum. Es ist eine Exponentialfunktion, nur gespiegelt und nach oben geschoben.
+
+Auch eine Vorhersage aus Messwerten hat Grenzen. Dein digitales Hilfsmittel findet zu deinen Punkten eine passende Kurve, das heißt Regression. Kurz hinter den Messwerten ist sie oft brauchbar. Weit in der Zukunft kann sie Unsinn liefern, zum Beispiel einen Algenteppich, der größer ist als der See.
+
+## Der Kern in vier Sätzen
+Linear heißt immer derselbe Zuwachs, exponentiell heißt immer derselbe Faktor. Den Faktor findest du über das, was nach einem Schritt noch da ist. Nach jeder Halbwertszeit ist die Hälfte vom Rest übrig, nicht vom Anfangswert. Und beim beschränkten Wachstum schrumpft der Abstand zur Grenze.
+
+In der Prüfung hilft es, vor jeder Rechnung zu fragen, welche Art von Wachstum gemeint ist und zu welchem Zeitschritt der Faktor gehört. Fang jetzt mit der Aufgabe an, in der du die Wachstumsart erkennst. Bilde bei jeder Zahlenreihe erst die Unterschiede und dann die Quotienten.

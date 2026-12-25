@@ -1,0 +1,51 @@
+## Kommst du jemals an der Wand an?
+Stell dir vor, du stehst zwei Meter vor einer Wand. Du gehst auf sie zu, aber nach einer merkwürdigen Regel. Mit jedem Schritt legst du genau die Hälfte der Strecke zurück, die noch übrig ist.
+
+Nach dem ersten Schritt fehlt noch ein Meter. Nach dem zweiten fehlt ein halber. Dann ein viertel, dann ein achtel. Du kommst der Wand näher und näher. Aber erreichst du sie jemals? Und wenn nicht, was genau tust du dann eigentlich?
+
+Behalte diese Frage im Kopf. Am Ende kannst du sie sauber beantworten, und das Wort dafür heißt Grenzwert.
+
+## Zahlen mit Hausnummern
+Schreib die fehlenden Strecken hintereinander auf. Eins, ein halb, ein viertel, ein achtel. Das ist eine Zahlenfolge. Jede Zahl darin heißt Glied, und jedes Glied hat eine Nummer, fast wie eine Hausnummer. Das dritte Glied ist hier ein viertel.
+
+Zwischen Nummer zwei und Nummer drei gibt es nichts. Einen zweieinhalbten Schritt macht niemand. Deshalb besteht das Bild einer Folge aus einzelnen Punkten, die man nicht verbindet.
+
+Halte Nummer und Wert gut auseinander. Wenn das vierte Glied elf ist, dann ist vier die Hausnummer, und elf wohnt darin.
+
+## Der nächste Schritt oder gleich das Ziel
+Wie beschreibt man so eine Folge? Es gibt zwei Wege. Beim ersten sagst du, wo es losgeht und wie man vom einen Glied zum nächsten kommt. Bei der Wand heißt das, fang bei eins an und halbiere immer weiter. Das nennt man rekursiv.
+
+Der zweite Weg heißt explizit. Du nennst eine Nummer und bekommst sofort den Wert, ohne alle Glieder davor. Das ist wie ein Aufzug statt einer Treppe.
+
+Nehmen wir eine neue Folge. Sie startet mit fünf, und jedes Mal kommen drei dazu. Fünf, acht, elf, vierzehn. Der Abstand ist immer gleich, darum heißt sie arithmetisch. Unsere Wandfolge ist dagegen geometrisch. Dort wird immer mit derselben Zahl malgenommen, nämlich mit ein halb.
+
+Nun eine Frage zum Mitrechnen. Die Folge startet mit fünf und wächst immer um drei. Wie groß ist das zehnte Glied?
+[pause]
+Es ist zweiunddreißig. Vielleicht hattest du fünfunddreißig. Das passiert schnell, wenn man zehnmal drei addiert. Vom ersten bis zum zehnten Glied sind es aber nur neun Schritte. Neunmal drei ist siebenundzwanzig, und fünf dazu ergibt zweiunddreißig.
+
+Denk an einen Zaun. Zwischen fünf Pfählen liegen nur vier Lücken. Die Pfähle sind die Glieder, die Lücken sind die Schritte. Wenn dein Ergebnis um genau einen Schritt danebenliegt, hast du vermutlich Pfähle und Lücken verwechselt.
+
+## Eine Decke, die keiner durchbricht
+Drehen wir unsere Geschichte um. Statt der fehlenden Strecke betrachten wir jetzt den Weg, den du schon gegangen bist. Nach dem ersten Schritt ein Meter. Dann eineinhalb. Dann eins Komma sieben fünf. Diese Folge wird immer größer, sie ist streng monoton wachsend.
+
+Trotzdem kommt sie nie über zwei hinaus, denn dort steht die Wand. Zwei ist eine obere Schranke. Das heißt nur, dass kein Glied darüberliegt. Auch hundert wäre eine obere Schranke, nur eben eine ziemlich nutzlose. Schranken gibt es also viele. Interessant ist die knappste.
+
+Nach unten gibt es ebenfalls eine Schranke, zum Beispiel eins. Hat eine Folge oben und unten eine Schranke, nennt man sie beschränkt.
+
+## Was nahe wirklich bedeutet
+Nun zum Kern. Viele sagen, der Grenzwert sei die Zahl, der die Folge immer näher kommt. Das klingt gut, reicht aber nicht. Dein Weg kommt nämlich auch der Zahl drei immer näher. Eins, eineinhalb, eins Komma sieben fünf, das alles rückt an drei heran. Trotzdem bleibt immer mehr als ein ganzer Meter dazwischen.
+
+Besser ist ein Bild mit einem Streifen. Leg einen schmalen Streifen um die Zahl zwei, vielleicht einen Zentimeter nach oben und nach unten. Ab einer bestimmten Nummer liegen alle weiteren Glieder darin. Und wenn ich den Streifen zehnmal schmaler mache?
+[pause]
+Dann dauert es ein paar Schritte länger, aber es klappt wieder. Ganz gleich, wie schmal der Streifen ist, irgendwann sind alle weiteren Glieder drin und bleiben drin. Genau das bedeutet Grenzwert.
+
+Der Unterschied zur Schranke zeigt sich an einer Folge, die nur hin und her springt. Minus eins, eins, minus eins, eins, und so weiter. Sie ist beschränkt, denn sie verlässt diesen Bereich nie. Aber sie legt sich nicht fest. Ein schmaler Streifen kann nie beide Werte enthalten. Also hat sie keinen Grenzwert.
+
+Springen allein ist übrigens nicht schlimm. Werden die Sprünge beliebig klein, kann es trotzdem einen Grenzwert geben. Entscheidend ist, ob die Glieder am Ende in jedem Streifen bleiben.
+
+## Die Antwort an der Wand
+Erreichst du nun die Wand? Nach keiner einzigen Schrittzahl bist du genau dort. Es fehlt immer noch ein winziges Stück. Trotzdem ist zwei der Grenzwert deines Weges. Ein Grenzwert muss nämlich gar nicht als Glied vorkommen. Er ist das Ziel, dem du beliebig nahe kommst und bleibst.
+
+Fassen wir zusammen. Eine Folge ist eine nummerierte Reihe von Zahlen. Rekursiv beschreibst du den nächsten Schritt, explizit springst du direkt zum gewünschten Glied. Eine Schranke wird nie übertroffen, ein Grenzwert zieht alle späten Glieder in jeden noch so schmalen Streifen.
+
+Als Nächstes löse in der Lektion die Aufgabe, in der du Schranken und Grenzwert unterscheiden sollst. Schreib dir dafür zuerst die ersten vier Glieder auf. Dann siehst du, ob die Folge sich festlegt.

@@ -1,0 +1,53 @@
+## Der Alarm im Bahnhof
+Ein großer Bahnhof bekommt Kameras mit Gesichtserkennung. Sie sollen gesuchte Personen finden. Der Hersteller verspricht, dass nur bei einem von tausend Unbeteiligten ein falscher Alarm ausgelöst wird. Nun meldet das System einen Treffer. Wie sicher bist du, dass es die richtige Person ist?
+
+Die meisten sagen, ziemlich sicher. Behalte deine Einschätzung im Kopf. Wir rechnen es gleich durch, und das Ergebnis überrascht viele. Vorher schauen wir uns an, wie eine Maschine überhaupt zu einer Entscheidung kommt.
+
+## Messen, deuten, handeln
+Denk an ein automatisch fahrendes Auto. Ein Kind läuft auf die Straße. Das Auto sieht kein Kind, es bekommt nur Messwerte von Kamera, Radar und Laser. Es deutet diese Werte, etwa als Hindernis in achtzehn Metern Entfernung. Dann entscheidet es, und schließlich führt die Bremse die Entscheidung aus. Danach geht alles von vorn los.
+
+Der Schritt vom Deuten zum Entscheiden kann auf zwei Arten ins Programm kommen. Bei einem regelbasierten System schreiben Menschen die Regel auf. So arbeitet ein Fahrkartenautomat. Man kann jede Regel nachlesen.
+
+Bei einem lernenden System wird ein Modell an viele Beispiele angepasst. So erkennt eine Maschine Vögel auf Fotos. Niemand könnte dafür eine vollständige Regel aufschreiben. Dafür ist hinterher oft schwer nachzuvollziehen, warum sie so entschieden hat. Viele Systeme verbinden beides. Das Modell erkennt den Menschen, eine feste Regel bestimmt, wann gebremst wird.
+
+## Der Regler, den jemand einstellt
+Bleiben wir beim Auto. Das Erkennungsmodell liefert auch eine Zahl zwischen null und eins. Sie sagt, wie stark es davon ausgeht, dass dort wirklich ein Hindernis ist. Ab welchem Wert soll das Auto voll bremsen? Diese Grenze heißt Schwellenwert.
+
+Stell dir vor, du setzt ihn sehr niedrig, auf null Komma drei. Das Auto bremst dann schon beim kleinsten Verdacht. Was geht dabei schief, und was wäre bei einem sehr hohen Wert das Problem?
+
+[pause]
+
+Bei einem niedrigen Wert bremst es oft ohne Grund. Bei einem sehr hohen Wert reagiert es auf manche echte Gefahr nicht. Beide Fehler zugleich kann derselbe Regler nicht verhindern. Schiebst du den einen weg, kommt der andere näher.
+
+Die beiden Fehler haben Namen. Meldet das System etwas, das gar nicht da ist, ist das ein Fehlalarm. Meldet es etwas nicht, das da ist, hat es etwas übersehen. Welcher schlimmer ist, hängt von der Anwendung ab. Entsperrt ein fremdes Gesicht dein Handy, ist das schlimm. Landet ein Urlaubsfoto im falschen Ordner, zuckst du mit den Schultern.
+
+Das kann keine Maschine für uns klären. Die Grenze legen Menschen fest, und deshalb bleiben auch Menschen verantwortlich. Der Satz, das Auto habe eben so entschieden, ist als Ausrede zu bequem.
+
+## Jetzt wird gerechnet
+Zurück in den Bahnhof. An einem Tag gehen hunderttausend Menschen hindurch. Zehn davon werden gesucht. Das System erkennt neun von diesen zehn. Das klingt gut.
+
+Nun zu den Unbeteiligten. Das sind fast hunderttausend Menschen, und bei einem von tausend gibt es einen falschen Alarm. Wie viele falsche Alarme sind das ungefähr am Tag?
+
+[pause]
+
+Etwa hundert. Dazu kommen die neun richtigen Treffer. Insgesamt gibt es also rund hundertneun Meldungen, und nur neun davon stimmen. Das sind etwa acht Prozent. Bei mehr als neun von zehn Meldungen trifft es jemanden, der gar nicht gesucht wird.
+
+Niemand hat gelogen, das System irrt sich wirklich selten. Aber es gibt so viel mehr Unbeteiligte als Gesuchte, dass auch ein kleiner Anteil viele Menschen trifft. Der Denkfehler ist, zwei Fragen zu verwechseln. Wie viele Gesuchte werden erkannt? Und wie viele der Meldungen stimmen? Frag bei jeder beeindruckenden Prozentzahl nach, wovon sie der Anteil ist.
+
+Dazu kommt noch etwas. Ein lernendes System kennt nur seine Beispiele. Kommen manche Gruppen darin selten vor, erkennt es sie schlechter. Diese systematische Verzerrung nennt man mit einem englischen Fachwort [en]bias[/en]. Eine gute Gesamtquote kann sie verdecken. Deshalb prüft man die Fehler für jede Gruppe einzeln.
+
+## Richtig rechnen reicht nicht immer
+Ein ganz anderer Fall ist der Wahlcomputer. Stimmen zu zählen ist ein einfacher Algorithmus, da wird nichts unscharf erkannt. Wo liegt dann das Problem?
+
+[pause]
+
+Niemand kann zuschauen. Bei Papierzetteln darf jede Person beim Auszählen dabei sein. Im Gerät sieht niemand, ob das Programm wirklich zählt, was gewählt wurde. Und speichern, wer was gewählt hat, darf man wegen des Wahlgeheimnisses nicht.
+
+Das Bundesverfassungsgericht hat das zweitausendneun deutlich gemacht. Bürgerinnen und Bürger müssen die wesentlichen Schritte einer Wahl ohne besondere Sachkenntnis überprüfen können. Verboten sind Wahlcomputer damit nicht grundsätzlich, aber die Hürde ist hoch.
+
+Du siehst daran, dass Genauigkeit nur eine von mehreren Fragen ist. Frag auch, wem das System nützt und wen seine Fehler treffen. Frag, ob jemand eingreifen kann und welche Daten gespeichert werden. Fair ist dabei der Vergleich mit Menschen, denn auch die machen Fehler.
+
+## Das bleibt wichtig
+Maschinen entscheiden nach Regeln oder nach gelernten Mustern. Ein Schwellenwert tauscht die eine Fehlerart gegen die andere. Sucht man etwas Seltenes in einer großen Menge, sind viele Meldungen falsch. Und die Verantwortung bleibt bei den Menschen, die solche Systeme auswählen und einstellen.
+
+Rechne jetzt in der Lektion die Aufgabe mit den fünfzigtausend Menschen. Bestimme zuerst die richtigen Treffer und dann getrennt davon die Fehlalarme. Schätze aber vorher, wie viel Prozent der Meldungen stimmen werden.

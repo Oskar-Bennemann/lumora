@@ -1,0 +1,45 @@
+## Das Blinken, das keiner sieht
+Nimm eine Fernbedienung, richte sie auf dein Auge und drück eine Taste. Du siehst nichts. Jetzt richte sie auf die Kamera eines Handys und schau auf den Bildschirm. Bei vielen Handys blinkt da auf einmal etwas. Die Fernbedienung hat also die ganze Zeit geleuchtet, nur nicht für dich.
+
+Was unterscheidet dieses Leuchten von rotem oder blauem Licht? Um das zu beantworten, brauchst du zwei Vorstellungen von Licht. Die erste ist der Strahl, eine gerade Linie. Die zweite ist die Welle. Keine von beiden ist das wahre Bild. Du nimmst immer die, die deine Frage beantwortet. Fangen wir mit dem Strahl an.
+
+## Wenn Licht langsamer wird
+Ein Strohhalm im Wasserglas sieht geknickt aus. Der Halm ist in Ordnung, das Licht macht den Knick. Im Wasser ist Licht nämlich langsamer als in der Luft. Und wenn es schräg von einem Stoff in den anderen läuft, ändert es seine Richtung. Das ist die Brechung.
+
+Stell dir eine Reihe Kinder vor, die sich an den Händen halten und schräg vom Asphalt in tiefen Sand laufen. Wer zuerst im Sand ist, wird zuerst langsamer. Die anderen laufen noch schnell weiter, also schwenkt die ganze Reihe herum. Nichts anderes passiert mit einer Lichtwelle an der Wasseroberfläche.
+
+Damit man darüber genau reden kann, denkt man sich eine Senkrechte auf der Oberfläche, das Lot. Alle Winkel misst man von dort aus. Wird das Licht langsamer, knickt es zum Lot hin. Wird es schneller, knickt es vom Lot weg.
+
+Der typische Fehler steckt in diesem Lot. Jemand liest den Winkel zur Oberfläche ab, und schon ist alles falsch. Mach dir dazu eine Probe. Licht fällt senkrecht aufs Wasser. Wie groß ist der Einfallswinkel?
+
+[pause]
+
+Null Grad, nicht neunzig. Der Strahl liegt ja genau auf dem Lot. Und er läuft ohne Knick geradeaus weiter.
+
+## Gefangen im Glas
+Jetzt drehen wir die Richtung um. Licht will aus Glas in die Luft hinaus. Es wird dabei schneller, also knickt es vom Lot weg. Machst du den Einfallswinkel immer größer, legt sich der austretende Strahl immer flacher, bis er genau an der Oberfläche entlangläuft. Von Glas nach Luft ist das bei knapp zweiundvierzig Grad so weit. Das ist der Grenzwinkel.
+
+Und danach? Dann gibt es keinen austretenden Strahl mehr. Alles Licht bleibt im Glas und wird zurückgeworfen. Das heißt Totalreflexion. Darauf beruht die Glasfaser. Das Licht trifft so flach auf die Wand, dass es nicht hinauskommt, und läuft kilometerweit durch das Kabel. Auf diesem Weg reisen Daten durchs Internet.
+
+Schick nun weißes Licht durch ein Prisma. Heraus kommt ein Farbband. Das Glas färbt das Licht nicht, es trennt nur, was schon gemischt war. Violett ist im Glas etwas langsamer als Rot und wird deshalb stärker gebrochen. Dieser Effekt heißt Dispersion, und er steckt auch im Regenbogen.
+
+## Zwei Spalte, viele Streifen
+Bis hierher ging es meist ganz gut mit Strahlen. Jetzt lassen wir Laserlicht auf zwei winzige Spalte fallen, dicht nebeneinander. Wie viele helle Streifen erwartest du auf dem Schirm dahinter?
+
+[pause]
+
+Strahlen würden zwei Streifen ergeben. Zu sehen sind aber viele, hell und dunkel im Wechsel. Hier brauchst du die Welle. Jeder Spalt schickt eine eigene Welle los. Zu einem Punkt auf dem Schirm sind die beiden Wege meist verschieden lang. Beträgt der Unterschied genau eine ganze Wellenlänge, oder zwei, oder drei, dann trifft Berg auf Berg, und es wird hell. Dazwischen trifft Berg auf Tal, und Licht plus Licht ergibt dunkel.
+
+Rechnen wir das einmal durch. Die Spalte liegen einen Zehntelmillimeter auseinander, das sind hunderttausend Nanometer. Das Licht hat sechshundert Nanometer Wellenlänge. Sechshundert von hunderttausend, das sind sechs Tausendstel. Bei so kleinen Winkeln darfst du dieses Verhältnis direkt auf den Schirm übertragen. Er steht zwei Meter entfernt, und sechs Tausendstel davon sind zwölf Millimeter. So weit neben der Mitte liegt der erste helle Streifen.
+
+Schön daran ist, dass es auch rückwärts geht. Du misst Millimeter mit dem Lineal und erfährst daraus eine Länge, die kein Lineal messen kann. Bei einem Gitter mit sehr vielen Spalten werden die Streifen noch schmaler, und die Messung wird genauer. Dort sind die Winkel aber oft größer. Dann rechnest du erst den Winkel mit dem Tangens aus und danach die Wellenlänge mit dem Sinus.
+
+## Was das Auge verpasst
+Damit ist auch das Rätsel vom Anfang lösbar. Farben unterscheiden sich in ihrer Wellenlänge. Dein Auge erfasst rund dreihundertachtzig Nanometer, das ist Violett, bis siebenhundertachtzig Nanometer, das ist Rot. Die Fernbedienung sendet Infrarot mit etwas längeren Wellen. Dein Auge verpasst sie, die Kamera erfasst oft noch etwas davon.
+
+Noch längere Wellen gehören zu W-LAN und Rundfunk. In der anderen Richtung folgen Ultraviolett, Röntgenstrahlung und Gammastrahlung. Im Vakuum sind sie alle gleich schnell. Je kürzer die Welle, desto höher ist die Frequenz. Kurzwelliges Ultraviolett, Röntgenstrahlung und Gammastrahlung können sogar Elektronen aus Atomen lösen und das Erbgut schädigen.
+
+## Das bleibt
+Wird Licht langsamer, knickt es zum Lot hin, wird es schneller, vom Lot weg. Totalreflexion gibt es nur auf dem Weg in den Stoff, in dem Licht schneller ist. Helle Streifen entstehen, wo der Wegunterschied ganze Wellenlängen beträgt. Und sichtbares Licht ist nur ein kleiner Ausschnitt einer großen Familie.
+
+Geh nun zum Modell der Brechung. Stelle oben Glas und unten Luft ein und such den Winkel, ab dem kein Strahl mehr hinauskommt. Danach löst du die Aufgabe zur Taschenlampe im Aquarium.

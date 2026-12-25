@@ -12,18 +12,28 @@ self.addEventListener('activate', (e) => {
   e.waitUntil(
     caches.keys()
       .then((ks) => Promise.all(ks.filter((k) => k.startsWith('lumora-') && k !== CACHE && k !== MEDIA_CACHE).map((k) => caches.delete(k))))
+      .then(() => caches.open(MEDIA_CACHE)).then(async (c) => {
+        const keep = new Set(MEDIA.map((u) => new URL(u, self.registration.scope).href)) // Veraltete Aufnahmen entfernen
+        for (const r of await c.keys()) if (!keep.has(r.url)) await c.delete(r)
+      })
       .then(() => self.clients.claim()),
   )
 })
 self.addEventListener('message', (e) => {
   if (e.data === 'skip-waiting') self.skipWaiting()
-  if (e.data === 'cache-media') {
-    e.waitUntil(caches.open(MEDIA_CACHE).then((c) => c.addAll(MEDIA)).then(
-      () => e.source.postMessage('media-cached'),
-      () => e.source.postMessage('media-failed'),
-    ))
-  }
+  if (e.data && e.data.load) e.waitUntil(load(e.data.load, e.source))
 })
+/* Lädt Audio einzeln, damit ein Abbruch nichts verwirft. Gesucht wird nach dem Anfang des Pfads. */
+async function load(prefix, client) {
+  const c = await caches.open(MEDIA_CACHE)
+  const todo = MEDIA.filter((u) => prefix === 'media/eng' ? /^media\/[^/]+$/.test(u) : u.startsWith(prefix))
+  let done = 0, failed = 0
+  for (const u of todo) {
+    try { if (!(await c.match(u))) await c.add(u) } catch { if (++failed > 2) break }
+    client.postMessage({ load: prefix, done: ++done - failed, all: todo.length, end: false })
+  }
+  client.postMessage({ load: prefix, done: done - failed, all: todo.length, end: true })
+}
 /* Safari verlangt für Audio Teilantworten (HTTP 206). */
 async function ranged(req, res) {
   const m = /bytes=(\d+)-(\d*)/.exec(req.headers.get('range') || '')

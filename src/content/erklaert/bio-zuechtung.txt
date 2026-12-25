@@ -1,0 +1,51 @@
+## Fünf Gemüse, eine Art
+
+Leg in Gedanken einen Weißkohl, einen Kohlrabi, einen Rosenkohl, einen Blumenkohl und einen Brokkoli nebeneinander. Würdest du glauben, dass alle zu derselben Art gehören? Es ist so. Sie sind alle Gemüsekohl. Dahinter steckt kein Labor, sondern die Geduld vieler Generationen.
+
+Die Menschen haben immer die Pflanzen weitervermehrt, die ihnen gefielen. Die einen mochten dicke Stängel, andere viele Blütenknospen. So entfernten sich die Formen voneinander. Das ist Züchtung, also das gezielte genetische Verändern von Lebewesen für unsere Zwecke. Schauen wir uns an, welche Wege es dafür gibt, und was man tut, wenn sie alle nicht reichen.
+
+## Auswählen und Kreuzen
+
+Der älteste Weg ist die Auslesezüchtung. Du nimmst aus einer bunten Gruppe die Besten und vermehrst nur sie. Das funktioniert ähnlich wie die natürliche Selektion, nur entscheidet hier der Mensch. So wurde aus dem Wolf auch der Hund.
+
+Wichtig ist, was Auslese nicht kann. Sie erschafft keine neuen Allele, also keine neuen Genvarianten. Sie macht vorhandene nur häufiger. Sind alle Pflanzen genetisch gleich, hilft es nichts, die größte auszusuchen. Die hatte vielleicht einfach mehr Licht.
+
+Der zweite Weg ist die Kreuzungszüchtung. Stell dir zwei Weizensorten vor. Die eine hat kurze Halme und knickt im Sturm nicht um, wird aber leicht von Pilzen befallen. Die andere ist gegen Pilze widerstandsfähig, hat aber lange Halme. Du willst natürlich beides, kurz und widerstandsfähig.
+
+Lang soll dominant über kurz sein, und widerstandsfähig dominant über anfällig. Kreuzt du die beiden reinerbigen Sorten, wie sehen dann alle Nachkommen aus?
+
+[pause]
+
+Alle sind lang und widerstandsfähig, denn die dominanten Merkmale setzen sich durch. Das sieht nach Misserfolg aus, ist aber nur eine Zwischenstufe. Die Allele für kurz stecken verdeckt in jeder Pflanze.
+
+## Warum Züchten so lange dauert
+
+Also kreuzt du diese Nachkommen untereinander. Kurz ist nun ein Viertel der Pflanzen, widerstandsfähig sind drei Viertel. Wir rechnen ein Viertel mal drei Viertel, das ergibt drei Sechzehntel. Bei tausendsechshundert Pflanzen sind das ungefähr dreihundert, die genau passen.
+
+Problem gelöst? Leider nur fast. Von diesen dreihundert sind nur etwa hundert reinerbig. Nur sie geben die Kombination sicher weiter. Bei den anderen tauchen in der nächsten Generation wieder anfällige Pflanzen auf. Von außen siehst du den Unterschied nicht. Darum folgen auf eine Kreuzung mehrere Jahre Auslese.
+
+Und wenn das gewünschte Allel in keiner einzigen Sorte vorkommt? Dann hilft der dritte Weg, die Mutationszüchtung. Man behandelt Samen mit Strahlung oder Chemikalien, sodass viel mehr Mutationen entstehen. Welche Gene es trifft, ist Zufall. Die meisten Veränderungen sind nutzlos oder schädlich. Man muss also sehr viele Pflanzen aufziehen und die wenigen Glückstreffer suchen.
+
+## Ein Gen zieht um
+
+Alle drei Wege haben eine gemeinsame Grenze. Sie funktionieren fast nur zwischen Lebewesen, die sich miteinander kreuzen lassen. Hier setzt die Gentechnik an. Sie überträgt einzelne Gene direkt. Ein Lebewesen mit einem artfremden Gen heißt transgen.
+
+Das bekannteste Beispiel ist Insulin. Menschen mit Diabetes vom Typ eins brauchen dieses Hormon. Früher gewann man es aus den Bauchspeicheldrüsen von Schweinen und Rindern. Heute stellen Bakterien menschliches Insulin her. Aber warum versteht ein Bakterium überhaupt ein Gen vom Menschen?
+
+[pause]
+
+Weil fast alle Lebewesen denselben genetischen Code benutzen. Dieselben drei Basen bedeuten im Bakterium dieselbe Aminosäure wie bei uns. Das Rezept ist also in einer Sprache geschrieben, die beide lesen.
+
+Nun zum Ablauf. Bakterien besitzen kleine D-N-A-Ringe, die Plasmide. Ein solcher Ring dient als Transporter, man sagt Vektor. Zuerst schneidet man den Ring und das Insulin-Gen mit derselben Schere. Diese Schere ist ein Restriktionsenzym, sie schneidet nur an einem bestimmten Muster. Weil es dieselbe Schere ist, passen die Enden zueinander.
+
+Dann kommt der Kleber, ein Enzym namens Ligase. Er verbindet Gen und Ring. Jetzt sollen Bakterien den Ring aufnehmen, doch das gelingt nur wenigen. Deshalb trägt der Ring zusätzlich ein Gen, das vor einem Antibiotikum schützt. Es heißt Markergen. Auf einem Nährboden mit diesem Antibiotikum überleben nur die Bakterien mit Ring. Die vermehrt man, und sie bilden das Insulin.
+
+Ein häufiger Irrtum ist, das Bakterium werde dadurch ein bisschen menschlich. Es bleibt aber ein Bakterium. Es stellt nur ein Protein mehr her.
+
+## Gut oder schlecht
+
+Ist Gentechnik nun gut? So allgemein lässt sich das nicht beantworten. Insulin aus geschlossenen Behältern ist etwas anderes als eine Pflanze auf dem freien Feld. Nimm den sogenannten B-T-Mais, der ein Gift gegen bestimmte Raupen bildet. Dadurch sinken die Ernteverluste, und oft wird weniger Insektengift gespritzt. Andererseits können Schädlinge widerstandsfähig werden, und auch andere Schmetterlinge können betroffen sein.
+
+Für ein gutes Urteil trennst du deshalb zwei Dinge. Was lässt sich messen, und was hältst du für wichtig? Zwei Menschen können dieselben Tatsachen anerkennen und trotzdem verschieden urteilen. Beide Urteile können gut begründet sein.
+
+Zum Mitnehmen sind es vier Gedanken. Auslese wählt aus, was schon da ist. Kreuzung kombiniert es neu, und Mutationszüchtung erzeugt zufällig neue Varianten. Gentechnik überträgt ein bestimmtes Gen, auch über Artgrenzen hinweg. Möglich ist das, weil der genetische Code fast überall gleich ist. Mach jetzt die Aufgabe mit den gelben, widerstandsfähigen Tomaten. Sie funktioniert wie unser Weizen.

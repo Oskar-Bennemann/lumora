@@ -1,0 +1,49 @@
+## Zwei plus drei ist dreiundzwanzig
+Ein kleines Programm soll zwei Noten zusammenzählen, eine Zwei und eine Drei. Es läuft ohne Fehlermeldung durch und behauptet, das Ergebnis sei dreiundzwanzig. Ist der Computer kaputt?
+
+Nein, er hat genau das getan, was dort stand. Er wusste nur nicht, dass du Zahlen gemeint hast. Darum geht es beim Programmieren ständig. Der Computer versteht keine Absichten, er führt Anweisungen aus. Eine eindeutige Folge von Anweisungen, die ein Problem in endlich vielen Schritten löst, heißt Algorithmus. Wir schreiben ihn hier in der Sprache Python.
+
+## Was steckt in der Schachtel?
+Lösen wir das Rätsel auf. Eine Variable ist ein Name für einen Wert im Speicher. Stell sie dir als beschriftete Schachtel vor. Wichtig ist, was darin liegt, und das nennt man den Datentyp. Es gibt ganze Zahlen, Kommazahlen, Texte und Wahrheitswerte, also wahr oder falsch.
+
+Die Zwei und die Drei lagen als Text in ihren Schachteln, in Anführungszeichen. Bei Texten bedeutet das Pluszeichen aneinanderhängen. Aus dem Text zwei und dem Text drei wird deshalb der Text zwei drei. Das sieht dann aus wie dreiundzwanzig.
+
+Das passiert leicht, denn alles, was jemand über die Tastatur eingibt, kommt in Python als Text an. Vor dem Rechnen musst du es in eine Zahl umwandeln. Merkst du also, dass Zahlen aneinanderkleben statt addiert zu werden, prüfe zuerst den Datentyp.
+
+## Das Gleichheitszeichen ist ein Befehl
+Als Nächstes stolpern viele über das Gleichheitszeichen. In einem Programm darf stehen x gleich x plus eins. In Mathe wäre das Unsinn. In Python ist es ein Befehl. Rechne zuerst aus, was rechts steht, und lege das Ergebnis dann links ab. War x vorher fünf, ist es danach sechs. Der alte Wert ist weg.
+
+Probieren wir das aus. In a liegt drei, in b liegt acht. Du möchtest die beiden tauschen und schreibst zwei Zeilen. Zuerst a gleich b, danach b gleich a. Was liegt am Ende in beiden Schachteln?
+
+[pause]
+
+Zweimal die Acht. In der ersten Zeile kommt die Acht nach a, und die Drei wird überschrieben. In der zweiten Zeile holst du dir aus a also nur noch eine Acht zurück. Es ist wie bei zwei Gläsern mit Saft und Wasser. Zum Tauschen brauchst du ein drittes Glas. Im Programm ist das eine Hilfsvariable, in der du die Drei vorher sicherst.
+
+Solche Fehler findest du, wenn du nach jeder Zeile aufschreibst, was in jeder Variablen liegt. Das nennt man eine Tracetabelle. Übrigens, zum Vergleichen nimmt man zwei Gleichheitszeichen hintereinander. Ein einzelnes speichert, zwei fragen nach.
+
+## Entscheiden und wiederholen
+Bauen wir eine Kinokasse. Kinder unter sechs Jahren kommen kostenlos hinein. Wer jünger als achtzehn ist, zahlt fünf Euro. Alle anderen zahlen neun Euro. Python prüft diese Fälle von oben nach unten und nimmt nur den ersten, der zutrifft. Ein vierjähriges Kind ist zwar auch jünger als achtzehn, aber die Prüfung endet schon beim ersten Fall.
+
+Bedingungen kannst du mit Und und Oder verknüpfen. Dabei lauert eine Falle, weil wir beim Sprechen gern abkürzen. Wir sagen, wenn der Tag Samstag oder Sonntag ist. Im Programm musst du den Vergleich zweimal vollständig hinschreiben. Wenn der Tag gleich Samstag ist oder der Tag gleich Sonntag ist. Sonst ist die Bedingung immer wahr, sogar am Montag.
+
+Für die Schlange vor der Kasse brauchst du eine Wiederholung, eine Schleife. Weißt du vorher, wie oft wiederholt wird, nimmst du die Zählschleife, auf Englisch [en]for loop[/en]. Hängt das Ende von einer Bedingung ab, nimmst du die Solange-Schleife, den [en]while loop[/en]. Dort muss sich in jedem Durchlauf etwas ändern, sonst hört das Programm nie auf.
+
+Achte beim Zählen auf die Grenze. Sagst du Python, es soll den Bereich von eins bis sechs durchlaufen, dann zählt die obere Grenze nicht mit. Welche Zahl kommt also als letzte dran?
+
+[pause]
+
+Die Fünf. Zählst du alles zusammen, eins, zwei, drei, vier und fünf, erhältst du fünfzehn.
+
+## Kleine Teile, gute Tests
+Wird das Programm länger, zerlegst du es in Funktionen. Eine Funktion ist wie ein kleiner Automat. Du gibst etwas hinein, zum Beispiel ein Alter, und bekommst etwas zurück, den Preis. Wichtig ist das Zurückgeben. Eine Funktion, die den Preis nur auf dem Bildschirm zeigt, gibt dem Programm nichts, womit es weiterrechnen kann. Dafür gibt es die Rückgabe-Anweisung, auf Englisch [en]return statement[/en].
+
+Und woher weißt du, dass deine Kasse stimmt? Fehlende Doppelpunkte meldet Python selbst. Wenn du aber kleiner oder gleich sechs schreibst statt kleiner als sechs, meldet niemand etwas. Es kommt nur ein falscher Preis heraus. Mit welchen Altersangaben würdest du die Grenze für den freien Eintritt testen?
+
+[pause]
+
+Mit fünf, sechs und sieben. Mit fünf kommt man kostenlos hinein, ab sechs wird bezahlt. An den Grenzen verstecken sich die meisten Denkfehler. Tests können Fehler zeigen. Sie können aber nicht beweisen, dass es keine gibt.
+
+## Das nimmst du mit
+Der Datentyp entscheidet, was ein Pluszeichen bedeutet. Eine Zuweisung rechnet erst rechts und speichert dann links. Bei Bereichen zählt die obere Grenze nicht mit. Und getestet wird vor allem an den Grenzen.
+
+Geh jetzt zur Aufgabe mit der Tracetabelle. Nimm einen Zettel und schreib nach jedem Durchlauf den neuen Wert von x auf. Mach das wirklich von Hand, denn dabei lernst du, wie der Computer zu denken.

@@ -1,0 +1,45 @@
+## Eine Fahrt im Riesenrad
+Du sitzt in einem Riesenrad, das sich ganz gleichmäßig dreht. Unten beim Einsteigen passiert zuerst wenig, du gleitest fast nur zur Seite. Auf halber Höhe geht es zügig nach oben. Und ganz oben scheint die Gondel einen Moment zu schweben, bevor es wieder hinuntergeht.
+
+Seltsam, oder? Das Rad dreht sich die ganze Zeit gleich schnell, aber deine Höhe ändert sich mal schnell und mal kaum. Zeichnest du deine Höhe über der Zeit auf, entsteht eine Welle. Diese Welle ist die Sinuskurve. Sie ist nichts anderes als ein abgewickeltes Riesenrad.
+
+## Der Sinus ist eine Höhe
+Bisher war der Sinus für dich ein Verhältnis im rechtwinkligen Dreieck. Gegenkathete durch Hypotenuse. Das funktioniert, solange der Winkel zwischen null und neunzig Grad liegt. Unser Riesenrad dreht sich aber weiter.
+
+Deshalb bauen wir uns ein kleines Modell. Ein Kreis mit dem Radius eins, sein Mittelpunkt liegt im Ursprung. Er heißt Einheitskreis. Ein Punkt startet ganz rechts und läuft gegen den Uhrzeigersinn. Der Sinus des Drehwinkels ist einfach seine Höhe. Der Kosinus sagt, wie weit rechts oder links er ist.
+
+Am Start ist die Höhe null. Nach einer Vierteldrehung, also bei neunzig Grad, ist der Punkt ganz oben. Der Sinus ist eins. Bei hundertachtzig Grad ist er wieder auf Höhe null, diesmal links. Bei zweihundertsiebzig Grad ist er ganz unten, der Sinus ist minus eins. Danach beginnt alles von vorn.
+
+Jetzt überleg mal. Bei dreißig Grad ist die Höhe genau ein halb. Gibt es in dieser Runde noch einen zweiten Winkel mit derselben Höhe?
+[pause]
+Ja, auf der anderen Seite des Kreises, bei hundertfünfzig Grad. Einmal kommt der Punkt auf dem Weg nach oben an dieser Höhe vorbei, einmal auf dem Weg nach unten. Merk dir das gut. Dein Rechner nennt dir nur einen der beiden Winkel, den zweiten musst du selbst finden. Du ziehst dafür den ersten von hundertachtzig Grad ab.
+
+## Winkel mit dem Faden messen
+Warum hat ein Kreis eigentlich dreihundertsechzig Grad? Das hat irgendwann jemand so festgelegt. Für Funktionen gibt es ein natürlicheres Maß.
+
+Leg in Gedanken einen Faden um den Einheitskreis, vom Start bis zum Punkt. Die Länge dieses Fadens ist das Bogenmaß. Der ganze Kreis hat den Umfang zwei Pi. Also entsprechen dreihundertsechzig Grad dem Bogenmaß zwei Pi, und hundertachtzig Grad sind Pi. Mit diesem einen Paar kannst du alles umrechnen. Neunzig Grad sind die Hälfte davon, also Pi halbe.
+
+Hier lauert der häufigste Fehler am Rechner. Er muss wissen, ob du in Grad oder im Bogenmaß arbeitest. Tippe zur Kontrolle Sinus von neunzig ein. Kommt eins heraus, steht er auf Grad. Kommt rund null Komma neun heraus, steht er auf Bogenmaß.
+
+## Vier Stellschrauben für die Welle
+Die reine Sinuskurve schwingt zwischen minus eins und eins, und eine Welle ist nach zwei Pi fertig. Ein echter Vorgang ist größer, langsamer oder liegt höher. Dafür gibt es vier Stellschrauben.
+
+Die erste ist die Mittellage. Das ist die Höhe, um die alles pendelt. Beim Riesenrad ist es die Höhe der Nabe. Die zweite ist die Amplitude, also der größte Ausschlag von der Mitte aus. Beim Riesenrad ist das der Radius.
+
+Nehmen wir ein kleines Rad. Ganz unten bist du zwei Meter hoch, ganz oben zweiundzwanzig. Wo liegt die Mittellage, und wie groß ist die Amplitude?
+[pause]
+Die Mitte zwischen zwei und zweiundzwanzig ist zwölf. Von dort bis ganz oben sind es zehn Meter, das ist die Amplitude. Nicht zwanzig. Der ganze Unterschied zwischen oben und unten ist immer das Doppelte der Amplitude. Mach die Probe. Zwölf plus zehn ist zweiundzwanzig, zwölf minus zehn ist zwei.
+
+Die dritte Schraube ist die Periode, also die Dauer einer Runde. Du regelst sie mit einem Faktor vor dem x, innen im Sinus. Und der wirkt andersherum, als viele erwarten. Bei Sinus von zwei x läuft innen alles doppelt so schnell. Die Welle ist schon nach Pi fertig statt nach zwei Pi. Ein großer Faktor macht die Welle also kurz. Du findest ihn, indem du zwei Pi durch die gewünschte Periode teilst.
+
+Die vierte Schraube verschiebt die Kurve nach rechts oder links. Damit legst du fest, wann es losgeht. Der Sinus startet in der Mitte und steigt. Du steigst aber unten ein. Also muss deine Kurve um eine Viertelrunde nach rechts rücken.
+
+## Und jetzt das Meer
+Dieselben vier Fragen helfen auch bei Ebbe und Flut. Wo ist die Mitte? Wie weit schlägt es aus? Wie lange dauert ein Durchgang? Wann geht es steigend durch die Mitte? Dann steht deine Funktion.
+
+Aber nicht alles, was sich wiederholt, ist eine Sinuskurve. Ein Herzschlag auf dem E-K-G wiederholt sich fast gleich, hat aber spitze Zacken. Eine runde Welle passt dazu nicht. Gut passt der Sinus dort, wo sich etwas gleichmäßig im Kreis dreht oder wie ein Federpendel schwingt.
+
+## Zum Mitnehmen
+Der Sinus ist die Höhe eines Punktes, der im Kreis läuft. Pi im Bogenmaß entspricht hundertachtzig Grad. Eine Welle beschreibst du mit Mittellage, Amplitude, Periode und Verschiebung. Und zu fast jeder Höhe gehören in einer Runde zwei Winkel.
+
+Für den Prüfungsteil ohne Hilfsmittel lohnt es sich, die Sinuswerte von null, dreißig und neunzig Grad sicher zu kennen. Auch das Skizzieren mit fünf Punkten geht schnell, wenn du es einmal geübt hast. Zieh jetzt in der Lektion den Punkt langsam um den Einheitskreis und achte nur auf seine Höhe. Danach bist du bereit für die Aufgabe, in der du die Kennzahlen abliest.

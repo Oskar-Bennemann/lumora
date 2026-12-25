@@ -4,7 +4,7 @@ import { clearAll, readAll, writeMany, type Rec } from './db'
 /**
  * Zustand im Speicher, jede Änderung wird sofort nach IndexedDB geschrieben.
  * Schlüssel: progress:<lektion>, task:<lektion>/<titel>, fav:<lektion>, note:<lektion>,
- * mark:<lektion>/<hash>, merk:<lektion>/<hash>, hist:<zeit>, exam:<zeit>, card:<lektion>/<begriff>, day:<tag>/<gerät>, plan:*, set:*
+ * mark:<lektion>/<hash>, merk:<lektion>/<hash>, hist:<zeit>, exam:<zeit>, card:<lektion>/<begriff>, hoer:<lektion> (Sekunde), gehoert:<lektion>, day:<tag>/<gerät>, plan:*, set:*
  */
 const mem = new Map<string, Rec>()
 const subs = new Set<() => void>()

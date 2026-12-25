@@ -1,0 +1,47 @@
+## Zwei klare Flüssigkeiten
+Stell dir zwei kleine Fläschchen vor. In beiden ist eine klare Flüssigkeit, und in beiden haben die Moleküle genau zwei Kohlenstoffatome. Das eine ist Ethanol, also der Alkohol im Wein. Das andere ist Ethansäure, die du als Essigsäure kennst. Ethanol gibt mit Wasser eine neutrale Lösung. Ethansäure macht das Wasser sauer.
+
+Wie kann das sein, wenn das Grundgerüst gleich ist? Es liegt an einem kleinen Stück am Ende des Moleküls. So ein Stück heißt funktionelle Gruppe. Sie bestimmt, wie der Stoff reagiert, und der Rest des Moleküls läuft oft einfach mit.
+
+Beim Ethanol ist das die Hydroxygruppe, also ein Sauerstoffatom mit einem Wasserstoffatom daran. Bei der Ethansäure ist es die Carboxygruppe. Da trägt ein einziges Kohlenstoffatom gleich zwei Sauerstoffatome. Eines hängt an einer Doppelbindung. Das andere hängt an einer Einfachbindung und hält noch ein Wasserstoffatom fest.
+
+## Was in der offenen Flasche passiert
+Wenn eine Weinflasche lange offen steht, kommen zwei Dinge zusammen. Bakterien sind da, die Essigsäurebakterien. Und Luft ist da, mit Sauerstoff. Die Bakterien verarbeiten Ethanol mit Sauerstoff zu Ethansäure und Wasser. Das Kohlenstoffatom mit der Hydroxygruppe wird dabei oxidiert, und aus der Hydroxygruppe wird eine Carboxygruppe.
+
+Jetzt weißt du auch, warum eine fest verschlossene Flasche hält. Ohne Sauerstoff fehlt den Bakterien ein Ausgangsstoff. Wer Essig herstellen will, macht es umgekehrt und sorgt für möglichst viel Luft.
+
+## Warum gerade dieses eine Atom?
+Sauer wird eine Lösung, wenn darin Oxonium-Ionen vorkommen. Das sind Wassermoleküle, die zusätzlich ein Proton aufgenommen haben. Ein Proton ist ein Wasserstoffatom ohne sein Elektron. Irgendwer muss dieses Proton abgeben, und das tut die Ethansäure.
+
+Ein Molekül Ethansäure hat vier Wasserstoffatome. Drei sitzen am Kohlenstoff, eines sitzt am Sauerstoff. Überleg kurz, welches davon wohl leichter weggeht.
+
+[pause]
+
+Es ist das am Sauerstoff. Sauerstoff zieht die gemeinsamen Elektronen kräftig zu sich herüber. Das zweite Sauerstoffatom hilft dabei noch mit. Für den Wasserstoff bleibt wenig übrig, er ist fast schon ein Proton. Kommt ein Wassermolekül vorbei, wechselt er hinüber.
+
+Ethanol hat zwar auch ein Wasserstoffatom am Sauerstoff, aber der zweite Sauerstoff als Helfer fehlt. Deshalb gibt Ethanol an Wasser praktisch nichts ab. Genau das war der Unterschied zwischen unseren zwei Fläschchen.
+
+Die Säure gibt also ein Proton, das Wasser nimmt es. Man sagt Donator und Akzeptor, das heißt Geber und Nehmer. Von der Säure bleibt ein negativ geladenes Teilchen zurück, das Ethanoat-Ion. Merk dir dabei, dass es keinen Geber ohne Nehmer gibt. Freie Protonen schwimmen nicht herum.
+
+## Schwach und trotzdem ätzend
+Nun kommt die Stelle, an der sich viele verhaken. Nimm hundert Moleküle Ethansäure in einer verdünnten Lösung. Nur ungefähr eines davon hat gerade sein Proton abgegeben, die anderen neunundneunzig sind noch ganz. So eine Säure heißt schwach. Bei Salzsäure hätten praktisch alle hundert ihr Proton abgegeben, und deshalb ist sie stark.
+
+Was meinst du, ist konzentrierte Ethansäure dann harmlos, weil sie ja schwach ist?
+
+[pause]
+
+Nein, sie ist gefährlich ätzend. Schwach sagt nur, welcher Anteil der Moleküle ein Proton abgibt. Konzentriert sagt, wie viel Säure überhaupt gelöst ist. Das sind zwei verschiedene Fragen. Wenn du beim Begründen schreibst, eine Säure sei schwach, weil wenig davon drin ist, dann hast du sie verwechselt.
+
+## Drei Reaktionen, die immer wiederkehren
+Was macht so eine Säure noch? Mit Natronlauge reagiert sie zu einem Salz und Wasser. Das ist die Neutralisation, und das Salz heißt Natriumethanoat. Mit einem unedlen Metall wie Magnesium entstehen ein Salz und Wasserstoff. Du siehst dann Gasblasen, und das Metall wird langsam kleiner.
+
+Beim Aufstellen der Gleichung hilft ein Blick auf die Ladungen. Magnesium bildet zweifach positive Ionen, das Ethanoat-Ion ist nur einfach negativ. Also braucht ein Magnesium zwei Ethanoat-Ionen und damit zwei Moleküle Säure. Aus den beiden sauren Wasserstoffatomen wird genau ein Molekül Wasserstoff.
+
+Und auch Kalk löst Essig auf, dabei entweicht Kohlenstoffdioxid. Deshalb kann man damit entkalken. Mit chlorhaltigen Reinigern darf Essig aber nie zusammenkommen, weil giftiges Chlorgas entstehen kann.
+
+## Vom Bekannten zum Unbekannten
+Das Schöne an den funktionellen Gruppen ist, dass du Stoffe einschätzen kannst, die du nie gesehen hast. Milchsäure aus dem Joghurt hat eine Carboxygruppe und dazu eine Hydroxygruppe. Oxalsäure aus dem Rhabarber hat zwei Carboxygruppen, sie kann zwei Protonen abgeben und braucht doppelt so viel Lauge. Acrylsäure hat eine Carboxygruppe und eine Doppelbindung zwischen zwei Kohlenstoffatomen. Damit kann sie lange Ketten bilden, zum Beispiel für das Material, das in Windeln Wasser festhält.
+
+Fassen wir zusammen. Aus Ethanol wird mit Sauerstoff Ethansäure, und dabei wird die Hydroxygruppe zur Carboxygruppe. Diese Gruppe gibt ein Proton an Wasser ab, und so entstehen Oxonium-Ionen. Bei einer schwachen Säure tut das nur ein kleiner Teil der Moleküle.
+
+Öffne jetzt in der Lektion das Molekülmodell und lass dir das saure Wasserstoffatom zeigen. Danach versuch die Aufgabe mit dem Zink. Wenn du dort die zwei Säuremoleküle begründen kannst, sitzt das Thema.

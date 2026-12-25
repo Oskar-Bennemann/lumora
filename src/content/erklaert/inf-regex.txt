@@ -1,0 +1,51 @@
+## Suchen, was man nicht kennt
+Du hast einen langen Text vor dir und brauchst alle Uhrzeiten, die darin vorkommen. Die normale Suche hilft dir nicht. Du müsstest ja eintippen, welche Uhrzeit du suchst, und genau das weißt du nicht.
+
+Etwas weißt du aber doch. Eine Uhrzeit hat eine Form. Zwei Ziffern, ein Doppelpunkt, zwei Ziffern. Könntest du dem Computer diese Form geben, würde er alle Uhrzeiten finden, auch solche, an die du nie gedacht hast. Das geht. Solche Muster heißen reguläre Ausdrücke. Auf Englisch sagt man [en]regular expressions[/en], und kurz nennt man sie Regex.
+
+## Drei Bausteine genügen
+Dahinter steckt eine schöne Idee. Für Computer ist eine Sprache einfach eine Menge von erlaubten Wörtern. Ein Wort ist eine Folge von Zeichen, und die erlaubten Zeichen heißen Alphabet. Zum Alphabet können zum Beispiel nur die Null und die Eins gehören.
+
+Manche Sprachen lassen sich mit nur drei Mitteln aufbauen. Du setzt Zeichen hintereinander, das ist die Verkettung. Du wählst zwischen Möglichkeiten, das ist die Auswahl. Oder du wiederholst etwas beliebig oft. Sprachen, die man so bauen kann, heißen regulär.
+
+Für die Wiederholung gibt es den Stern. Er bezieht sich auf das, was direkt vor ihm steht, und er erlaubt auch null Wiederholungen. Nimm das Muster a, dann b mit einem Stern dahinter, dann c. Passt darauf das kurze Wort a c, ganz ohne b?
+
+[pause]
+
+Ja, es passt. Der Stern gilt nur für das b und lässt auch keines zu. Willst du mindestens eines, nimmst du statt des Sterns ein Pluszeichen. Ein Fragezeichen heißt, einmal oder keinmal.
+
+Viele kennen den Stern von der Dateisuche und denken, er stehe allein für irgendeinen Text. In regulären Ausdrücken tut er das nicht. Findet dein Muster seltsame Dinge, prüf zuerst, worauf sich der Stern bezieht.
+
+## Ein Muster für Raumnummern
+Bauen wir gemeinsam ein Muster. An einer Schule beginnen die Raumnummern mit dem Gebäude, also A, B oder C. Dann folgt ein Bindestrich. Danach kommt die Etage von null bis vier, und zum Schluss folgen noch zwei Ziffern. Ein Beispiel ist B Strich drei null sieben.
+
+Wir gehen von links nach rechts. Für das Gebäude brauchen wir genau eines von drei Zeichen. Dafür schreibt man die erlaubten Zeichen in eckige Klammern, hier A, B und C. Dann kommt der Bindestrich, der steht einfach für sich selbst. Für die Etage nehmen wir wieder eckige Klammern, diesmal mit dem Bereich null bis vier.
+
+Für eine beliebige Ziffer gibt es eine Abkürzung. Das ist ein umgekehrter Schrägstrich, der Backslash, und dahinter ein kleines d. Davon brauchen wir genau zwei. Das schreibt man als Zwei in geschweiften Klammern direkt dahinter. Fertig ist das Muster.
+
+Jetzt testen wir. B Strich drei null sieben passt. B Strich fünf null sieben passt nicht, denn eine fünfte Etage haben wir nicht erlaubt. Gute Tests enthalten immer beides, Eingaben, die passen sollen, und Eingaben, die abgelehnt werden müssen.
+
+## Finden ist nicht prüfen
+Nun tippt jemand B Strich drei null sieben eins ein. Da ist eine Ziffer zu viel. Du lässt den Computer mit unserem Muster darin suchen. Was meldet er wohl?
+
+[pause]
+
+Er meldet einen Treffer. In der Eingabe steckt ja vorne eine richtige Raumnummer, und beim Suchen genügt eine passende Stelle. Den Rest beachtet er nicht. Für ein Formular ist das zu wenig. Beim Prüfen, auch Validieren genannt, muss das Muster auf die gesamte Eingabe passen. Python hat dafür eine eigene Funktion, sie heißt [en]full match[/en].
+
+Das ist der wichtigste Fehler in diesem Thema. Lässt dein Formular zu lange Eingaben durch, hast du gesucht statt geprüft.
+
+Ein zweiter Stolperstein ist der Punkt. In einem Muster steht er für ein beliebiges Zeichen. Suchst du die Zahl eins Punkt fünf, findest du damit auch eins x fünf. Meinst du wirklich einen Punkt, setzt du einen Backslash davor.
+
+Und selbst ein gutes Muster prüft nur die Form. Der einunddreißigste Februar sieht aus wie ein ordentliches Datum, aber es gibt ihn nicht. Zu streng darf ein Muster auch nicht sein. Wer in Namen nur die Buchstaben von A bis Z erlaubt, weist alle Müllers ab.
+
+## Wo die Muster aufgeben
+Es gibt aber Aufgaben, an denen jeder reguläre Ausdruck scheitert. Stell dir Wörter vor, die aus einigen a bestehen und danach aus genauso vielen b. Zum Beispiel drei a und dann drei b. Warum ist das so schwer zu prüfen?
+
+[pause]
+
+Man müsste sich merken, wie viele a es waren, und es könnten beliebig viele sein. Ein regulärer Ausdruck kann aber nicht unbegrenzt zählen. Deshalb kann er auch nicht prüfen, ob bei beliebig tief verschachtelten Klammern jede wieder geschlossen wird. Dafür braucht man stärkere Grammatiken. Eine Grammatik ist ein Satz von Regeln, mit denen man die Wörter einer Sprache Schritt für Schritt erzeugt.
+
+## Das nimmst du mit
+Ein regulärer Ausdruck beschreibt eine Form, keinen festen Text. Der Stern wiederholt nur, was direkt vor ihm steht. Beim Suchen reicht eine passende Stelle, beim Prüfen muss die ganze Eingabe passen. Und beliebig tiefes Verschachteln geht über die Kraft dieser Muster hinaus.
+
+Öffne jetzt in der Lektion das Modell und wähle die Uhrzeit. Im Text steht auch vierundzwanzig Uhr fünfzehn. Finde heraus, warum das vorgegebene Muster diese Stelle auslässt. Danach entwickle selbst das Muster für die Raumnummern, diesmal mit dem Stift.

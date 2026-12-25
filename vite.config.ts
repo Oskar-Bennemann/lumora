@@ -21,7 +21,8 @@ function serviceWorker(): Plugin {
     generateBundle(_, bundle) {
       const built = Object.keys(bundle).filter((f) => !/\.(ttf|woff)$/.test(f))
       const pub = walk('public').map((p) => relative('public', p).replaceAll('\\', '/'))
-      const media = pub.filter((f) => f.startsWith('media/'))
+      const info = erklaertInfo()
+      const media = pub.filter((f) => f.startsWith('media/')).map((f) => { const m = /^media\/erklaert\/(.+)\.mp3$/.exec(f); return m ? `${f}?v=${info[m[1]]?.v}` : f })
       const shell = [...new Set(['./', 'index.html', ...built, ...pub.filter((f) => !f.startsWith('media/'))])]
       const h = createHash('sha256')
       for (const [name, chunk] of Object.entries(bundle)) h.update(name).update(chunk.type === 'chunk' ? chunk.code : chunk.source)
@@ -53,9 +54,16 @@ function lessonMeta(): Plugin {
   }
 }
 
+/** Prüfsumme, Länge und Absatzzeiten der gesprochenen Erklärungen (von scripts/erklaert.py geschrieben). */
+const erklaertInfo = () => Object.fromEntries(readdirSync('src/content/erklaert').filter((f) => f.endsWith('.json')).map((f) => [f.slice(0, -5), JSON.parse(readFileSync('src/content/erklaert/' + f, 'utf8')) as { v: string }]))
+function erklaert(): Plugin {
+  const id = '\0virtual:erklaert'
+  return { name: 'lumora-erklaert', resolveId: (s) => (s === 'virtual:erklaert' ? id : undefined), load: (s) => (s === id ? `export default ${JSON.stringify(erklaertInfo())}` : undefined) }
+}
+
 export default defineConfig({
   base: './',
-  plugins: [react(), lessonMeta(), serviceWorker()],
+  plugins: [react(), lessonMeta(), erklaert(), serviceWorker()],
   build: { target: 'safari16', chunkSizeWarningLimit: 900 },
   test: { environment: 'node', include: ['tests/**/*.test.ts'] },
 } as Parameters<typeof defineConfig>[0])

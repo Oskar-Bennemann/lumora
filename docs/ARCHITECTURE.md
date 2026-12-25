@@ -18,7 +18,7 @@ Vite, React und TypeScript, dazu three.js (3D) und KaTeX (Formeln). Kein UI-Fram
 - **Kopfdaten beim Start, Text erst beim Öffnen.** Ein Vite-Plugin sammelt Titel, Dauer und Zuordnung in einem Modul. Die Suche lädt die Texte bei der ersten Eingabe.
 - **Rechnen getrennt vom Zeichnen.** Die Modelle in `visualizations` rufen Funktionen aus `simulations` auf. So lassen sich die Formeln ohne Browser gegen bekannte Werte prüfen.
 - **Speicher mit Zeitstempel.** Jeder Eintrag hat einen Schlüssel und eine Änderungszeit. Beim Import gewinnt je Eintrag die jüngere Änderung. Gelöschtes bleibt als Markierung erhalten, damit es nicht vom anderen Gerät zurückkommt.
-- **Offline.** Der Build erzeugt `sw.js` mit einer Liste aller Dateien. Alles außer den Hörtexten wird beim ersten Besuch gespeichert. Safari fordert Audio in Teilstücken an, der Service Worker beantwortet das auch aus dem Speicher. Neue Versionen werden angezeigt und erst nach Antippen aktiviert.
+- **Offline.** Der Build erzeugt `sw.js` mit einer Liste aller Dateien. Alles außer dem Audio wird beim ersten Besuch gespeichert. Safari fordert Audio in Teilstücken an, der Service Worker beantwortet das auch aus dem Speicher. Neue Versionen werden angezeigt und erst nach Antippen aktiviert.
 - **Lesbare Zeichnungen auf kleinen Bildschirmen.** Diagramme passen ihr Koordinatensystem an die Breite an, Zeichnungen gleichen die Verkleinerung bei der Schrift aus (`Plot.tsx`).
 
 ## Erweitern
@@ -26,6 +26,8 @@ Vite, React und TypeScript, dazu three.js (3D) und KaTeX (Formeln). Kein UI-Fram
 - **Klasse 11 und 12:** `subjects` um eine Klassenstufe ergänzen und Lektionen anlegen. Speicher und Format bleiben gleich.
 - **Neues Modell:** Rechenfunktion in `simulations` mit Test, Komponente in `visualizations`, Eintrag in `VISUALS`. Der Browsertest bedient es dann automatisch.
 - **Hörtexte:** `scripts/audio.py` erzeugt die Dateien mit dem freien Modell Kokoro-82M.
+
+- **Gesprochene Erklärungen:** Text in `src/content/erklaert/<lektion>.txt` nach den Regeln in [ERKLAERTEXTE](ERKLAERTEXTE.md) ändern, dann `scripts/erklaert.py` ausführen. Es erneuert nur geänderte Aufnahmen.
 
 ## Grenzen
 
@@ -41,3 +43,12 @@ Vite, React und TypeScript, dazu three.js (3D) und KaTeX (Formeln). Kein UI-Fram
 - `activity.ts` zählt Übungen je Tag und Gerät, damit der Abgleich nichts überschreibt.
 
 Die Ideen (verteiltes Wiederholen, gemischtes Üben, Aktivitätskalender) sind aus freien Lernprojekten bekannt. Code wurde nicht übernommen.
+
+## Hören
+
+`src/features/speech/player.ts` steuert zwei Arten von Ton über eine gemeinsame Leiste:
+
+- **Erklärung:** fertige MP3-Datei je Lektion. Startzeiten der Absätze stehen in der JSON-Datei neben dem Text und kommen über das virtuelle Modul `virtual:erklaert` in die App. Die Adresse enthält eine Prüfsumme, geänderte Aufnahmen ersetzen so die gespeicherten. Die Stelle wird unter `hoer:<lektion>` gemerkt.
+- **Seite vorlesen:** Sprachausgabe des Geräts (Web Speech API). Gelesen wird der sichtbare Text der Lektion ohne Aufgaben und Modelle, Formeln in Worten (`listenTex`). Jeder Satz ist eine eigene Äußerung. Pause bricht ab und setzt am selben Satz fort, weil das eingebaute Pausieren in Safari unzuverlässig ist. Englische Sätze bekommen eine englische Stimme.
+
+Die Lektionen vorab als Audio zu speichern wäre möglich, würde aber etwa 30 Stunden Ton bedeuten.

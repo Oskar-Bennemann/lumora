@@ -1,0 +1,61 @@
+## Was ist eigentlich eine Katze?
+
+Beschreib einmal einem Computer, was eine Katze ist. Vier Beine, Fell, spitze Ohren? Das passt auch auf manchen Hund. Und was ist mit einer Katze, die halb hinter dem Sofa steckt? Dann sieht man vielleicht nur zwei Beine und einen Schwanz.
+
+Lange Zeit konnten Computer nur das, was man ihnen Schritt für Schritt vorgeschrieben hatte. Bei der Katze kommt man mit solchen Regeln nicht weit. Heute erkennen Programme Katzen erstaunlich gut, obwohl ihnen nie jemand erklärt hat, was eine Katze ist.
+
+Wie geht das? Das klären wir gleich. Und dabei lernst du etwas, das auch bei Gentechnik und Geschichte hilft. Du lernst, auf Englisch zu erklären, warum etwas geschieht, und nicht nur, dass es geschieht.
+
+## Beispiele statt Regeln
+
+Der Trick heißt maschinelles Lernen. Man gibt dem Programm keine Regeln, sondern Beispiele, oft Millionen davon. Es rät, liegt daneben, verändert seine inneren Einstellungen und rät wieder. So werden die Antworten nach und nach besser.
+
+Chatbots funktionieren nach demselben Grundgedanken, nur mit Text statt mit Bildern. Vereinfacht gesagt berechnen sie, welches Wort wahrscheinlich als Nächstes kommt. Das klappt verblüffend gut. Aber denk mal weiter. Wenn ein Programm wahrscheinliche Sätze baut, was garantiert es dir dann nicht?
+
+[pause]
+
+Es garantiert dir nicht, dass die Sätze wahr sind. Ein Satz kann perfekt klingen und trotzdem falsch sein. Wenn ein Chatbot Tatsachen oder Quellen erfindet, spricht man von Halluzinationen.
+
+Dazu kommt ein zweites Problem. Das Programm übernimmt auch die Fehler aus seinen Beispielen. Hat eine Firma früher fast nur Männer eingestellt, bevorzugt ein Programm mit diesen alten Daten womöglich wieder Männer. So eine Schieflage heißt auf Englisch bias.
+
+[en]An A-I model produces text that is likely, not text that is guaranteed to be true.[/en]
+
+## Schreiben im Bauplan des Lebens
+
+Vom Computer gehen wir in die Zelle. In der D-N-A steckt die Erbinformation. Wer sie im Labor gezielt verändert, betreibt Gentechnik. Ein Beispiel dafür kommt aus der Medizin. Menschen mit Diabetes brauchen Insulin, und früher gewann man es aus Organen von Schweinen und Rindern.
+
+Seit den frühen neunzehnhundertachtziger Jahren machen das Bakterien. Man setzt ihnen das menschliche Gen für Insulin ein, und sie stellen den Stoff her. Auf Englisch beschreibst du so einen Ablauf am besten im Passiv. Wichtig ist ja, was geschieht, und nicht, wer im Labor gerade Dienst hat.
+
+[en]First, the gene is copied. Then it is inserted into the D-N-A of bacteria.[/en]
+
+Ein neueres Werkzeug heißt CRISPR. Ein Molekül führt ein Protein an die gewünschte Stelle, und das Protein schneidet dort. Beim Reparieren kann das Gen ausgeschaltet oder verändert werden. Zwei Forscherinnen, Emmanuelle Charpentier und Jennifer Doudna, bekamen dafür im Jahr zweitausendzwanzig den Nobelpreis für Chemie.
+
+Darf man damit alles machen, was geht? Hier hilft eine wichtige Unterscheidung. Verändert man Körperzellen, betrifft das nur diesen einen Menschen. Verändert man Eizellen, Spermien oder frühe Embryonen, wird es an alle Nachkommen weitergegeben. Die kann niemand um Erlaubnis fragen, und deshalb wird darüber so heftig gestritten.
+
+Beim Schreiben über Forschung gibt es einen typischen Fehler. Viele behaupten zu schnell, etwas sei bewiesen. Du merkst es am Wort proved. Vorsichtiger und meistens richtiger klingt dieser Anfang.
+
+[en]Studies suggest that this method is safe.[/en]
+
+## Von der Krankheit zur Katastrophe
+
+Jetzt zur Geschichte, und wieder fragen wir nach dem Warum. Um achtzehnhundertfünfundvierzig lebten viele arme Familien in Irland fast nur von Kartoffeln. Dann vernichtete eine Krankheit mehrere Jahre hintereinander die Ernte. Etwa eine Million Menschen starben.
+
+War daran allein die Kartoffelkrankheit schuld? Überleg, was noch eine Rolle gespielt haben könnte.
+
+[pause]
+
+Es kamen mehrere Ursachen zusammen. Die Menschen hatten nichts anderes zu essen. Gleichzeitig wurden Lebensmittel weiter nach Großbritannien ausgeführt. Und die Regierung half viel zu wenig. Erst alles zusammen machte aus einer schlechten Ernte eine Hungersnot. Ungefähr genauso viele Menschen verließen das Land, viele davon in Richtung Amerika.
+
+[en]As a result, many Irish families emigrated to the United States.[/en]
+
+Mit so einer kleinen Wendung verbindest du Ursache und Folge. Achte nur darauf, dass die Folge wirklich später kommt. Die Unabhängigkeit der Vereinigten Staaten kann keine Folge der Hungersnot sein, denn sie wurde schon siebzehnhundertsechsundsiebzig erklärt.
+
+Irland gehörte damals zu einem riesigen Weltreich. Um neunzehnhundertzwanzig beherrschte Großbritannien ungefähr ein Viertel der Erde. Es wurden Bahnlinien und Schulen gebaut, aber vor allem für britische Interessen. In Indien führte Gandhi den friedlichen Widerstand dagegen an. In Südafrika kämpfte Nelson Mandela gegen die Rassentrennung und saß dafür siebenundzwanzig Jahre im Gefängnis. Danach warb er für Versöhnung statt für Rache.
+
+## Was du mitnimmst
+
+Lernende Programme arbeiten mit Beispielen und liefern Wahrscheinliches, also prüfe wichtige Aussagen mit einer zweiten Quelle. Gentechnik kann heilen, und bei vererbbaren Veränderungen wird die Frage nach dem Dürfen besonders ernst. Und Geschichte verstehst du erst, wenn du Ursachen und Folgen verbindest.
+
+Sprachlich nimmst du drei Werkzeuge mit. Das Passiv beschreibt Abläufe, vorsichtige Verben zeigen Unsicherheit, und kleine Verbindungen wie as a result machen Zusammenhänge hörbar.
+
+Probier das gleich aus. In der Lektion gibt es die Aufgabe „Describe the process“, in der du die Herstellung von Insulin ins Passiv setzt. Aufgepasst beim Wort bacteria, denn das ist eine Mehrzahl.

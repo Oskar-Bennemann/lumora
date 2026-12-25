@@ -15,6 +15,8 @@ const P: Record<string, string> = {
   right: 'M9 5l7 7-7 7', left: 'M15 5l-7 7 7 7', x: 'M6 6l12 12M18 6L6 18',
   expand: 'M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5',
   play: 'M7 4.5l12 7.5-12 7.5z', pause: 'M8 5v14M16 5v14', reset: 'M5 5v5h5M5.5 10a7.5 7.5 0 111 7',
+  sound: 'M4 10v4h4l5 4V6L8 10zM16.5 9a4 4 0 010 6M19 6.5a8 8 0 010 11',
+  back: 'M11 6l-7 6 7 6zM20 6l-7 6 7 6z', forward: 'M13 6l7 6-7 6zM4 6l7 6-7 6z',
   clock: 'M12 3a9 9 0 100 18 9 9 0 000-18zM12 7v5l3.5 2',
   bookmark: 'M6 3h12v18l-6-4.5L6 21z', bulb: 'M9 18h6M10 21h4M8.5 15a6 6 0 117 0V16h-7z',
   alert: 'M12 4l9 16H3zM12 10v4M12 17v.1', book: 'M12 6c-2-1.5-5-2-8-2v14c3 0 6 .5 8 2 2-1.5 5-2 8-2V4c-3 0-6 .5-8 2zM12 6v14',

@@ -11,6 +11,7 @@ Stand: 25.12.2026. Den Stand je Lernbereich zeigt die erzeugte [CURRICULUM_MATRI
 - Interaktive Modelle in 2D und 3D, jedes wird im Test bedient
 - BLF-Bereich: Teil-A-Training mit unbegrenzt vielen Aufgaben, Probeprüfungen mit Zeitmessung und Auswertung in Mathematik, Deutsch und Englisch
 - Englische Hörtexte als Audiodateien, auch offline
+- Hören: gesprochene Erklärung zu jeder Lektion mit Mitlesen, Tempo und gemerkter Stelle, dazu „Seite vorlesen“ (im Test mit nachgebildeter Gerätestimme)
 - Offline-Betrieb nach dem ersten Besuch
 
 Umfang und Ergebnisse der Tests stehen in [TESTING](TESTING.md).
@@ -24,11 +25,13 @@ Umfang und Ergebnisse der Tests stehen in [TESTING](TESTING.md).
 - Nicht online gegengeprüft, sondern aus Fachwissen: lateinische Originalzitate, Verszählung in „Faust“, Grenzwerte für Trinkwasser und Zusatzstoffe, einzelne Studien (LEO 2018, Gesichtserkennung 2018), Beschäftigtenanteile 1950.
 - Verteilung der Punkte in den Probeprüfungen und die Dauer in Englisch sind Annahmen. Das steht in den Hinweisen jeder Prüfung.
 - Generatoren für Teil A werden im Test unabhängig nachgerechnet.
+- Die gesprochenen Erklärungen sind KI-gestützt aus den Lektionen geschrieben und auf ihre Form geprüft. Eine Stichprobe wurde vollständig gegengelesen. Die Aufnahmen prüft eine Spracherkennung, kein Mensch hat alle angehört.
 - **Keine Lehrkraft hat die Inhalte geprüft.** Im Zweifel gelten Unterricht und amtliche Unterlagen.
 
 ## Nicht getestet
 
 - Echte iPhones und iPads, Safari, Installation auf dem Home-Bildschirm. Getestet wurde in Chromium mit deren Bildschirmgrößen.
+- Vorlesen mit den echten Stimmen von iPhone und iPad, auch bei gesperrtem Bildschirm
 - VoiceOver
 - Nicht amtliche Links in der Quellenliste (Museen, Behörden, Lexika) wurden nicht einzeln aufgerufen.
 

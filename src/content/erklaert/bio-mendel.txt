@@ -1,0 +1,57 @@
+## Ein weißes Junges
+
+Zwei schwarze Meerschweinchen bekommen Nachwuchs. Im Nest liegen schwarze Junge, und mittendrin ein schneeweißes. Kein Elternteil ist weiß. Wo kommt diese Farbe her?
+
+Früher hätte man vielleicht gesagt, Merkmale vermischen sich eben irgendwie. Gregor Mendel, ein Mönch in Brünn, wollte es genauer wissen. Er kreuzte über mehrere Jahre Erbsen und tat etwas, das vor ihm kaum jemand gemacht hatte. Er zählte. Von D-N-A wusste er nichts, trotzdem fand er die Regeln, mit denen wir unser weißes Junges erklären können.
+
+## Was drinsteckt und was man sieht
+
+Dafür brauchen wir ein paar Wörter. Ein Gen beeinflusst ein Merkmal, zum Beispiel die Fellfarbe. Von einem Gen gibt es verschiedene Varianten, die Allele. Hier ist das eine Variante für Schwarz und eine für Weiß.
+
+Jedes Tier hat zwei Allele für die Farbe, eines von der Mutter und eines vom Vater. In einer Eizelle oder einem Spermium steckt aber immer nur eines. Diesen Satz solltest du dir gut merken, denn fast jede Aufgabe hängt daran.
+
+Sind beide Allele gleich, heißt das Tier homozygot, auf Deutsch reinerbig. Sind sie verschieden, heißt es heterozygot, also mischerbig. Bei unseren Meerschweinchen genügt ein einziges Allel für Schwarz, und das Fell ist schwarz. Schwarz ist dominant. Weiß zeigt sich nur, wenn kein schwarzes Allel da ist. Es ist rezessiv.
+
+Was in den Genen steht, nennt man Genotyp. Was man sieht, nennt man Phänotyp. Ein schwarzes Tier kann also ein verstecktes Allel für Weiß tragen. Dominant heißt übrigens nicht stärker, gesünder oder häufiger. Die Blutgruppe null wird rezessiv vererbt und ist trotzdem sehr verbreitet.
+
+Welche Allele haben nun die beiden schwarzen Eltern unseres weißen Jungen?
+
+[pause]
+
+Das weiße Junge braucht zweimal das Allel für Weiß. Eines kam von der Mutter, eines vom Vater. Beide Eltern tragen es also versteckt in sich. Weil sie schwarz sind, haben sie außerdem das Allel für Schwarz. Beide sind mischerbig.
+
+## Vier Felder und zwei Regeln
+
+Mendel begann allerdings mit reinerbigen Eltern. Übertragen auf unser Beispiel wäre ein Tier reinerbig schwarz und das andere weiß. Das eine gibt immer Schwarz weiter, das andere immer Weiß. Alle Kinder sind mischerbig und sehen gleich aus, nämlich schwarz. Das ist die erste Regel, die Uniformitätsregel. Uniform bedeutet einheitlich.
+
+Nun kreuzt man diese Kinder untereinander. Stell dir vor, jedes Elterntier wirft eine Münze. Kopf heißt Schwarz, Zahl heißt Weiß. Es gibt vier gleich wahrscheinliche Ergebnisse. Kopf und Kopf, Kopf und Zahl, Zahl und Kopf, Zahl und Zahl. Nur beim letzten ist das Junge weiß.
+
+Drei von vier sind also schwarz, eines ist weiß. Drei zu eins, das ist die zweite Regel, die Spaltungsregel. Das Weiß war nie verschwunden. Es war nur verdeckt.
+
+Jetzt eine Falle. Ein anderes mischerbiges Paar hat schon drei schwarze Junge bekommen. Muss das vierte weiß sein?
+
+[pause]
+
+Nein. Die Münze erinnert sich nicht. Für jedes Junge beträgt die Chance auf Weiß wieder ein Viertel. Das Verhältnis zeigt sich erst bei großen Zahlen zuverlässig. Genau deshalb zählte Mendel so viele Erbsen. In einem Versuch waren es fünftausendvierhundertvierundsiebzig runde und tausendachthundertfünfzig runzlige Samen. Das ist fast genau drei zu eins.
+
+Nicht immer verdeckt ein Allel das andere. Bei der Wunderblume wird aus Rot und Weiß in der Mischung Rosa. Dieser Erbgang heißt intermediär, also dazwischenliegend. Dort zählst du einmal Rot, zweimal Rosa und einmal Weiß. Die Allele verteilen sich wie vorher, du siehst jetzt nur jede Kombination einzeln.
+
+## Der Test und die dritte Regel
+
+Angenommen, du willst wissen, ob ein schwarzes Tier reinerbig ist. Mit welchem Partner würdest du es paaren?
+
+[pause]
+
+Mit einem weißen. Der weiße Partner kann nur das Allel für Weiß weitergeben. Deshalb verraten die Jungen, was das schwarze Tier beisteuert. Ist auch nur eines weiß, war das schwarze Tier mischerbig. Sind sehr viele Junge alle schwarz, ist es wahrscheinlich reinerbig. Das nennt man Rückkreuzung.
+
+Und bei zwei Merkmalen gleichzeitig? Mendel kreuzte gelbe, runde Samen mit grünen, runzligen. In der zweiten Generation gab es plötzlich auch gelbe runzlige und grüne runde. Die Allele verschiedener Gene werden also unabhängig verteilt. Das ist die dritte Regel, die Unabhängigkeitsregel.
+
+Du darfst dann einfach multiplizieren. Gelb hat drei Viertel, runzlig ein Viertel. Zusammen ergibt das drei Sechzehntel. Vollständig heißt das Verhältnis neun zu drei zu drei zu eins. Es gilt nur, wenn die Gene nicht nahe beieinander auf demselben Chromosom liegen.
+
+## Nicht alles steht in den Genen
+
+Ein letzter Gedanke. Teilt man eine Löwenzahnpflanze und setzt eine Hälfte ins Tal, die andere ins Hochgebirge, sehen beide bald sehr verschieden aus. Im Tal ist sie groß, im Gebirge klein und flach. Setzt du die kleine zurück ins Tal, bildet sie wieder große Blätter.
+
+So eine Veränderung durch die Umwelt heißt Modifikation. Sie wird nicht vererbt, denn die Gene sind gleich geblieben. Eine Mutation dagegen verändert die Erbinformation selbst. Sie kann vererbt werden, wenn sie in Keimzellen auftritt.
+
+Halten wir fest. Jedes Lebewesen unseres Beispiels hat zwei Allele pro Gen und gibt eines davon weiter. Rezessive Merkmale können verdeckt sein und wieder auftauchen. Die Verhältnisse sind Wahrscheinlichkeiten und keine Garantien. Beginne bei Aufgaben immer mit dem rezessiven Tier, denn dessen Genotyp kennst du sicher. Übe das gleich an der Aufgabe mit den braunen Labradoren.

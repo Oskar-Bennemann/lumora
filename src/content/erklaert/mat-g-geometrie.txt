@@ -1,0 +1,51 @@
+## Wie hoch ist der Baum?
+Du stehst vor einem hohen Baum und willst wissen, wie hoch er ist. Klettern scheidet aus. Du hast nur einen Stab von einem Meter Länge und ein Maßband. Und die Sonne scheint. Reicht das?
+
+Behalte die Frage im Kopf. Zuerst eine Gewohnheit, die fast jede Geometrieaufgabe leichter macht. Zeichne eine Skizze, bevor du eine Formel suchst. In der Skizze hältst du Ausschau nach Bekanntem, nach parallelen Linien, nach gleich langen Seiten und vor allem nach rechten Winkeln.
+
+## Winkel, die man geschenkt bekommt
+Fangen wir mit Winkeln an. Im Dreieck ergeben alle drei zusammen immer hundertachtzig Grad. Kennst du zwei, bekommst du den dritten geschenkt. Sind zwei Seiten gleich lang, sind auch die beiden Winkel an der Basis gleich groß.
+
+Damit kannst du schon einen berühmten Satz selbst herleiten. Stell dir einen Kreis vor und mitten hindurch einen Durchmesser von A nach B. Irgendwo auf dem Kreis sitzt ein dritter Punkt, C. Verbinde ihn mit A und mit B. Zieh dann noch eine Linie vom Mittelpunkt zu C.
+
+Diese Linie teilt das Dreieck in zwei kleinere. In beiden sind zwei Seiten gleich lang, denn es sind Radien. Also taucht der Winkel von A bei C noch einmal auf, und der Winkel von B auch. Bei C liegen damit beide zusammen. Alle Winkel ergeben hundertachtzig Grad, und der Winkel bei C ist genau die Hälfte davon.
+
+Wie groß ist er also?
+
+[pause]
+
+Neunzig Grad, egal wo C auf dem Kreis sitzt. Das ist der Satz des Thales. Er gilt aber nur über einem Durchmesser. Über einer beliebigen anderen Sehne darfst du ihn nicht benutzen.
+
+## Gleiche Form, andere Größe
+Jetzt zum Baum. Du stellst den Stab senkrecht auf. Er ist einen Meter hoch, und sein Schatten ist zwei Meter lang. Der Schatten des Baums misst im selben Moment zehn Meter. Stab und Schatten bilden ein kleines Dreieck, Baum und Schatten ein großes. In beiden gibt es einen rechten Winkel, und die Sonnenstrahlen treffen gleich schräg auf. Die Dreiecke haben dieselbe Form, sie sind ähnlich.
+
+Dann haben alle Seiten dasselbe Verhältnis. Der Baumschatten ist fünfmal so lang wie der Stabschatten. Also ist auch der Baum fünfmal so hoch wie der Stab. Fünf Meter, ganz ohne Klettern.
+
+Vorsicht nur bei Flächen. Vergrößerst du ein Poster auf doppelte Länge und doppelte Breite, wie viel mehr Papier brauchst du?
+
+[pause]
+
+Viermal so viel. Die Verdopplung wirkt in der Länge und noch einmal in der Breite, also zwei mal zwei. Bei einem Körper kommt die Höhe dazu, dann wird das Volumen achtmal so groß. Wer nur verdoppelt, hat eine Richtung vergessen.
+
+## Der rechte Winkel als Werkzeug
+Sobald ein rechter Winkel im Spiel ist, hast du zwei starke Werkzeuge. Das erste ist der Satz des Pythagoras. Die Seite gegenüber dem rechten Winkel heißt Hypotenuse, sie ist die längste. Die beiden anderen heißen Katheten. Quadriere beide Katheten und addiere die Ergebnisse. Das ergibt das Quadrat der Hypotenuse.
+
+Ein Beispiel mit den Seiten drei und vier. Drei zum Quadrat ist neun, vier zum Quadrat ist sechzehn, zusammen fünfundzwanzig. Die Wurzel daraus ist fünf. Ist dagegen die Hypotenuse schon gegeben, musst du abziehen statt addieren. Ob du richtig liegst, merkst du sofort. Eine Kathete, die länger ist als die Hypotenuse, kann es nicht geben.
+
+Das zweite Werkzeug brauchst du, wenn Winkel und Seiten zusammenkommen. Alle rechtwinkligen Dreiecke mit demselben spitzen Winkel sind ähnlich. Ihre Seitenverhältnisse hängen darum nur vom Winkel ab. Der Sinus ist Gegenkathete geteilt durch Hypotenuse. Der Kosinus ist Ankathete geteilt durch Hypotenuse. Der Tangens ist Gegenkathete geteilt durch Ankathete.
+
+Die Gegenkathete liegt dem Winkel gegenüber, den du gerade betrachtest. Wechselst du den Winkel, tauschen Gegenkathete und Ankathete ihre Namen. Zum Merken nimm dreißig Grad. Der Sinus davon ist ein Halb. Bei einer Hypotenuse von zehn Zentimetern ist die Gegenkathete also fünf Zentimeter lang.
+
+## Vom Kreis zum Körper
+Beim Kreis brauchst du zwei Formeln. Der Umfang ist zwei mal Pi mal Radius. Die Fläche ist Pi mal Radius zum Quadrat. Oft ist in Aufgaben aber der Durchmesser gegeben. Setzt du ihn aus Versehen ein, wird die Fläche viermal so groß. Halbiere ihn also zuerst.
+
+Bei den Körpern hilft ein Bild. Ein Zylinder besteht aus lauter gleichen Scheiben, deshalb rechnest du Grundfläche mal Höhe. Ein Kegel mit derselben Grundfläche und derselben Höhe läuft spitz zu. Wie viel vom Zylinder bleibt da wohl übrig, die Hälfte oder ein Drittel?
+
+[pause]
+
+Genau ein Drittel. Dasselbe gilt für die Pyramide im Vergleich zum Prisma. Beim Volumen zählt immer die senkrechte Körperhöhe und nicht die schräge Kante.
+
+## Das nimmst du mit
+Erst die Skizze, dann die Formel. In ähnlichen Figuren sind die Verhältnisse gleich, aber Flächen wachsen mit dem Quadrat des Faktors. Ein rechter Winkel öffnet dir die Tür zu Pythagoras, Sinus, Kosinus und Tangens. Und spitze Körper haben ein Drittel vom geraden Körper.
+
+In Teil A der B-L-F kommen eher Winkel, einfache Flächen und bekannte Zahlentripel vor. Drei, vier, fünf kennst du jetzt schon, und verdoppelt wird daraus sechs, acht, zehn. Rechne in der Lektion als Nächstes die Diagonale des Rechtecks mit den Seiten zwölf und fünf. Mach vorher eine kleine Skizze und markiere den rechten Winkel.

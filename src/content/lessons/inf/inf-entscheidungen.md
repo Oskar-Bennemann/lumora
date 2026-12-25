@@ -220,7 +220,7 @@ Maschinen haben auch Stärken: Sie werden nicht müde, reagieren schnell und wen
 :::
 
 :::alltag Entscheidungen, die man leicht übersieht
-Welche Videos dir vorgeschlagen werden, welche Nachricht im Spamordner landet und welche Strecke das Navi empfiehlt, sind ebenfalls maschinelle Entscheidungen. Die Folgen eines Fehlers sind meist gering. Bei Krediten, Bewerbungen oder medizinischen Diagnosen gelten deshalb strengere Anforderungen.
+Welche Videos dir vorgeschlagen werden, welche Nachricht im Spamordner landet und welche Strecke das Navi empfiehlt, sind ebenfalls maschinelle Entscheidungen. Die Folgen eines Fehlers sind meist gering. Bei Krediten, Bewerbungen oder medizinischen Diagnosen sind sie dagegen schwerwiegend, deshalb gelten dort strengere Anforderungen.
 :::
 
 # Das Wichtigste

@@ -1,0 +1,49 @@
+## Ein Schild im Schaufenster
+Stell dir vor, du stehst vor einem Laden. Auf dem Schild steht, dass es dreißig Prozent Rabatt auf alles gibt. Wer noch zur Schule geht, bekommt zusätzlich zehn Prozent auf den reduzierten Preis. Und darunter steht ganz groß, das seien vierzig Prozent. Stimmt das? Behalte deine Vermutung im Kopf, wir rechnen es später nach.
+
+Solche Fragen beantwortest du mit dem Rechnen aus den Klassen fünf bis sieben. In Teil A der B-L-F gibt es weder Taschenrechner noch Formelsammlung. Die Aufgaben sind dort kurz. Es kommt also weniger auf Tricks an als auf Ruhe bei den kleinen Dingen, beim Minus zum Beispiel.
+
+## Das Minus und die Reihenfolge
+Fangen wir genau damit an. Wenn du fünf minus drei mal zwei rechnest, kommt minus eins heraus und nicht vier. Erst das Produkt, das sind sechs, dann fünf minus sechs. Die ganze Reihenfolge heißt Klammern, dann Potenzen und Wurzeln, dann Punktrechnung, dann Strichrechnung.
+
+Jetzt eine kleine Falle. Du siehst ein Minuszeichen, dahinter eine Drei, und an der Drei hängt ein Quadrat. Keine Klammer weit und breit. Was ist das Ergebnis, neun oder minus neun?
+
+[pause]
+
+Es ist minus neun. Das Quadrat klebt nur an der Drei, und das Minus kommt erst danach. Neun wird es erst, wenn minus drei zusammen in einer Klammer steht und die ganze Klammer quadriert wird. Dann rechnest du nämlich minus drei mal minus drei, und minus mal minus ergibt plus. Deshalb gilt beim Einsetzen negativer Zahlen immer, dass eine Klammer um die Zahl gehört.
+
+## Brüche sind Stückgrößen
+Bei Brüchen hilft es, an Pizza zu denken. Der Nenner verrät, in wie viele gleiche Stücke die Pizza geschnitten ist. Der Zähler zählt, wie viele Stücke du hast. Nun legst du eine halbe Pizza und ein Drittel einer Pizza zusammen. Manche rechnen oben eins plus eins und unten zwei plus drei und landen bei zwei Fünfteln.
+
+Schau dir das Ergebnis an. Zwei Fünftel sind null Komma vier. Das ist weniger als die halbe Pizza, mit der du angefangen hast. Du hast etwas dazugelegt, und es ist weniger geworden. Da kann etwas nicht stimmen.
+
+Der Grund ist, dass Halbe und Drittel verschieden große Stücke sind. Schneide beides in Sechstel. Aus einem Halben werden drei Sechstel, aus einem Drittel zwei Sechstel. Zusammen sind das fünf Sechstel. Beim Malnehmen brauchst du das nicht, da gilt Zähler mal Zähler und Nenner mal Nenner. Und beim Teilen nimmst du mit dem Kehrwert mal. Sechs geteilt durch ein Halb fragt, wie oft eine halbe Pizza in sechs Pizzen steckt. Das sind zwölf Stück.
+
+Das ist übrigens auch bei Kommazahlen nützlich. Teilst du durch null Komma fünf, wird das Ergebnis größer. Wer das weiß und vorher grob überschlägt, bemerkt ein verrutschtes Komma sofort.
+
+## Mehr davon, weniger davon
+Nächste Szene. Drei gleiche Pumpen leeren ein Becken in acht Stunden. Wie lange brauchen vier solche Pumpen? Überlege zuerst nur, ob es mehr oder weniger als acht Stunden sein müssen.
+
+[pause]
+
+Weniger natürlich, es hilft ja eine Pumpe mehr mit. Eine einzige Pumpe müsste die ganze Arbeit allein schaffen, also drei mal acht Stunden. Das sind vierundzwanzig Stunden. Teilen sich vier Pumpen diese Arbeit, braucht jede sechs Stunden.
+
+Hier bleibt das Produkt gleich, und das nennt man indirekt proportional. Bei Heften im Laden ist es anders. Doppelt so viele Hefte kosten doppelt so viel. Da bleibt der Quotient gleich, also der Preis für ein Heft. Das ist direkt proportional. Stell dir deshalb bei jedem Dreisatz zuerst die Frage, was beim Verdoppeln passiert.
+
+## Prozente brauchen ein Ganzes
+Zurück zum Schaufenster. Nimm eine Jacke, die hundert Euro kostet. Dreißig Prozent Rabatt sind dreißig Euro, es bleiben siebzig Euro. Jetzt kommen die zehn Prozent dazu. Aber zehn Prozent wovon?
+
+[pause]
+
+Von siebzig Euro, denn das ist der reduzierte Preis. Zehn Prozent davon sind sieben Euro. Du zahlst also dreiundsechzig Euro. Der gesamte Rabatt beträgt siebenunddreißig Prozent und nicht vierzig. Das Schild ist falsch.
+
+Schneller geht es mit Faktoren. Nach dreißig Prozent Rabatt bleiben siebzig Prozent, also mal null Komma sieben. Nach zehn Prozent Rabatt bleiben neunzig Prozent, also mal null Komma neun. Null Komma sieben mal null Komma neun ist null Komma sechs drei, und das sind wieder dreiundsechzig Prozent.
+
+Der typische Fehler bei Prozenten ist immer derselbe. Man vergisst zu fragen, wovon sie genommen werden. Dieses Ganze heißt Grundwert. Bei einer Veränderung ist es der alte Wert.
+
+## Einheiten und dein nächster Schritt
+Noch ein Gedanke zu den Einheiten. Ein Meter sind hundert Zentimeter. Ein Quadratmeter ist aber hundert Zentimeter lang und auch hundert Zentimeter breit. Also passen hundert Reihen mit je hundert kleinen Quadraten hinein, und das sind zehntausend Quadratzentimeter. Bei Flächen zählt der Umrechnungsfaktor zweimal, beim Volumen dreimal.
+
+Nimm vor allem das hier mit. Eine negative Zahl bekommt beim Einsetzen eine Klammer. Brüche addierst du nur mit gleich großen Stücken. Beim Dreisatz fragst du nach dem Verdoppeln, bei Prozenten nach dem Ganzen.
+
+Geh jetzt in die Lektion und löse als Erstes die Aufgabe mit der Preiserhöhung. Eine Eintrittskarte wird dort teurer, und du suchst den Prozentsatz. Sag dir vor dem Rechnen laut, welcher Preis das Ganze ist.

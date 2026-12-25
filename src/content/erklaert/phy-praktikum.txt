@@ -1,0 +1,49 @@
+## Ist die Physik kaputt?
+Du hängst ein kleines Gewicht an einen Faden, einen Meter lang, und lässt es schwingen. Mit der Stoppuhr misst du einmal hin und zurück. Eins Komma acht Sekunden. Daraus berechnest du die Fallbeschleunigung und bekommst gut zwölf Meter pro Sekunde Quadrat heraus. In jedem Tafelwerk stehen aber neun Komma acht eins.
+
+Was nun? Hast du dich verrechnet? Ist der Faden schuld? Oder schreibst du einfach ins Protokoll, es gab eben Messfehler? Genau darum geht es im Praktikum. Eine Zahl zu bekommen ist leicht. Zu wissen, wie sehr du ihr trauen kannst, das ist die eigentliche Kunst. Unser Pendel lösen wir gleich auf.
+
+## Erst denken, dann messen
+Ein gutes Experiment beginnt mit einer Frage und einer Vermutung, die auch scheitern darf. Diese Vermutung heißt Hypothese. Dann legst du fest, was du veränderst, was du misst und was gleich bleiben muss.
+
+Die wichtigste Regel dabei ist schlicht. Ändere immer nur eine Sache auf einmal. Stell dir vor, du verlängerst den Faden und hängst gleichzeitig ein schwereres Gewicht an. Das Pendel wird langsamer. Lag es am Faden oder am Gewicht? Du kannst es nicht sagen, und die ganze Messung war umsonst.
+
+## Zwei Arten, danebenzuliegen
+Keine Messung ist vollkommen genau. Das ist kein Versagen, sondern normal. Es gibt aber zwei ganz verschiedene Arten von Abweichungen, und man bekämpft sie auch verschieden.
+
+Beim Stoppen drückst du mal etwas zu früh und mal etwas zu spät. Die Werte streuen in beide Richtungen, das ist eine zufällige Abweichung. Beginnt dagegen dein Maßband erst bei zwei Millimetern, liegen alle Werte in derselben Richtung daneben. Das ist eine systematische Abweichung.
+
+Angenommen, du misst mit diesem beschädigten Maßband hundertmal und bildest den Mittelwert. Wird das Ergebnis dadurch richtig?
+
+[pause]
+
+Leider nein. Wiederholen hilft nur gegen den Zufall. Dein Mittelwert ist dann sehr sorgfältig falsch. Gegen systematische Abweichungen hilft nur, das Gerät oder das Verfahren zu prüfen.
+
+## Das Pendel, noch einmal in Ruhe
+Zurück zu unserem seltsamen Ergebnis. Beim Stoppen von Hand liegst du ungefähr zwei Zehntelsekunden daneben, egal wie lange du misst. Eine Schwingung dieses Pendels dauert etwa zwei Sekunden. Zwei Zehntel von zwei Sekunden, das sind schon zehn Prozent. In der Formel für die Fallbeschleunigung steht die Zeit auch noch im Quadrat. Dadurch werden aus zehn Prozent ungefähr zwanzig. Schon sind aus knapp zehn gut zwölf geworden. Die Physik ist also heil.
+
+Wie bekommst du es besser hin, ohne eine teurere Uhr zu kaufen?
+
+[pause]
+
+Du stoppst nicht eine Schwingung, sondern zehn. Das dauert rund zwanzig Sekunden, und deine zwei Zehntel verteilen sich auf alle zehn. Aus zehn Prozent wird ein Prozent. In der Lektion kommt so bei zwanzig Komma eins Sekunden eine Fallbeschleunigung von neun Komma acht heraus, plus oder minus null Komma zwei. Der bekannte Wert liegt in diesem Bereich. Jetzt passt es.
+
+Zwei praktische Tipps noch. Starte die Uhr, wenn das Pendel durch die Mitte saust, denn dort erkennst du den Zeitpunkt am schärfsten. Und sag beim Start null, nicht eins. Sonst fehlt dir am Ende eine Schwingung. Miss außerdem die Länge bis zur Mitte der Kugel, nicht nur bis zu ihrem oberen Rand.
+
+## Bilder aus einer Linse
+Im zweiten Experiment suchst du ein Bild. Vor einer Sammellinse steht eine Lampe mit einem Pfeil, dahinter ein Schirm. Du schiebst den Schirm hin und her, bis der Pfeil scharf ist. Drei Abstände gehören dazu. Die Gegenstandsweite reicht vom Pfeil bis zur Linse, die Bildweite von der Linse bis zum Schirm. Die Brennweite gehört fest zur Linse. Sie sagt, wo paralleles Licht zusammenläuft.
+
+Diese drei hängen über ihre Kehrwerte zusammen. Eins durch Brennweite ist eins durch Gegenstandsweite plus eins durch Bildweite. Nehmen wir zehn Zentimeter Brennweite und stellen den Pfeil dreißig Zentimeter vor die Linse. Ein Zehntel minus ein Dreißigstel, das sind drei Dreißigstel minus ein Dreißigstel, also zwei Dreißigstel. Und wo steht nun der Schirm?
+
+[pause]
+
+Bei fünfzehn Zentimetern. Zwei Dreißigstel ist ja erst der Kehrwert, du musst den Bruch noch umdrehen. Dreißig Halbe sind fünfzehn. Diesen letzten Schritt vergessen sehr viele. Du merkst es daran, dass eine winzige Zahl wie null Komma null sieben herauskommt. So nah an der Linse steht kein Schirm.
+
+Rückst du den Pfeil näher an die Linse, wandert das Bild weiter weg und wird größer. Steht er dichter als die Brennweite, findest du auf dem Schirm gar nichts mehr. Dafür siehst du beim Blick durch die Linse ein vergrößertes, aufrechtes Bild. Dann hältst du eine Lupe in der Hand.
+
+## Ehrlich aufschreiben
+Der Satz, es gab Messfehler, sagt im Protokoll nichts aus. Sag lieber, was die Ursache war, in welche Richtung sie wirkt und wie groß sie ungefähr ist. Eine Erklärung muss auch in der Größe passen, sonst ist es die falsche. Und schreib so, dass jemand anderes dein Experiment allein danach wiederholen kann.
+
+Das nimmst du mit. Ändere immer nur eine Größe. Miss lange statt nur einmal kurz. Wiederholen hilft gegen den Zufall, aber nicht gegen ein falsches Gerät. Und zu jedem Ergebnis gehört seine Unsicherheit.
+
+Such dir jetzt in der Lektion das Modell mit dem Pendel, stelle einen Meter ein und stoppe mit deiner eigenen Uhr. Erst eine Schwingung, dann zehn. Vergleiche beide mit dem angezeigten Wert. Danach kannst du bei der Aufgabe mit dem zu schnellen Pendel Detektiv spielen.

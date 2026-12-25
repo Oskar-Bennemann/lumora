@@ -1,0 +1,55 @@
+## Ein Rezept, das niemand essen kann
+
+In deiner D-N-A steht nirgends das Wort braun, auch wenn du braune Augen hast. Da stehen nur vier Basen in einer sehr langen Reihe. Trotzdem wird daraus am Ende eine Farbe, ein Muskel oder roter Blutfarbstoff. Wie kommt man von einer Buchstabenfolge zu etwas, das wirklich arbeitet?
+
+Denk an eine Bibliothek mit einem wertvollen Kochbuch, das niemand ausleihen darf. Willst du etwas kochen, schreibst du das eine Rezept ab, gehst damit in die Küche und kochst danach. In der Zelle ist es ganz ähnlich. Die Bibliothek ist der Zellkern, das Buch ist die D-N-A. Und was gekocht wird, sind Proteine.
+
+Proteine sind die Arbeiter und Baustoffe der Zelle. Jedes ist eine Kette aus Aminosäuren, von denen es meist zwanzig verschiedene gibt. Die Kette faltet sich zu einer bestimmten Form, und die Form entscheidet, was das Protein kann. Ein Gen muss deshalb vor allem eines festlegen, nämlich die Reihenfolge der Aminosäuren.
+
+## Abschreiben im Zellkern
+
+Der erste Schritt ist das Abschreiben. Er heißt Transkription, das bedeutet Umschreiben. Ein Enzym öffnet die D-N-A am Anfang des Gens. Einer der beiden Stränge dient als Vorlage, man nennt ihn codogenen Strang. An seine Basen lagern sich passende Bausteine an, und daraus entsteht die Abschrift.
+
+Diese Abschrift ist keine D-N-A, sondern Boten-R-N-A. In Büchern steht davor ein kleines m, vom englischen Wort [en]messenger[/en], also Bote. In der R-N-A gibt es kein T. An seiner Stelle steht U, das ist Uracil. Gegenüber von A steht also U. Gegenüber von T steht A, und G und C gehören wie gewohnt zusammen.
+
+Machen wir das mit einem kleinen Stück. Auf der Vorlage steht zuerst T, dann A, dann C. Wie lautet die Abschrift?
+
+[pause]
+
+Sie lautet A, U, G. Falls du in der Mitte ein T hattest, bist du in guter Gesellschaft. Das ist der häufigste Ausrutscher an dieser Stelle.
+
+Die Abschrift verlässt nun den Kern durch kleine Poren. Das Original bleibt geschützt zurück. Außerdem kann die Zelle viele Abschriften machen und sie später wieder abbauen, wenn sie genug hat.
+
+## Warum gerade drei Basen
+
+Jetzt haben wir ein Übersetzungsproblem. Es gibt vier Basen, aber zwanzig Aminosäuren. Stünde eine Base für eine Aminosäure, könnte man nur vier unterscheiden. Mit zwei Basen kommt man auf vier mal vier, das sind sechzehn. Immer noch zu wenig. Mit drei Basen sind es vierundsechzig, und das reicht.
+
+Die Zelle liest deshalb immer drei Basen auf einmal. So eine Dreiergruppe auf der Boten-R-N-A heißt Codon. Welches Codon zu welcher Aminosäure gehört, legt der genetische Code fest. Unser A, U, G ist besonders wichtig. Es ist das Startzeichen und steht zugleich für die Aminosäure Methionin. Drei andere Codons bedeuten Stopp.
+
+Weil vierundsechzig mehr ist als zwanzig, haben die meisten Aminosäuren mehrere Codons. Der Code ist also redundant, er hat Reserven. Umgekehrt steht jedes Codon immer für dasselbe. Und fast alle Lebewesen benutzen diesen Code, vom Bakterium bis zu dir.
+
+Damit du in Aufgaben nicht stolperst, merk dir die Reihenfolge. Erst abschreiben, dann nachschlagen. Die Codetabelle gilt für die Boten-R-N-A. Wer mit der D-N-A hineingeht, bekommt falsche Aminosäuren.
+
+## Übersetzen am Ribosom
+
+Die Küche unserer Zelle ist das Ribosom. Hier läuft der zweite Schritt, die Translation, also das Übersetzen. Aber woher weiß eine Aminosäure, zu welchem Codon sie gehört? Von allein passen die beiden nicht zusammen.
+
+Dafür gibt es Vermittler, die Transport-R-N-A. Stell dir einen Boten mit zwei Händen vor. In der einen trägt er eine bestimmte Aminosäure. Die andere besteht aus drei Basen, die genau an ein Codon passen. Diese drei Basen heißen Anticodon.
+
+Das Ribosom sucht das Startzeichen, und der erste Bote bringt Methionin. Dann kommt der zweite mit seiner Aminosäure. Das Ribosom verknüpft beide und rückt um drei Basen weiter. So wächst die Kette Stück für Stück. Kommt ein Stoppcodon, passt kein Bote mehr. Die Kette löst sich und faltet sich zum Protein.
+
+Eine Abschrift hat acht Codons, das letzte bedeutet Stopp. Wie viele Aminosäuren hat die Kette?
+
+[pause]
+
+Es sind sieben. Das Startcodon zählt mit, das Stoppcodon liefert nichts.
+
+## Wenn ein Buchstabe falsch ist
+
+Nun siehst du auch, warum eine einzige veränderte Base sehr verschiedene Folgen haben kann. Manchmal passiert gar nichts, weil das neue Codon für dieselbe Aminosäure steht. Das ist eine stumme Mutation. Manchmal entsteht mitten im Text ein Stoppzeichen, und das Protein bleibt zu kurz.
+
+Und manchmal wird eine Aminosäure ausgetauscht. Bei der Sichelzellkrankheit ist im roten Blutfarbstoff eine einzige Aminosäure anders. Dadurch lagern sich die Moleküle bei Sauerstoffmangel zu Fasern zusammen. Die roten Blutzellen werden sichelförmig und verstopfen kleine Gefäße. Eine Base, und am Ende ist der ganze Körper betroffen.
+
+Bei der Farbe vom Anfang läuft es genauso. Ein Gen liefert das Enzym, das Enzym hilft beim Herstellen des Farbstoffs Melanin. Sind beide Allele defekt, fehlt der Farbstoff. Mit einem intakten Allel reicht das Enzym meist noch aus. Darum ist das defekte Allel hier rezessiv.
+
+Der rote Faden lautet also so. Die D-N-A wird im Kern in Boten-R-N-A abgeschrieben. Am Ribosom wird daraus eine Kette von Aminosäuren. Ihre Reihenfolge bestimmt die Form des Proteins, und das Protein bewirkt das Merkmal. Geh jetzt ins Modell der Lektion und sag vor jedem Schritt die nächste Aminosäure voraus. Danach probierst du die drei Mutationen aus.

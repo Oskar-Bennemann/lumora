@@ -1,0 +1,47 @@
+## Zwei auf der Schaukel
+Auf dem Spielplatz hängen zwei gleich lange Schaukeln. Auf der einen sitzt ein kleines Kind, auf der anderen ein Erwachsener. Beide schwingen sanft hin und her, ohne nachzuhelfen. Wer braucht länger für einmal vor und zurück?
+
+Viele tippen auf den Erwachsenen, weil er schwerer ist. Andere tippen auf das Kind. Behalte deine Vermutung einfach im Kopf. Bevor wir sie prüfen, müssen wir verstehen, warum da überhaupt etwas schwingt.
+
+## Zurückgezogen und übers Ziel hinaus
+Eine Schaukel, die niemand anfasst, hängt senkrecht nach unten. Das ist ihre Ruhelage. Ziehst du sie zur Seite, will sie zurück. Es gibt also eine Kraft, die immer zur Ruhelage zeigt, die Rückstellkraft. Bei der Schaukel kommt sie von der Schwerkraft, bei einem Körper an einer Feder von der Feder.
+
+Nun könnte man meinen, in der Mitte bleibt sie stehen. Dort zieht ja nichts mehr. Aber genau dort ist sie am schnellsten, und weil sie träge ist, fährt sie weiter. Auf der anderen Seite wird sie gebremst, bis sie einen Augenblick lang stillsteht. Dann geht es wieder zurück. Eine Schwingung braucht also zwei Zutaten, eine Kraft, die zurücktreibt, und Trägheit, die übers Ziel hinausschießt.
+
+Mit der Energie kannst du dieselbe Geschichte noch einmal erzählen. Ganz außen steckt alles in der Höhe, in der Mitte alles in der Bewegung. Beides verwandelt sich ständig ineinander. Reibung und Luft zweigen dabei jedes Mal ein wenig ab. Deshalb werden die Ausschläge kleiner, und man nennt die Schwingung gedämpft.
+
+## Wörter, die du brauchst
+Wie weit die Schaukel höchstens von der Mitte wegkommt, das ist die Amplitude. Gemessen wird von der Mitte bis ganz außen, nicht von einer Seite zur anderen.
+
+Wie lange einmal hin und wieder zurück dauert, das ist die Periodendauer. Und wie viele solcher Schwingungen in eine Sekunde passen, das ist die Frequenz. Sie wird in Hertz angegeben. Ein Beispiel. Dauert eine Schwingung eine halbe Sekunde, dann passen zwei in eine Sekunde, also zwei Hertz. Die Frequenz ist eins geteilt durch die Periodendauer.
+
+Jetzt pass kurz auf, hier passiert der typische Fehler. Eine Schaukel saust alle eineinhalb Sekunden durch die Mitte. Wie groß ist ihre Periodendauer?
+
+[pause]
+
+Drei Sekunden, nicht eineinhalb. Beim ersten Mal kommt sie zum Beispiel von links, beim nächsten Mal von rechts. Erst wenn sie wieder in derselben Richtung durch die Mitte läuft, ist die Schwingung vollständig. Im Diagramm liegt zwischen zwei benachbarten Nullstellen also nur eine halbe Periode.
+
+## Was den Takt bestimmt
+Zurück zum Spielplatz. Der Erwachsene wird stärker zur Mitte getrieben, weil er schwerer ist. Er ist aber auch im selben Maß träger. Beides gleicht sich aus. Bei gleicher Pendellänge brauchen beide gleich lang. Dabei nehmen wir an, dass beide wie ein einfaches Fadenpendel schwingen, also ein kleiner Körper an einem langen, leichten Faden.
+
+Auch die Amplitude spielt kaum eine Rolle, solange der Winkel klein bleibt, bis etwa zehn Grad. Der Weg ist dann länger, aber das Pendel ist auch schneller unterwegs.
+
+Was zählt, ist die Länge. Und zwar unter einer Wurzel. Die Periodendauer ist zwei Pi mal die Wurzel aus Länge durch Fallbeschleunigung. Klingt sperrig, wird aber mit einer Merkzahl ganz handlich. Ein Pendel von einem Meter braucht ziemlich genau zwei Sekunden. Was schätzt du, wie lang muss es für vier Sekunden sein?
+
+[pause]
+
+Vier Meter. Für die doppelte Zeit brauchst du die vierfache Länge, weil die Wurzel aus vier eben zwei ist. Und mit einem Viertel der Länge, also fünfundzwanzig Zentimetern, dauert eine Schwingung nur noch eine Sekunde.
+
+Hängt der Körper dagegen an einer Feder, ist es anders. Dort zählt die Masse sehr wohl. Mehr Masse macht den Körper träger, aber die Feder zieht deshalb nicht stärker. Also wird er langsamer. Vierfache Masse bedeutet doppelte Periodendauer. Eine härtere Feder macht ihn wieder schneller. Dafür ist der Federschwinger die Fallbeschleunigung los, er hätte sogar auf dem Mond denselben Takt.
+
+## Anschubsen zur rechten Zeit
+Jetzt schiebt jemand die Schaukel an. Du weißt aus Erfahrung, dass es nicht auf Gewalt ankommt, sondern auf den Moment. Wer im richtigen Takt schiebt, gibt mit jedem kleinen Stoß Energie dazu. Wer im falschen Takt schiebt, bremst manchmal sogar.
+
+Jeder Schwinger hat einen eigenen Takt, seine Eigenfrequenz. Kommt die Anregung von außen genau in diesem Takt, wird die Amplitude besonders groß. Das heißt Resonanz. Bei einer Gitarre ist das erwünscht, denn der Körper schwingt mit und macht die leise Saite hörbar. Bei einer Waschmaschine, die beim Anlaufen kurz heftig wackelt, ist es lästig. Bei einer Brücke kann es gefährlich werden. Deshalb gehen marschierende Gruppen dort ohne Gleichschritt.
+
+Dagegen hilft, die Eigenfrequenz zu verschieben oder die Schwingung zu dämpfen. Genau dafür hat ein Auto Stoßdämpfer.
+
+## Zum Mitnehmen
+Eine Schwingung entsteht aus Rückstellkraft und Trägheit. Beim Fadenpendel bestimmen nur Länge und Fallbeschleunigung den Takt, beim Federschwinger nur Masse und Federkonstante. Und Resonanz gibt es, wenn von außen im eigenen Takt angeregt wird.
+
+Such dir jetzt in der Lektion das Modell mit Pendel und Feder. Stelle ein Pendel erst auf einen halben Meter und dann auf zwei Meter. Schreib vorher auf, was du erwartest. Danach passt die Aufgabe mit dem Diagramm, dort begegnet dir die halbe Periode wieder.

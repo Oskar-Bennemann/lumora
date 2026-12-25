@@ -1,0 +1,57 @@
+## Zwei Meter in einem Zellkern
+
+In fast jeder deiner Körperzellen steckt ein Faden, der ausgestreckt rund zwei Meter lang wäre. Er passt in einen Zellkern, der nur wenige Tausendstel Millimeter groß ist. Und wenn sich die Zelle teilt, muss sie diesen Faden komplett abschreiben. Wie schafft sie das fast ohne Fehler?
+
+Dieser Faden ist die D-N-A, ausgeschrieben Desoxyribonukleinsäure. Das Schöne ist, dass wir das Kopieren gar nicht getrennt lernen müssen. Wenn du verstanden hast, wie das Molekül gebaut ist, ergibt sich die Verdopplung fast von allein.
+
+Verstauen lässt sich der Faden, weil er um Proteine gewickelt ist. So ein aufgewickeltes, sehr langes D-N-A-Molekül nennt man Chromosom. Du hast sechsundvierzig davon in einer Körperzelle. Ein Abschnitt, der die Information für ein bestimmtes Produkt trägt, meist für ein Protein, heißt Gen.
+
+## Vier Buchstaben genügen
+
+Zoomen wir näher heran. Der Faden besteht aus lauter ähnlichen Bausteinen, den Nukleotiden. Jeder Baustein hat drei Teile, nämlich einen Zucker, eine Phosphatgruppe und eine Base. Der Zucker heißt Desoxyribose, daher kommt auch der lange Name.
+
+Zucker und Phosphat sind überall gleich. Sie bilden nur das Gerüst, so wie die Linie, auf der du schreibst. Spannend ist die Base, denn davon gibt es vier verschiedene. Sie heißen Adenin, Thymin, Guanin und Cytosin. Meist sagt man einfach A, T, G und C.
+
+Hier lauert ein typisches Missverständnis. Viele sagen, die Information stecke in den Basen selbst oder in ihren Paaren. Aber dieselben vier Basen kommen in jeder D-N-A vor. Denk an die Wörter Lager und Regal. Es sind die gleichen Buchstaben, trotzdem bedeuten sie etwas anderes. Genauso zählt bei der D-N-A die Reihenfolge.
+
+## Warum nur bestimmte Partner passen
+
+Die D-N-A besteht aus zwei Strängen, die umeinander gewunden sind, wie eine verdrehte Strickleiter. Das ist die Doppelhelix. Die Holme außen sind die Gerüste aus Zucker und Phosphat. Die Sprossen innen bestehen aus jeweils zwei Basen.
+
+Und diese Sprossen sind wählerisch. A verbindet sich mit T, und G verbindet sich mit C. Das hat zwei Gründe. A und G sind groß, T und C sind klein. Nur eine große und eine kleine Base zusammen füllen die Sprosse genau aus. Außerdem müssen die Stellen zueinander passen, an denen sich die Basen festhalten.
+
+Dieses Festhalten übernehmen schwache Anziehungskräfte, die Wasserstoffbrücken. Zwischen A und T gibt es zwei, zwischen G und C drei. Die feste Zuordnung nennt man komplementäre Basenpaarung. Komplementär heißt hier, dass sich die Partner ergänzen.
+
+Probier es gleich im Kopf. Ein Strang beginnt mit A, dann kommt T, dann G. Was steht auf dem anderen Strang gegenüber?
+
+[pause]
+
+Gegenüber stehen T, A und C. Du hast gerade aus einem Strang den zweiten abgeleitet. Genau das macht auch die Zelle.
+
+Daraus folgt noch etwas, womit man rechnen kann. Wenn jedes A ein T als Partner hat, gibt es von beiden gleich viel. Nehmen wir an, dreißig Prozent der Basen sind A. Dann sind auch dreißig Prozent T. Zusammen macht das sechzig. Wie viel Prozent sind G?
+
+[pause]
+
+Übrig bleiben vierzig Prozent, und die teilen sich G und C. Also sind zwanzig Prozent G. Wer vierzig sagt, hat vergessen, den Rest zu halbieren.
+
+## Aus einer Leiter werden zwei
+
+Jetzt zum Kopieren, der Replikation. Stell dir unsere Strickleiter wie einen Reißverschluss vor. Ein Enzym, also ein Protein, das Reaktionen in der Zelle ermöglicht, öffnet ihn. Es heißt Helicase und löst die Wasserstoffbrücken. An der offenen Stelle entsteht eine Form wie ein Y, die Replikationsgabel.
+
+Warum reißt dabei nicht alles auseinander? Weil das Gerüst aus Zucker und Phosphat stabil gebunden ist, die einzelnen Brücken in der Mitte aber schwach sind. Außen fest, innen lösbar, das ist genau richtig für ein Molekül, das man kopieren will.
+
+Nun liegen die Basen frei. Im Zellkern schwimmen einzelne Nukleotide herum. An jedes offene A passt nur ein T, an jedes offene G nur ein C. Ein zweites Enzym, die D-N-A-Polymerase, verknüpft diese Bausteine zu einem neuen Strang. Dabei prüft es, ob die Base passt. Ist sie falsch, wird sie meist gleich ersetzt.
+
+Damit ist unser Rätsel vom Anfang gelöst. Die Kopie gelingt so genau, weil jeder alte Strang vorgibt, was gegenüber hingehört. Dazu kommt die Kontrolle durch Enzyme. Die wenigen Fehler, die trotzdem bleiben, heißen Mutationen.
+
+## Halb alt und halb neu
+
+Am Ende haben wir zwei Doppelstränge. Überleg kurz, ob einer davon das alte Original ist und der andere eine ganz neue Kopie.
+
+[pause]
+
+Nein. In jedem der beiden Moleküle steckt ein alter Strang und ein neuer. Die Hälfte bleibt also jeweils bewahrt. Deshalb heißt die Replikation semikonservativ. Semi bedeutet halb, conservare bedeutet bewahren.
+
+Noch kurz zur R-N-A, weil man sie leicht verwechselt. Sie ist meist einzelsträngig und kürzer, und ihr Zucker heißt Ribose. Statt Thymin hat sie die Base Uracil. Wenn du also in einem D-N-A-Strang ein U aufschreibst, bist du aus Versehen bei der R-N-A gelandet.
+
+Nimm Folgendes mit. Die Information liegt in der Reihenfolge der Basen. A gehört zu T, und G gehört zu C. Darum kann jeder Strang als Vorlage für den anderen dienen. Jede neue D-N-A besteht aus einem alten und einem neuen Strang. Öffne jetzt in der Lektion das drehbare Modell und schalte die Replikation ein. Löse danach die Aufgabe mit den zwei Runden Replikation.

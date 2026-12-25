@@ -8,6 +8,8 @@ import { Page, cvar } from '../../design-system/ui'
 import { get, remove, set, useStore } from '../../storage/store'
 import { openLesson, progress, setDone, setSection } from '../progress'
 import { LessonRow } from '../LessonRow'
+import { ListenCard } from '../speech/ListenCard'
+import { readAloud, stop, useSpeech } from '../speech/player'
 import { Blocks } from './Blocks'
 
 function Note({ id }: { id: string }) {
@@ -30,6 +32,10 @@ export default function LessonPage({ id, target }: { id: string; target?: string
   const [err, setErr] = useState<Error>()
   const [active, setActive] = useState('')
   const [marking, setMarking] = useState(false)
+  const text = useRef<HTMLDivElement>(null)
+  const sp = useSpeech(), reading = sp?.mode === 'vorlesen' && sp.lesson === id, readingRef = useRef(false)
+  useEffect(() => { readingRef.current = reading }, [reading])
+  useEffect(() => () => { if (readingRef.current) stop() }, [])
   useEffect(() => { loadLesson(id).then((l) => { setLesson(l); openLesson(id) }, setErr) }, [id])
   useEffect(() => {
     if (!lesson) return
@@ -63,11 +69,15 @@ export default function LessonPage({ id, target }: { id: string; target?: string
           <button className="iconbtn" aria-pressed={fav} aria-label="Favorit" onClick={() => (fav ? remove('fav:' + id) : set('fav:' + id, true))}><Icon n="star" fill={fav} /></button>
         </div>
       </div>
+      <ListenCard id={id} root={text} />
       {marking && <p className="notice row between">Tippe auf einen Absatz, um ihn zu markieren.<button className="btn" onClick={() => setMarking(false)}>Fertig</button></p>}
       <details className="fold toc-small no-print"><summary>Abschnitte</summary><nav aria-label="Abschnitte">{lesson.sections.map((s) => <a key={s.id} href={`#/lektion/${id}/${s.id}`} onClick={(e) => { e.preventDefault(); e.currentTarget.closest('details')!.open = false; document.getElementById(s.id)?.scrollIntoView() }}>{s.title}</a>)}</nav></details>
       <div className="lesson">
-        <div className={'prose' + (marking ? ' marking' : '')}>
-          {lesson.sections.map((s) => <section key={s.id} id={s.id}><h2>{s.title}</h2><Blocks blocks={s.blocks} ctx={{ lesson: id, marking, tasks }} /></section>)}
+        <div ref={text} className={'prose' + (marking ? ' marking' : '') + (reading ? ' reading' : '')} onClick={(e) => {
+          const t = e.target as HTMLElement, el = t.closest<HTMLElement>('h2,h3,p,li,.terms > div,tbody tr,blockquote,.math,.src-text')
+          if (reading && !marking && el && !t.closest('a,button,summary,input,select,textarea,.task,.vis,#quellen')) readAloud(id, text.current!, el)
+        }}>
+          {lesson.sections.map((s) => <section key={s.id} id={s.id} data-lesen><h2>{s.title}</h2><Blocks blocks={s.blocks} ctx={{ lesson: id, marking, tasks }} /></section>)}
           <section id="quellen"><h2>Lehrplanbezug und Quellen</h2>
             <p>{m.lehrplan}</p>
             <p className="small">{m.checked ? `Ein zweiter KI-gestützter Durchgang hat den Text am ${m.checked} fachlich geprüft.` : 'Dieser Text wurde noch nicht vollständig gegengelesen.'} Lehrkräfte haben ihn nicht geprüft.</p>

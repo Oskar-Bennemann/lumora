@@ -7,7 +7,7 @@ import { Visual } from '../../visualizations'
 import { TaskCard } from './TaskCard'
 
 /** Abgesetzte Formel: verkleinert sich auf schmalen Bildschirmen bis auf 72 %, danach lässt sie sich seitlich schieben. */
-function BlockTex({ html }: { html: string }) {
+function BlockTex({ html, tex }: { html: string; tex: string }) {
   const ref = useRef<HTMLDivElement>(null)
   useLayoutEffect(() => {
     const el = ref.current!
@@ -23,7 +23,7 @@ function BlockTex({ html }: { html: string }) {
     ro.observe(el)
     return () => ro.disconnect()
   }, [html])
-  return <div ref={ref} className="math" dangerouslySetInnerHTML={{ __html: html }} />
+  return <div ref={ref} className="math" data-tex={tex} dangerouslySetInnerHTML={{ __html: html }} />
 }
 /** Zahl und Einheit bleiben am Zeilenende zusammen. */
 const UNIT = /(\d) (?=(?:[kcmdµnMGTh]?(?:m|g|s|l|N|J|W|V|A|Hz|Pa|mol|bar|Wh|eV)[²³]?|km\/h|m\/s²?|h|min|t|ha|%|€|°C|K|AE|Mio\.|Mrd\.|BE)(?![\p{L}\d]))/gu
@@ -31,7 +31,7 @@ const UNIT = /(\d) (?=(?:[kcmdµnMGTh]?(?:m|g|s|l|N|J|W|V|A|Hz|Pa|mol|bar|Wh|eV)
 const breakable = (tex: string) => (tex.length > 40 && /^\\mathrm\{(?:[^{}]|\{[^{}]*\})*\}$/.test(tex) ? tex.replace(/\{-\}/g, '{-}}\\allowbreak \\mathrm{') : tex)
 export function Tex({ tex, block }: { tex: string; block?: boolean }) {
   const html = useMemo(() => katex.renderToString(block ? tex : breakable(tex), { displayMode: block, throwOnError: false, output: 'htmlAndMathml' }), [tex, block])
-  return block ? <BlockTex html={html} /> : <span dangerouslySetInnerHTML={{ __html: html }} />
+  return block ? <BlockTex html={html} tex={tex} /> : <span data-tex={tex} dangerouslySetInnerHTML={{ __html: html }} />
 }
 export function Inline({ s }: { s: string }): ReactNode {
   return s.split(INLINE).map((p, i) => {

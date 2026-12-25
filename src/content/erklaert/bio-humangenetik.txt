@@ -1,0 +1,55 @@
+## Die Frage von Jonas
+
+Jonas und Mia wünschen sich ein Kind. Die Schwester von Jonas hat Phenylketonurie, eine erbliche Stoffwechselkrankheit. Jonas selbst ist gesund, seine Eltern auch. Von Mia weiß man durch einen Test, dass sie das veränderte Allel in sich trägt, ohne krank zu sein. Nun sitzen beide in einer Beratung und fragen, wie wahrscheinlich ihr Kind betroffen ist.
+
+Am Ende dieser Erklärung kannst du das ausrechnen. Du wirst aber auch sehen, dass eine Zahl allein noch keine Entscheidung ist.
+
+## Drei Größen von Veränderungen
+
+Zuerst klären wir, was sich überhaupt verändert hat. Eine Veränderung der Erbinformation heißt Mutation. Sie kann zufällig beim Kopieren entstehen oder durch Einflüsse wie U-V-Licht und Stoffe im Tabakrauch gefördert werden. An Kinder weitergegeben wird sie nur, wenn sie in den Keimzellen liegt.
+
+Stell dir das Erbgut als Regal mit sechsundvierzig Büchern vor. Ist in einem Rezept ein Buchstabe falsch, ist das eine Genmutation. So ist es bei der Phenylketonurie. Fehlt in einem Buch ein ganzes Stück, spricht man von einer Chromosomenmutation. Ein Beispiel ist das Katzenschreisyndrom, bei dem ein Teil von Chromosom fünf fehlt.
+
+Und steht ein Buch zu viel im Regal, heißt das Genommutation. Bei der Trisomie einundzwanzig, dem Down-Syndrom, ist das Chromosom einundzwanzig dreimal vorhanden. Hier wird oft verwechselt. Chromosomenmutation klingt nach der Zahl, gemeint ist aber der Bau eines Chromosoms. Geht es um die Anzahl, ist es immer die Genommutation.
+
+## Detektivarbeit in der Familie
+
+Zurück zu Jonas. Wir zeichnen im Kopf einen Stammbaum. Oben stehen Vater und Mutter, beide nicht betroffen. Darunter stehen Jonas, nicht betroffen, und seine Schwester, betroffen. Was verrät dir das über die Krankheit? Ist sie dominant oder rezessiv?
+
+[pause]
+
+Sie ist rezessiv. Die Eltern haben das Merkmal nicht, das Kind aber schon. Also muss das Allel in beiden Eltern verdeckt gewesen sein. Genau danach suchst du in jedem Stammbaum zuerst, nach Eltern, die gleich sind, und einem Kind, das anders ist.
+
+Die zweite Frage lautet, ob das Gen auf dem X-Chromosom liegt. Frauen haben meist zwei X, Männer ein X und ein Y. Wäre die Krankheit rezessiv auf dem X, bräuchte die Schwester zwei veränderte X. Eines davon käme vom Vater. Er hat aber nur ein einziges X und wäre dann selbst krank. Das ist er nicht. Also liegt das Gen auf einem der übrigen Chromosomen. Dazu sagt man autosomal.
+
+Anders ist es bei der Bluterkrankheit, der Hämophilie. Ihr Gen liegt auf dem X. Ein Mann mit einem veränderten X ist betroffen, weil ihm ein zweites als Ausgleich fehlt. Eine Frau mit nur einem veränderten X hat oft keine oder nur leichte Anzeichen. Sie heißt Überträgerin oder Konduktorin.
+
+## Die Rechnung für Jonas und Mia
+
+Jetzt rechnen wir. Die Eltern von Jonas tragen beide ein intaktes und ein verändertes Allel. Für ein Kind gibt es vier gleich wahrscheinliche Fälle. Einmal zwei intakte Allele, zweimal gemischt, einmal zwei veränderte. Wie wahrscheinlich ist es, dass Jonas gemischt ist, also Überträger?
+
+[pause]
+
+Zwei von vier, möchte man sagen. Aber wir wissen mehr. Jonas ist gesund, der vierte Fall scheidet also aus. Übrig bleiben drei Fälle, und zwei davon sind gemischt. Die Antwort ist zwei Drittel. An dieser Stelle passieren die meisten Fehler.
+
+Sind Jonas und Mia beide Überträger, ist ein Kind mit einem Viertel Wahrscheinlichkeit betroffen. Mia ist es sicher, Jonas zu zwei Dritteln. Wir rechnen zwei Drittel mal ein Viertel, das ist ein Sechstel. In Prozent sind das rund sechzehn Komma sieben.
+
+Und was würde das für ein Kind bedeuten? Bei Phenylketonurie kann der Körper eine bestimmte Aminosäure nicht abbauen, und das schädigt das Gehirn. In Deutschland findet man die Krankheit aber mit wenigen Tropfen Blut kurz nach der Geburt. Mit einer früh begonnenen, eiweißarmen Diät ist eine normale Entwicklung möglich. Die Gene bleiben gleich, die Ernährung ändert das Ergebnis.
+
+## Was ist, und was soll sein
+
+In der Beratung trennt man deshalb zwei Arten von Sätzen. Der Satz mit dem Sechstel beschreibt eine Tatsache, die man überprüfen kann. Er ist deskriptiv, also beschreibend. Der Satz, jedes Paar sollte sich testen lassen, bewertet. Er ist normativ. Aus einer Tatsache allein folgt noch keine Forderung, dafür brauchst du Werte.
+
+Ein kurzer Versuch. Menschen mit Down-Syndrom leben heute deutlich länger als um neunzehnhundertfünfzig. Ist das beschreibend oder bewertend?
+
+[pause]
+
+Beschreibend, denn man kann es mit Daten prüfen. Lass dich nicht vom schwierigen Thema täuschen. Entscheidend ist die Art der Aussage.
+
+Beratung soll informieren, aber nicht lenken. In Deutschland gibt es ein Recht auf Wissen und auch ein Recht auf Nichtwissen. Das hat einen ernsten Hintergrund. Im Nationalsozialismus wurden etwa vierhunderttausend Menschen gegen ihren Willen unfruchtbar gemacht, und sehr viele Kranke und Menschen mit Behinderungen wurden ermordet. Heute gelten Freiwilligkeit und Menschenwürde als Grundsätze.
+
+## Worauf es ankommt
+
+Fassen wir zusammen. Mutationen betreffen ein Gen, den Bau eines Chromosoms oder die Zahl der Chromosomen. Im Stammbaum suchst du gleiche Eltern mit einem anderen Kind, dann prüfst du das X. Bei Wahrscheinlichkeiten nutzt du alles, was du schon weißt. Und du trennst sauber, was ist und was sein soll.
+
+Öffne nun in der Lektion das Modell mit den drei Familien und leg dich bei jeder zuerst auf einen Erbgang fest. Dort findest du auch die Blutgruppen, die du nach demselben Prinzip lösen kannst.

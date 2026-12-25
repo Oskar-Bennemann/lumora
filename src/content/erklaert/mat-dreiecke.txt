@@ -1,0 +1,49 @@
+## Der Fluss ohne Brücke
+Du stehst an einem Fluss. Drüben, direkt am Ufer, steht ein Baum. Du hast ein Maßband und ein Gerät zum Winkelmessen, aber kein Boot. Kannst du trotzdem herausfinden, wie breit der Fluss ist?
+
+Ja, und zwar ohne nass zu werden. Vermesser machen das ständig. Sie messen auf ihrer Seite eine Strecke und dazu zwei Winkel. Alles andere rechnen sie aus. Wie das geht, sehen wir am Schluss. Vorher brauchst du zwei Werkzeuge.
+
+Im rechtwinkligen Dreieck kommst du mit Pythagoras, Sinus, Kosinus und Tangens zurecht. Nur haben die meisten Dreiecke eben keinen rechten Winkel. Der Trick dagegen ist einfach. Du zeichnest eine Höhe ein, und schon zerfällt das Dreieck in rechtwinklige Teile. Liegt die Höhe einmal außerhalb, hilft ein rechtwinkliges Dreieck neben der Figur. Aus dieser einen Idee folgt alles, was jetzt kommt.
+
+## Seite und Winkel als Paar
+Zuerst eine Verabredung. Jeder Winkel gehört zu der Seite, die ihm gegenüberliegt. Nicht zu den Seiten, die ihn einschließen, sondern zu der da drüben. Ich nenne das ein Paar.
+
+Man könnte nun vermuten, dass ein doppelt so großer Winkel eine doppelt so lange Seite hat. Das stimmt leider nicht. Aber etwas Ähnliches stimmt. Teile eine Seite durch den Sinus ihres Gegenwinkels. Dann kommt bei allen drei Paaren dieselbe Zahl heraus. Das ist der Sinussatz.
+
+Probieren wir es. Eine Seite ist fünf Zentimeter lang, ihr Gegenwinkel hat dreißig Grad. Der Sinus von dreißig Grad ist ein halb. Fünf geteilt durch ein halb ergibt zehn. Zehn ist also die gemeinsame Zahl in diesem Dreieck.
+
+Eine zweite Seite ist acht Zentimeter lang. Wie groß muss der Sinus ihres Gegenwinkels sein, damit wieder zehn herauskommt?
+[pause]
+Null Komma acht. Denn acht geteilt durch null Komma acht ist zehn. Du siehst, was der Sinussatz braucht. Ein vollständiges Paar muss bekannt sein, dazu ein weiteres Stück. Dann öffnet sich der Rest.
+
+## Wenn zwei Dreiecke passen
+Jetzt wird es ein wenig heikel. Welcher Winkel hat den Sinus null Komma acht? Der Rechner sagt, ungefähr dreiundfünfzig Grad. Das ist richtig, aber nur die halbe Wahrheit.
+
+Der Sinus hat nämlich eine Eigenheit. Ein Winkel und seine Ergänzung auf hundertachtzig Grad haben denselben Sinus. Hundertachtzig minus dreiundfünfzig ist hundertsiebenundzwanzig. Auch dieser stumpfe Winkel hat den Sinus null Komma acht. Der Rechner verschweigt ihn dir.
+
+Passt er denn in unser Dreieck? Wir hatten schon einen Winkel von dreißig Grad. Dreißig und hundertsiebenundzwanzig sind hundertsiebenundfünfzig. Es bleiben dreiundzwanzig Grad für den dritten Winkel. Das geht. Es gibt also zwei verschiedene Dreiecke mit denselben Angaben.
+
+Das passiert nur in einer bestimmten Lage. Du kennst zwei Seiten und einen Winkel, der nicht dazwischen liegt, sondern der kürzeren Seite gegenüber. Prüfe dann immer auch den zweiten Winkel. Ihn zu vergessen, ist der typische Fehler bei diesem Thema.
+
+## Pythagoras mit einer Korrektur
+Nun eine andere Lage. Du kennst zwei Seiten und den Winkel genau dazwischen. Such mal ein vollständiges Paar. Es gibt keins, denn die Seite gegenüber dem Winkel ist ja gerade die gesuchte. Der Sinussatz kommt hier nicht weiter.
+
+Dafür gibt es den Kosinussatz. Er beginnt wie Pythagoras. Du quadrierst die beiden bekannten Seiten und addierst. Danach ziehst du eine Korrektur ab. Sie heißt zwei mal erste Seite mal zweite Seite mal Kosinus des eingeschlossenen Winkels. Was übrig bleibt, ist das Quadrat der gesuchten Seite.
+
+Rechnen wir mit den Seiten drei und acht und einem Winkel von sechzig Grad. Drei Quadrat ist neun, acht Quadrat ist vierundsechzig. Zusammen dreiundsiebzig. Jetzt die Korrektur. Zwei mal drei mal acht ist achtundvierzig. Der Kosinus von sechzig Grad ist ein halb, also bleiben vierundzwanzig.
+
+Dreiundsiebzig minus vierundzwanzig ist neunundvierzig. Die gesuchte Seite ist die Wurzel daraus, also sieben. Wichtig ist die Reihenfolge. Wer erst dreiundsiebzig minus achtundvierzig rechnet und danach mit ein halb malnimmt, landet daneben. Der Kosinus gehört nur zum Produkt.
+
+Und was passiert mit der Korrektur, wenn der Winkel genau neunzig Grad hat?
+[pause]
+Der Kosinus von neunzig Grad ist null, also verschwindet sie. Übrig bleibt der Satz des Pythagoras. Bei stumpfen Winkeln ist der Kosinus sogar negativ. Du ziehst etwas Negatives ab, und die gegenüberliegende Seite wird länger. Das passt zum Bild, denn ein weit geöffnetes Dreieck braucht dort mehr Strecke.
+
+## Zurück ans Ufer
+Jetzt messen wir den Fluss. Du steckst am Ufer hundert Meter ab. An beiden Enden peilst du den Baum an und misst jeweils fünfundsiebzig Grad. Für den Winkel am Baum bleiben dreißig Grad.
+
+Damit hast du ein Paar. Die hundert Meter liegen den dreißig Grad gegenüber. Hundert geteilt durch ein halb ist zweihundert. Mal den Sinus von fünfundsiebzig Grad ergibt rund hundertdreiundneunzig Meter. So weit ist es von dir schräg zum Baum. Die Breite ist aber die Höhe im Dreieck. Dafür multiplizierst du die schräge Strecke noch einmal mit dem Sinus von fünfundsiebzig Grad. Der Fluss ist rund hundertsiebenundachtzig Meter breit.
+
+## Das nimmst du mit
+Kennst du eine Seite mit ihrem Gegenwinkel, nimm den Sinussatz. Kennst du drei Seiten oder zwei Seiten mit dem Winkel dazwischen, nimm den Kosinussatz. Liegt der bekannte Winkel der kürzeren von zwei Seiten gegenüber, rechne mit zwei möglichen Dreiecken.
+
+In der Prüfung ist der wichtigste Schritt oft der erste. Mach eine Skizze, trag alles Bekannte ein und entscheide dann in Ruhe, welcher Satz passt. Für den Teil ohne Hilfsmittel helfen dir der Sinus von dreißig und der Kosinus von sechzig Grad. Beide sind ein halb. Öffne jetzt in der Lektion das Dreiecksmodell und zieh einen Winkel über neunzig Grad. Danach versuch die Aufgabe, in der du den richtigen Satz wählen sollst.

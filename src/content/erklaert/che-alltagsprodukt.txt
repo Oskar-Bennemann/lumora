@@ -1,0 +1,49 @@
+## Ist der Bach belastet?
+Hinter einem Feld fließt ein Bach. Jemand in deiner Klasse sagt, da sei bestimmt zu viel Dünger drin. Ihr habt Teststäbchen, ein paar Chemikalien und einen freien Nachmittag. Womit fangt ihr an?
+
+Die meisten würden eine Flasche füllen und loslegen. Damit wäre der wichtigste Schritt schon übersprungen, nämlich eine Frage, die ein Versuch wirklich beantworten kann. Ob der Bach gut ist, kann kein Stäbchen sagen. Ob er Nitrat-Ionen enthält und ungefähr wie viele, das kann es.
+
+In diesem Thema lernst du also kaum neue Reaktionen. Du lernst, aus einzelnen Nachweisen eine richtige Untersuchung zu machen. Bleiben wir dafür am Bach.
+
+## Bevor irgendetwas die Farbe wechselt
+Zuerst braucht ihr eine Probe, die für das Ganze steht. Das nennt man repräsentativ. Das Gefäß ist sauber und wurde mehrmals mit dem Bachwasser gespült. Ihr notiert Ort, Datum, Uhrzeit und Wetter. Danach wird bald untersucht, denn Mikroorganismen können den Nitratgehalt verändern.
+
+Nehmt ihr Boden vom Feld, reicht ein einzelner Spatenstich nicht. Ihr sammelt an vielen Stellen aus gleicher Tiefe und mischt alles. Dann rührt ihr eine abgewogene Menge mit Wasser auf und filtriert.
+
+Kurze Zwischenfrage. Darf das Leitungswasser sein?
+
+[pause]
+
+Nein, es muss destilliertes Wasser sein. Leitungswasser enthält selbst Chlorid, Sulfat und Calcium. Ihr würdet am Ende das Wasser aus dem Hahn untersuchen und es dem Feld anrechnen.
+
+So ein Fehler lässt sich später nicht mehr retten. Das Messgerät kann noch so genau sein, wenn die Probe nicht stimmt, stimmt auch das Ergebnis nicht.
+
+## Zahlen richtig lesen
+Euer Teststäbchen zeigt ungefähr einunddreißig Milligramm Nitrat pro Liter. Ist das viel? Dafür braucht ihr einen Vergleich. Der Grenzwert für Trinkwasser liegt bei fünfzig Milligramm pro Liter. Ihr seid also darunter.
+
+Manchmal möchte man Teilchen vergleichen statt Massen. Dann teilst du durch die molare Masse. Nitrat hat zweiundsechzig Gramm pro Mol. Einunddreißig geteilt durch zweiundsechzig ist null Komma fünf. Das sind null Komma fünf Millimol pro Liter. Die Einheit kommt von allein richtig heraus, denn Milligramm geteilt durch Gramm pro Mol ergibt Millimol.
+
+Und jetzt die Gretchenfrage. Dürft ihr schreiben, das Bachwasser sei gesund?
+
+[pause]
+
+Das gibt euer Versuch nicht her. Andere Stoffe und Keime habt ihr gar nicht untersucht. Belegen könnt ihr nur, dass diese Probe an diesem Tag etwa einunddreißig Milligramm Nitrat pro Liter enthielt. Und weil ein Teststäbchen nur grobe Stufen hat, kann es zum Beispiel fünfundvierzig nicht sicher von zweiundfünfzig unterscheiden.
+
+Haltet deshalb im Protokoll zwei Dinge auseinander. Die Beobachtung ist, was man sehen oder messen kann, etwa ein weißer Niederschlag. Die Auswertung ist, was ihr daraus schließt, etwa dass Sulfat enthalten ist. Ein guter Test dafür ist ein Video ohne Ton. Was jemand darauf sehen könnte, ohne Chemie zu kennen, ist eine Beobachtung.
+
+## Der Blick in den Düngersack
+Vielleicht stammt das Nitrat vom Dünger. Also untersucht ihr ein paar Körner davon. Ihr zerreibt sie, löst sie in destilliertem Wasser und filtriert. Die meisten Nachweise kennst du schon. Eine violette Flamme durch das Cobaltglas verrät Kalium. Ein weißer Niederschlag mit Bariumchlorid nach dem Ansäuern verrät Sulfat.
+
+Neu ist der Nachweis für Ammonium. Ihr gebt Natronlauge dazu und erwärmt vorsichtig. Das Hydroxid-Ion holt sich vom Ammonium-Ion ein Proton, und übrig bleibt Ammoniak. Das ist ein Gas, es riecht stechend. Hältst du feuchtes Indikatorpapier darüber, wird es blau. Berühren darf das Papier das Glas nicht, denn sonst zeigt es vielleicht nur die Lauge an.
+
+Warum ist das Ganze überhaupt wichtig? Nitrat wird im Boden kaum festgehalten. Was die Pflanzen nicht aufnehmen, wäscht der Regen aus. In Seen und Flüssen wachsen dann viele Algen. Sterben sie ab, verbrauchen Bakterien beim Abbau Sauerstoff, und Fische können ersticken. Dieser Vorgang heißt Eutrophierung.
+
+## Dasselbe Vorgehen bei anderen Produkten
+Der Weg bleibt gleich, auch wenn das Produkt wechselt. Bei einem Essigreiniger lautet die Frage vielleicht, wie viel Säure darin steckt. Das beantwortet eine Titration. Bei Waschpulver schaust du, ob es mit Säure schäumt und das Gas Kalkwasser trübt. Dann ist Carbonat enthalten, das hartes Wasser weicher macht.
+
+Eine Regel gilt immer, auch zu Hause. Reiniger werden niemals gemischt. Chlorhaltige und saure Reiniger bilden zusammen giftiges Chlorgas, und dafür genügt schon gewöhnlicher Essig.
+
+## Was eine gute Untersuchung ausmacht
+Am Anfang steht eine genaue Frage. Dann folgen Plan, saubere Probe, Nachweise mit Kontrollversuchen und die Auswertung. Zum Schluss sagst du ehrlich, wie sicher das Ergebnis ist und was offen bleibt.
+
+Probier das gleich an der Aufgabe mit dem mangelhaften Bericht aus. Dort hat jemand am Bach so ziemlich alles falsch gemacht, was man falsch machen kann. Such vier Fehler und überlege zu jedem, wie du es besser machen würdest.

@@ -27,7 +27,7 @@ export default function LibraryPage() {
   return (
     <Page title="Mein Bereich">
       <div className="grid" style={{ '--min': '190px' } as React.CSSProperties}>
-        <a className="card row" href="#/ueben"><Icon n="cards" />Üben</a><a className="card row" href="#/kalender"><Icon n="calendar" />Lernkalender</a><a className="card row" href="#/einstellungen"><Icon n="gear" />Einstellungen und Backup</a>
+        <a className="card row" href="#/ueben"><Icon n="cards" />Üben</a><a className="card row" href="#/hoeren"><Icon n="sound" />Hören</a><a className="card row" href="#/kalender"><Icon n="calendar" />Lernkalender</a><a className="card row" href="#/einstellungen"><Icon n="gear" />Einstellungen und Backup</a>
       </div>
       <Seg label="Bereich" value={tab} onChange={setTab} options={[['stand', 'Fortschritt'], ['fav', 'Favoriten'], ['merk', 'Merksätze'], ['note', 'Notizen'], ['mark', 'Markierungen'], ['hist', 'Verlauf']]} />
       {tab === 'stand' && <>

@@ -1,0 +1,47 @@
+## Aylin und Ben
+Aylin ist zwanzig und legt einmalig fünftausend Euro an. Ben wartet, bis er vierzig ist, und legt dann zehntausend Euro an, also doppelt so viel. Beide bekommen jedes Jahr vier Prozent Zinsen und lassen alles liegen, bis sie sechzig sind. Wer hat am Ende mehr?
+
+Die Antwort überrascht viele. Merk dir deinen Tipp, wir kommen darauf zurück. Klären wir erst, warum man für Geld überhaupt Geld bekommt.
+
+Wer sein Geld verleiht, kann es in dieser Zeit nicht selbst benutzen. Außerdem trägt er ein Risiko. Dafür bekommt er einen Preis, und dieser Preis heißt Zinsen. Bringst du Geld zur Bank, leihst du es ihr. Nimmst du einen Kredit auf, ist es umgekehrt, und du zahlst.
+
+## Zinsen auf Zinsen
+Der Geldbetrag, der verzinst wird, heißt Kapital. Der Zinssatz sagt, welcher Anteil davon in einer bestimmten Zeit dazukommt. Meist ist ein Jahr gemeint. Achte darauf wirklich. Ein Prozent im Monat ist viel mehr als ein Prozent im Jahr.
+
+Nehmen wir tausend Euro zu zehn Prozent. So hohe Zinsen bekommst du kaum irgendwo, aber die Zahlen sind angenehm. Nach einem Jahr gibt es hundert Euro. Nun hast du zwei Möglichkeiten.
+
+Möglichkeit eins, du nimmst die hundert Euro heraus und legst sie in einen Umschlag. Dann werden im nächsten Jahr wieder nur die tausend verzinst. Jedes Jahr kommen hundert Euro dazu. Das ist lineares Wachstum, immer derselbe Schritt.
+
+Möglichkeit zwei, du lässt alles auf dem Konto. Wie viel kommt dann im zweiten Jahr dazu?
+[pause]
+Hundertzehn Euro. Denn jetzt werden elfhundert Euro verzinst, und zehn Prozent davon sind hundertzehn. Du hast tausendzweihundertzehn Euro. Die zehn Euro Unterschied sind Zinsen auf die Zinsen, der sogenannte Zinseszins.
+
+Zehn Euro klingen harmlos. Aber der Vorsprung wächst jedes Jahr schneller, denn hier wird immer mit demselben Faktor malgenommen. Bei zehn Prozent ist dieser Faktor eins Komma eins. Er heißt Zinsfaktor. Für mehrere Jahre rechnest du Anfangskapital mal Zinsfaktor hoch Anzahl der Jahre. Das ist exponentielles Wachstum.
+
+## Der Fehler beim Zurückrechnen
+Daraus folgt eine typische Falle. Ein Betrag ist in zwei Jahren um einundzwanzig Prozent gewachsen, und die Zinsen blieben auf dem Konto. Wie hoch war der jährliche Zinssatz?
+[pause]
+Wer einfach halbiert, sagt zehn Komma fünf. Richtig sind zehn Prozent. Aus tausend wurden nämlich tausendzweihundertzehn, genau unser Beispiel. Zinsfaktoren werden multipliziert. Deshalb darfst du die Prozente nicht durch die Jahre teilen. Du ziehst bei zwei Jahren die Quadratwurzel aus dem Gesamtfaktor. Die Wurzel aus eins Komma zwei eins ist eins Komma eins.
+
+Für schnelle Schätzungen gibt es eine hübsche Regel. Teile zweiundsiebzig durch die Prozentzahl, dann weißt du ungefähr, in wie vielen Jahren sich ein Kapital verdoppelt. Bei vier Prozent sind das achtzehn Jahre.
+
+Jetzt kannst du das Rätsel lösen. Aylins Geld verdoppelt sich in rund achtzehn Jahren. Wenn Ben mit vierzig seine zehntausend Euro einzahlt, hat Aylin schon knapp elftausend. Ab da wachsen beide gleich schnell in Prozent, und sie bleibt vorn. Am Ende hat sie rund vierundzwanzigtausend Euro, Ben knapp zweiundzwanzigtausend. Nicht der größere Betrag hat gewonnen, sondern die längere Zeit.
+
+## Dasselbe Spiel mit Schulden
+Beim Kredit arbeitet dieser Mechanismus gegen dich. Du leihst dir tausend Euro zu zehn Prozent und zahlst am Ende jedes Jahres dreihundert zurück. Man könnte denken, nach dem ersten Jahr sind noch siebenhundert Euro offen.
+
+Leider nicht. Zuerst sind die Zinsen fällig, das sind hundert Euro. Von deinen dreihundert bleiben also nur zweihundert, um die Schuld zu verkleinern. Dieser Teil heißt Tilgung. Es sind noch achthundert Euro offen, das ist die Restschuld.
+
+Im zweiten Jahr zahlst du nur noch Zinsen auf achthundert, also achtzig Euro. Damit bleiben von deiner Rate zweihundertzwanzig für die Tilgung. Die Restschuld sinkt auf fünfhundertachtzig. Siehst du das Muster? Die Rate bleibt gleich, aber der Zinsteil schrumpft und die Tilgung wächst. Es geht langsam los und wird dann schneller.
+
+Was wäre, wenn du nur hundert Euro im Jahr zahlst? Dann deckt die Rate genau die Zinsen. Die Tilgung ist null, und die Schuld bleibt für immer bei tausend Euro. Die Rate muss also größer sein als die Zinsen des ersten Jahres.
+
+## Bevor du unterschreibst
+Werbung nennt gern nur die kleine Monatsrate. Fünfundzwanzig Euro im Monat klingt nach fast nichts. Über drei Jahre sind das aber neunhundert Euro. Kostet das Gerät bar siebenhundertfünfzig, zahlst du hundertfünfzig Euro mehr.
+
+Ein Kredit ist deshalb nicht automatisch schlecht. Er kann sinnvoll sein, etwa für eine Ausbildung oder eine Wohnung. Aber rechne vorher die Gesamtsumme aus. Zum Vergleichen hilft der effektive Jahreszins, weil er auch weitere vorgeschriebene Kosten berücksichtigt. Und frag dich, ob du die Rate auch dann zahlen kannst, wenn etwas dazwischenkommt.
+
+## Kurz zusammengefasst
+Ohne Zinseszins kommt jedes Jahr derselbe Betrag dazu, mit Zinseszins wird jedes Jahr mit demselben Faktor multipliziert. Zeit wirkt dabei oft stärker als ein höherer Startbetrag. Bei einem Kredit besteht die Rate aus Zinsen und Tilgung, und nur die Tilgung verkleinert die Schuld.
+
+Geh jetzt in der Lektion zum Modell und schalte auf Kredit tilgen. Senke die Rate Stück für Stück und beobachte, wie lange es dauert. Danach rechnest du die Aufgabe zum zweiten Kreditjahr. Sie läuft genauso ab wie unser Beispiel.

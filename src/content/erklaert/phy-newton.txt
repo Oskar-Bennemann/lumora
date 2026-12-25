@@ -1,0 +1,50 @@
+## Der Puck und die Kiste
+Schieb eine Kiste über Asphalt und lass sie los. Sie bleibt sofort stehen. Stoß einen Puck übers Eis, und er gleitet und gleitet. Zwei Gegenstände, ein Schubs, zwei völlig verschiedene Ergebnisse. Welcher von beiden zeigt dir, wie Bewegung wirklich funktioniert?
+
+Lange Zeit glaubte man der Kiste. Man dachte, wer sich bewegen will, braucht ständig eine Kraft. Das fühlt sich ja auch richtig an. Isaac Newton erklärte es sechzehnhundertsiebenundachtzig genau andersherum. Die Kiste bleibt nicht stehen, weil eine Kraft fehlt. Sie bleibt stehen, weil eine Kraft da ist, nämlich die Reibung. Dem Puck kommt fast keine Reibung in die Quere, also macht er einfach weiter.
+
+Das ist Newtons erstes Gesetz. Wenn sich alle Kräfte auf einen Körper zusammen aufheben, dann ändert sich seine Geschwindigkeit nicht. Steht er, bleibt er stehen. Fährt er, fährt er geradeaus und gleich schnell weiter. Diese Eigenschaft heißt Trägheit. Du spürst sie im bremsenden Bus. Dich zieht nichts nach vorn, dein Körper behält nur sein Tempo, während der Bus langsamer wird.
+
+## Wie viel ändert sich?
+Eine Kraft hält eine Bewegung also nicht am Leben, sie verändert sie. Aber wie stark? Das hängt von zwei Dingen ab. Ziehst du doppelt so kräftig, wird ein Wagen doppelt so stark beschleunigt. Ist er doppelt so schwer, nur halb so stark. Zusammengefasst heißt das: Kraft gleich Masse mal Beschleunigung.
+
+Nehmen wir einen Schlitten mit einem Kind darauf, zusammen vierzig Kilogramm. Du ziehst waagerecht mit sechzig Newton, die Reibung hält mit zwanzig Newton dagegen. Wie stark beschleunigt der Schlitten?
+
+[pause]
+
+Zuerst fasst du die Kräfte zusammen. Sechzig nach vorn, zwanzig nach hinten, es bleiben vierzig Newton. Die teilst du durch vierzig Kilogramm, und du erhältst einen Meter pro Sekunde Quadrat. Der Schlitten wird also in jeder Sekunde um einen Meter pro Sekunde schneller.
+
+Wer nur mit den sechzig Newton rechnet, bekommt eins Komma fünf heraus und hat die Reibung vergessen. Das ist der häufigste Fehler bei diesem Gesetz. Mit Kraft ist immer die Summe aller Kräfte gemeint, nicht die eine, die im Text zuerst auftaucht.
+
+Und wenn der Schlitten nach einer Weile gleichmäßig läuft? Dann ist die Beschleunigung null, und du ziehst nur noch genauso stark, wie die Reibung bremst.
+
+## Kräfte gibt es nur zu zweit
+Nun kommt das Gesetz, das am häufigsten falsch verstanden wird. Stell dich auf Rollschuhe und drück gegen eine Wand. Du rollst rückwärts. Aber wer hat dich geschoben? Die Wand. Du übst eine Kraft auf sie aus, und sie übt eine gleich große Kraft auf dich aus, nur in die andere Richtung.
+
+So fliegt auch eine Rakete. Sie drückt heißes Gas nach hinten weg, und das Gas drückt die Rakete nach vorn. Luft zum Abstoßen braucht sie dafür nicht. Deshalb klappt das auch im leeren Weltall.
+
+Jetzt eine Frage, bei der viele hereinfallen. Ein Buch liegt auf dem Tisch. Die Erde zieht es nach unten, der Tisch drückt es nach oben. Sind das Kraft und Gegenkraft im Sinne von Newtons drittem Gesetz?
+
+[pause]
+
+Nein. Beide Kräfte greifen am selben Körper an, am Buch. Das ist ein Kräftegleichgewicht. Kraft und Gegenkraft wirken immer auf zwei verschiedene Körper. Der Trick ist ganz einfach, du tauschst im Satz die beiden Namen. Die Erde zieht am Buch, also zieht das Buch an der Erde. Das ist das richtige Paar.
+
+## Ab auf den Hang
+Setzen wir den Schlitten jetzt oben auf einen vereisten Hang und nehmen an, dass er ohne Reibung gleitet. Niemand zieht mehr, und trotzdem wird er schneller. Die Schwerkraft zeigt aber doch senkrecht nach unten und nicht den Hang entlang?
+
+Hier hilft ein Kunstgriff. Du darfst eine Kraft gedanklich in zwei Teile zerlegen, die zusammen dasselbe bewirken. Ein Teil zeigt den Hang hinunter, das ist die Hangabtriebskraft. Sie macht den Schlitten schneller. Der andere Teil drückt ihn senkrecht auf den Schnee, das ist die Normalkraft.
+
+Wie groß der erste Teil ist, bestimmt der Neigungswinkel. Hangabtriebskraft gleich Gewichtskraft mal Sinus des Winkels. Auf flachem Boden ist der Sinus null, da schiebt nichts. Bei einer senkrechten Wand ist er eins, da fällt der Schlitten frei. Mit diesen beiden Grenzfällen kannst du dir jederzeit selbst klarmachen, ob Sinus oder Kosinus hingehört.
+
+Rechnen wir mit dreißig Grad, da ist der Sinus genau ein halb. Vierzig Kilogramm wiegen rund vierhundert Newton. Die Hälfte davon, also rund zweihundert Newton, treibt den Schlitten an. Geteilt durch vierzig Kilogramm sind das rund fünf Meter pro Sekunde Quadrat.
+
+Und was wäre, wenn noch ein zweites Kind aufsteigt und die Masse doppelt so groß ist?
+
+[pause]
+
+Dann ist die treibende Kraft doppelt so groß, aber der Schlitten ist auch doppelt so träge. Die Beschleunigung bleibt gleich. Aus demselben Grund fallen im luftleeren Raum alle Körper gleich schnell.
+
+## Drei Sätze und ein Schritt
+Ohne resultierende Kraft ändert sich keine Geschwindigkeit. Mit einer resultierenden Kraft gilt Kraft gleich Masse mal Beschleunigung. Und Kräfte treten immer paarweise auf, an zwei verschiedenen Körpern.
+
+Geh jetzt zum Modell mit der geneigten Ebene. Verkleinere den Winkel ganz langsam, bis der Körper liegen bleibt, und überlege, welche beiden Kräfte sich dort gerade die Waage halten. Nimm dir danach die Aufgabe mit der Kiste auf der Rampe vor.

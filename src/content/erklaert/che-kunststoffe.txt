@@ -1,0 +1,46 @@
+## Ein Topf voller Spaghetti
+Beginnen wir mit etwas, das gar kein Kunststoff ist. Du hast einen Topf mit langen, weichen Spaghetti. Wenn du an einer Nudel ziehst, gleitet sie an den anderen vorbei und lässt sich herausziehen. Jetzt stell dir vor, jemand hätte die Nudeln an ganz vielen Stellen fest miteinander verklebt. Dann bewegt sich nichts mehr. Und wenn sie nur an wenigen Stellen verbunden wären, könntest du das Knäuel dehnen, aber nicht auseinanderziehen.
+
+Damit hast du die drei großen Kunststoffarten schon verstanden. Eine Einkaufstüte, ein Topfgriff und ein Gummiband verhalten sich völlig verschieden. Alle drei bestehen aus sehr langen Molekülen. Es kommt nur darauf an, wie die Ketten verbunden sind.
+
+## Lose, eng oder locker verknüpft
+Bei einem Thermoplast liegen die Ketten lose nebeneinander, wie die normalen Spaghetti. Wird es warm, gleiten sie aneinander vorbei, und der Stoff wird weich. Beim Abkühlen wird er wieder fest. Das kann man wiederholen. Deshalb lassen sich solche Kunststoffe einschmelzen und neu formen. Die Einkaufstüte ist so ein Fall.
+
+Ein Duroplast ist engmaschig vernetzt. Zwischen den Ketten sitzen richtige Elektronenpaarbindungen, das ganze Stück ist fast ein einziges Riesenmolekül. Beim Erwärmen bleibt es hart. Wird es viel zu heiß, zersetzt es sich, aber es schmilzt nicht. Das ist der Topfgriff.
+
+Ein Elastomer hat nur wenige Verbindungsstellen. Die Ketten liegen geknäuelt da und strecken sich, wenn du ziehst. Lässt du los, knäueln sie sich wieder zusammen. So verhält sich das Gummiband.
+
+Kleine Frage dazu. Warum kann man einen kaputten Topfgriff nicht einfach einschmelzen und daraus einen neuen machen?
+
+[pause]
+
+Weil die engen Bindungen zwischen den Ketten das Gleiten verhindern. Bevor etwas flüssig wird, brechen Bindungen, und das Material ist zerstört.
+
+## Wie die Ketten entstehen
+Woher kommen diese langen Moleküle? Sie werden aus vielen kleinen zusammengesetzt. Das kleine Molekül heißt Monomer, das große Polymer. Dafür gibt es zwei Wege, und du erkennst sie am Monomer.
+
+Der erste Weg heißt Polymerisation. Dafür braucht das Monomer eine Doppelbindung zwischen zwei Kohlenstoffatomen. Nimm Ethen, das ist ein Gas. Eine der beiden Bindungen öffnet sich, und mit den frei gewordenen Elektronen greift jedes Molekül nach seinen Nachbarn. So wächst eine Kette, und fertig ist Polyethylen. Abgespalten wird dabei nichts.
+
+Das kann man sogar nachrechnen. Ein Ethenmolekül hat die molare Masse achtundzwanzig Gramm pro Mol. Hängst du tausend davon aneinander, hat die Kette achtundzwanzigtausend. Es geht ja nichts verloren.
+
+Der zweite Weg heißt Polykondensation. Hier hat jedes Monomer zwei funktionelle Gruppen, also gewissermaßen zwei Hände. Eine Säure mit zwei Carboxygruppen und ein Alkohol mit zwei Hydroxygruppen fassen sich an. Bei jeder Verknüpfung wird ein kleines Molekül frei, meist Wasser. So entsteht Polyester, zum Beispiel für Getränkeflaschen. Nimmt man statt des Alkohols ein Amin mit zwei Aminogruppen, erhält man Polyamid, etwa Nylon.
+
+Was würde passieren, wenn jedes Molekül nur eine Hand hätte?
+
+[pause]
+
+Dann wäre nach dem ersten Händedruck Schluss. Es entstünde ein gewöhnlicher kleiner Ester und keine Kette. Und falls manche Moleküle drei Hände haben, kann ein Netz entstehen. Das führt zurück zu den Duroplasten.
+
+## Was der Bau mit dem Abfall zu tun hat
+Kunststoffe sind leicht, billig und haltbar. Leider bleiben sie auch haltbar, wenn sie in der Natur landen. Weltweit werden nach Zahlen von zweitausendzweiundzwanzig nur rund neun Prozent der Kunststoffabfälle recycelt.
+
+Mit dem Bau der Moleküle kannst du begründen, was geht und was nicht. Einschmelzen klappt nur bei Thermoplasten, und die Sorten müssen sauber getrennt sein. Dabei hilft die Dichte. Polyethylen schwimmt auf Wasser, das Material der Getränkeflaschen geht unter. Polyester kann man außerdem wieder in seine Bausteine zerlegen, denn Wasser kann an den Estergruppen angreifen. Beim Polyethylen fehlt so eine Stelle in der Kette.
+
+An erster Stelle steht im deutschen Kreislaufwirtschaftsgesetz aber etwas anderes, nämlich Vermeiden. Danach kommt Wiederverwenden, erst dann Recycling. Danach folgt vor allem das Verbrennen mit Nutzung der Energie, ganz am Ende die Deponie.
+
+Ein Wort führt besonders oft in die Irre, und zwar Biokunststoff. Es kann bedeuten, dass der Rohstoff aus Pflanzen stammt. Es kann auch bedeuten, dass Mikroorganismen den Stoff abbauen können. Das sind zwei verschiedene Eigenschaften. Polyethylen aus Zuckerrohr hat dieselben Moleküle wie das aus Erdöl und verrottet genauso wenig. Polymilchsäure wird zügig nur in einer industriellen Kompostanlage abgebaut, im Wald dagegen sehr langsam.
+
+## Der rote Faden
+Fast alles in diesem Thema läuft auf eine Frage hinaus. Wie sind die Ketten gebaut und verbunden? Lose Ketten schmelzen, enge Netze bleiben hart, lockere Netze federn zurück. Bei der Polymerisation öffnen sich Doppelbindungen, bei der Polykondensation wird ein kleines Molekül frei.
+
+Probier jetzt in der Lektion das Kettenmodell aus. Erwärme erst den Thermoplast und dann den Duroplast, und achte darauf, welche Ketten sich gegeneinander verschieben. Danach passt die Aufgabe, in der du drei Kunststoffsorten nur mit Wasser und Salzlösung trennst.

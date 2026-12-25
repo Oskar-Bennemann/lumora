@@ -1,0 +1,47 @@
+## Vier Gläser ohne Etikett
+Im Chemieraum stehen vier Gläser mit weißem Pulver. Die Etiketten sind abgefallen und liegen daneben. Darauf steht Natriumchlorid, Natriumcarbonat, Natriumsulfat und Kaliumbromid. Du darfst nichts probieren, und mit den Augen kommst du nicht weiter. Welches Etikett gehört auf welches Glas?
+
+Wir gehen den Fall Schritt für Schritt durch. Jedes dieser Salze besteht aus zwei Sorten von Ionen. Das positive Ion stammt hier von einem Metall, das negative ist zum Beispiel Chlorid oder Sulfat. Wer beide kennt, kennt das Salz. Also brauchen wir Versuche, die jeweils eine Sorte verraten.
+
+## Die Flamme als erster Hinweis
+Zuerst kommt eine Vorprobe, die schnell geht. Du hältst ein wenig Pulver an einem sauber ausgeglühten Magnesiastäbchen in die Brennerflamme. Drei Gläser färben sie gelb, ein Glas färbt sie violett.
+
+Die Farbe kommt aus der Elektronenhülle. Durch die Hitze springen Außenelektronen auf ein höheres Energieniveau. Wenn sie zurückfallen, geben sie die Energie als Licht ab. Die Abstände der Niveaus sind bei jedem Element anders, darum ist es auch das Licht. Natrium leuchtet gelb, Kalium violett, Calcium ziegelrot, Barium fahlgrün.
+
+Das violette Glas enthält also Kalium. Von unseren vier Etiketten passt nur Kaliumbromid. Das erste Glas scheint gelöst.
+
+Aber Vorsicht. Schon Spuren von Natrium färben die Flamme kräftig gelb und überdecken das schwache Violett. Ein blaues Cobaltglas vor dem Auge hält das gelbe Licht zurück. Deshalb ist die Flamme ein Hinweis und noch kein sicherer Beweis.
+
+## Wenn plötzlich etwas ausfällt
+Bei den drei übrigen Gläsern ist das Metall überall Natrium. Jetzt müssen wir das negative Ion finden. Dafür gibt es einen eleganten Trick. Man gibt ein Ion dazu, das mit dem gesuchten ein schwer lösliches Salz bildet. Sobald sich die beiden treffen, trübt sich die Lösung, und ein Feststoff fällt aus. Man nennt ihn Niederschlag.
+
+Chlorid, Bromid und Iodid findest du mit Silbernitrat. Silberchlorid ist weiß, Silberbromid gelblich weiß, Silberiodid gelb. Weil sich die Farben ähneln, prüft man mit Ammoniaklösung nach. Silberchlorid löst sich schon in verdünnter, Silberbromid nur in konzentrierter, Silberiodid gar nicht.
+
+Sulfat findest du mit Bariumchlorid, es entsteht weißes Bariumsulfat. Und bei Carbonat gehst du anders vor. Du gibst Säure darauf, es schäumt, und das Gas leitest du in klares Kalkwasser. Wird es trüb, war das Gas Kohlenstoffdioxid.
+
+Ein Glas schäumt mit Salzsäure und trübt das Kalkwasser. Das ist Natriumcarbonat. Ein anderes gibt mit Bariumchlorid einen weißen Niederschlag, also Natriumsulfat. Bleibt noch ein Glas. Kannst du jetzt einfach das letzte Etikett aufkleben?
+
+[pause]
+
+Besser nicht. Vielleicht hat jemand ein fünftes Pulver dazugestellt. Zu jedem Ergebnis gehört eine Bestätigung. Also prüfst du auch das letzte Glas mit Silbernitrat. Erst wenn ein weißer Niederschlag kommt, der sich in verdünnter Ammoniaklösung löst, ist es Natriumchlorid.
+
+## Die Falle mit der Säure
+Bevor man Silbernitrat oder Bariumchlorid zugibt, säuert man die Probe an. Warum der Umweg? Weil auch Carbonat mit Silber und mit Barium helle Niederschläge bildet. Ohne Säure könntest du Carbonat für Sulfat halten. Die Säure zersetzt das Carbonat vorher, und die Störung ist weg.
+
+Nun sucht jemand Chlorid in einem Mineralwasser. Er säuert mit Salzsäure an, gibt Silbernitrat dazu und sieht einen weißen Niederschlag. Er ruft, das Chlorid sei nachgewiesen. Was ist schiefgelaufen?
+
+[pause]
+
+Salzsäure enthält selbst Chlorid-Ionen. Er hat also seine eigene Säure nachgewiesen. Mit destilliertem Wasser statt Mineralwasser wäre dasselbe passiert. Genau dafür macht man eine Blindprobe. Reagiert schon das reine Wasser, stimmt etwas mit den Chemikalien oder dem Vorgehen nicht.
+
+Die Regel dazu ist kurz. Die Säure darf das gesuchte Ion nicht mitbringen. Für Chlorid, Bromid und Iodid nimmst du Salpetersäure. Für Sulfat nimmst du Salzsäure, auf keinen Fall Schwefelsäure.
+
+Und noch etwas gehört zur Ehrlichkeit im Labor. Wenn nichts zu sehen ist, heißt das nur, dass das Ion nicht nachweisbar ist. Vielleicht ist trotzdem ein wenig davon da, nur unterhalb der Nachweisgrenze.
+
+## Farben, die eine Grenze zeigen
+Neben Flamme und Niederschlag gibt es Indikatoren. Das sind Farbstoffe, die beim p-H-Wert umschlagen, jeder in seinem eigenen Bereich. Phenolphthalein ist zum Beispiel bis etwa acht farblos und wird erst darüber rosaviolett. Farblos heißt deshalb nicht automatisch sauer. Die Lösung kann auch neutral oder schwach basisch sein. Erst mehrere Indikatoren zusammen grenzen den Wert ein.
+
+## Der Fall ist gelöst
+Alle vier Etiketten kleben wieder. Die Flamme hat uns einen Hinweis auf das Metall gegeben. Fällung und Gasentwicklung haben das negative Ion verraten. Die passende Säure hat Störungen beseitigt, und für jeden Versuch haben wir eine frische kleine Portion genommen, damit sich nichts vermischt.
+
+Jetzt bist du an der Reihe. In den Aufgaben wartet ein weißes Pulver, das die Flamme gelb und durch das Cobaltglas violett färbt. Schreib dir zuerst auf, was jeder einzelne Versuch sagt, und setze das Salz danach zusammen.

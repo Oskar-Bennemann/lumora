@@ -1,0 +1,49 @@
+## Du siehst gerade nichts
+Du hörst mir gerade nur zu. Du siehst keine fette Schrift, keine bunten Kästen, keine Abstände. Und trotzdem merkst du hoffentlich, wo ein neuer Abschnitt beginnt. Wie würde das ein Vorleseprogramm machen, das eine Webseite vorträgt? Woher weiß es, was eine Überschrift ist?
+
+Nehmen wir an, jemand hat in einer Facharbeit eine Zeile groß und fett gemacht. Für Sehende ist das eindeutig eine Überschrift. Für das Programm ist es ein gewöhnlicher Satz in dicken Buchstaben. Es liest ihn vor wie alles andere. Auch ein Inhaltsverzeichnis kann es daraus nicht bauen, denn niemand hat ihm gesagt, welche Aufgabe die Zeile hat.
+
+## Schilder statt Schminke
+Genau das leistet eine Auszeichnungssprache. Auf Englisch heißt sie [en]markup language[/en]. Du klebst an jeden Teil des Textes ein unsichtbares Schild. Auf dem einen steht Überschrift, auf dem nächsten Absatz, auf dem dritten Listenpunkt. Du sagst also, was etwas ist. Wie es aussieht, wird woanders entschieden.
+
+Bekannt sind vier solche Sprachen. H-T-M-L ist für Webseiten da. Markdown nimmt man für schnelle Notizen, La-Tech für wissenschaftliche Texte mit Formeln. Mit X-M-L tauscht man Daten aus, und dort denkt man sich die Schilder selbst passend aus.
+
+Eine Programmiersprache ist das nicht. In Python kannst du sagen, wiederhole das zehnmal. In H-T-M-L geht so etwas nicht. Die Sprache beschreibt nur, sie führt nichts aus.
+
+## Schachteln in Schachteln
+Bauen wir im Kopf eine kleine Seite über einen Schulgarten. Das Fachwort für so ein Schild kommt aus dem Englischen, es heißt [en]tag[/en]. Meist gibt es zwei davon, eins zum Öffnen und eins zum Schließen. Dazwischen steht der Inhalt. Alles zusammen ist ein Element.
+
+Zuerst kommt die Überschrift, unser Schulgarten. Danach ein Absatz mit dem Satz, die Garten-A-G pflegt drei Beete. Das Wort Garten-A-G soll betont sein. Also öffnest du den Absatz, darin öffnest du die Betonung, und dann schreibst du das Wort. Was musst du jetzt zuerst schließen, den Absatz oder die Betonung?
+
+[pause]
+
+Die Betonung. Denk an Schachteln. Die kleine liegt in der großen, also muss die kleine zu sein, bevor du den großen Deckel schließt. Was zuletzt geöffnet wurde, wird zuerst geschlossen. Schließt man über Kreuz, versucht der Browser, den Fehler zu reparieren. Was dabei herauskommt, lässt sich schwer vorhersagen.
+
+Manche Schilder brauchen eine Zusatzangabe, ein Attribut. Bei einem Hyperlink ist das zum Beispiel die Adresse, zu der er führt. Liegt die Zielseite im selben Ordner, reicht der Dateiname. Das nennt man einen relativen Verweis. Er hat einen großen Vorteil. Verschiebst du den ganzen Ordner auf einen anderen Computer, funktioniert er weiter.
+
+Nun soll unsere Seite noch erklären, wie man aussät. Erde lockern, Samen einlegen, angießen. Tippst du die Nummern selbst davor oder überlässt du sie dem Browser?
+
+[pause]
+
+Überlass sie dem Browser. Du zeichnest die drei Punkte als nummerierte Liste aus. Fällt dir später ein vierter Schritt für die Mitte ein, zählt der Browser von allein richtig. Von Hand müsstest du alles Folgende ändern. Ist die Reihenfolge egal, nimmst du eine Aufzählung ohne Nummern.
+
+## Das Kleid wechselt, der Inhalt bleibt
+Und wie wird die Überschrift jetzt grün? Dafür gibt es eine zweite Sprache, C-S-S. Dort steht eine Regel wie, alle Überschriften der zweiten Ebene sind dunkelgrün. H-T-M-L sagt, was etwas ist. C-S-S sagt, wie es aussieht.
+
+Warum der Umweg? Stell dir hundert Überschriften vor, die plötzlich blau sein sollen. Mit einer Regel änderst du eine einzige Stelle, und alle sind gleich. Außerdem kann derselbe Inhalt auf dem Handy anders aussehen als auf Papier.
+
+Der typische Fehler dreht das um. Man wählt eine Überschrift dritter Ebene, weil ihre Schriftgröße gerade hübsch ist. Damit wird die Gliederung falsch. Die Ebene richtet sich nach der Bedeutung, und du überspringst keine. Um die Größe kümmert sich C-S-S.
+
+## Eine Seite für alle
+Jetzt zurück zum Vorleseprogramm. Mit echten Überschriften kann es von Abschnitt zu Abschnitt springen. Bei einer echten Liste nennt es die Zahl der Punkte. Damit bist du beim Thema Barrierefreiheit. Alle sollen ein Dokument nutzen können, auch wer wenig sieht oder keine Maus bedient.
+
+Zwei Dinge kommen noch dazu. Ein Bild braucht einen Alternativtext, der es ersetzt, wenn man es nicht sehen kann. Zum Beispiel, Hochbeet mit blühenden Bohnen. Und ein Link braucht einen verständlichen Text. Manche lassen sich nur die Links einer Seite vorlesen. Was hören sie, wenn unter jedem Kurs ein Link namens hier steht?
+
+[pause]
+
+Sie hören hier, hier, hier. Damit kann niemand etwas anfangen. Der Text zum Kurs Robotik anmelden sagt dagegen sofort, wohin es geht. Und das hilft auch allen, die sehen können. Suchmaschinen werten Überschriften und Alternativtexte ebenfalls aus.
+
+## Was du behalten solltest
+Eine Auszeichnungssprache sagt, welche Aufgabe ein Textteil hat. Was zuletzt geöffnet wurde, wird zuerst geschlossen. Struktur gehört in H-T-M-L, Aussehen in C-S-S. Und eine saubere Struktur ist schon die halbe Barrierefreiheit.
+
+Nimm dir jetzt in der Lektion die Aufgabe mit dem Fehler im Quelltext vor. Dort sind in einer kurzen Seite über eine Klassenfahrt drei Fehler versteckt. Geh jedes Schild einzeln durch und such seinen Partner. Beim Bild frag dich, was jemand hört, der es nicht sieht.

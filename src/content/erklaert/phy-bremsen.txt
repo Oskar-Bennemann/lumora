@@ -1,0 +1,53 @@
+## Dreizehn Meter
+Stell dir eine Straße in einem Wohngebiet vor. Dreizehn Meter vor einem Auto läuft plötzlich ein Kind auf die Fahrbahn. Fährt das Auto dreißig, kommt es auf trockener Straße gerade noch zum Stehen. Und bei fünfzig?
+
+Jetzt würden die meisten sagen, dann trifft es das Kind eben noch ein bisschen, langsam, mit dem letzten Rest Schwung. Die Wahrheit ist eine andere. Bei fünfzig hat der Fahrer an dieser Stelle noch nicht einmal angefangen zu bremsen. Das Auto ist noch genauso schnell wie vorher.
+
+Wie kann das sein, bei nur zwanzig Kilometern pro Stunde Unterschied? Das schauen wir uns jetzt in Ruhe an. Du brauchst dafür fast nur gesunden Menschenverstand und eine einzige wichtige Idee.
+
+## Erst reagieren, dann bremsen
+Niemand bremst in dem Moment, in dem die Gefahr auftaucht. Du musst sie erst erkennen, dich entscheiden und den Fuß vom Gas auf die Bremse setzen. Das dauert, oft rechnet man mit einer Sekunde. In dieser Sekunde fährt das Auto einfach weiter, völlig ungebremst. Die Strecke, die dabei zusammenkommt, heißt Reaktionsweg.
+
+Danach erst beginnt der Bremsweg, also die Strecke vom Tritt auf die Bremse bis zum Stillstand. Beide zusammen ergeben den Anhalteweg.
+
+Rechnen wir das einmal mit bequemen Zahlen. Ein Auto fährt zehn Meter pro Sekunde, das sind sechsunddreißig Kilometer pro Stunde. In einer Sekunde Reaktionszeit legt es zehn Meter zurück. Bei doppeltem Tempo sind es zwanzig Meter. Doppelt so schnell, doppelt so weit, das ist nicht überraschend.
+
+Bei fünfzig Kilometern pro Stunde kommen auf diese Weise knapp vierzehn Meter zusammen. Und da hast du schon die Antwort auf unser Rätsel. Das Kind war dreizehn Meter entfernt.
+
+## Warum der Bremsweg so stark wächst
+Nun zur Bremsphase. Wie kräftig ein Auto langsamer wird, beschreibt die Bremsverzögerung. Sagen wir, unser Auto verliert in jeder Sekunde fünf Meter pro Sekunde an Tempo. Aus zehn Metern pro Sekunde steht es dann nach zwei Sekunden. Im Mittel war es dabei halb so schnell wie am Anfang, also fünf Meter pro Sekunde. Zwei Sekunden mal fünf Meter pro Sekunde, das macht zehn Meter Bremsweg.
+
+Jetzt verdoppeln wir das Tempo auf zwanzig Meter pro Sekunde. Was meinst du, wie lang wird der Bremsweg?
+
+[pause]
+
+Es sind vierzig Meter, nicht zwanzig. Schau mal, warum. Das Auto braucht nun doppelt so lange, bis es steht, nämlich vier Sekunden. Und in dieser doppelten Zeit ist es auch noch im Mittel doppelt so schnell unterwegs. Zweimal doppelt ergibt vierfach.
+
+Genau das steckt in der Formel. Der Bremsweg ist die Geschwindigkeit zum Quadrat, geteilt durch das Doppelte der Bremsverzögerung. Das kleine Wort Quadrat ist die wichtige Idee dieser ganzen Lektion. Beim Reaktionsweg gibt es kein Quadrat, beim Bremsweg schon.
+
+Eine Falle lauert hier fast immer. Die Geschwindigkeit muss in Metern pro Sekunde in die Formel, also teilst du die Kilometer pro Stunde durch drei Komma sechs. Vergisst du das bei fünfzig, bekommst du einen Bremsweg, der fast dreizehnmal zu lang ist. Wenn dein Auto also auf trockener Straße nach hundertfünfzig Metern noch rollt, schau zuerst auf die Einheit.
+
+## Was das Auto wirklich festhält
+Du könntest denken, die Bremse hält das Auto an. Sie hält aber nur die Räder zurück. Abgebremst wird das Auto durch die Kraft zwischen Reifen und Straße. Und die ist begrenzt durch die Haftreibung. Auf trockener Straße sind etwa acht Meter pro Sekunde Tempoverlust in jeder Sekunde drin, auf Schnee nur etwa zwei.
+
+Hier kommt eine Frage zum Mitdenken. Ein schweres und ein leichtes Auto bremsen voll, gleiches Tempo, gleiche Straße, gleich gute Reifen. Wer steht früher?
+
+[pause]
+
+Beide brauchen denselben Weg. Das schwere Auto benötigt zwar mehr Kraft, aber seine Räder werden auch stärker auf die Straße gedrückt. Beides gleicht sich aus. Das gilt allerdings nur, solange die Bremsanlage genug Kraft aufbringt. Bei einem überladenen Wagen oder heißen Bremsen ist das nicht mehr sicher.
+
+## Wenn der Weg nicht reicht
+Manchmal steht da eine Wand, und zum Bremsen ist kein Platz mehr. Dann muss die ganze Bewegung auf einem winzigen Stück enden. Und hier hilft dieselbe Überlegung wie vorhin, nur umgekehrt gelesen. Je kürzer der Weg, desto größer die Kraft.
+
+Ein Mensch mit Gurt wird bei einem Aufprall mit fünfzig vielleicht auf sechzig Zentimetern abgebremst. Der vordere Teil des Autos drückt sich zusammen, und der Gurt sorgt dafür, dass der Körper diesen Weg mitmacht. Ohne Gurt fliegt der Körper weiter, weil er träge ist, und stoppt erst am Lenkrad oder an der Scheibe. Das sind vielleicht fünf Zentimeter.
+
+Wie viel größer ist dann die Kraft?
+
+[pause]
+
+Der Weg ist nur noch ein Zwölftel, also ist die Kraft zwölfmal so groß. Mit Gurt ist das schwer, aber meist überlebbar. Ohne Gurt nicht. In einer Aufgabe reicht deshalb der Satz nicht, dass der Gurt einen festhält. Er verlängert den Bremsweg des Körpers und verkleinert so die Kraft. Beim Fahrradhelm macht der Schaumstoff im Inneren genau dasselbe für den Kopf.
+
+## Was du mitnimmst
+Der Anhalteweg besteht aus dem Reaktionsweg und dem Bremsweg. Doppeltes Tempo verdoppelt den Reaktionsweg, aber vervierfacht den Bremsweg. Und wer den Weg beim Aufprall verlängert, verkleinert die Kraft.
+
+Öffne jetzt in der Lektion das Modell zum Bremsen. Stelle erst fünfzig und dann hundert Kilometer pro Stunde ein, und sag vorher laut, was mit den beiden Teilwegen passieren wird. Danach rechnest du die Aufgabe zur Landstraße bei Regen.

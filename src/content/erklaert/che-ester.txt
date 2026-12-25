@@ -1,0 +1,47 @@
+## Neunzig Gäste und ein Garten
+Stell dir ein Sommerfest vor. Neunzig Gäste stehen am Anfang alle in der Küche, der Garten ist leer. Dann geht die Tür auf. In jeder Minute gehen zwei von zehn Leuten aus der Küche in den Garten. Vom Garten geht in jeder Minute einer von zehn wieder hinein.
+
+Am Anfang strömen achtzehn Leute hinaus, und niemand kommt zurück. Aber die Küche wird leerer, also gehen immer weniger hinaus. Der Garten wird voller, also kommen immer mehr zurück. Irgendwann stehen dreißig in der Küche und sechzig im Garten. Zwei Zehntel von dreißig sind sechs. Ein Zehntel von sechzig sind auch sechs.
+
+Von da an ändert sich an den Zahlen nichts mehr. Trotzdem gehen dauernd Leute durch die Tür. Behalte dieses Fest im Kopf, denn in einem Becherglas mit Säure und Alkohol passiert etwas ganz Ähnliches.
+
+## Was ein Ester ist
+Ein Ester entsteht, wenn eine Säure und ein Alkohol zusammenkommen. Nimm Ethansäure und Ethanol, dazu ein paar Tropfen Schwefelsäure, und erwärme das Ganze. Dann riecht es nach Klebstoff. Der neue Stoff heißt Ethansäureethylester.
+
+Dabei reagieren zwei Enden miteinander. Die Säure bringt ihre Carboxygruppe mit, der Alkohol seine Hydroxygruppe. Die Säure gibt daraus eine O-H-Gruppe ab, der Alkohol nur ein Wasserstoffatom. Zusammen ist das genau ein Molekül Wasser. Die beiden Reste hängen nun über die Estergruppe aneinander.
+
+Wenn sich zwei Moleküle verbinden und dabei ein kleines Molekül wie Wasser frei wird, heißt das Kondensation. Der Rückweg heißt Hydrolyse. Da spaltet Wasser den Ester wieder in Säure und Alkohol.
+
+Beim Namen kommt immer die Säure zuerst, dann der Rest des Alkohols, dann das Wort Ester. Aus Propansäure und Propanol wird so der Propansäurepropylester. Das Kohlenstoffatom in der Estergruppe gehört dabei zur Säure. Wer es dem Alkohol zuschlägt, landet beim falschen Namen.
+
+## Warum man Ester so leicht riecht
+Der Ester aus unserem Beispiel hat schwerere Moleküle als Ethanol und als Ethansäure. Trotzdem siedet er bei siebenundsiebzig Grad, die Ethansäure erst bei hundertachtzehn. Hast du eine Idee, was dem Ester fehlt?
+
+[pause]
+
+Ihm fehlt die Bindung zwischen Sauerstoff und Wasserstoff, denn die ist mit dem Wasser verschwunden. Ohne sie können Estermoleküle untereinander keine Wasserstoffbrücken bilden. Sie halten sich nur schwach fest und verdunsten leicht. So kommen genug von ihnen in deiner Nase an. Manche erinnern an Apfel, andere an Ananas, Banane oder Rum.
+
+## Die Reaktion, die nie fertig wird
+Jetzt kommt der eigentlich spannende Teil. Du mischst ein Mol Säure mit einem Mol Alkohol und erwartest vielleicht ein Mol Ester. Du bekommst aber höchstens etwa zwei Drittel davon. Auch wenn du noch länger wartest, wird es nicht mehr.
+
+Denk an das Fest. Die Küche ist die Seite mit Säure und Alkohol, der Garten ist die Seite mit Ester und Wasser. Am Anfang gibt es nur Säure und Alkohol. Die Teilchen stoßen oft zusammen, und schnell entsteht Ester. Dann werden die Ausgangsstoffe knapper, und die Hinreaktion wird langsamer. Gleichzeitig gibt es immer mehr Ester und Wasser, also wird die Rückreaktion schneller.
+
+Irgendwann sind beide gleich schnell. In jeder Sekunde entsteht so viel Ester, wie zerfällt. Das nennt man chemisches Gleichgewicht, und weil alles weiterläuft, heißt es dynamisch.
+
+Was glaubst du, was passiert, wenn du umgekehrt mit einem Mol Ester und einem Mol Wasser anfängst?
+
+[pause]
+
+Du landest bei derselben Mischung. Nur etwa ein Drittel des Esters zerfällt, zwei Drittel bleiben übrig. Auch auf dem Fest wäre es egal, ob am Anfang alle in der Küche oder alle im Garten stehen.
+
+Der häufigste Fehler steckt im Wort Gleichgewicht. Viele denken, dann sei von allem gleich viel da, oder die Reaktion sei zu Ende. Beides stimmt nicht. Gleich sind nur die Geschwindigkeiten. In der Küche stehen dreißig, im Garten sechzig, und die Tür steht nie still.
+
+## Kann man den Ester vermehren?
+Angenommen, du möchtest mehr Ester haben. Ein Katalysator hilft dir dabei nicht. Er macht Hinreaktion und Rückreaktion im gleichen Maß schneller. Das wäre, als würden alle Gäste schneller laufen. Die Verteilung stellt sich früher ein, aber es bleibt dieselbe.
+
+Zwei andere Wege funktionieren. Du kannst einen Ausgangsstoff im Überschuss nehmen. Mit doppelt so viel Alkohol wird mehr von der Säure umgesetzt, dann entstehen etwa null Komma acht fünf Mol Ester statt null Komma sechs sieben. Oder du entfernst laufend das Wasser. Dann fehlt der Rückreaktion ein Partner, und sie wird gebremst.
+
+## Was du mitnimmst
+Säure und Alkohol verbinden sich zu Ester und Wasser, und Wasser kann den Ester wieder spalten. Beides läuft gleichzeitig ab. Im Gleichgewicht sind die beiden Richtungen gleich schnell, darum bleiben die Mengen konstant. Die Mengen selbst dürfen dabei ganz verschieden sein.
+
+Geh jetzt zum Gleichgewichtsmodell in der Lektion und stelle die Ansicht mit den Geschwindigkeiten ein. Beobachte, wie die eine Kurve von oben kommt und die andere bei null startet. Wenn sie sich treffen, sag dir laut in einem Satz, was in diesem Moment im Glas passiert.

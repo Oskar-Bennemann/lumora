@@ -1,0 +1,48 @@
+## Der Trick mit der gedachten Zahl
+Denk dir eine Zahl, irgendeine. Addiere drei. Verdopple das Ergebnis. Zieh jetzt das Doppelte deiner gedachten Zahl wieder ab. Lass dir ruhig einen Moment Zeit.
+
+[pause]
+
+Du hast sechs. Woher ich das weiß, obwohl ich deine Zahl nicht kenne? Ich habe nicht mit deiner Zahl gerechnet, sondern mit einem Platzhalter. Nennen wir ihn x. Aus x wird x plus drei. Verdoppelt sind das zwei x plus sechs. Ziehst du zwei x ab, bleibt die Sechs. Das x ist einfach verschwunden.
+
+Das ist Algebra. Du rechnest mit etwas, das du noch nicht kennst. Dabei gibt es zwei Tätigkeiten. Einen Term, also einen Rechenausdruck, schreibst du nur anders auf, sein Wert bleibt gleich. Eine Gleichung veränderst du dagegen auf beiden Seiten, bis du die Lösung ablesen kannst.
+
+## Klammern sorgfältig öffnen
+Beim Trick wurde die ganze Summe verdoppelt, also das x und auch die Drei. Genau das passiert immer, wenn vor einer Klammer ein Faktor steht. Jeder Summand darin bekommt ihn ab. Steht nur ein Minus davor, ist der Faktor minus eins. Dann dreht sich jedes Vorzeichen in der Klammer um.
+
+Aus minus, Klammer auf, x minus fünf, Klammer zu, wird also minus x plus fünf. Viele vergessen das zweite Zeichen und schreiben minus x minus fünf. Den Fehler findest du mit einer Probe. Setz für x die Fünf ein. In der Klammer steht dann null, also muss null herauskommen. Die falsche Fassung liefert aber minus zehn.
+
+Dieselbe Probe hilft beim Quadrat einer Summe. Nimm x plus drei in einer Klammer, und die ganze Klammer zum Quadrat. Ist das vielleicht x Quadrat plus neun? Setz eins ein. Eins plus drei ist vier, und vier zum Quadrat ist sechzehn. Eins plus neun ist aber nur zehn. Es fehlen sechs.
+
+Stell dir dazu ein Quadrat mit der Seitenlänge x plus drei vor. Darin liegen ein großes Quadrat und ein kleines Quadrat. Dazwischen liegen noch zwei Rechtecke, jedes x mal drei groß. Zusammen sind das die fehlenden sechs x. Richtig ist also x Quadrat plus sechs x plus neun.
+
+## Die Waage
+Eine Gleichung ist wie eine Waage im Gleichgewicht. Du darfst fast alles mit ihr machen, aber immer auf beiden Seiten. Nimm die Gleichung zwei x plus sechs gleich vierzehn. Zieh links und rechts sechs ab, dann steht dort zwei x gleich acht. Teile beide Seiten durch zwei, und x ist vier.
+
+Nur durch null darfst du niemals teilen. Das ist gemeiner, als es klingt. Schau dir x Quadrat gleich fünf x an. Wer beide Seiten durch x teilt, findet x gleich fünf. Es gibt aber noch eine zweite Lösung. Welche?
+
+[pause]
+
+Die Null. Null zum Quadrat ist null, und fünf mal null ist auch null. Beim Teilen durch x ist sie verloren gegangen. Bring deshalb lieber alles auf eine Seite und klammere x aus. Dann steht dort x mal, Klammer auf, x minus fünf, Klammer zu, gleich null. Ein Produkt ist genau dann null, wenn mindestens ein Faktor null ist. Also ist x gleich null oder x gleich fünf.
+
+Bei zwei Unbekannten brauchst du zwei Gleichungen. Das Ziel ist dann, eine der beiden Unbekannten loszuwerden, etwa durch Einsetzen oder durch Addieren. Jede Gleichung beschreibt eine Gerade, und die Lösung ist der Schnittpunkt. Parallele Geraden haben keinen, dann bleibt eine falsche Aussage übrig.
+
+## Potenzen heißt Faktoren zählen
+Bei den Potenzgesetzen musst du wenig auswendig lernen, wenn du zählst. Zwei hoch drei mal zwei hoch zwei bedeutet drei Zweien und noch zwei Zweien, alle mal genommen. Das sind fünf Zweien, also zwei hoch fünf.
+
+Und was ist zwei hoch minus eins? Nimm es mal zwei hoch eins und addiere die Exponenten. Minus eins plus eins ist null, und zwei hoch null ist eins. Welche Zahl ergibt mal zwei genau eins? Ein Halb. Ein negativer Exponent macht die Zahl nicht negativ, er schickt sie in den Nenner. Das alles gilt aber nur für Produkte und Quotienten. Bei einer Summe rechnest du jede Potenz einzeln aus.
+
+## Ein Beet und seine zwei Lösungen
+Zum Schluss ein Beet. Es ist drei Meter länger als breit und hat vierzig Quadratmeter Fläche. Die Breite heißt x, die Länge ist dann x plus drei. Breite mal Länge ist vierzig. Ausmultipliziert steht dort x Quadrat plus drei x gleich vierzig. Nun ziehst du auf beiden Seiten vierzig ab. Es bleibt x Quadrat plus drei x minus vierzig gleich null.
+
+Gesucht sind zwei Zahlen mit dem Produkt minus vierzig und der Summe drei. Das sind acht und minus fünf. Also ist, Klammer auf, x plus acht, Klammer zu, mal, Klammer auf, x minus fünf, Klammer zu, gleich null. Damit ist x entweder minus acht oder fünf.
+
+Welche der beiden Lösungen passt zum Beet?
+
+[pause]
+
+Nur die Fünf, denn eine Breite kann nicht negativ sein. Schreib diesen Satz in einer Prüfung wirklich hin. Das Beet ist fünf Meter breit und acht Meter lang. Findest du die Zahlen nicht so leicht, nimmst du die Lösungsformel. Sie gilt aber nur, wenn vor x Quadrat der Faktor eins steht.
+
+Merk dir also Folgendes. Ein Minus vor der Klammer dreht jedes Vorzeichen darin um. Bei Gleichungen behandelst du beide Seiten gleich und teilst nicht ungeprüft durch x. Und eine schnelle Probe mit einer Zahl deckt die meisten Fehler auf.
+
+Rechne jetzt in der Lektion die Aufgabe, in der alle Lösungen von x Quadrat gleich fünf x gesucht sind. Danach nimm dir die Gleichung vor, die du vollständig lösen sollst, und schreib die Probe dazu.

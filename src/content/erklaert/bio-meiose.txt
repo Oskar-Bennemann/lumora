@@ -1,0 +1,59 @@
+## Das Problem mit der Verdopplung
+
+Machen wir ein Gedankenexperiment. Deine Körperzellen haben sechsundvierzig Chromosomen. Angenommen, auch Eizellen und Spermien hätten sechsundvierzig. Dann hätte ein Kind zweiundneunzig, das Enkelkind hundertvierundachtzig, und so ginge es immer weiter. Offenbar passiert das nicht. Irgendwo muss die Zahl also halbiert werden.
+
+Gleichzeitig verheilt eine Schnittwunde, und die neuen Hautzellen haben wieder genau sechsundvierzig. Der Körper braucht demnach zwei verschiedene Arten, Zellen zu teilen. Eine zum Kopieren und eine zum Halbieren. Die erste heißt Mitose, die zweite Meiose.
+
+## Ein X ist nur ein Chromosom
+
+Bevor wir teilen, klären wir, was da verteilt wird. Ein Chromosom ist ein langer, aufgewickelter D-N-A-Faden. Deine sechsundvierzig Chromosomen bilden dreiundzwanzig Paare. In jedem Paar kommt eines von deiner Mutter und eines von deinem Vater. Solche Partner heißen homologe Chromosomen.
+
+Stell sie dir vor wie zwei Ausgaben desselben Kochbuchs. Die Rezepte stehen in derselben Reihenfolge, aber in der einen Ausgabe steht beim Kuchen vielleicht Vanille und in der anderen Zimt. Die Rezepte sind die Gene. Ihre Varianten nennt man Allele.
+
+Hat eine Zelle beide Ausgaben, heißt sie diploid, das bedeutet doppelter Satz. Eizellen und Spermien haben nur eine Ausgabe von jedem Paar, sie sind haploid.
+
+Vor einer Teilung wird die D-N-A verdoppelt. Danach besteht jedes Chromosom aus zwei gleichen Hälften, den Chromatiden. Sie hängen an einer Stelle zusammen, dem Zentromer. So entsteht die bekannte Form, die wie ein X aussieht. Und hier passiert der häufigste Fehler. Wie viele Chromosomen sind so ein X?
+
+[pause]
+
+Nur eines. Es besteht aus zwei Chromatiden, aber es ist ein Chromosom. Der Trick beim Zählen ist, immer auf die Zentromere zu achten.
+
+## Mitose, das genaue Kopieren
+
+Nehmen wir jetzt eine winzige Übungszelle mit nur vier Chromosomen. Es gibt ein großes Paar und ein kleines Paar. In jedem Paar ist ein Chromosom blau, es kommt vom Vater, und eines orange, es kommt von der Mutter.
+
+In der Mitose verdichten sich die Chromosomen und stellen sich einzeln in der Mitte der Zelle auf. Fasern ziehen dann an ihnen, und jedes X wird in seine zwei Hälften getrennt. Eine Hälfte geht nach links, die andere nach rechts. Weil die beiden Hälften gleich waren, bekommt jede Tochterzelle dasselbe.
+
+Am Ende hast du zwei Zellen mit je vier Chromosomen, und sie sind erbgleich. So wächst ein Körper, und so verheilt eine Wunde.
+
+## Meiose, Halbieren und Mischen
+
+Für Keimzellen reicht das nicht. Auch hier wird die D-N-A zuerst einmal verdoppelt, aber dann folgen zwei Teilungen hintereinander.
+
+Zu Beginn der ersten Teilung geschieht etwas, das es in der Mitose nicht gibt. Die Partner suchen sich. Das große blaue legt sich an das große orange, das kleine blaue an das kleine orange. Dabei können sie Stücke austauschen. Das nennt man Crossing-over.
+
+Dann trennen sich die Paare. Ganze Chromosomen wandern zu den beiden Seiten, noch immer mit beiden Hälften. In der einen Zelle landet vielleicht das große blaue mit dem kleinen orangen. In der anderen ist es umgekehrt. Es hätte auch anders kommen können, denn das entscheidet der Zufall.
+
+Wie viele Chromosomen hat jede Zelle unseres Beispiels jetzt, und aus wie vielen Chromatiden bestehen sie zusammen?
+
+[pause]
+
+Es sind zwei Chromosomen, aber vier Chromatiden. Die Halbierung ist also schon nach der ersten Teilung geschehen. Deshalb heißt sie Reduktionsteilung. Erst in der zweiten Teilung werden die Chromatiden getrennt, ganz ähnlich wie in der Mitose. Heraus kommen vier Zellen mit je zwei Chromosomen.
+
+Beim Menschen heißt das, aus sechsundvierzig werden dreiundzwanzig. Trifft eine Eizelle auf ein Spermium, sind es wieder sechsundvierzig. Unser Rätsel vom Anfang ist gelöst.
+
+## Warum Geschwister verschieden sind
+
+Rechnen wir kurz nach, wie viel Zufall da drinsteckt. In unserer kleinen Zelle gibt es zwei Paare, und jedes Paar hat zwei Möglichkeiten. Zwei mal zwei ergibt vier Kombinationen. Beim Menschen sind es dreiundzwanzig Paare. Du musst also die Zwei dreiundzwanzigmal mit sich malnehmen. Das ergibt rund acht Komma vier Millionen Möglichkeiten, für jede einzelne Keimzelle.
+
+Dazu kommen das Crossing-over und der Zufall bei der Befruchtung. Dieses Neumischen heißt Rekombination. Neue Allele entstehen dabei nicht, nur neue Kombinationen. Neue Allele liefert allein die Mutation.
+
+Im Unterricht wird gern gefragt, warum es die Meiose gibt. Darauf darfst du zweimal antworten. Die proximate Antwort, also die unmittelbare, beschreibt den Ablauf. Die Partner paaren sich und werden getrennt. Die ultimate Antwort nennt den Vorteil in der Evolution. Die Chromosomenzahl bleibt gleich, und die Nachkommen sind vielfältig. Darum kommen einige vielleicht besser mit neuen Bedingungen zurecht.
+
+Und manchmal geht das Trennen schief. Bleibt ein Paar zusammen, bekommt eine Keimzelle ein Chromosom zu viel. Betrifft das Chromosom einundzwanzig, kann eine Trisomie einundzwanzig entstehen.
+
+## Das bleibt hängen
+
+Die Mitose ist eine Teilung mit zwei gleichen Zellen. Die Meiose besteht aus zwei Teilungen und liefert vier verschiedene Zellen mit halbem Satz. In der ersten Teilung trennen sich die Partner, in der zweiten die Chromatiden. Wenn du unsicher bist, frag dich immer, was gerade getrennt wird.
+
+Stell nun in der Lektion das Modell auf Meiose und verfolge die Farben. Danach passt die Aufgabe mit der Fruchtfliege, in der du Chromatiden zählst.

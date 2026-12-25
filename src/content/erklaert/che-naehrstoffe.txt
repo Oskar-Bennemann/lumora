@@ -1,0 +1,44 @@
+## Das Ei, das nicht zurückwill
+Du schlägst ein Ei in die Pfanne. Das Eiklar ist durchsichtig und flüssig, kurz darauf ist es weiß und fest. Lässt du die Butter daneben schmelzen und wieder abkühlen, wird sie einfach wieder fest. Das Ei aber wird beim Abkühlen nicht wieder flüssig. Warum eigentlich nicht?
+
+Um das zu beantworten, schauen wir uns an, woraus unser Essen gebaut ist. Als Beispiel nehmen wir ein Käsebrot. Darin stecken Stärke, Fett und Eiweiß. Die drei wirken sehr verschieden, sind aber nach demselben Plan gemacht. Kleine Bausteine verbinden sich, und bei jeder Verbindung wird ein Molekül Wasser frei. Das heißt Kondensation. Beim Verdauen läuft es rückwärts, Wasser spaltet die Verbindungen wieder. Das heißt Hydrolyse.
+
+## Das Fett auf dem Brot
+Ein Fettmolekül kannst du dir wie einen Kamm mit drei langen Zinken vorstellen. Der Griff ist Glycerin, ein Alkohol mit drei Hydroxygruppen. An jeder hängt eine Fettsäure, das ist eine Carbonsäure mit einer langen Kohlenwasserstoffkette. Ein Fett ist also ein dreifacher Ester. Und weil drei Verbindungen entstehen, werden auch drei Wassermoleküle frei.
+
+Warum ist Butter fest und Rapsöl flüssig? Es liegt an der Form der Ketten. Gesättigte Fettsäuren haben in der Kette nur Einfachbindungen. Solche Ketten sind gestreckt und legen sich dicht aneinander. Ungesättigte haben mindestens eine Doppelbindung, und die macht meistens einen Knick. Geknickte Ketten lassen sich schlecht stapeln. Sie halten weniger fest zusammen, und der Stoff schmilzt schon bei niedriger Temperatur.
+
+Mit Wasser mischt sich Fett nicht, denn die langen Ketten sind unpolar. Man nennt das hydrophob, also wassermeidend. Zucker dagegen ist hydrophil, wasserliebend, weil er viele Hydroxygruppen trägt.
+
+## Die Stärke im Brot
+Der wichtigste Baustein hier ist die Glucose, der Traubenzucker. Ein einzelner Ring davon ist ein Einfachzucker. Verbindet sich Glucose mit Fructose, entsteht Haushaltszucker, ein Zweifachzucker. Reihen sich sehr viele Glucosebausteine aneinander, ist das Stärke.
+
+Glucose hat eine besondere Fähigkeit. Ein kleiner Teil der Ringe ist in Lösung immer gerade offen, und am Ende der offenen Kette sitzt eine Aldehydgruppe. Die gibt leicht Elektronen ab. Gibst du die blaue Fehling-Lösung dazu und erwärmst, nehmen die Kupferionen diese Elektronen auf. Es entsteht ein ziegelroter Niederschlag.
+
+Jetzt du. Haushaltszucker besteht aus Glucose und Fructose. Fällt die Fehling-Probe damit positiv aus?
+
+[pause]
+
+Nein, sie bleibt blau. Im Haushaltszucker sind die beiden Ringe so verknüpft, dass sich keiner öffnen kann. Damit gibt es keine freie Aldehydgruppe. Deshalb ist der Satz, Fehling weise Zucker nach, zu ungenau. Nachgewiesen werden nur reduzierende Zucker. Wenn du also bei einer blauen Lösung schreibst, es sei kein Zucker drin, hast du zu viel behauptet.
+
+Die Stärke selbst findest du mit einer Iodlösung. Sie färbt sich blau bis blauschwarz, weil sich das Iod in die Windungen der Kette legt.
+
+## Das Eiweiß im Käse
+Eiweiße heißen auch Proteine, und ihre Bausteine sind Aminosäuren. Jede Aminosäure hat zwei Enden, die reagieren können. An einem sitzt eine Aminogruppe, am anderen eine Carboxygruppe. Die Carboxygruppe der einen verbindet sich mit der Aminogruppe der nächsten, wieder wird Wasser frei. Die Verbindungsstelle heißt Peptidgruppe.
+
+Rechnen wir das einmal durch. Glycin hat die molare Masse fünfundsiebzig Gramm pro Mol. Wir verbinden zwei Glycin miteinander. Was kommt für das Dipeptid heraus, hundertfünfzig?
+
+[pause]
+
+Nicht ganz, es sind hundertzweiunddreißig. Ein Wassermolekül mit achtzehn Gramm pro Mol ist ja abgespalten worden. Vergisst man das Wasser, liegt das Ergebnis immer um achtzehn zu hoch. Daran erkennst du den Fehler.
+
+Eine Proteinkette liegt nicht ausgestreckt da. Sie faltet sich zu einer ganz bestimmten Form, und von dieser Form hängt ihre Aufgabe ab. Gehalten wird sie vor allem durch schwächere Kräfte, zum Beispiel Wasserstoffbrücken.
+
+## Zurück in die Pfanne
+Nun können wir das Rätsel vom Ei lösen. Durch die Hitze schwingen die Moleküle so stark, dass die schwachen Kräfte nicht mehr reichen. Die Ketten entfalten sich und verhaken sich miteinander. Beim Abkühlen finden sie nicht in ihre alte Form zurück. Das nennt man Denaturierung. Die Kette selbst bleibt dabei heil, denn die Peptidgruppen sind stabil. Es ist also keine Hydrolyse.
+
+Zitronensaft macht mit rohem Fisch übrigens etwas Ähnliches. Auch Säure kann Eiweiß denaturieren, ganz ohne Hitze.
+
+Halten wir fest. Fett besteht aus Glycerin und Fettsäuren, Stärke aus Glucose, Eiweiß aus Aminosäuren. Verknüpft wird unter Abgabe von Wasser, gespalten mit Wasser. Eigenschaften wie fest, flüssig oder löslich folgen aus dem Bau. Und Fett liefert pro Gramm gut doppelt so viel Energie wie Stärke oder Eiweiß.
+
+Als Nächstes lohnt sich die Aufgabe mit dem Honig, der unter Verdacht steht. Dort musst du entscheiden, ob die Fehling-Probe die Frage überhaupt beantworten kann. Mit dem, was du gerade über Haushaltszucker gehört hast, schaffst du das.

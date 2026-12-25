@@ -6,6 +6,7 @@ import { storageError, useStore } from '../storage/store'
 import { applyUpdate, useUpdate } from './pwa'
 import { useRoute } from './router'
 import { Home } from '../features/home/Home'
+import { PlayerBar } from '../features/speech/PlayerBar'
 import { Subjects, SubjectPage } from '../features/subject/Subjects'
 
 const LessonPage = lazy(() => import('../features/lesson/LessonPage'))
@@ -16,6 +17,7 @@ const SettingsPage = lazy(() => import('../features/settings/SettingsPage'))
 const SourcesPage = lazy(() => import('../features/settings/SourcesPage'))
 const BlfPage = lazy(() => import('../features/blf/BlfPage'))
 const PracticePage = lazy(() => import('../features/practice/PracticePage'))
+const HoerenPage = lazy(() => import('../features/speech/HoerenPage'))
 const VisPage = lazy(() => import('../features/subject/VisPage'))
 
 class Boundary extends Component<{ children: ReactNode; k: string }, { err?: Error }> {
@@ -41,6 +43,7 @@ function view(r: string[]) {
     case 'lektion': return <LessonPage key={r[1]} id={r[1]} target={r[2]} />
     case 'blf': return <BlfPage route={r.slice(1)} />
     case 'ueben': return <PracticePage route={r.slice(1)} />
+    case 'hoeren': return <HoerenPage id={r[1]} />
     case 'suche': return <SearchPage />
     case 'ich': return <LibraryPage />
     case 'kalender': return <CalendarPage />
@@ -53,9 +56,9 @@ function view(r: string[]) {
 const TABS: [string, string, string, string[]][] = [
   ['', 'Start', 'home', ['']], ['faecher', 'Fächer', 'grid', ['faecher', 'fach', 'lektion', 'modelle']],
   ['blf', 'BLF 2027', 'target', ['blf']], ['suche', 'Suche', 'search', ['suche']],
-  ['ich', 'Mein Bereich', 'person', ['ich', 'ueben', 'kalender', 'einstellungen', 'quellen']],
+  ['ich', 'Mein Bereich', 'person', ['ich', 'ueben', 'hoeren', 'kalender', 'einstellungen', 'quellen']],
 ]
-const SIDE: [string, string, string][] = [['', 'Start', 'home'], ['blf', 'BLF 2027', 'target'], ['ueben', 'Üben', 'cards'], ['kalender', 'Lernkalender', 'calendar'], ['modelle', 'Modelle', 'expand'], ['suche', 'Suche', 'search'], ['ich', 'Mein Bereich', 'person'], ['einstellungen', 'Einstellungen', 'gear']]
+const SIDE: [string, string, string][] = [['', 'Start', 'home'], ['blf', 'BLF 2027', 'target'], ['ueben', 'Üben', 'cards'], ['hoeren', 'Hören', 'sound'], ['kalender', 'Lernkalender', 'calendar'], ['modelle', 'Modelle', 'expand'], ['suche', 'Suche', 'search'], ['ich', 'Mein Bereich', 'person'], ['einstellungen', 'Einstellungen', 'gear']]
 
 export function App() {
   const r = useRoute()
@@ -81,6 +84,7 @@ export function App() {
         {update && <div className="notice good row between" style={{ marginBottom: 16 }}>Eine neue Version ist bereit.<button className="btn" onClick={applyUpdate}>Aktualisieren</button></div>}
         <Boundary k={path}><Suspense fallback={<p className="small" role="status">Wird geladen …</p>}>{view(r)}</Suspense></Boundary>
       </main>
+      <PlayerBar />
       <nav className="tabs" aria-label="Hauptnavigation">
         {TABS.map(([p, t, i, own]) => <a key={p} href={'#/' + p} aria-current={own.includes(top) ? 'page' : undefined}><Icon n={i} size={25} />{t}</a>)}
       </nav>

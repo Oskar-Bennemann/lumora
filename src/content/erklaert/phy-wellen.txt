@@ -1,0 +1,49 @@
+## Ein Donner kommt an
+Es blitzt. Du zählst einundzwanzig, zweiundzwanzig, dreiundzwanzig, dann grollt der Donner. Drei Sekunden, das Gewitter ist also ungefähr einen Kilometer entfernt. Aber überleg mal, was da in diesen drei Sekunden zu dir gereist ist. Die Luft vom Blitz jedenfalls nicht. Sonst müsste dich ja mit jedem Donner ein gewaltiger Sturm treffen.
+
+Schau auf einen See, dann wird es klarer. Du wirfst einen Stein hinein, und Ringe laufen nach außen. Auf dem Wasser schwimmt ein Blatt. Die Ringe ziehen unter ihm durch, das Blatt schaukelt auf und ab und bleibt ungefähr an seinem Platz. Es wandert also nicht das Wasser. Es wandert die Bewegung und mit ihr die Energie.
+
+## Weitergeben statt mitreisen
+Wie gibt man eine Bewegung weiter? Denk an eine lange Reihe von Menschen, die sich an den Händen halten. Die erste Person geht in die Knie und wieder hoch. Sie zieht die zweite mit, die zieht die dritte mit, und jeder ist ein klein wenig später dran als sein Nachbar. Durch die Reihe läuft eine Welle, und trotzdem steht am Ende jeder noch da, wo er stand.
+
+Genau so machen es die Teilchen in einem Stoff. Sie sind miteinander verbunden, das nennt man Kopplung. Daraus folgt sofort etwas Wichtiges. Ohne Stoff gibt es auch niemanden, der weitergibt. Im luftleeren Raum ist es deshalb still.
+
+Zwei Sorten von Wellen gibt es. Bei einem Seil schwingen die Teilchen quer zur Laufrichtung, das ist eine Transversalwelle. Beim Schall in der Luft schwingen sie in Laufrichtung vor und zurück. Dabei wird die Luft abwechselnd dichter und dünner. Das heißt Longitudinalwelle.
+
+## Drei Größen, eine Gleichung
+Der Abstand von einem Wellenberg zum nächsten heißt Wellenlänge. Wie oft pro Sekunde ein Teilchen schwingt, sagt die Frequenz. Und jetzt kannst du die wichtigste Gleichung fast von allein finden.
+
+Eine Lautsprechermembran schwingt dreihundertvierzigmal in der Sekunde. Jede Schwingung schickt einen neuen Wellenberg los. Sagen wir, die Berge haben genau einen Meter Abstand. Wie weit ist der erste Berg nach einer Sekunde gekommen?
+
+[pause]
+
+Dreihundertvierzig Meter. Denn jede Schwingung schiebt die ganze Reihe um einen Meter weiter. Also ist die Geschwindigkeit gleich Wellenlänge mal Frequenz. Und dreihundertvierzig Meter pro Sekunde, das ist ungefähr die Schallgeschwindigkeit in Luft.
+
+Merk dir dazu, wer was bestimmt. Der Lautsprecher legt die Frequenz fest. Die Luft legt die Geschwindigkeit fest. Die Wellenlänge muss sich danach richten. Läuft der Ton aus der Luft ins Wasser, bleibt die Frequenz gleich. Der Schall wird dort aber gut viermal so schnell, also wird auch die Wellenlänge gut viermal so groß.
+
+Und noch ein Wort zu den Diagrammen, denn da geht oft etwas schief. Es gibt zwei, und sie sehen genau gleich aus. Das eine ist wie ein Video von einem einzigen Teilchen, unten steht die Zeit, und du liest die Periodendauer ab. Das andere ist wie ein Foto der ganzen Welle, unten steht ein Ort, und du liest die Wellenlänge ab. Schau deshalb immer zuerst auf die Achse unten.
+
+## Um die Ecke gehört
+Hinter einer Mauer steht jemand und spricht. Du hörst die Stimme, aber du siehst die Person nicht. Beides sind Wellen, Licht und Schall. Warum schafft es nur der Schall um die Kante?
+
+[pause]
+
+Weil es auf die Wellenlänge ankommt. Sprache hat Wellenlängen von einigen Zentimetern bis über einen Meter. Das ist nicht viel kleiner als eine Tür oder eine Mauerkante, und dann läuft die Welle deutlich in den Schattenraum hinein. Das nennt man Beugung. Licht hat Wellenlängen unter einem Tausendstel Millimeter. Für Licht ist die Mauer riesig, und du merkst von der Beugung nichts.
+
+Trifft eine Welle dagegen auf ein großes Hindernis, wird sie zurückgeworfen, das kennst du als Echo. Schiffe messen so die Wassertiefe. Vergiss dabei nicht, dass der Schall hin und zurück läuft. Die Tiefe ist nur die halbe Strecke.
+
+## Wenn sich zwei Töne auslöschen
+Jetzt wird es wirklich seltsam. Zwei Lautsprecher spielen im gleichen Takt denselben Ton, wieder mit einem Meter Wellenlänge. Einer steht drei Meter von dir entfernt, der andere vier. Der Unterschied der Wege ist genau eine Wellenlänge. Kommt vom einen ein Berg an, kommt auch vom anderen einer an. Die Ausschläge addieren sich, der Ton wird lauter.
+
+Nun rückt der zweite Lautsprecher auf dreieinhalb Meter heran. Er ist näher als vorher. Was hörst du?
+
+[pause]
+
+Fast nichts mehr. Der Unterschied beträgt nun eine halbe Wellenlänge, und auf jeden Berg trifft ein Tal. Plus und minus heben sich auf. Dieses Überlagern heißt Interferenz, der Wegunterschied heißt Gangunterschied. Ganze Wellenlängen verstärken, halbe löschen aus, ebenso eineinhalb oder zweieinhalb.
+
+Ganz still wird es im Zimmer nicht, weil die Wände Schall zurückwerfen. Aber Kopfhörer, die Lärm unterdrücken, nutzen genau diesen Trick. Sie erzeugen zum Brummen von außen den passenden Gegenschall.
+
+## Kurz zusammengefasst
+Eine mechanische Welle trägt Energie weiter, aber keinen Stoff. Geschwindigkeit ist Wellenlänge mal Frequenz. Beugung merkst du, wenn Hindernis und Wellenlänge ähnlich groß sind. Und beim Überlagern entscheidet der Gangunterschied, ob es lauter oder leiser wird.
+
+Probier als Nächstes das Modell mit den zwei überlagerten Wellen aus. Schiebe die Phase langsam von null auf hundertachtzig Grad und beobachte die Summe. Dann bist du bereit für die Aufgabe mit dem Punkt im Wellenbad.
