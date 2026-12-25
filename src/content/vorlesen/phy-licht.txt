@@ -1,0 +1,141 @@
+h2	Zwei Modelle für dasselbe Licht.
+p	Ein Strohhalm im Wasserglas sieht geknickt aus. Eine Seifenblase schillert bunt, obwohl Seifenwasser farblos ist. Beides macht das Licht, doch man braucht zwei verschiedene Modelle, um es zu erklären.
+li	Im Strahlenmodell zeichnet man Licht als gerade Linien. Das reicht für Schatten, Spiegel, Linsen und den Strohhalm.
+li	Im Wellenmodell hat Licht eine Wellenlänge und kann sich überlagern. Nur so versteht man die Farben der Seifenblase.
+p	Ein Modell ist kein Abbild der Wirklichkeit. Man wählt es danach, welche Frage es beantwortet.
+p	Am Ende kannst du.
+li	Brechungswinkel und Grenzwinkel der Totalreflexion berechnen.
+li	erklären, wie Lichtleiter und Prisma funktionieren.
+li	die Interferenz am Doppelspalt und am Gitter herleiten.
+li	die Wellenlänge von Laserlicht aus einem Versuch bestimmen.
+li	die Bereiche des elektromagnetischen Spektrums ordnen und Anwendungen nennen.
+h2	Brechung: Licht wechselt den Stoff.
+p	Trifft Licht schräg auf eine Wasseroberfläche, wird ein Teil reflektiert. Der andere Teil dringt ein und ändert dabei seine Richtung. Das ist die Brechung. Gemessen werden die Winkel immer zum Lot, der gedachten Senkrechten auf der Grenzfläche.
+li	Einfallswinkel Alpha: zwischen einfallendem Strahl und Lot.
+li	Brechungswinkel Beta: zwischen gebrochenem Strahl und Lot.
+p	Die Ursache ist die Lichtgeschwindigkeit. Im Vakuum beträgt sie rund 3,00 mal 10 hoch 8 Meter pro Sekunde, in Luft fast ebenso viel. In anderen Stoffen ist Licht langsamer. Wo es langsamer ist, nennt man den Stoff optisch dichter.
+h3	Herleitung des Brechungsgesetzes.
+p	Hier hilft das Wellenmodell. Eine gerade Wellenfront läuft schräg auf die Grenze zu.
+p	Schritt 1: Zwei Randpunkte. Das linke Ende der Front erreicht die Grenze im Punkt A. Das rechte Ende hat noch ein Stück vor sich und kommt erst nach der Zeit t in Punkt B auf der Grenze an.
+p	Schritt 2: Zwei Wege in derselben Zeit. Das rechte Ende legt im ersten Stoff den Weg c 1 mal t zurück. Das linke Ende läuft währenddessen schon im zweiten Stoff und schafft dort nur c 2 mal t.
+p	Schritt 3: Zwei rechtwinklige Dreiecke. Wellenfront und Ausbreitungsrichtung stehen senkrecht aufeinander. Alte und neue Wellenfront bilden deshalb mit der Strecke AB je ein rechtwinkliges Dreieck. AB ist in beiden die Hypotenuse. Der Winkel zwischen Wellenfront und Grenze ist gleich dem Winkel zwischen Strahl und Lot, weil beide Schenkel um 90° gedreht sind. Die zurückgelegten Wege liegen diesen Winkeln gegenüber.
+p	Sinus Alpha gleich Bruch mit dem Zähler c 1 mal t durch AB quer Ende des Bruchs Sinus Beta gleich Bruch mit dem Zähler c 2 mal t durch AB quer Ende des Bruchs.
+p	Schritt 4: Dividieren. t und AB quer sind in beiden Gleichungen gleich und kürzen sich.
+p	Sinus Alpha durch Sinus Beta gleich c 1 durch c 2.
+p	Brechungsgesetz.
+p	Sinus Alpha durch Sinus Beta gleich c 1 durch c 2 gleich n 2 durch n 1.
+li	Alpha: Einfallswinkel, Beta: Brechungswinkel, beide zum Lot gemessen.
+li	c 1, c 2: Lichtgeschwindigkeit im ersten und zweiten Stoff.
+li	n 1, n 2: Brechzahlen der Stoffe.
+p	Gilt für einfarbiges Licht an der ebenen Grenze zweier durchsichtiger, einheitlicher Stoffe, solange ein gebrochener Strahl existiert.
+p	Daraus folgt eine einfache Regel: Beim Übergang in den optisch dichteren Stoff wird der Strahl zum Lot hin gebrochen, beim Übergang in den dünneren vom Lot weg. Senkrecht einfallendes Licht geht geradeaus weiter.
+p	Von Luft in Glas.
+p	Licht fällt unter 40° auf Glas mit n gleich 1,5. Nach Sinus Beta umstellen.
+p	Sinus Beta gleich Sinus Alpha mal n 1 durch n 2 gleich Sinus 40° durch 1,5 ungefähr 0,4285 daraus folgt Beta ungefähr 25,4°.
+p	Der Winkel ist kleiner geworden, der Strahl wurde also zum Lot hin gebrochen. Das passt, denn Glas ist optisch dichter.
+h2	Totalreflexion und Lichtleiter.
+p	Jetzt läuft das Licht umgekehrt, vom optisch dichteren in den dünneren Stoff. Der Brechungswinkel ist dann größer als der Einfallswinkel. Vergrößert man Alpha, erreicht Beta irgendwann 90°: Der gebrochene Strahl liefe genau an der Grenzfläche entlang. Der zugehörige Einfallswinkel heißt Grenzwinkel Alpha G. Für noch größere Winkel gibt es keinen gebrochenen Strahl mehr. Alles Licht wird reflektiert, das ist die Totalreflexion.
+p	Herleitung: Setze im Brechungsgesetz Beta gleich 90° ein. Wegen Sinus 90° gleich 1 bleibt.
+p	Sinus Alpha G gleich c 1 durch c 2.
+p	Grenzwinkel der Totalreflexion.
+p	Sinus Alpha G gleich c 1 durch c 2 gleich n 2 durch n 1.
+p	Totalreflexion tritt auf, wenn beide Bedingungen erfüllt sind.
+li	Das Licht kommt aus dem optisch dichteren Stoff (c 1 kleiner als c 2, also n 1 größer als n 2).
+li	Der Einfallswinkel ist größer als Alpha G.
+p	Untersuche beide Richtungen im Modell.
+li	Oben Luft, unten Glas: Vergrößere den Winkel bis 89°. Verschwindet der gebrochene Strahl jemals?
+li	Oben Glas, unten Luft: Ab welchem Winkel wird alles Licht reflektiert?
+li	Lass oben Glas stehen und wähle unten Wasser. Wird der Grenzwinkel größer oder kleiner?
+p	Auswertung: Von Luft in Glas gibt es bei jedem Winkel einen gebrochenen Strahl. Von Glas in Luft liegt der Grenzwinkel bei 41,8°. An der Grenze zu Wasser steigt er auf 62,5°, weil sich die beiden Stoffe weniger unterscheiden. Schon unterhalb des Grenzwinkels wird immer ein Teil des Lichts reflektiert.
+p	Lichtleitkabel.
+p	Eine Glasfaser besteht aus einem Kern und einem Mantel aus etwas optisch dünnerem Glas. Trifft Licht im Kern sehr flach auf den Mantel, ist der Einfallswinkel zum Lot groß, und es wird total reflektiert. So folgt es der Faser auch durch sanfte Kurven über viele Kilometer. Durch Lichtleiter laufen Daten im Internet, und mit ihnen blicken Ärztinnen und Ärzte beim Endoskop in den Körper.
+h2	Dispersion: Weißes Licht wird bunt.
+p	Fällt ein schmales Bündel weißes Licht auf ein Prisma, entsteht dahinter ein farbiges Band: Rot, Orange, Gelb, Grün, Blau, Violett. Weißes Licht ist also ein Gemisch aus Farben, das Prisma trennt sie nur.
+p	Der Grund: In Glas hängt die Lichtgeschwindigkeit von der Farbe ab. Violettes Licht ist etwas langsamer als rotes und wird deshalb stärker gebrochen. Diese Abhängigkeit heißt Dispersion.
+p	Dispersion.
+p	Die Lichtgeschwindigkeit in einem Stoff hängt von der Farbe ab. Ein Prisma bricht violettes Licht am stärksten und rotes am schwächsten.
+p	Das Spektrum der Sonne enthält alle sichtbaren Farben, dazu feine dunkle Linien. Was sie über die Sonne verraten, zeigt die Lektion Sterne erforschen.
+p	Regenbogen.
+p	In Regentropfen wird Sonnenlicht beim Eintreten gebrochen, an der Rückseite reflektiert und beim Austreten noch einmal gebrochen. Durch die Dispersion verlassen die Farben den Tropfen unter etwas verschiedenen Winkeln. Du siehst einen Regenbogen deshalb nur, wenn die Sonne in deinem Rücken steht.
+h3	Wo das Strahlenmodell endet.
+p	Das Strahlenmodell beschreibt, wohin gebrochenes Licht läuft. Es sagt aber nicht, was Farben unterscheidet. Und bei sehr engen Öffnungen versagt es ganz: Macht man einen Spalt immer schmaler, müsste der Lichtfleck dahinter immer schmaler werden. In Wirklichkeit wird er ab einer gewissen Grenze breiter. Das Licht dringt in den Schattenraum ein, wie Wasserwellen hinter einer engen Hafeneinfahrt. Das ist Beugung, eine Eigenschaft von Wellen.
+h2	Licht als Welle.
+p	Überträgt man die Kenntnisse über mechanische Wellen auf Licht, passt vieles zusammen: Reflexion, Brechung, Beugung und Interferenz treten bei beiden auf. Auch die Grundgleichung gilt.
+p	Ausbreitung des Lichts.
+p	c gleich Lambda mal f.
+li	c: Lichtgeschwindigkeit, im Vakuum und näherungsweise in Luft 3,00 mal 10 hoch 8 Meter pro Sekunde.
+li	Lambda: Wellenlänge, bei sichtbarem Licht etwa 380 Nanometer (violett) bis 780 Nanometer (rot).
+li	f: Frequenz in Hz.
+p	Gilt in jedem einheitlichen Stoff mit der dort geltenden Geschwindigkeit. Beim Übergang in einen anderen Stoff bleibt f gleich, c und Lambda ändern sich.
+p	Frequenz von rotem Laserlicht.
+p	Mit Lambda gleich 633 Nanometer gleich 633 mal 10 hoch minus 9 Meter.
+p	f gleich c durch Lambda gleich Bruch mit dem Zähler 3,00 mal 10 hoch 8 Meter pro Sekunde durch 633 mal 10 hoch minus 9 Meter Ende des Bruchs ungefähr 4,74 mal 10 hoch 14 Hertz.
+p	Das sind 474 Billionen Schwingungen je Sekunde.
+p	Ein wichtiger Unterschied bleibt: Licht braucht keinen Stoff. Es breitet sich auch im Vakuum aus.
+h2	Interferenz am Doppelspalt.
+p	Fällt Laserlicht auf zwei sehr enge, dicht benachbarte Spalte, erwartet man im Strahlenmodell zwei helle Streifen. Auf dem Schirm erscheinen aber viele helle und dunkle Streifen. Thomas Young wies um 1801 auf ähnliche Weise nach, dass Licht Welleneigenschaften hat.
+p	Es ist dasselbe Muster wie bei zwei Kreiswellen im Wasser. Durch Beugung wird jeder Spalt zum Ausgangspunkt einer neuen Welle. Beide schwingen im gleichen Takt, denn sie stammen von derselben Lichtwelle. Hell ist es, wo der Gangunterschied ein ganzzahliges Vielfaches der Wellenlänge ist.
+h3	Herleitung der Bestimmungsgleichungen.
+p	Bezeichnungen: Der Abstand der Spaltmitten ist b, der Abstand zum Schirm ist e. Das k -te helle Maximum liegt in der Entfernung s k von der Mitte. Von der Mitte des Doppelspalts aus sieht man es unter dem Winkel Alpha k zur Geradeaus-Richtung.
+p	Schritt 1: Fast parallele Strahlen. Der Schirm ist Meter entfernt, die Spalte liegen Bruchteile eines Millimeters auseinander. Die beiden Lichtwege zu einem Punkt des Schirms sind deshalb praktisch parallel.
+p	Schritt 2: Der Gangunterschied. Fälle vom oberen Spalt das Lot auf den Weg des unteren. Es entsteht ein kleines rechtwinkliges Dreieck mit der Hypotenuse b. Der Winkel darin ist ebenfalls Alpha k, denn beide Schenkel sind gegenüber Schirmrichtung und Lichtweg um 90° gedreht. Der Mehrweg Delta s liegt ihm gegenüber.
+p	Delta s gleich b mal Sinus Alpha k.
+p	Schritt 3: Bedingung für Helligkeit. Berg trifft auf Berg, wenn der Mehrweg k ganze Wellenlängen beträgt: Delta s gleich k mal Lambda. Gleichsetzen und durch b teilen.
+p	Sinus Alpha k gleich Bruch mit dem Zähler k mal Lambda durch b Ende des Bruchs.
+p	Schritt 4: Winkel aus dem Versuch. Den Winkel misst man nicht direkt. Doppelspalt, Schirmmitte und Maximum bilden ein großes rechtwinkliges Dreieck mit den Katheten e und s k.
+p	Tangens Alpha k gleich s k durch e.
+p	Interferenzmaxima an Doppelspalt und Gitter.
+p	Sinus Alpha k gleich Bruch mit dem Zähler k mal Lambda durch b Ende des Bruchs Tangens Alpha k gleich s k durch e k gleich 0, 1, 2, und so weiter.
+li	k: Ordnung des Maximums, k gleich 0 ist die Mitte.
+li	Lambda: Wellenlänge.
+li	b: Abstand benachbarter Spaltmitten, beim Gitter die Gitterkonstante.
+li	s k: Abstand des k -ten Maximums von der Mitte des Schirms.
+li	e: Abstand zwischen Spalten und Schirm.
+p	Gilt für einfarbiges Licht, das senkrecht auftrifft, und für e viel größer als b. Nur Ordnungen mit k Lambda durch b kleiner gleich 1 können auftreten, weil ein Sinus nicht größer als 1 wird.
+p	Darf man Sinus und Tangens gleichsetzen?
+p	Bei kleinen Winkeln sind beide fast gleich. Dann gilt Lambda ungefähr Bruch mit dem Zähler b mal s k durch k mal e Ende des Bruchs. Unter 5° beträgt der Fehler weniger als 0,5 %, am Doppelspalt ist das fast immer erfüllt. Beim Gitter sind die Winkel oft viel größer. Dort rechnest du in zwei Schritten: erst Alpha k aus dem Tangens, dann Lambda aus dem Sinus.
+h3	Vom Doppelspalt zum Gitter.
+p	Ein optisches Gitter besteht aus sehr vielen gleichen Spalten in gleichem Abstand b. Angegeben wird oft die Zahl der Spalte je Millimeter. Bei 300 Linien je Millimeter ist b gleich 1 Millimeter durch 300 ungefähr 3,33 mal 10 hoch minus 6 Meter.
+p	Haben die Wellen benachbarter Spalte den Gangunterschied k Lambda, dann trifft von allen Spalten Berg auf Berg. Die Maxima liegen deshalb an denselben Stellen wie bei einem Doppelspalt mit gleichem b. Dazwischen finden sich bei vielen Spalten aber fast immer Wellen, die sich auslöschen. Die Maxima werden dadurch schmal und scharf und lassen sich genauer messen. Heller sind sie auch, weil mehr Licht hindurchkommt.
+p	Stelle im Modell Lambda gleich 633 Nanometer, b gleich 20 Mikrometer und e gleich 2 Meter ein. Untersuche.
+li	Lies s 1 ab. Prüfe den Wert mit den beiden Gleichungen.
+li	Verändere nacheinander Wellenlänge, Spaltabstand und Schirmabstand. Wann rücken die Streifen auseinander?
+li	Schalte auf Gitter, 20 Spalte um. Was ändert sich, was bleibt?
+p	Auswertung: Sinus Alpha 1 gleich Bruch mit dem Zähler 633 mal 10 hoch minus 9 Meter durch 20 mal 10 hoch minus 6 Meter Ende des Bruchs gleich 0,03165, also Alpha 1 ungefähr 1,81° und s 1 gleich 2 Meter mal Tangens 1,81° ungefähr 6,33 Zentimeter. Die Streifen rücken auseinander, wenn die Wellenlänge größer, der Spaltabstand kleiner oder der Schirm weiter entfernt ist. Beim Gitter liegen die Hauptmaxima an denselben Orten, sind aber viel schmaler.
+h2	Die Wellenlänge selbst bestimmen.
+p	Laserpointer am Gitter.
+p	Aufbau: Laserpointer, Gitter mit 300 Linien je Millimeter und Schirm stehen hintereinander. Der Strahl trifft senkrecht auf das Gitter, der Schirm steht parallel dazu im Abstand e gleich 1,50 Meter.
+p	Messung: Man misst den Abstand zwischen linkem und rechtem Maximum 1. Ordnung und halbiert ihn. So spart man sich das ungenaue Schätzen der Mitte. Ergebnis: 58,0 Zentimeter, also s 1 gleich 29,0 Zentimeter.
+p	Winkel.
+p	Tangens Alpha 1 gleich 0,290 Meter durch 1,50 Meter ungefähr 0,1933 daraus folgt Alpha 1 ungefähr 10,94°.
+p	Wellenlänge mit k gleich 1.
+p	Lambda gleich b mal Sinus Alpha 1 gleich 3,333 mal 10 hoch minus 6 Meter mal Sinus 10,94° ungefähr 6,33 mal 10 hoch minus 7 Meter gleich 633 Nanometer.
+p	Das ist rotes Licht. Mit der Näherung Sinus Alpha ungefähr Tangens Alpha käme man auf 644 Nanometer, also fast 2 % zu viel.
+p	Sicherheit beim Laser.
+p	Blicke nie in den Strahl oder in spiegelnde Reflexe, und richte den Laser nie auf Menschen, Tiere oder Fahrzeuge. Für Schülerversuche werden nur schwache Laser verwendet. Baue so auf, dass der Strahl nicht in Augenhöhe verläuft.
+h3	Weißes Licht am Gitter.
+p	Beleuchtet man ein Gitter mit weißem Licht, bleibt die Mitte weiß: Für k gleich 0 ist der Gangunterschied für alle Farben null. Zu beiden Seiten entstehen Spektren. Rotes Licht hat die größte Wellenlänge und wird am weitesten nach außen abgelenkt, violettes am wenigsten. Beim Prisma ist es umgekehrt. Die Ursache ist verschieden: beim Gitter Interferenz, beim Prisma Dispersion.
+p	Die farbigen Streifen auf einer CD entstehen auf dieselbe Weise. Ihre dicht liegenden Spuren wirken wie ein Gitter, das Licht reflektiert.
+h2	Das elektromagnetische Spektrum.
+p	Licht ist nur ein kleiner Ausschnitt einer großen Familie, der elektromagnetischen Wellen. Alle breiten sich im Vakuum mit derselben Geschwindigkeit aus und unterscheiden sich in Wellenlänge und Frequenz. Weil c gleich Lambda mal f gilt, gehört zur kürzeren Wellenlänge die höhere Frequenz.
+p	Die Grenzen sind fließend und werden je nach Quelle etwas anders gesetzt.
+p	Mit der Frequenz wächst die Wirkung auf einzelne Atome und Moleküle. Kurzwelliges Ultraviolett, Röntgen- und Gammastrahlung sind ionisierend: Sie können Elektronen aus Atomen lösen und das Erbgut schädigen. Deshalb begrenzt man Röntgenaufnahmen auf das Nötige. Auch das längerwellige Ultraviolett der Sonne schädigt die Haut. Mobilfunkstrahlung ist nicht ionisierend. Ihre gut belegte Wirkung ist eine geringe Erwärmung des Gewebes, dafür gelten Grenzwerte.
+h3	Was Sinne und Sensoren erfassen.
+p	Unsere Augen nehmen nur rund 380 bis 780 Nanometer wahr. Infrarot spüren wir als Wärme auf der Haut, sehen es aber nicht. Bienen sehen auch nahes Ultraviolett und erkennen damit Muster auf Blüten, die uns verborgen bleiben. Klapperschlangen nehmen mit Grubenorganen die Wärmestrahlung ihrer Beute wahr.
+p	Technische Sensoren erweitern diese Grenzen. Wärmebildkameras machen Infrarot sichtbar, Antennen empfangen Radiowellen, Röntgendetektoren zeigen das Innere von Koffern. Viele Handykameras erfassen noch etwas Infrarot: Richte eine Fernbedienung auf die Linse und drücke eine Taste. Oft siehst du auf dem Bildschirm ein Blinken, das dein Auge nicht wahrnimmt.
+h2	Das Wichtigste.
+p	Lot: gedachte Senkrechte auf der Grenzfläche, zu der alle Winkel gemessen werden.
+p	Brechung: Richtungsänderung des Lichts beim schrägen Übergang in einen anderen Stoff.
+p	Optisch dichter: Stoff, in dem Licht langsamer ist als im Vergleichsstoff.
+p	Grenzwinkel: Einfallswinkel, bei dem der Brechungswinkel 90° beträgt.
+p	Totalreflexion: vollständige Reflexion im optisch dichteren Stoff oberhalb des Grenzwinkels.
+p	Dispersion: Abhängigkeit der Lichtgeschwindigkeit in einem Stoff von der Farbe.
+p	Gangunterschied: Differenz der Wege, die zwei Wellen bis zu einem Punkt zurücklegen.
+p	Gitterkonstante: Abstand benachbarter Spaltmitten eines optischen Gitters.
+p	Maximum k-ter Ordnung: helle Stelle, an der der Gangunterschied benachbarter Spalte k Wellenlängen beträgt.
+p	Elektromagnetisches Spektrum: Gesamtheit der elektromagnetischen Wellen, geordnet nach Wellenlänge oder Frequenz.
+p	Brechungsrichtung.
+p	In den optisch dichteren Stoff hinein wird Licht zum Lot hin gebrochen, in den optisch dünneren hinein vom Lot weg.
+p	Prisma und Gitter.
+p	Das Prisma lenkt violettes Licht am stärksten ab (Dispersion), das Gitter rotes Licht (Interferenz).
+h2	Aufgaben.

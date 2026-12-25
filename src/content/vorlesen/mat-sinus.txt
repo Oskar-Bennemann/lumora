@@ -1,0 +1,89 @@
+h2	Vorgänge, die sich wiederholen.
+p	An der Nordseeküste steigt und fällt das Wasser etwa zweimal am Tag. Die Zahl der Sonnenflecken schwankt in einem Rhythmus von ungefähr 11 Jahren. Ein EKG zeigt bei jedem Herzschlag fast dieselbe Zackenfolge. Alle drei Vorgänge sind periodisch: Nach einer festen Zeit beginnt das Muster von vorn, zumindest annähernd.
+p	Für die einfachsten und wichtigsten periodischen Vorgänge reicht eine einzige Funktion, die Sinusfunktion. Du kennst den Sinus bisher als Seitenverhältnis im rechtwinkligen Dreieck. Jetzt wird daraus eine Funktion, die für jede reelle Zahl definiert ist.
+p	Am Ende kannst du.
+li	Winkel zwischen Gradmaß und Bogenmaß umrechnen.
+li	den Graphen der Sinusfunktion skizzieren und seine Eigenschaften nennen.
+li	den Einfluss von Parametern auf Amplitude, Periode und Lage erklären.
+li	zu einem periodischen Vorgang eine passende Sinusfunktion aufstellen und mit ihr rechnen.
+li	entscheiden, wann ein Sinusmodell passt und wann nicht.
+h2	Was periodisch genau bedeutet.
+p	Eine Funktion f heißt periodisch mit der Periode p größer als 0, wenn für alle x gilt: f(x plus p) gleich f(x). Verschiebt man den Graphen um p in x-Richtung, liegt er wieder genau auf sich selbst.
+p	Ist p eine Periode, dann sind auch 2p, 3p und so weiter Perioden. Interessant ist die kleinste. Meist meint man mit der Periode diese.
+p	Schwingt eine Größe zwischen einem kleinsten und einem größten Wert, gibt es zwei weitere Kennzahlen.
+li	Mittellage: Bruch mit dem Zähler Maximum plus Minimum durch 2 Ende des Bruchs.
+li	Amplitude: Abstand von der Mittellage bis zum Maximum, also Bruch mit dem Zähler Maximum minus Minimum durch 2 Ende des Bruchs.
+p	Amplitude mit Gesamthöhe verwechselt.
+p	Pendelt der Wasserstand zwischen 0,6 Meter und 3,8 Meter, ist die Amplitude nicht 3,2 Meter und nicht 3,8 Meter, sondern die Hälfte des Unterschieds: 1,6 Meter.
+h2	Vom Dreieck zum Einheitskreis.
+p	Im rechtwinkligen Dreieck gibt es nur Winkel zwischen 0° und 90°. Der Einheitskreis hebt diese Grenze auf. Er hat den Radius 1 und den Mittelpunkt im Koordinatenursprung. Ein Punkt P startet bei (1 mid 0) und wandert gegen den Uhrzeigersinn. Der Winkel zwischen der positiven x-Achse und dem Strahl zu P ist Alpha.
+p	Solange Alpha spitz ist, bilden der Radius, die Höhe und die x-Achse ein rechtwinkliges Dreieck mit der Hypotenuse 1. Dort gilt Sinus Alpha gleich Gegenkathete durch 1. Der Sinus ist also einfach die Höhe von P. Diese Beschreibung funktioniert auch noch, wenn der Winkel größer wird. Deshalb macht man sie zur Definition.
+p	Sinus und Kosinus am Einheitskreis.
+p	P gleich (Kosinus Alpha mid Sinus Alpha).
+p	Der Sinus ist die y-Koordinate, der Kosinus die x-Koordinate des Punktes P, der zum Winkel Alpha gehört. Das gilt für jeden Winkel, auch über 90°, über 360° und für negative Winkel (Drehung im Uhrzeigersinn).
+p	Ziehe den Punkt einmal langsam um den Kreis. Achte auf drei Dinge: Bei welchen Winkeln ist Sinus Alpha am größten und am kleinsten? Bei welchen zwei Winkeln zwischen 0° und 180° ist Sinus Alpha gleich 0,5? Wo wird der Sinus negativ?
+p	Der größte Wert ist 1 bei 90°, der kleinste minus 1 bei 270°. Den Wert 0,5 findest du bei 30° und bei 150°. Unterhalb der x-Achse, also zwischen 180° und 360°, ist der Sinus negativ.
+p	Dass 30° und 150° denselben Sinus haben, liegt an der Symmetrie des Kreises: Spiegelt man P an der y-Achse, bleibt die Höhe gleich, und aus Alpha wird 180° minus Alpha. Genauso erhält man die anderen Beziehungen.
+p	Die erste Beziehung brauchst du später bei Berechnungen in Dreiecken.
+h2	Winkel als Länge messen: das Bogenmaß.
+p	Dass ein Vollkreis 360° hat, ist eine willkürliche Festlegung. Natürlicher ist es, die Weite eines Winkels durch den Weg anzugeben, den P auf dem Kreis zurücklegt. Lege in Gedanken einen Faden an den Einheitskreis: Die Länge des Bogens vom Start bis P ist das Bogenmaß des Winkels.
+p	Der ganze Umfang des Einheitskreises ist 2 Pi mal 1 gleich 2 Pi. Also gehört zu 360° das Bogenmaß 2 Pi, zu 180° gehört Pi, zu 90° gehört Pi durch 2. Alles andere ist ein Dreisatz.
+p	Umrechnung zwischen Gradmaß und Bogenmaß.
+p	x gleich Alpha durch 180° mal Pi Alpha gleich x durch Pi mal 180°.
+p	Alpha ist der Winkel in Grad, x derselbe Winkel im Bogenmaß. Die Einheit des Bogenmaßes heißt Radiant (rad) und wird meist weggelassen.
+p	Der Winkel mit dem Bogenmaß 1 ist etwa 57,3° groß. Bei ihm ist der Bogen genau so lang wie der Radius. Auf einem Kreis mit dem Radius r ist der Bogen entsprechend r -mal so lang: b gleich x mal r.
+p	Diese Werte solltest du ohne Hilfsmittel kennen.
+p	Falscher Winkelmodus.
+p	Das MMS und jeder Taschenrechner müssen wissen, ob du in Grad oder im Bogenmaß rechnest. Sinus 90 ist im Gradmodus 1, im Bogenmaß-Modus rund 0,894. Prüfe die Einstellung mit einem bekannten Wert, bevor du rechnest. Bei Funktionen wie y gleich Sinus x ist immer das Bogenmaß gemeint.
+h2	Der Graph und seine Eigenschaften.
+p	Trägt man das Bogenmaß x nach rechts und die Höhe des Punktes P nach oben ab, entsteht der Graph von f(x) gleich Sinus x. Im Modell oben siehst du das rechts neben dem Kreis. Weil P nach einer Umdrehung wieder am selben Ort ist, wiederholt sich die Kurve.
+p	Die Schreibweise k Element von Z bedeutet, dass k jede ganze Zahl sein darf. So lassen sich unendlich viele Stellen in einer Zeile angeben.
+p	Skizzieren in einer halben Minute: Markiere 0, Pi durch 2, Pi, 3 Pi durch 2 und 2 Pi in gleichen Abständen. Trage dort die Werte 0, 1, 0, minus 1, 0 ein und verbinde sie rund, nicht zackig.
+p	Der Graph von y gleich Kosinus x sieht genauso aus, ist aber um Pi durch 2 nach links verschoben: Kosinus x gleich Sinus (x plus Pi durch 2). Er beginnt bei x gleich 0 mit dem Wert 1.
+h2	Was die Parameter bewirken.
+p	Das Modell zeigt f(x) gleich c mal Sinus (d mal x plus e) plus g, gestrichelt ist y gleich Sinus x. Die Anzeige nennt Amplitude, Periode und Wertebereich. Verändere immer nur einen Regler und stelle ihn danach zurück.
+li	Welche der drei Anzeigen ändert sich bei c, welche bei g?
+li	Wähle d gleich 2 und dann d gleich 0,5. Wie oft passt die Welle nun zwischen 0 und 2 Pi?
+li	Wähle e gleich 1. In welche Richtung wandert der Graph? Setze danach zusätzlich d gleich 2 und beobachte, wie weit er jetzt verschoben ist.
+p	Warum ist die Periode von Sinus (c mal x) gleich 2 Pi durch lvert c rvert? Eine Welle ist fertig, wenn das Argument um 2 Pi gewachsen ist. Bei Sinus (2x) geschieht das schon, wenn x um Pi zunimmt. Ein großer Faktor bedeutet also eine kurze Periode.
+p	Allgemeine Sinusfunktion.
+p	f(x) gleich a mal Sinus (b mal (x minus c)) plus d p gleich 2 Pi durch b.
+p	lvert a rvert ist die Amplitude, p die Periode (b größer als 0), c die Verschiebung nach rechts, d die Mittellage. Bei x gleich c geht die Kurve für a größer als 0 steigend durch die Mittellage.
+p	Verschiebung bei ausmultiplizierter Klammer.
+p	Der Graph von Sinus (2x plus Pi) ist nicht um Pi verschoben. Klammere erst den Faktor aus: Sinus (2x plus Pi) gleich Sinus (2(x plus Pi durch 2)). Die Verschiebung beträgt Pi durch 2 nach links.
+h2	Einen Vorgang mit einer Sinusfunktion beschreiben.
+p	Am besten arbeitest du vier Fragen nacheinander ab: Mittellage, Amplitude, Periode, Verschiebung.
+p	Wasserstand an einem Pegel.
+p	An einem Pegel ist um 4 Uhr Hochwasser mit 3,8 Meter und um 10 Uhr 12 das folgende Niedrigwasser mit 0,6 Meter. Gesucht ist eine Funktion h(t), t in Stunden nach Mitternacht, h in Metern.
+li	Mittellage: d gleich Bruch mit dem Zähler 3,8 plus 0,6 durch 2 Ende des Bruchs gleich 2,2.
+li	Amplitude: a gleich Bruch mit dem Zähler 3,8 minus 0,6 durch 2 Ende des Bruchs gleich 1,6.
+li	Periode: Von Hoch- bis Niedrigwasser vergeht eine halbe Periode, hier 6 h 12 Minuten gleich 6,2 Stunden. Also ist p gleich 12,4 Stunden und b gleich 2 Pi durch 12,4 ungefähr 0,507.
+li	Verschiebung: Der Sinus erreicht sein Maximum eine Viertelperiode nach dem steigenden Durchgang durch die Mittellage. Eine Viertelperiode sind 3,1 Stunden, also liegt dieser Durchgang bei c gleich 4 minus 3,1 gleich 0,9.
+p	h(t) gleich 1,6 mal Sinus (2 Pi durch 12,4 mal (t minus 0,9)) plus 2,2.
+p	Probe: h(4) gleich 1,6 mal Sinus Pi durch 2 plus 2,2 gleich 3,8. Um 7 Uhr sind es h(7) ungefähr 2,28 Meter.
+p	Reale Gezeiten hängen vom Stand von Sonne und Mond, von der Küstenform und vom Wind ab. Die Sinusfunktion ist hier eine gute Näherung für einen Tag, keine exakte Vorhersage für ein Jahr.
+h3	Gleichungen mit Sinus lösen.
+p	Zu einem Sinuswert gehören in jeder Periode meist zwei Stellen. Das MMS liefert mit der Umkehrung Sinus hoch minus 1 nur eine davon.
+p	Wo ist sin x gleich 0,6?
+p	Gesucht sind alle Lösungen zwischen 0 und 2 Pi.
+p	Der Rechner liefert im Bogenmaß x 1 gleich Sinus hoch minus 1 (0,6) ungefähr 0,644. Am Einheitskreis liegt gegenüber auf gleicher Höhe der Winkel Pi minus x 1, also x 2 ungefähr 3,142 minus 0,644 gleich 2,498.
+p	Ohne Einschränkung des Bereichs kommen alle Verschiebungen um k mal 2 Pi dazu.
+p	Wann Sinus nicht passt.
+p	Ein EKG ist annähernd periodisch, aber seine spitzen Zacken lassen sich nicht mit einer Sinusfunktion beschreiben. Umgekehrt ist die reine Sinusschwingung überall dort eine gute Beschreibung, wo sich etwas gleichmäßig im Kreis dreht oder wo die rücktreibende Kraft proportional zur Auslenkung ist, etwa bei einem Federpendel. Das behandelt die Physik in Schwingungen.
+p	Gedämpfte Schwingung.
+p	Ein echtes Pendel schwingt immer schwächer. Man beschreibt das, indem man die Amplitude selbst exponentiell abnehmen lässt, zum Beispiel f(x) gleich 5 mal 0,8 hoch x mal Sinus (4x). Die Kurve pendelt zwischen den Graphen von 5 mal 0,8 hoch x und minus 5 mal 0,8 hoch x. Der Abstand der Nullstellen bleibt gleich, nur die Ausschläge werden kleiner. Hier treffen sich beide Themen des Lernbereichs: periodische Vorgänge und exponentieller Zerfall.
+h2	Das Wichtigste.
+p	Periode: kleinste Verschiebung in x-Richtung, bei der ein Graph mit sich selbst zur Deckung kommt.
+p	Amplitude: größte Auslenkung aus der Mittellage, halber Unterschied zwischen Maximum und Minimum.
+p	Mittellage: Wert in der Mitte zwischen Maximum und Minimum.
+p	Einheitskreis: Kreis mit Radius 1 um den Koordinatenursprung.
+p	Bogenmaß: Länge des Bogens auf dem Einheitskreis, der zu einem Winkel gehört.
+p	Radiant: Einheit des Bogenmaßes; 180° entsprechen Pi.
+p	Sinus am Einheitskreis.
+p	Sinus Alpha ist die y-Koordinate und Kosinus Alpha die x-Koordinate des Punktes auf dem Einheitskreis, der zum Winkel Alpha gehört.
+p	Gleiche Höhe, zwei Winkel.
+p	Es gilt Sinus (180° minus Alpha) gleich Sinus Alpha, im Bogenmaß Sinus (Pi minus x) gleich Sinus x. Deshalb hat Sinus x gleich w mit minus 1 kleiner als w kleiner als 1 in jeder Periode zwei Lösungen.
+p	Periode von sin(bx).
+p	y gleich Sinus (b mal x) hat die Periode 2 Pi durch lvert b rvert. Je größer lvert b rvert, desto kürzer die Periode.
+h2	Aufgaben.
+p	Aufgaben mit dem Zusatz ohne Hilfsmittel entsprechen dem Stil von Teil A der BLF.

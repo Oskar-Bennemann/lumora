@@ -2,7 +2,7 @@
  * Browsertest in Chromium mit iPhone- und iPad-Maßen. Voraussetzung: `npm run build`.
  * Aufruf: node tests/e2e/run.mjs [Verzeichnis] [Teil,Teil]   Teile: seiten, modelle, ablauf, pruefung, hoeren, offline
  */
-import { readdirSync, readFileSync } from 'node:fs'
+import { existsSync, readdirSync, readFileSync } from 'node:fs'
 import { createRequire } from 'node:module'
 import { serve } from './server.mjs'
 const { chromium } = createRequire(import.meta.url)('playwright')
@@ -144,30 +144,21 @@ const T = {
     await bar.getByRole('button', { name: 'Pause' }).click(); await bar.getByLabel('Player schließen').click(); await p.waitForTimeout(300); ok(await bar.count() === 0, 'Player schließt')
     await p.reload(); await open(p, 'lektion/bio-dna'); ok(await p.getByRole('button', { name: /Weiterhören ab/ }).isVisible(), 'Stelle bleibt nach Neuladen')
     await p.context().close()
-    // Vorlesen: mit nachgebildeter Gerätestimme, weil Chromium hier keine mitbringt
-    const q = await ctx('iPad quer')
-    await q.addInitScript(() => {
-      window.said = []; let cur = null
-      const fake = { speaking: false, pending: false, getVoices: () => [{ name: 'Anna', lang: 'de-DE', voiceURI: 'anna', localService: true }, { name: 'Daniel', lang: 'en-GB', voiceURI: 'daniel', localService: true }], addEventListener() {}, removeEventListener() {}, cancel() { const c = cur; cur = null; this.speaking = false; if (c) { clearTimeout(c.t); setTimeout(() => c.onerror?.({ error: 'canceled' })) } }, speak(u) { this.speaking = true; cur = u; window.said.push([u.text, u.voice?.name]); setTimeout(() => u.onstart?.(), 5); u.t = setTimeout(() => { if (cur === u) { cur = null; this.speaking = false; u.onend?.() } }, window.tempo ?? 60) } }
-      Object.defineProperty(window, 'speechSynthesis', { value: fake }); window.SpeechSynthesisUtterance = class { constructor(t) { this.text = t } }
-    })
-    await open(q, 'lektion/phy-bremsen'); await q.getByRole('button', { name: 'Seite vorlesen' }).click(); await q.waitForTimeout(900)
-    const said = () => q.evaluate(() => window.said), lit = () => q.locator('[data-spoken]').innerText()
-    ok((await said()).length > 5 && await q.locator('[data-spoken]').count() === 1, 'Vorlesen läuft und zeigt genau einen Absatz')
-    await q.evaluate(() => { window.tempo = 1e6 }); await q.waitForTimeout(200)
-    const b2 = q.locator('.player'), one = await lit(); await b2.getByLabel('Nächster Absatz').click(); await q.waitForTimeout(150); ok(await lit() !== one, 'nächster Absatz')
-    const target = q.locator('section[data-lesen]').nth(2).locator('p').first(); await target.click(); await q.waitForTimeout(200); ok(await target.getAttribute('data-spoken') !== null, 'Tippen springt zum Absatz')
-    await b2.getByRole('button', { name: 'Pause' }).click(); const n = (await said()).length; await q.waitForTimeout(200); ok((await said()).length === n, 'Pause hält an')
-    await b2.getByRole('button', { name: 'Abspielen' }).click(); await q.waitForTimeout(150); ok((await said()).at(-1)[0] === (await said()).at(-2)[0], 'setzt am selben Satz fort'); await fits(q, 'Player iPad')
+    // Seite vorlesen: Aufnahme läuft, hebt den Absatz hervor und endet beim Verlassen
+    const q = await ctx('iPad quer'), b2 = q.locator('.player'), lit = () => q.locator('[data-spoken]').innerText(), pos = async () => +await q.locator('.seek input').inputValue()
+    await open(q, 'lektion/phy-bremsen'); await q.getByRole('button', { name: 'Seite vorlesen' }).click()
+    await q.waitForFunction(() => +document.querySelector('.seek input')?.value >= 1, null, { timeout: 8000 }).catch(() => ok(false, 'Vorlesen läuft nicht'))
+    ok(await q.locator('[data-spoken]').count() === 1, 'zeigt genau einen Absatz')
+    const one = await lit(); await b2.getByLabel('Nächster Absatz').click(); await q.waitForTimeout(400); ok(await lit() !== one, 'nächster Absatz')
+    const target = q.locator('section[data-lesen]').nth(2).locator('p').first(); await target.click(); await q.waitForTimeout(700); ok(await target.getAttribute('data-spoken') !== null, 'Tippen springt zum Absatz')
+    await b2.getByRole('button', { name: 'Pause' }).click(); await q.waitForTimeout(400); const n = await pos(); await q.waitForTimeout(900); ok(await pos() === n, 'Pause hält an')
+    await b2.getByRole('button', { name: 'Abspielen' }).click(); await q.waitForTimeout(1500); ok(await pos() > n, 'spielt an derselben Stelle weiter'); await fits(q, 'Player iPad')
     await open(q, 'faecher'); ok(await b2.count() === 0, 'Vorlesen endet beim Verlassen')
-    // Alle Lektionen: kein Quelltext, keine leeren oder überlangen Stücke
-    await q.evaluate(() => { window.tempo = 0 })
-    for (const l of LESSONS.filter((_, i) => i % 4 === 0)) {
-      await open(q, 'lektion/' + l); await q.evaluate(() => { window.said = [] }); await q.getByRole('button', { name: 'Seite vorlesen' }).click()
-      await q.waitForFunction(() => !document.querySelector('.player'), null, { timeout: 20000 }).catch(() => ok(false, l + ': endet nicht'))
-      const t = await said(); ok(t.length > 30, `${l}: nur ${t.length} Stücke`)
-      const odd = t.find(([x]) => /\\[a-z]|undefined|\*\*|:::/.test(x) || x.length > 420); ok(!odd || l === 'inf-regex', `${l}: nicht sprechbar: ${odd?.[0]}`)
-      if (l === 'eng-literature') ok(t.some((x) => x[1] === 'Daniel') && t.some((x) => x[1] === 'Anna'), 'Englisch und Deutsch mit eigener Stimme')
+    // Alle Lektionen: Die Aufnahme gehört zum sichtbaren Text
+    for (const l of LESSONS) {
+      await open(q, 'lektion/' + l); const t = await q.evaluate(() => globalThis.lesetext().join('\n') + '\n')
+      ok(existsSync(`src/content/vorlesen/${l}.json`) && t === readFileSync(`src/content/vorlesen/${l}.txt`, 'utf8'), `${l}: Vorlesetext veraltet, scripts/vorlesetext.mjs und sprache.py ausführen`)
+      const odd = t.split('\n').find((x) => /\\[a-z]|undefined|:::/.test(x)); ok(!odd, `${l}: nicht sprechbar: ${odd}`)
     }
     await q.context().close()
   },

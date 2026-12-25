@@ -1,0 +1,136 @@
+h2	Von der Frage zum belastbaren Ergebnis.
+p	Im Praktikum bekommst du keine fertige Anleitung mehr. Du entscheidest selbst, was du misst, wie oft und womit. Am Ende steht nicht nur eine Zahl, sondern auch eine Aussage darüber, wie sicher sie ist.
+p	Diese Lektion führt durch zwei Experimente: Zuerst untersuchst du, wo eine Sammellinse ihr Bild erzeugt. Danach bestimmst du mit Faden, Gewicht und Stoppuhr die Fallbeschleunigung.
+p	Am Ende kannst du.
+li	ein Experiment planen und dabei Einflussgrößen getrennt untersuchen.
+li	die Linsengleichung herleiten, prüfen und anwenden.
+li	die Fallbeschleunigung mit dem Fadenpendel bestimmen.
+li	eine Messreihe grafisch und rechnerisch auswerten.
+li	Messunsicherheiten abschätzen und Fehlerquellen begründet beurteilen.
+h2	So gehst du vor.
+li	Frage: Was genau soll herausgefunden werden? Zum Beispiel: Wie hängt die Bildweite von der Gegenstandsweite ab?
+li	Hypothese: Eine begründete Vermutung, die das Experiment widerlegen könnte.
+li	Größen festlegen: Welche Größe veränderst du, welche misst du, welche hältst du konstant?
+li	Aufbau und Geräte: Skizze, Materialliste, Messbereiche. Kann ein Handy, eine Lichtschranke oder eine Videoanalyse genauer messen?
+li	Durchführung: Messwerte sofort in eine Tabelle eintragen, mit Größe und Einheit im Kopf. Auffällige Werte nachmessen und nicht einfach streichen.
+li	Auswertung: Diagramm, Rechnung, Ergebnis mit Unsicherheit.
+li	Beurteilung: Passt das Ergebnis zur Hypothese? Was hat die Genauigkeit begrenzt? Wie ginge es besser?
+p	Immer nur eine Größe ändern.
+p	Verändere in einer Messreihe nur eine Größe und halte alle anderen konstant. Sonst weißt du nicht, welche Änderung die Wirkung verursacht hat.
+h2	Messunsicherheit.
+p	Jede Messung ist nur begrenzt genau. Das ist kein Versagen, sondern gehört dazu. Man unterscheidet zwei Arten von Abweichungen.
+p	Wiederholen hilft nur gegen zufällige Abweichungen. Ein falsch angelegtes Maßband liefert auch nach hundert Messungen einen falschen Mittelwert.
+p	Mittelwert: Summe aller Werte geteilt durch ihre Anzahl. Die Streuung um ihn herum zeigt, wie groß die zufällige Abweichung ist.
+p	Ergebnis angeben: Man schreibt Wert plus-minus Unsicherheit, beide mit gleich vielen Nachkommastellen: l gleich (100,0 plus minus 0,2) cm. Mehr Ziffern anzugeben täuscht eine Genauigkeit vor, die es nicht gibt.
+p	Relative Unsicherheit.
+p	relative Unsicherheit gleich Unsicherheit durch Messwert.
+p	Ohne Einheit, meist in Prozent. Sie zeigt, welche der gemessenen Größen das Ergebnis am stärksten verschlechtert. Dabei zählt auch, in welcher Potenz eine Größe in die Rechnung eingeht: Bei T Quadrat wirkt die relative Unsicherheit von T doppelt.
+h2	Experiment 1: Bilder an der Sammellinse.
+h3	Vorwissen.
+p	Eine Sammellinse bündelt Licht, das parallel zur optischen Achse einfällt, im Brennpunkt. Sein Abstand zur Linsenmitte heißt Brennweite f. Für die Bildkonstruktion genügen zwei Strahlen von der Spitze des Gegenstands.
+li	Der Mittelpunktstrahl geht durch die Linsenmitte geradeaus weiter.
+li	Der Parallelstrahl läuft hinter der Linse durch den Brennpunkt.
+p	Wo sie sich schneiden, liegt die Spitze des Bildes. Fünf Größen beschreiben die Abbildung: Gegenstandsgröße G, Bildgröße B, Gegenstandsweite g, Bildweite b (beide Weiten von der Linsenmitte aus) und Brennweite f.
+h3	Erst am Modell, dann am Tisch.
+p	Stelle f gleich 12 Zentimeter ein und finde heraus.
+li	Verkleinere g von 60 Zentimeter langsam bis 13 Zentimeter. Was geschieht mit Bildweite und Bildgröße?
+li	Bei welcher Gegenstandsweite ist das Bild genauso groß wie der Gegenstand?
+li	Was passiert bei g gleich 12 Zentimeter und was bei g gleich 8 Zentimeter?
+li	Vergleiche in jeder Stellung die Werte von 1 durch g plus 1 durch b und 1 durch f.
+p	Auswertung: Je näher der Gegenstand an den Brennpunkt rückt, desto weiter weg und größer wird das Bild. Bei g gleich 24 Zentimeter, also der doppelten Brennweite, sind Bild und Gegenstand gleich groß. Bei g gleich f verlassen die Strahlen die Linse parallel, es entsteht kein Bild. Bei g kleiner als f laufen sie auseinander, und man sieht durch die Linse ein vergrößertes, aufrechtes virtuelles Bild. Es lässt sich nicht auf einem Schirm auffangen. Die beiden Summen stimmen immer überein.
+h3	Herleitung der Abbildungsgleichungen.
+p	Schritt 1: Dreiecke am Mittelpunktstrahl. Vor der Linse liegt ein rechtwinkliges Dreieck mit den Katheten G und g, dahinter eines mit B und b. Der Winkel an der Linsenmitte ist in beiden gleich, denn der Strahl geht gerade hindurch. Die Dreiecke sind also ähnlich, ihre Seitenverhältnisse stimmen überein.
+p	B durch G gleich b durch g.
+p	Schritt 2: Dreiecke am Brennpunkt. Der Parallelstrahl trifft die Linse in der Höhe G und geht dann durch den Brennpunkt. Links vom Brennpunkt liegt ein Dreieck mit den Katheten G und f, rechts eines mit B und b minus f. Beide sind ähnlich, weil sie am Brennpunkt gleiche Winkel haben.
+p	B durch G gleich Bruch mit dem Zähler b minus f durch f Ende des Bruchs gleich b durch f minus 1.
+p	Schritt 3: Gleichsetzen. Beide rechten Seiten sind gleich B durch G.
+p	b durch g gleich b durch f minus 1.
+p	Schritt 4: Durch b teilen. Damit verschwindet b aus den Zählern.
+p	1 durch g gleich 1 durch f minus 1 durch b daraus folgt 1 durch f gleich 1 durch g plus 1 durch b.
+p	Linsengleichung und Abbildungsmaßstab.
+p	1 durch f gleich 1 durch g plus 1 durch b G durch B gleich g durch b.
+li	f: Brennweite, g: Gegenstandsweite, b: Bildweite, alle in derselben Einheit.
+li	G: Gegenstandsgröße, B: Bildgröße.
+p	Gilt für dünne Sammellinsen und Strahlen nahe der optischen Achse. Ein reelles Bild entsteht nur für g größer als f. Für g kleiner als f liefert die Rechnung ein negatives b, das bedeutet ein virtuelles Bild.
+p	Bildweite berechnen.
+p	Mit f gleich 12 Zentimeter und g gleich 30 Zentimeter.
+p	Jetzt noch den Kehrwert bilden: b gleich 20 Zentimeter. Ein 4 Zentimeter hoher Gegenstand wird B gleich G mal b durch g gleich 4 Zentimeter mal 20 durch 30 ungefähr 2,7 Zentimeter groß abgebildet.
+p	Kehrwert vergessen.
+p	Aus 1 durch b gleich 0,05 1 durch cm folgt b gleich 20 Zentimeter, nicht 0,05 Zentimeter. Der zweite häufige Fehler: f gleich g plus b zu rechnen. Kehrwerte darf man nicht einzeln umdrehen, erst die Summe bilden, dann den Kehrwert.
+h3	Durchführung und Beispielmessung.
+p	Aufbau: Auf einer Schiene stehen eine helle Lampe mit einem Pfeil als Gegenstand, die Linse und ein Schirm. Du stellst g ein und verschiebst den Schirm, bis das Bild scharf ist. Dann misst du b.
+p	Die Linse trägt die Aufschrift f gleich 10 Zentimeter. Eine mögliche Messreihe.
+p	Die Formel in der letzten Spalte ist die umgestellte Linsengleichung: 1 durch f gleich Bruch mit dem Zähler b plus g durch g mal b Ende des Bruchs, davon der Kehrwert.
+p	Auswertung: g ändert sich stark, der berechnete Wert f aber kaum. Genau das sagt die Linsengleichung voraus. Der Mittelwert ist 10,01 Zentimeter.
+p	Unsicherheit: Am schwersten ist es, die schärfste Stelle zu finden. Schätzt man bei der vierten Messung g gleich (30,0 plus minus 0,2) cm und b gleich (14,9 plus minus 0,3) cm, so ergeben die kleinsten Werte 9,80 Zentimeter und die größten 10,11 Zentimeter. Man gibt also f gleich (10,0 plus minus 0,2) cm an. Die Aufschrift liegt in diesem Bereich.
+p	Eine Gerade als Probe.
+p	Trägt man 1 durch b über 1 durch g auf, muss sich nach 1 durch b gleich 1 durch f minus 1 durch g eine fallende Gerade mit dem Anstieg minus 1 ergeben. Sie schneidet beide Achsen bei 1 durch f. So prüft man alle Messwerte auf einmal.
+h2	Experiment 2: Fallbeschleunigung mit dem Fadenpendel.
+h3	Idee.
+p	Ein fallender Körper ist schnell, und kleine Zeiten lassen sich schlecht stoppen. Das Pendel macht aus der Fallbeschleunigung eine langsame, wiederholte Bewegung. Aus der Lektion Schwingungen kennst du.
+p	T gleich 2 Pi Wurzel aus l durch g.
+p	Hier ist g die Fallbeschleunigung, nicht die Gegenstandsweite. Zum Umstellen zuerst quadrieren, dann mit g multiplizieren und durch T Quadrat teilen.
+p	T Quadrat gleich 4 Pi Quadrat l durch g daraus folgt g gleich 4 Pi Quadrat l durch T Quadrat.
+p	Fallbeschleunigung aus Pendelmessung.
+p	g gleich 4 Pi Quadrat l durch T Quadrat.
+li	l: Länge vom Aufhängepunkt bis zum Schwerpunkt des Pendelkörpers in m.
+li	T: Periodendauer in s.
+p	Gilt für kleine Auslenkungen (bis etwa 10°), leichten Faden, kleinen schweren Pendelkörper und schwache Dämpfung.
+h3	Planen: Wie wird es genau?
+li	Zeit: Beim Stoppen von Hand rechnet man mit etwa 0,2 Sekunden Unsicherheit, egal wie lange die Messung dauert. Bei einer Schwingung von 2 Sekunden sind das 10 %. Stoppst du 10 Schwingungen, verteilen sich die 0,2 Sekunden auf 20 Sekunden, also nur 1 %.
+li	Start und Stopp beim Durchgang durch die Ruhelage. Dort ist der Körper am schnellsten, der Zeitpunkt lässt sich am schärfsten erkennen. Eine Marke hinter dem Faden hilft.
+li	Zählen: Beim Start null sagen, nicht eins.
+li	Länge: Bis zur Mitte der Kugel messen.
+li	Digital: Eine Lichtschranke oder der Beschleunigungssensor eines Handys als Pendelkörper vermeidet die Reaktionszeit.
+p	Übe die Messung mit dem Modell: Stelle ein Fadenpendel mit l gleich 1 Meter ein und stoppe 10 Schwingungen mit der Uhr deines Geräts. Vergleiche deine Periodendauer mit der angezeigten. Wie groß ist deine Abweichung, wenn du nur eine Schwingung stoppst?
+p	Deine Messung hat nun eine typische zufällige Abweichung. Bei 10 Schwingungen sollte sie je Periode deutlich kleiner sein als bei einer einzelnen.
+h3	Auswerten: Messreihe und Gerade.
+p	Eine mögliche Messreihe mit verschiedenen Pendellängen.
+p	Warum T Quadrat? Trägt man T über l auf, entsteht eine Wurzelkurve. Ob Punkte auf einer Kurve liegen, sieht man schlecht. Aus T Quadrat gleich 4 Pi Quadrat durch g mal l folgt dagegen: T Quadrat ist proportional zu l. Trägt man T Quadrat nach oben und l zur Seite auf, müssen die Punkte auf einer Geraden durch den Ursprung liegen. Das prüft man mit einem Lineal.
+p	Anstieg ablesen: Zeichne eine Ausgleichsgerade, bei der die Punkte möglichst gleichmäßig auf beiden Seiten liegen. Wähle zwei weit auseinanderliegende Stellen auf der Geraden. Hier ergibt sich der Anstieg m ungefähr 4,04 Sekunden Quadrat /m.
+p	Fallbeschleunigung: Der Anstieg ist m gleich 4 Pi Quadrat durch g, also.
+p	g gleich 4 Pi Quadrat durch m gleich 39,48 durch 4,04 Sekunden Quadrat /m ungefähr 9,77 Meter pro Sekunde Quadrat.
+h3	Beurteilen: Wie sicher ist das Ergebnis?
+p	Eine einfache Methode heißt Größtwert-Kleinstwert-Rechnung. Man setzt die Messwerte so an die Grenzen ihrer Unsicherheit, dass das Ergebnis möglichst groß und möglichst klein wird.
+p	Unsicherheit für l gleich 1,00 Meter.
+p	Gemessen: l gleich (1,000 plus minus 0,002) m und 10 T gleich (20,1 plus minus 0,2) s, also T gleich (2,01 plus minus 0,02) s.
+p	Bester Wert: g gleich Bruch mit dem Zähler 4 Pi Quadrat mal 1,000 Meter durch (2,01 Sekunden) Quadrat Ende des Bruchs ungefähr 9,77 Meter pro Sekunde Quadrat.
+p	Größter Wert (große Länge, kleine Zeit): Bruch mit dem Zähler 4 Pi Quadrat mal 1,002 Meter durch (1,99 Sekunden) Quadrat Ende des Bruchs ungefähr 9,99 Meter pro Sekunde Quadrat.
+p	Kleinster Wert (kleine Länge, große Zeit): Bruch mit dem Zähler 4 Pi Quadrat mal 0,998 Meter durch (2,03 Sekunden) Quadrat Ende des Bruchs ungefähr 9,56 Meter pro Sekunde Quadrat.
+p	Ergebnis: g gleich (9,8 plus minus 0,2) Meter pro Sekunde Quadrat. Der bekannte Wert 9,81 Meter pro Sekunde Quadrat liegt darin, die Messung ist mit ihm vereinbar.
+p	Welche Messung lohnt es sich zu verbessern? Die Länge ist auf 0,2 % genau, die Zeit nur auf 1 %, und sie geht quadratisch ein, wirkt also mit 2 %. Ein besseres Maßband bringt fast nichts. 50 statt 10 Schwingungen zu stoppen bringt viel.
+p	Es gab Messfehler.
+p	Dieser Satz ist im Protokoll wertlos. Nenne die Ursache, die Richtung und die ungefähre Größe. Zum Beispiel: Die Länge wurde nur bis zur Oberkante der Kugel gemessen. Sie ist damit um den Radius von 1 Zentimeter zu klein, deshalb fällt g bei 1 Meter Pendellänge um etwa 1 % zu klein aus.
+h2	Erklärungsprobleme lösen.
+p	Manchmal passt eine Messung nicht zur Erwartung. Dann beginnt die eigentliche Arbeit. Gehe in dieser Reihenfolge vor.
+li	Rechnung prüfen: Einheiten, Taschenrechner, Umstellung der Formel.
+li	Messung prüfen: verzählt, falsche Strecke gemessen, Gerät richtig eingestellt? Wiederholen.
+li	Gültigkeitsbedingungen prüfen: War die Auslenkung zu groß? Ist die Feder überdehnt? Ist die Linse zu dick?
+li	Vermutung testen: Sage voraus, was passieren müsste, wenn deine Erklärung stimmt, und prüfe genau das mit einem neuen Versuch.
+p	Textilgummi statt Stahlfeder.
+p	Beim Dehnen einer Stahlfeder ist die Verlängerung proportional zur Kraft, der Quotient F durch s ist konstant (Hooke’sches Gesetz). Bei einem Textilgummiband findet man etwas anderes: Der Graph ist gekrümmt, und beim Entlasten ist das Band bei gleicher Kraft länger als beim Belasten.
+p	Erklärung: Das Band besteht aus einem Gewebe mit Gummifäden. Zuerst werden die Gummifäden gedehnt, später spannt sich das wenig dehnbare Gewebe, das Band wird härter. Durch innere Reibung wird ein Teil der Energie in thermische Energie umgewandelt. Deshalb verlaufen Hin- und Rückweg verschieden.
+p	Folgerung: Das Hooke’sche Gesetz gilt für das Band höchstens in einem kleinen Bereich. Es ist damit nicht falsch, seine Gültigkeitsbedingung ist hier nur nicht erfüllt.
+h2	Das Protokoll.
+li	Aufgabe: Frage und Hypothese.
+li	Vorbereitung: verwendete Gleichungen, Skizze, Geräte.
+li	Messwerte: Tabelle mit Größen, Einheiten und Unsicherheiten.
+li	Auswertung: Diagramm mit beschrifteten Achsen, Rechnung, Ergebnis.
+li	Diskussion: Vergleich mit Hypothese oder bekanntem Wert, wichtigste Fehlerquellen, Verbesserung.
+p	Der Maßstab für ein gutes Protokoll: Eine andere Person kann das Experiment allein danach wiederholen.
+h2	Das Wichtigste.
+p	Hypothese: begründete Vermutung, die sich durch ein Experiment prüfen lässt.
+p	Zufällige Abweichung: Streuung der Messwerte in beide Richtungen, durch Wiederholen verkleinerbar.
+p	Systematische Abweichung: Verschiebung aller Messwerte in dieselbe Richtung durch Gerät oder Verfahren.
+p	Relative Unsicherheit: Unsicherheit geteilt durch Messwert, meist in Prozent.
+p	Brennweite: Abstand zwischen Linsenmitte und Brennpunkt.
+p	Gegenstandsweite: Abstand zwischen Gegenstand und Linsenmitte.
+p	Bildweite: Abstand zwischen Bild und Linsenmitte.
+p	Reelles Bild: Bild, das auf einem Schirm aufgefangen werden kann.
+p	Virtuelles Bild: Bild, das man nur beim Blick durch die Linse sieht.
+p	Ausgleichsgerade: Gerade, die den Verlauf der Messpunkte bestmöglich beschreibt.
+p	Lange messen statt einmal.
+p	Stoppe viele Schwingungen und teile durch ihre Anzahl. Die Unsicherheit der Zeitmessung verteilt sich dann auf alle.
+p	Ergebnis mit Unsicherheit.
+p	Ein Messergebnis besteht aus Zahlenwert, Unsicherheit und Einheit. Erst mit der Unsicherheit kann man sagen, ob es zu einem anderen Wert passt.
+h2	Aufgaben.

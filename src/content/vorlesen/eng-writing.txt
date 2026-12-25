@@ -1,0 +1,199 @@
+h2	Warum Schreiben am meisten zählt.
+p	Das Schreiben nimmt in der BLF Englisch mindestens die Hälfte der Arbeitszeit ein und geht mindestens zur Hälfte in die Bewertung ein. Inhalt und Sprache werden dabei als Ganzes bewertet. Ein sprachlich glatter Text, der die Aufgabe verfehlt, reicht also nicht, und gute Ideen in schwer verständlichem Englisch auch nicht.
+p	Die gute Nachricht: Schreiben lässt sich planen. Jede Textsorte hat ein Muster, und viele Fehler wiederholen sich. Wer Muster und eigene Fehler kennt, wird schnell sicherer.
+p	Am Ende kannst du.
+li	aus einer Aufgabe ablesen, was, für wen und in welchem Ton du schreiben sollst.
+li	comment, article, blog, formal und informal email sowie story aufbauen.
+li	Gedanken mit passenden connectives verbinden.
+li	zwischen formal und informal English wechseln.
+li	eigene Texte gezielt überarbeiten.
+h2	Vom Auftrag zum fertigen Text.
+h3	Schritt 1: Die Aufgabe zerlegen.
+p	Stelle an jede Schreibaufgabe vier Fragen.
+p	Unterstreiche alle verlangten Inhaltspunkte. Hake sie am Ende einzeln ab. Fehlt einer, kann auch gutes Englisch das nicht ausgleichen.
+h3	Schritt 2: Planen.
+p	Sammle drei bis fünf Minuten lang Ideen als Stichwörter, auf Englisch. Wer deutsch plant, übersetzt später und landet bei deutschen Satzmustern. Ordne die Ideen und streiche, was nicht passt. Zwei gut ausgeführte Argumente sind besser als fünf angerissene.
+h3	Schritt 3: Schreiben.
+p	Jeder Absatz hat eine Hauptidee. Sie steht im ersten Satz, dem topic sentence. Danach folgen Erklärung und Beispiel.
+h3	Schritt 4: Kontrollieren und reparieren.
+p	Plane dafür mindestens zehn Minuten ein. Lies mehrmals mit je einer Frage, statt einmal nach allem zu suchen (Checkliste am Ende dieser Lektion).
+p	Vier Fragen vor dem ersten Satz.
+p	Text type, audience, purpose, content: Welche Textsorte, für wen, mit welcher Absicht, mit welchen Pflichtpunkten?
+p	Zeitplan für eine Schreibaufgabe von 40 Minuten.
+p	Das ist ein Vorschlag, keine amtliche Vorgabe. Passe ihn an deine Aufgabe an.
+h2	Connectives: Gedanken sichtbar verbinden.
+p	Connectives zeigen, wie zwei Gedanken zusammenhängen. Verwende sie nur, wenn der Zusammenhang wirklich besteht.
+p	Drei Stellen, an denen es oft hakt.
+li	However verbindet keine Hauptsätze mit Komma. Richtig: It was late. However, we went on.
+li	Nach despite und because of steht ein Nomen oder eine -ing-Form, kein Satz: despite the rain, aber although it rained.
+li	Such as nennt Beispiele, like ist umgangssprachlicher.
+p	Zu viele connectives.
+p	Firstly … Moreover … Furthermore … In addition … vor jedem Satz klingt nach einer auswendig gelernten Liste. Oft reicht ein Rückbezug: This problem …, Such rules …, Another reason is.
+h2	Register: formal oder informal.
+p	Register ist der Ton, der zur Situation passt. Entscheidend sind Empfänger und Anlass.
+p	Ein comment und ein sachlicher article liegen näher an der formalen Seite. Ein blog post darf locker sein, sollte aber verständlich und korrekt bleiben. Mische die Register nicht: Dear Sir or Madam, I wanna work for you guys passt an keiner Stelle.
+h2	Textsorte 1: Comment.
+p	In einem comment vertrittst du eine Meinung und begründest sie.
+li	Introduction: zum Thema führen und die eigene Position nennen.
+li	Main part: zwei bis drei Argumente, je ein Absatz mit Begründung und Beispiel. Ein Gegenargument aufgreifen und beantworten.
+li	Conclusion: Position mit anderen Worten bekräftigen, Ausblick oder Vorschlag. Kein neues Argument.
+p	Nützlich: In my opinion, …, I am convinced that …, It is often claimed that …, Admittedly, …, This may be true, but …, For these reasons.
+p	Task: "Students should not have a part-time job during the school year." Write a comment on this statement.
+p	Vollständiger comment.
+p	Many teenagers deliver newspapers, walk dogs or serve ice cream to earn some extra money. Some parents and teachers think that this should be left to the holidays. In my opinion, however, a small job during the school year can be very useful as long as it does not take up too much time.
+p	The most important reason is that a job teaches responsibility. If you do not turn up for a maths lesson, the lesson takes place without you. If you do not turn up at the bakery on Saturday morning, there is nobody to sell the bread. A friend of mine, who used to be late for everything, has become the most reliable person I know since she started working there.
+p	Moreover, young people learn how much things really cost. Somebody who has worked for five hours to buy a pair of jeans will think twice before throwing them away.
+p	Admittedly, school must come first. Students who work until late at night cannot concentrate the next day, and their marks may suffer. But this is an argument against long working hours, not against jobs in general. Four or five hours at the weekend leave enough time for homework, sport and friends.
+p	All in all, I do not agree with the statement. Instead of forbidding part-time jobs, parents should help their children to find one that suits their timetable. After all, school is supposed to prepare us for life, and work is a part of it.
+p	Warum dieser Text gut ist.
+li	Die Meinung steht am Ende der Einleitung und enthält eine Einschränkung (as long as). Das macht sie glaubwürdiger als Jobs sind immer gut.
+li	Jeder Absatz beginnt mit seinem Hauptgedanken. Danach folgt ein konkretes Beispiel, nicht nur eine Behauptung.
+li	Das Gegenargument (Admittedly) wird ernst genommen und dann entkräftet: Es trifft nur lange Arbeitszeiten.
+li	Die Sprache wechselt: Relativsatz (who used to be late), if-Sätze, -ing-Formen (before throwing them away, instead of forbidding).
+li	Der Schluss wiederholt die Einleitung nicht wörtlich, sondern zieht eine Folgerung.
+h2	Textsorte 2: Article und blog post.
+p	Ein article soll gelesen werden, obwohl niemand dazu verpflichtet ist. Deshalb braucht er eine Überschrift, die neugierig macht, und einen Einstieg, der hineinzieht: eine Szene, eine Zahl, eine Frage.
+li	Headline: kurz, oft ohne Artikel und mit starkem Verb.
+li	Lead, opening: Szene oder die wichtigsten Fakten (who, what, where, when, why).
+li	Main part: Einzelheiten, Stimmen von Beteiligten, Hintergrund.
+li	Ending: Rückgriff auf den Anfang oder Aufruf an die Leser.
+p	Ein blog post ist persönlicher: Ich-Form, direkte Anrede (Have you ever …?), Kurzformen, am Ende oft eine Frage an die Leser.
+p	Task: Your school has organised its first clothes swap. Write an article for the school's English website. Report on the event and explain why it matters.
+p	Vollständiger article.
+p	Swap till you drop.
+p	At ten past two last Friday, the school hall looked like the changing room of a football stadium. Coats were hanging from the climbing bars, shoes were standing in long rows under the stage, and a girl from class 6 was trying on a hat that was three sizes too big for her. Our school's first clothes swap had begun.
+p	The rules were simple. Everybody could bring up to five pieces of clothing that were clean and in good condition. For each piece you received a paper coin, and with every coin you could take something else home. No money changed hands. By four o'clock, more than three hundred items had found a new owner.
+p	The idea came from Lena Vogt from class 10b. "I had a wardrobe full of clothes and still felt that I had nothing to wear," she explains. "Then I realised that my friends had the same problem. So why should we buy new things?".
+p	There is a serious reason behind the fun. Growing cotton for a single T-shirt takes an enormous amount of water, and many clothes are worn only a few times before they end up in the bin. Swapping keeps them in use, and it does not cost anything. That matters in a school where not everybody can afford the latest trainers.
+p	Of course, one afternoon will not save the planet. But the hat, by the way, has not been returned. Its new owner wears it every day. If you would like to find your own favourite piece, come to the next swap on the last Friday before the summer holidays, and start looking through your wardrobe now.
+p	Warum dieser Text gut ist.
+li	Der Einstieg ist eine Szene mit genauen Bildern statt Last Friday there was a clothes swap at our school. Der Hut kommt am Ende wieder vor und rahmt den Text.
+li	Beide Teile der Aufgabe sind erfüllt: Bericht (Absatz 1 bis 3) und Bedeutung (Absatz 4).
+li	Ein wörtliches Zitat macht den Text lebendig.
+li	Zeiten: simple past für das abgeschlossene Ereignis, present für allgemeine Aussagen, past progressive für den Hintergrund der Szene.
+li	Der letzte Satz fordert die Leser zum Handeln auf.
+h3	Ein kurzer Review.
+p	Zum Themenbereich Medien gehört auch die Filmrezension. Aufbau: Titel und Genre, kurze Inhaltsangabe im present tense ohne das Ende zu verraten, Bewertung mit Gründen (acting, plot, camera, music), Empfehlung.
+p	Review eines erfundenen Films.
+p	The Last Ferry is a quiet thriller that takes place on a Scottish island. Seventeen-year-old Isla wants to leave for the mainland, but a storm stops the only ferry, and somebody on the island does not want her to go. The story develops slowly, and viewers who expect car chases will be disappointed. What makes the film worth watching is the camera work: the long shots of the empty sea make you feel as trapped as Isla does. The young leading actress is convincing, too, because she shows fear without a single scream. Only the ending is a little too tidy. I would recommend The Last Ferry to anybody who enjoys suspense more than special effects.
+h2	Textsorte 3: Formal email und letter.
+p	Formale Schreiben folgen festen Regeln. Der Lehrplan nennt hier besonders application, CV, exchange programmes, travelling and working abroad.
+li	Subject line (E-Mail): Anliegen in wenigen Wörtern.
+li	Salutation: Dear Ms Brown, oder Dear Sir or Madam, Danach beginnt der erste Satz mit einem Großbuchstaben.
+li	Opening: Grund des Schreibens (I am writing to …).
+li	Main part: Informationen, je Absatz ein Punkt.
+li	Closing: erwartete Reaktion (I look forward to hearing from you.).
+li	Ending: Yours sincerely, bei bekanntem Namen, Yours faithfully, nach Dear Sir or Madam. Darunter der volle Name.
+p	Task: You have seen an advert for volunteers at an international summer camp in Wales. Write an email to Ms Evans. Say why you are interested, what experience you have, and ask two questions.
+p	Vollständige formal email.
+p	To: Ms Rhian Evans.
+p	Subject: Application as a volunteer at the summer camp.
+p	Dear Ms Evans.
+p	I am writing in response to your advertisement for volunteers at the international summer camp in Wales from 12 to 26 July. I am sixteen years old and attend a grammar school in Saxony, Germany, where I am in Year 10.
+p	I would very much like to work at your camp because I enjoy being outdoors and am interested in meeting people from other countries. In addition, it would be an excellent opportunity to improve my English.
+p	I already have some experience of working with children. For the past two years I have trained the under-tens at my local volleyball club every Tuesday. This has taught me to stay calm, to explain things clearly and to deal with arguments fairly. Last autumn I also completed a first-aid course.
+p	There are two points I would like to ask about. Firstly, could you tell me whether volunteers have to pay for their accommodation and meals? Secondly, I would like to know whether I need my parents' written permission, as I am under eighteen.
+p	Please find my CV attached. I would be happy to answer any further questions in a video call. I look forward to hearing from you.
+p	Yours sincerely.
+p	Jonas Weber.
+p	Warum dieser Text gut ist.
+li	Alle verlangten Punkte sind da: Interesse, Erfahrung, zwei Fragen.
+li	Die Erfahrung wird nicht nur behauptet. Der Satz This has taught me to … sagt, was sie für das Camp bedeutet.
+li	Die Fragen sind indirekt und damit höflich: could you tell me whether …, I would like to know whether … mit normaler Satzstellung.
+li	Keine Kurzformen. Yours sincerely passt zur namentlichen Anrede.
+li	For the past two years I have trained: present perfect, weil die Tätigkeit andauert.
+p	CV: der Lebenslauf.
+p	Ein englischer Lebenslauf enthält gewöhnlich personal details (Name und Kontakt), einen kurzen personal statement, education, work experience and volunteering, skills (Sprachen, Computer) und interests. Das Neueste steht oben. Ein Foto und das Geburtsdatum sind in Großbritannien und den USA nicht üblich.
+h2	Textsorte 4: Informal email und letter.
+p	An Freunde schreibst du wie in einem freundlichen Gespräch, aber geordnet. Typisch sind Kurzformen, Fragen, Ausrufe und Bezug auf die letzte Nachricht. Auch hier gilt: Alle Inhaltspunkte der Aufgabe müssen vorkommen.
+p	Task: Your friend Maya from Dublin has written to you. Her friends want her to skip school with them, and she does not know what to do. Write an email. React to her problem, tell her about a similar experience, and give her advice.
+p	Vollständige informal email.
+p	Subject: Don't let them push you!
+p	Hi Maya.
+p	Thanks for your email. I'm really sorry to hear that you're having such a hard time with your friends. No wonder you can't sleep. It must feel awful to be stuck in the middle like that.
+p	I know exactly what you mean, because something similar happened to me last year. Two boys from my class wanted me to film our teacher secretly and put the video online. They kept saying that everybody would laugh and that I was a coward if I didn't do it. For days I made up excuses. In the end I just said, "No, I don't want to, and I don't think it's funny." They were annoyed for a week, and then they forgot about it. The funny thing is that one of them told me later he'd been glad!
+p	So here's my advice. If I were you, I'd talk to one of your friends alone, not to the whole group. People are much braver when they're not being watched. Tell her that you like spending time with them, but not during lessons. You could also suggest something better, like going to the cinema on Friday. And if they drop you because of that, they aren't real friends anyway.
+p	Have you told your brother about it? He always seems to have good ideas. Let me know how it goes, and call me if you need someone to talk to. You're not alone with this!
+p	Take care.
+p	Jule.
+p	Warum dieser Text gut ist.
+li	Die drei Pflichtpunkte stehen in drei Absätzen: Reaktion, eigene Erfahrung, Rat.
+li	Der Ton ist mitfühlend und nicht belehrend. Ratschläge klingen freundlich: If I were you, I'd …, You could also.
+li	Typisch informell: I'm, I'd, really, So here's my advice, Fragen und Ausrufezeichen, aber sparsam eingesetzt.
+li	Die Zeiten stimmen: simple past für das Erlebnis, past perfect für das noch frühere (he'd been glad).
+p	peer pressure: Gruppendruck durch Gleichaltrige.
+p	to give in to sb.: jemandem nachgeben.
+p	to stand up for yourself: für sich selbst einstehen.
+p	to be under stress, to be stressed out: unter Stress stehen, gestresst sein.
+p	to fall out with sb., to make up with sb.: sich mit jemandem zerstreiten, sich wieder vertragen.
+p	to come to terms with sth.: mit etwas zurechtkommen.
+p	identity, values, self-esteem: Identität, Werte, Selbstwertgefühl.
+h2	Textsorte 5: Story und creative writing.
+p	Beim kreativen Schreiben erhältst du oft einen ersten Satz, ein Bild oder einen Schluss. Eine kurze Geschichte braucht wenig Handlung, aber einen Konflikt.
+li	Beginning: direkt in die Situation, Figur und Ort nebenbei zeigen.
+li	Problem: Etwas stört, fehlt oder überrascht.
+li	Climax: der spannendste Moment, hier langsam erzählen.
+li	Ending: Lösung, Wendung oder offenes Ende.
+p	Drei Mittel machen den größten Unterschied.
+li	Show, don't tell: nicht She was nervous, sondern She read the same line for the fourth time.
+li	Sinne nutzen: Was hört, riecht, fühlt die Figur?
+li	Starke Verben: whisper, mutter, shout statt immer say; rush, creep, stumble statt go.
+p	Task: Write a story that begins with this sentence: "The message was not meant for me.".
+p	Vollständige story.
+p	The message was not meant for me. I knew that as soon as I read the first two words. "Dear Papa," it said.
+p	I was standing at the bus stop in the rain, and the number that had sent it was one I had never seen before. "I passed," the message went on. "I wish you could tell me that you're proud." That was all.
+p	I should have deleted it. Instead I stared at the screen until the letters began to swim. Somebody had typed those words and sent them into the dark, and now they had landed in my wet, cold hand. What if she was waiting for an answer? What if she thought he had read it and simply did not care?
+p	The bus came. I let it go.
+p	"Sorry, wrong number," I typed. Then I deleted it again. My thumb hung over the glass. Finally I wrote, "I think you've got the wrong number. But congratulations. I don't know what you passed, but I bet it was hard.".
+p	For a minute, nothing happened. Rain was drumming on the roof of the bus shelter. Then the phone buzzed.
+p	"This used to be my father's number," I read. "He died in March. I didn't know they would give it to somebody else so soon.".
+p	I sat down on the wet bench. All the clever sentences I had ever learned were gone. Behind me a door opened, and warm light fell across the pavement. While I was still looking for the right words, the phone buzzed once more.
+p	"It was my driving test," she wrote. "Third time. He always said I would drive into a tree.".
+p	I laughed out loud, all alone in the rain. "Then he'd be proud," I answered. "And very surprised.".
+p	Warum dieser Text gut ist.
+li	Der vorgegebene Satz ist der Auslöser der ganzen Handlung und nicht nur angehängt.
+li	Es gibt nur einen Ort, eine Figur und einen Konflikt: antworten oder nicht.
+li	Kurze Sätze an der entscheidenden Stelle (The bus came. I let it go.) zeigen die Entscheidung, ohne sie zu erklären.
+li	Die Zeiten sind klar: simple past für die Handlung, past progressive für den Hintergrund (Rain was drumming), past perfect für Früheres (had sent, had landed).
+li	Das Ende überrascht und passt trotzdem.
+h2	Schwacher Text, besserer Text.
+p	Task: Write a comment: "Every student should spend some time abroad.".
+p	Schwache Fassung.
+p	I think that every student should make a year abroad. It gives many advantages. You learn the language and you become new friends. I was two weeks in England and it was very good. The people were nice and the informations about the history was interesting. But it is also expensive and when I would go for a year I would miss my family. My opinion is that everybody must decide it self. So it is good and bad.
+p	Was nicht funktioniert.
+li	Inhalt: Es bleibt bei Behauptungen (It gives many advantages). Das Beispiel ist nichtssagend (very good, nice). Am Ende verschwindet die Meinung vom Anfang (So it is good and bad).
+li	Aufbau: ein einziger Block ohne Absätze und ohne Überleitungen.
+li	Sprache: Die Fehler sind typisch deutsch.
+p	Verbesserte Fassung.
+p	Whenever I tell people that I spent two weeks with a family in York, I do not talk about the sights. I talk about the breakfast table, where I had to defend my opinion in English at seven o'clock in the morning. Experiences like this are the reason why I believe that every student should spend some time abroad.
+p	First of all, there is no better way to learn a language. In class you can prepare your answers. At a bus stop nobody waits for you to find the right tense, so you simply start talking and stop being afraid of mistakes.
+p	In addition, you see your own country with different eyes. My host brother asked me why German shops are closed on Sundays. I had never thought about it before, and we ended up discussing it for an hour.
+p	It is true that a whole year abroad is expensive, and not everybody wants to leave their family for so long. However, a stay does not have to last a year. Two weeks can be enough, and there are exchange programmes that support families who cannot afford the costs.
+p	For these reasons, I think that every school should offer its students at least one exchange. Nobody should be forced to go, but everybody should have the chance.
+p	Was sich geändert hat: ein Einstieg mit Szene, je Absatz ein Gedanke, zwei konkrete Beispiele, ein beantwortetes Gegenargument und ein Schluss, der die Meinung genauer fasst. Die Wörter sind dabei nicht schwieriger geworden, nur genauer.
+h2	Häufige Fehler deutscher Lernender.
+p	Vor einem Nomen steht das Adjektiv (his good English), beim Verb das Adverb (he speaks well). Mehr zu den Zeiten und Strukturen findest du in der Lektion Grammar.
+h2	Checkliste zum Überarbeiten.
+p	Lies deinen Text fünfmal kurz, jedes Mal mit nur einer Frage.
+li	Inhalt: Sind alle Punkte der Aufgabe da? Passt die Textsorte?
+li	Aufbau: Hat jeder Absatz eine Hauptidee? Sind Übergänge erkennbar?
+li	Verben: Stimmt die Zeit? Steht bei he, she, it das -s?
+li	Satzbau: Subjekt vor Verb, Ort vor Zeit? Gibt es Sätze, die über drei Zeilen gehen? Teile sie.
+li	Wörter: Register einheitlich? Wiederholungen (good, nice, thing)? Rechtschreibung im Wörterbuch geprüft?
+p	Fehlt dir ein Wort, umschreibe es: a person who repairs roofs statt eines geratenen Fachworts. Umschreiben ist eine Fähigkeit, kein Notbehelf.
+p	Britisch oder amerikanisch schreiben.
+p	Beides ist richtig, aber bleibe in einem Text bei einer Variante: colour, centre, programme, organise, travelling oder color, center, program, organize, traveling.
+h2	Das Wichtigste.
+p	Absatz mit PEEL.
+p	Point: Hauptgedanke. Explanation: Begründung. Example: konkretes Beispiel. Link: Rückbezug zur Frage oder Überleitung.
+p	Anrede und Schluss.
+p	Dear Ms Evans … Yours sincerely. Dear Sir or Madam … Yours faithfully. Hi Maya … Take care.
+p	topic sentence: Satz, der den Hauptgedanken eines Absatzes nennt.
+p	audience: die Leser, für die ein Text gedacht ist.
+p	register: Ton und Wortwahl passend zur Situation.
+p	connective, linking word: Verknüpfungswort.
+p	counter-argument: Gegenargument.
+p	draft: Entwurf.
+p	to proofread: Korrektur lesen.
+h2	Schreibaufgaben.
+p	Wähle mindestens eine Aufgabe und schreibe sie mit Zeitplan auf Papier oder im Textfeld. Vergleiche danach mit dem Beispieltext.

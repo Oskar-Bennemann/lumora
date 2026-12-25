@@ -1,0 +1,71 @@
+h2	Der Weg aus dem Wasser.
+p	An einem sonnigen Sommertag liegt eine Eidechse auf einer trockenen Mauer. Ein Frosch wäre dort schnell in Gefahr auszutrocknen. In einer Winternacht jagt ein Fuchs, während Frosch und Eidechse regungslos in ihren Verstecken liegen. Moos wächst als niedriges Polster, daneben steht eine 30 Meter hohe Buche.
+p	Diese Unterschiede hängen mit dem Bau der Organe zusammen. In mehreren Linien der Lebewesen haben sich Organe im Lauf der Evolution stärker differenziert, also in spezialisierte Teile gegliedert. Sie leisten dadurch mehr, und ihre Besitzer sind in bestimmter Hinsicht weniger von der Umwelt abhängig. Diese Entwicklung heißt Progression oder Höherentwicklung.
+p	Am Ende kannst du.
+li	die Kette Organveränderung, Leistungssteigerung, Umweltunabhängigkeit an Beispielen erklären.
+li	Moosstämmchen und Sprossachsen von Farn- und Samenpflanzen vergleichen.
+li	das Prinzip der Oberflächenvergrößerung berechnen und anwenden.
+li	Lungen von Lurchen, Kriechtieren und Säugetieren vergleichen.
+li	Vor- und Nachteile von wechselwarm und gleichwarm abwägen.
+p	Progression.
+p	Stärkere Differenzierung von Organen ermöglicht höhere Leistung. Diese macht Lebewesen unabhängiger von Umweltbedingungen, zum Beispiel von Wasser oder Außentemperatur.
+p	Höher entwickelt heißt nicht besser.
+p	Evolution hat kein Ziel. Moose, Frösche und Bakterien leben heute genauso erfolgreich wie Buchen und Füchse. Höher entwickelt meint nur: stärker differenziert. Oft kostet das auch mehr Energie. Welche Lösung günstig ist, entscheidet der Fortpflanzungserfolg, also die Fitness, in der jeweiligen Umwelt.
+h2	Vom Moosstämmchen zur Sprossachse.
+p	Wer an Land wächst, muss drei Aufgaben lösen: Wasser transportieren, sich aufrecht halten und sich vor Austrocknung schützen. Im mikroskopischen Querschnitt sieht man, wie unterschiedlich das gelöst ist.
+p	Moosstämmchen: Die meisten Zellen sehen ähnlich aus. Außen liegen oft etwas dickwandigere Zellen, bei manchen Moosen in der Mitte ein Strang gestreckter Zellen. Echte Leitbündel fehlen, ebenso verholztes Gewebe. Wasser nehmen Moose vor allem über die ganze Oberfläche auf. Es wird größtenteils außen am Stämmchen und von Zelle zu Zelle weitergegeben. Das reicht nur über kurze Strecken. Moose bleiben deshalb klein.
+p	Sprossachse von Farnen: Hier gibt es echte Leitbündel. Bei vielen Farnen liegen sie im Querschnitt als wenige, oft große Bündel. Wasser fließt vor allem in lang gestreckten, verholzten Zellen, den Tracheiden. Dickwandiges Festigungsgewebe stützt zusätzlich. Eine äußere Zellschicht (Epidermis) mit Wachsschicht (Kutikula) schützt vor Wasserverlust.
+p	Sprossachse von Samenpflanzen: Die Gewebe sind am stärksten differenziert. Die Leitbündel sind bei krautigen Bedecktsamern ringförmig (zweikeimblättrige) oder zerstreut (einkeimblättrige) angeordnet. Bedecktsamer besitzen neben Tracheiden meist Tracheen: weite Röhren, deren Querwände weitgehend aufgelöst sind. Sie leiten Wasser besonders gut. Bei Bäumen und Sträuchern bildet das Kambium, ein teilungsfähiges Gewebe, jedes Jahr neues Holz. So wächst die Sprossachse in die Dicke.
+p	Im Leitbündel gibt es eine Arbeitsteilung: Im Xylem (Holzteil) steigt Wasser mit Mineralstoffen auf. Im Phloem (Siebteil) wird Zucker aus den Blättern verteilt.
+p	Ursache und Wirkung: Weil Farne und Samenpflanzen Leitbündel besitzen, gelangt Wasser aus dem Boden in große Höhe. Weil Zellwände verholzt sind, tragen sie das Gewicht. Dadurch erreichen diese Pflanzen mehr Licht und können auch Orte besiedeln, an denen die Oberfläche trocken, der Boden aber feucht ist.
+p	Moose können etwas anderes.
+p	Viele Moose überstehen fast vollständiges Austrocknen und werden nach dem nächsten Regen wieder aktiv. Sie sind also an schwankende Feuchtigkeit sehr gut angepasst, nur auf einem anderen Weg.
+p	Einen Querschnitt bestimmen.
+p	Du siehst unter dem Mikroskop einen runden Querschnitt mit deutlich abgegrenzten Bündeln, die in einem Ring liegen. Jedes Bündel hat innen weite, dickwandige Röhren und außen kleinere Zellen.
+li	Bündel sind vorhanden: Es ist kein Moos.
+li	Weite Röhren sind Tracheen: Das spricht für einen Bedecktsamer, also eine Samenpflanze.
+li	Anordnung im Ring: Es handelt sich wahrscheinlich um eine zweikeimblättrige Pflanze, zum Beispiel eine Sonnenblume.
+h2	Oberflächenvergrößerung: viel Fläche auf wenig Raum.
+p	Sauerstoff gelangt durch Diffusion ins Blut: Teilchen verteilen sich vom Ort höherer zum Ort niedrigerer Konzentration. Je größer die Fläche und je dünner die Wand, desto mehr Sauerstoff geht pro Sekunde hindurch. Ein leistungsfähiges Atmungsorgan braucht also viel Oberfläche.
+p	Diese Fläche passt nur in den Körper, wenn sie gefaltet oder in viele kleine Räume aufgeteilt ist.
+p	Ein Würfel wird zerteilt.
+p	Ein Würfel mit 10 Zentimeter Kantenlänge hat die Oberfläche 6 mal (10 Zentimeter) Quadrat gleich 600 Quadratzentimeter.
+p	Zerteilt man ihn in Würfel mit 1 Zentimeter Kantenlänge, sind es 1000 Stück mit je 6 Quadratzentimeter. Zusammen ergibt das 6000 Quadratzentimeter.
+p	Das Volumen ist gleich geblieben, die Oberfläche hat sich verzehnfacht.
+p	Prinzip der Oberflächenvergrößerung.
+p	Aufteilen, Falten oder Verzweigen vergrößert die Oberfläche bei gleichem Raumbedarf. Dadurch können in gleicher Zeit mehr Stoffe ausgetauscht werden.
+p	Das Prinzip findest du oft: Darmzotten, Wurzelhaare, Kiemenblättchen oder die Falten der inneren Membran in Mitochondrien.
+h2	Lungen von Lurchen, Kriechtieren und Säugetieren.
+p	Lurche, zum Beispiel der Grasfrosch, haben einfache, sackförmige Lungen mit wenigen Falten. Sie atmen nicht mit dem Brustkorb ein, sondern pressen Luft mit dem Mundboden in die Lunge. Diese Lunge allein deckt den Bedarf nicht in allen Situationen. Ein wichtiger Teil des Gasaustauschs läuft über die Haut. Dazu muss sie dünn, gut durchblutet und feucht sein, denn Sauerstoff löst sich zuerst im Feuchtigkeitsfilm. Eine solche Haut verliert aber viel Wasser. Lurche sind deshalb Feuchtlufttiere: Sie leben meist in feuchter Umgebung oder sind nachts aktiv. Überwintern Frösche am Grund eines Gewässers, reicht sogar die Hautatmung allein, weil ihr Energiebedarf dann sehr gering ist.
+p	Kriechtiere, zum Beispiel die Zauneidechse, haben stärker gekammerte Lungen mit größerer innerer Oberfläche. Rippenmuskeln weiten den Brustkorb und saugen Luft an. Weil die Lunge genug leistet, spielt Hautatmung bei den meisten kaum eine Rolle. Die Haut kann deshalb eine dichte Hornschicht mit Schuppen tragen. Sie schützt vor Austrocknung. Kriechtiere sind Trockenlufttiere und können sogar Wüsten besiedeln.
+p	Säugetiere haben sehr fein verzweigte Lungen. Die Bronchien teilen sich immer weiter und enden in winzigen Lungenbläschen (Alveolen), die von Kapillaren umsponnen sind. Rippenmuskeln und Zwerchfell sorgen für kräftige Atembewegungen. Beim erwachsenen Menschen haben einige Hundert Millionen Lungenbläschen zusammen eine Fläche von ungefähr 100 Quadratmeter.
+p	Haut und Lunge hängen also zusammen: Erst die leistungsfähigere Lunge macht die trockene, verhornte Haut möglich. Und erst diese Haut erlaubt ein Leben fern vom Wasser.
+p	Frösche haben keine Lunge.
+p	Kaulquappen atmen vor allem mit Kiemen und Haut. Erwachsene Frösche haben eine Lunge und nutzen die Haut. Nicht das Fehlen, sondern die kleine innere Oberfläche ist der Unterschied.
+p	Auch das Herz verändert sich.
+p	Lurche haben zwei Vorhöfe und nur eine Herzkammer. Sauerstoffreiches und sauerstoffarmes Blut können sich dort teilweise mischen. Bei den meisten Kriechtieren ist die Kammer unvollständig geteilt. Vögel und Säugetiere haben zwei getrennte Herzkammern. So erreicht sauerstoffreiches Blut unvermischt und mit hohem Druck die Muskeln.
+h2	Von der Lunge zur Körpertemperatur.
+p	Zellen gewinnen Energie vor allem durch Zellatmung.
+p	C 6 H 12 O 6 plus 6 O 2 reagiert zu 6 CO 2 plus 6 H 2 O.
+p	Ein Teil der dabei frei werdenden Energie wird genutzt, der Rest wird zu Wärme. Je mehr Sauerstoff Lunge und Blut liefern, desto mehr Energie kann in gleicher Zeit umgesetzt werden. Daraus ergibt sich eine Kette.
+p	große Lungenoberfläche, dann viel Sauerstoff, dann intensiver Stoffwechsel, dann viel Wärme, dann gleichbleibend hohe Körpertemperatur möglich.
+p	Wechselwarme Tiere (Lurche, Kriechtiere, die meisten Fische, Wirbellose) erzeugen wenig eigene Wärme. Ihre Körpertemperatur folgt weitgehend der Umgebung. Viele beeinflussen sie durch Verhalten, etwa durch Sonnenbaden. Bei Kälte laufen die enzymgesteuerten Reaktionen langsamer, die Tiere werden träge und fallen schließlich in Kältestarre.
+p	Gleichwarme Tiere (Säugetiere, Vögel) halten ihre Körpertemperatur durch eigene Wärme nahezu konstant, der Mensch bei etwa 37 Grad Celsius. Dazu gehören Isolierung durch Fell, Federn oder Fett und eine Regelung, zum Beispiel durch Schwitzen, Zittern und veränderte Hautdurchblutung.
+p	Manche Schlangen kommen nach einer großen Mahlzeit wochenlang ohne Nahrung aus. Spitzmäuse, die zu den kleinsten Säugetieren gehören, müssen alle paar Stunden fressen. Unabhängigkeit von der Temperatur wird also mit Abhängigkeit von viel Nahrung erkauft.
+p	Wechselwarm ist nicht dasselbe wie kalt.
+p	Eine Eidechse kann nach dem Sonnenbad eine Körpertemperatur von über 30 Grad Celsius haben. Wechselwarm bedeutet, dass die Temperatur schwankt, nicht dass sie immer niedrig ist.
+h2	Das Wichtigste.
+p	Progression: Höherentwicklung durch stärkere Differenzierung, höhere Leistung und größere Umweltunabhängigkeit.
+p	Differenzierung: Ausbildung verschiedener, spezialisierter Zellen und Gewebe.
+p	Leitbündel: Gewebestrang für den Transport von Wasser, Mineralstoffen und Zucker.
+p	Xylem: Teil des Leitbündels, der Wasser und Mineralstoffe leitet.
+p	Phloem: Teil des Leitbündels, der Zucker und andere organische Stoffe leitet.
+p	Kutikula: wachsartige Schutzschicht, die Verdunstung verringert.
+p	Lungenbläschen: kleinste Räume der Säugetierlunge, Ort des Gasaustauschs.
+p	Feuchtlufttier: Tier mit dünner, feuchter Haut, das auf feuchte Umgebung angewiesen ist.
+p	Trockenlufttier: Tier mit Verdunstungsschutz, das auch in trockener Luft leben kann.
+p	Wechselwarm: Körpertemperatur richtet sich weitgehend nach der Umgebung.
+p	Gleichwarm: Körpertemperatur wird durch eigene Wärme nahezu konstant gehalten.
+p	Von der Lunge zur Unabhängigkeit.
+p	Größere Lungenoberfläche bringt mehr Sauerstoff, mehr Energie und mehr Wärme. Das ermöglicht gleichwarmen Tieren Aktivität unabhängig von der Außentemperatur.
+h2	Aufgaben.

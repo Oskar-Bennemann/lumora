@@ -1,0 +1,101 @@
+h2	Grammatik als Werkzeug.
+p	Neue Grundlagen kommen in Klasse 10 kaum dazu. Der Lehrplan verlangt vor allem, das Gelernte sicher anzuwenden und mit dem Deutschen zu vergleichen. Genau das hilft dir beim Schreiben: Wer zwischen I did, I have done und I had done bewusst wählt, erzählt klarer. Und wer einen Nebensatz durch ein Partizip ersetzen kann, schreibt abwechslungsreicher.
+p	Am Ende kannst du.
+li	die passende Zeitform wählen und die Wahl begründen.
+li	Pflicht, Rat, Erwartung und Absicht unterschiedlich ausdrücken.
+li	Aussagen mit do und Inversion hervorheben.
+li	lassen richtig übersetzen.
+li	gerund, infinitive und participle constructions verwenden.
+h2	Zeitformen: zwei Fragen genügen.
+p	Eine englische Verbform beantwortet zwei Fragen.
+li	Wann? Vergangenheit, Gegenwart oder Zukunft (tense).
+li	Wie sehe ich die Handlung? (aspect) Als Tatsache (simple), als Verlauf (progressive) oder mit Bezug auf einen späteren Zeitpunkt (perfect).
+p	Das Deutsche hat keine eigene Verlaufsform. Ich arbeite kann I work (immer, regelmäßig) oder I am working (gerade jetzt) heißen. Deshalb musst du dir im Englischen zusätzlich die Frage nach dem Aspekt stellen.
+h3	Die Gegenwart.
+li	Simple present: Gewohnheiten, Tatsachen, Fahrpläne, Inhaltsangaben. She works at a bakery.
+li	Present progressive: jetzt gerade, vorübergehend, fest geplant. I'm meeting Tom at six.
+li	Zustandsverben wie know, believe, want, like, belong, need stehen gewöhnlich nicht in der Verlaufsform.
+h3	Simple past oder present perfect?
+p	Hier passieren die meisten Fehler, weil das deutsche Perfekt (ich habe gesehen) beides abdeckt.
+p	Since nennt den Anfangspunkt (since 2021, since Monday), for die Dauer (for five years). Reicht eine Handlung bis jetzt, steht im Englischen das present perfect, wo das Deutsche die Gegenwart benutzt: Ich wohne seit zwei Jahren hier gleich I have lived here for two years.
+p	Ago oder since.
+p	Mit einem abgeschlossenen Zeitpunkt (yesterday, ago, in 2020) steht das simple past. Reicht die Zeit bis jetzt (since, for, so far), steht das present perfect.
+h3	Eine Geschichte in drei Vergangenheiten.
+p	It was raining when I reached the station. The train had left.
+li	Past progressive: Hintergrund, lief schon (was raining).
+li	Simple past: Ereignis (reached).
+li	Past perfect: geschah noch davor (had left).
+h3	Die Zukunft.
+p	Zwei Formen musst du nach dem Lehrplan vor allem erkennen und verstehen, nicht unbedingt selbst verwenden.
+li	Future progressive: wird zu einem Zeitpunkt gerade ablaufen. This time tomorrow I will be sitting on the plane.
+li	Future perfect: wird bis dahin abgeschlossen sein. By Friday we will have finished the project.
+p	Verlaufsform mit Gefühl.
+p	She is always teasing me. Mit always drückt die Verlaufsform oft Ärger oder ein anderes Gefühl aus: Ständig ärgert sie mich! Ohne Verlaufsform ist es eine nüchterne Feststellung. Auch das musst du nur erkennen.
+h2	If-Sätze: möglich, unwahrscheinlich, vorbei.
+p	Kein would im if-Satz.
+p	Bei den drei Grundtypen steht would im Hauptsatz, nicht im if-Satz: If I had time, I would help you.
+p	Wiederholung.
+p	If-Sätze sind Stoff früherer Klassen und hier zur Auffrischung aufgenommen, weil du sie für comments und Ratschläge ständig brauchst.
+h2	Modalität: sollen, müssen, wollen.
+p	Ein deutsches sollen hat im Englischen viele Übersetzungen, je nachdem, wer etwas will und wie stark die Verpflichtung ist.
+p	Must hat keine Vergangenheitsform für musste. Dafür dient die Ersatzform had to. Für die Zukunft verwendest du will have to.
+p	Mustn't heißt nicht muss nicht.
+p	You mustn't tell her bedeutet Du darfst es ihr nicht sagen. Du musst es ihr nicht sagen heißt You don't have to (needn't) tell her. Ein einziges falsches Wort dreht hier den Sinn um.
+p	Ich will, dass du kommst wird nicht mit that gebildet: I want you to come.
+h2	Emphase: etwas hervorheben.
+p	Im Deutschen betonst du mit der Stimme, mit doch oder durch die Wortstellung. Im geschriebenen Englisch gibt es dafür eigene Mittel.
+p	1. Do, does, did vor dem Vollverb bekräftigen eine Aussage oder widersprechen einem Zweifel: I do like your idea. She did phone you, but nobody answered. Das Vollverb steht im Infinitiv: nicht did phoned, sondern did phone.
+p	2. Inversion nach verneinenden oder einschränkenden Adverbien am Satzanfang. Das Hilfsverb rückt vor das Subjekt.
+li	Never have I seen such a mess.
+li	Hardly had we arrived when it started to rain.
+li	Not only did he forget my birthday, but he also blamed me for it.
+li	Only then did she understand the message.
+p	Gibt es kein Hilfsverb, kommt do, does, did dazu, genau wie bei Fragen. Die Inversion klingt feierlich oder dramatisch. Ein- oder zweimal in einem Text reicht.
+p	3. Cleft sentence: It was Tom who broke the window (nicht jemand anders).
+h2	Lassen hat mehrere Übersetzungen.
+p	Entscheidend ist, was gemeint ist: beauftragen, zulassen oder veranlassen.
+p	Zwei Sätze, ein großer Unterschied.
+p	I had repaired my bike. Ich hatte mein Rad (selbst) repariert. (past perfect).
+p	I had my bike repaired. Ich ließ mein Rad reparieren. (have sth. done).
+p	Die Stellung des Objekts entscheidet.
+p	Let bildet kein übliches Passiv. Man sagt I was allowed to go. Und make bekommt im Passiv ein to: We were made to wait.
+h2	Gerund oder infinitive?
+p	Ein gerund ist die -ing-Form als Nomen: Swimming is fun. Es steht.
+li	als Subjekt: Learning takes time.
+li	nach Präpositionen: good at drawing, interested in working, look forward to meeting you, instead of waiting.
+li	nach bestimmten Verben: enjoy, avoid, finish, suggest, practise, mind, give up, keep (on).
+p	Der to-infinitive steht nach want, hope, decide, plan, promise, learn, refuse, offer, manage, expect, agree.
+p	Bei einigen Verben ändert sich die Bedeutung.
+p	Merkhilfe für remember und forget: Das gerund blickt zurück, der Infinitiv blickt voraus.
+p	Gerund mit eigenem Subjekt: I don't like him opening the window oder formeller his opening the window. Im Deutschen steht hier ein Nebensatz: Ich mag es nicht, dass, wenn er das Fenster öffnet.
+h2	Participles: kürzer und eleganter.
+p	Es gibt zwei Partizipien: das present participle (working, aktiv, gleichzeitig) und das past participle (written, passiv oder abgeschlossen).
+p	1. Statt eines Relativsatzes.
+li	The girl who is standing over there is my sister., dann The girl standing over there is my sister.
+li	The letters that were found in the attic …, dann The letters found in the attic.
+p	2. Statt eines Nebensatzes der Zeit, des Grundes oder zur Zusatzinformation. Das geht nur, wenn beide Teile dasselbe Subjekt haben.
+li	Zeit: Walking home, I met Tom. (gleich While I was walking home …).
+li	Grund: Not knowing the answer, she kept quiet. (gleich Because she did not know …).
+li	Vorzeitigkeit: Having finished her homework, she went out. (gleich After she had finished …).
+li	mit Konjunktion: While waiting for the bus, he read a comic., Although exhausted, they went on.
+p	3. Nach Verben der Wahrnehmung: We heard people shouting. I saw her crossing the street. Mit -ing nimmst du einen Ausschnitt wahr. Mit Infinitiv (I saw her cross the street) hast du die ganze Handlung gesehen.
+p	4. Nach Verben der Ruhe und Bewegung (stand, sit, stay, lie, come, go): He sat reading by the window. The children came running out of the house. Deutsch: Er saß lesend, saß da und las, kamen gerannt.
+p	Nur erkennen musst du Partizipien mit eigenem Subjekt: The weather being fine, we went for a swim. (Da das Wetter schön war …).
+p	Das Subjekt passt nicht.
+p	Walking through the park, a dog bit me. Hier geht grammatisch der Hund spazieren. Richtig: Walking through the park, I was bitten by a dog. Das Subjekt des Hauptsatzes muss auch die Handlung des Partizips ausführen.
+h2	Wortschatz erweitern: Wortbildung.
+p	Mit Vor- und Nachsilben machst du aus einem Wort eine ganze Familie. Das hilft beim Verstehen und beim Schreiben, weil du Wiederholungen vermeidest.
+p	Compounds entstehen durch Zusammensetzen: climate change, peer pressure, part-time job, well-known. Anders als im Deutschen schreibt man viele getrennt.
+h2	Das Wichtigste.
+p	tense: grammatische Zeit: Vergangenheit, Gegenwart, Zukunft.
+p	aspect: Sichtweise auf die Handlung: Tatsache, Verlauf oder Abschluss.
+p	gerund: -ing-Form, die wie ein Nomen verwendet wird.
+p	present participle: -ing-Form mit aktiver, gleichzeitiger Bedeutung.
+p	past participle: dritte Verbform, passiv oder abgeschlossen.
+p	inversion: Hilfsverb steht vor dem Subjekt.
+p	modal verb: Verb wie must, should, can, das Pflicht, Rat oder Möglichkeit ausdrückt.
+p	Lassen.
+p	Auftrag: have sth. done. Erlauben: let sb. do sth., allow sb. to do sth. Veranlassen: make sb. do sth.
+p	Gerund nach Präposition.
+p	Nach jeder Präposition steht beim Verb die -ing-Form, auch nach to in look forward to und be used to.
+h2	Gemischte Aufgaben.

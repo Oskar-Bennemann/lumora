@@ -1,0 +1,79 @@
+h2	Sieben Zehntel der Erde.
+p	Aus dem All wirkt die Erde blau, weil Wasser rund 71 Prozent ihrer Oberfläche bedeckt. Dieses Weltmeer ist mehr als eine Lücke zwischen den Kontinenten. Es speichert Wärme, liefert den größten Teil des Regens, ernährt Milliarden Menschen und trägt den größten Teil der Waren des Welthandels.
+p	Ein Beispiel für seine Macht: Schwächt sich der Wind über dem tropischen Pazifik ab, können in Peru Straßen weggespült werden, während in Australien Wälder brennen.
+p	Am Ende kannst du.
+li	das Weltmeer waagerecht und senkrecht gliedern und die hypsometrische Kurve lesen.
+li	Wasserkreislauf und Meeresströmungen als Ursachen des Klimas erklären.
+li	die Entstehung von Küstenwüsten begründen.
+li	Normaljahr und El Niño vergleichen.
+li	eine Nutzung des Meeres nach Kriterien beurteilen.
+h2	Größe und Gliederung.
+p	Das Weltmeer umfasst rund 361 Millionen km Quadrat bei einer Erdoberfläche von etwa 510 Millionen km Quadrat.
+p	Waagerecht gliedert man es in Ozeane. Der Pazifik nimmt fast die Hälfte der Meeresfläche ein und ist größer als alle Kontinente zusammen. Es folgen Atlantik, Indischer Ozean, Südpolarmeer und Nordpolarmeer. Ihnen zugeordnet sind Nebenmeere: Randmeere wie die Nordsee liegen offen am Kontinentrand, Mittelmeere wie das Europäische Mittelmeer sind fast ganz von Land umschlossen.
+p	Senkrecht folgt vom Land zur Tiefe.
+h3	Die hypsometrische Kurve lesen.
+p	Die hypsometrische Kurve zeigt, welcher Anteil der Erdoberfläche oberhalb einer bestimmten Höhe liegt. Auf der waagerechten Achse steht der Flächenanteil von 0 bis 100 %, auf der senkrechten die Höhe über oder unter dem Meeresspiegel. Man sortiert gedanklich die gesamte Oberfläche von hoch nach tief.
+p	Drei Punkte helfen beim Lesen.
+li	Die Kurve schneidet den Meeresspiegel bei rund 29 %. So viel ist Land.
+li	Sie hat zwei flache Abschnitte: Kontinente in wenigen Hundert Metern Höhe und Tiefseeböden in 4000 bis 5000 Meter Tiefe. Dazwischen fällt sie steil ab.
+li	Hohe Gebirge und Tiefseerinnen nehmen nur winzige Anteile ein, die Kurve ist dort fast senkrecht.
+p	Land liegt im Mittel rund 850 Meter über, der Meeresboden rund 3700 Meter unter dem Meeresspiegel. Zwei Stufen gibt es, weil die Erde zwei Krustenarten hat: Kontinentale Kruste ist dick und leicht, ozeanische dünn und schwer. Beide schwimmen auf dem zähen Erdmantel, und die leichte kontinentale Kruste ragt dabei höher auf.
+p	Kein Geländeschnitt.
+p	Die hypsometrische Kurve ist kein Profil durch eine Landschaft. Links steht nicht ein bestimmter Berg und rechts kein bestimmter Graben. Sie ist eine Statistik über die ganze Erde.
+h2	Warum das Meer das Klima bestimmt.
+h3	Der Wasserkreislauf.
+p	Sonnenenergie verdunstet Wasser, vor allem über dem Meer. Die feuchte Luft steigt auf, kühlt ab, Wasserdampf kondensiert zu Wolken und fällt als Niederschlag. Gerundete Jahresmengen in Tausend km hoch drei.
+p	Das Meer gibt also etwa 40 Tausend km hoch drei an das Land ab. Über Flüsse und Grundwasser kommt dieselbe Menge zurück. Der Kreislauf ist geschlossen: 425 plus 71 gleich 385 plus 111 gleich 496.
+p	Nebenbei transportiert er Energie. Beim Verdunsten wird Wärme aufgenommen, beim Kondensieren an anderer Stelle wieder frei.
+h3	Wasser als Wärmespeicher.
+p	Wasser braucht viel Energie, um sich zu erwärmen, und gibt sie langsam ab. Küstenorte haben deshalb milde Winter und kühle Sommer (maritimes Klima), Orte im Inneren der Kontinente große Unterschiede (kontinentales Klima). In Klimadiagrammen erkennst du das an der Jahresamplitude, dem Unterschied zwischen wärmstem und kältestem Monat.
+h3	Meeresströmungen.
+p	Oberflächenströmungen treibt der Wind an. Die Corioliskraft lenkt sie auf der Nordhalbkugel nach rechts, auf der Südhalbkugel nach links ab. Dadurch entstehen große Kreisläufe. An den Ostküsten der Kontinente fließen meist warme Strömungen polwärts, an vielen Westküsten der Subtropen kalte in Richtung Äquator.
+p	Der Golfstrom und seine Fortsetzung, der Nordatlantikstrom, bringen warmes Wasser nach Nordosten. Westwinde nehmen die Wärme auf. Deshalb bleiben norwegische Häfen im Winter eisfrei, während Orte gleicher Breite in Kanada vereisen.
+p	Tiefenströmungen entstehen durch Dichteunterschiede. Kühlt Salzwasser im Nordatlantik ab, wird es schwerer und sinkt. Kaltes Wasser strömt in der Tiefe zurück. Diese thermohaline Zirkulation verbindet alle Ozeane. Fließt durch schmelzendes Eis mehr Süßwasser zu, wird das Oberflächenwasser leichter, das Absinken kann sich abschwächen. Wie stark und wie schnell, wird erforscht.
+h3	Meer und Klimawandel.
+p	Das Meer bremst die Erwärmung der Luft und verändert sich dabei selbst. Es hat mehr als 90 Prozent der zusätzlichen Wärme und rund ein Viertel des vom Menschen freigesetzten Kohlenstoffdioxids aufgenommen. Die Folgen.
+li	Meeresspiegelanstieg: Warmes Wasser dehnt sich aus, Landeis schmilzt. Seit 1900 stieg der Spiegel im Mittel um rund 20 Zentimeter.
+li	Versauerung: Gelöstes CO 2 bildet Kohlensäure. Korallen und Muscheln bilden schwerer Kalk.
+li	Korallenbleiche, wenn das Wasser zu lange zu warm ist.
+li	Verstärkung: Weniger Meereis bedeutet weniger Rückstrahlung, dunkles Wasser nimmt mehr Sonnenenergie auf.
+p	Klimawirkung des Meeres.
+p	Das Weltmeer speichert Wärme, treibt den Wasserkreislauf an und verteilt Energie durch Strömungen. Es dämpft den Klimawandel, erwärmt sich dabei, steigt an und versauert.
+p	Strömungen im Satellitenbild.
+p	Satelliten messen die Temperatur der Meeresoberfläche. In den Bildern bedeuten Farben Temperaturen, meist rot für warm und blau für kalt. Achte auf die Legende, suche schmale Bänder mit starkem Farbwechsel und vergleiche Ost- und Westseiten der Ozeane auf gleicher Breite.
+h2	Wüsten am Rand des Wassers.
+p	Die Atacama in Chile und die Namib in Namibia liegen direkt am Meer und gehören zu den trockensten Gebieten der Erde. Das erklärt sich durch das Zusammenwirken zweier Ursachen.
+li	Absinkende Luft: Beide liegen im Bereich des subtropischen Hochdruckgürtels. Absinkende Luft erwärmt sich, Wolken lösen sich auf.
+li	Kalte Meeresströmung: Humboldtstrom und Benguelastrom sowie aufquellendes Tiefenwasser kühlen die Luft direkt über dem Wasser. Kalte Luft ist schwer und bleibt unten, darüber liegt wärmere Luft. Diese Inversion wirkt wie ein Deckel. Die feuchte Luft kann nicht aufsteigen, es bildet sich Nebel, aber kaum Regen.
+p	In Südamerika kommt hinzu, dass die Anden feuchte Luft aus Osten abhalten.
+p	Pflanzen und Tiere nutzen den Küstennebel. Käfer in der Namib lassen Tröpfchen an ihrem Körper herablaufen, Menschen fangen Nebel mit Netzen.
+p	Am Meer muss es regnen.
+p	Feuchte Luft allein bringt keinen Regen. Sie muss aufsteigen und abkühlen. Genau das verhindert die Inversion.
+h2	El Niño: wenn der Pazifik kippt.
+p	ENSO steht für El Niño Southern Oscillation. El Niño beschreibt die Erwärmung des Wassers im tropischen Ostpazifik, Southern Oscillation die dazugehörige Schwankung des Luftdrucks. Meer und Atmosphäre beeinflussen sich gegenseitig.
+p	Vergleiche im Modell beide Zustände. Beobachte vier Dinge: Stärke und Richtung des Windes, Lage des warmen Wassers, Auftrieb vor Peru und Ort der Regenwolken.
+p	Ursachenkette: Der Passat wird schwächer, dann warmes Wasser schwappt nach Osten, dann vor Peru sinkt die Sprungschicht ab, dann der Auftrieb bringt keine Nährstoffe mehr, dann Plankton und Fische fehlen. Weil das Wasser im Osten nun wärmer ist, verringert sich der Luftdruckunterschied, und der Passat wird noch schwächer. Der Vorgang verstärkt sich selbst.
+p	El Niño tritt unregelmäßig etwa alle zwei bis sieben Jahre auf, oft mit Höhepunkt um Weihnachten. Daher der Name: das (Christ-)Kind. Der gegenteilige Zustand mit besonders starkem Passat heißt La Niña. Fernwirkungen reichen bis nach Afrika und Nordamerika. 2026 entwickelte sich nach Angaben der US-Behörde NOAA (Stand Oktober 2026) ein starkes Ereignis.
+p	El Niño.
+p	Schwächt sich der Passat ab, strömt warmes Oberflächenwasser nach Osten, und der kalte Auftrieb vor Peru lässt nach. Folge sind Starkregen in Peru, Dürre in Australien und Indonesien und Einbrüche beim Fischfang.
+h2	Das Meer als Wirtschaftsraum.
+p	Rund 80 Prozent des Welthandels werden, gemessen an der Menge, über See abgewickelt. Engstellen wie der Suezkanal, der Panamakanal oder die Straße von Malakka sind deshalb wirtschaftlich und politisch wichtig.
+p	Wem gehört das Meer? Nach dem Seerechtsübereinkommen der UNO gilt: bis 12 Seemeilen Küstenmeer mit voller staatlicher Hoheit, bis 200 Seemeilen ausschließliche Wirtschaftszone, in der der Küstenstaat Fische und Rohstoffe nutzt. Dahinter liegt die Hohe See, die allen offensteht. Eine Seemeile sind 1852 Meter.
+p	Fischerei nach Kriterien beurteilen.
+p	Frage: Ist die Meeresfischerei eine nachhaltige Nutzung?
+li	Ökologisch: Nach Angaben der Welternährungsorganisation FAO wurden 2023 gut 62 % der untersuchten Bestände in biologisch tragfähigem Umfang genutzt, knapp 38 % waren überfischt. Die Lage unterscheidet sich stark nach Meeresgebiet.
+li	Wirtschaftlich: Kurzfristig lohnt ein hoher Fang. Bricht der Bestand ein, verlieren alle.
+li	Sozial: Kleinfischer in Küstenländern hängen vom Fang ab und stehen in Konkurrenz zu großen Flotten.
+p	Urteil: Fischerei kann nachhaltig sein, wenn Fangmengen nach wissenschaftlichen Empfehlungen festgelegt und kontrolliert werden. Ohne Regeln lohnt es sich für jeden Einzelnen, mehr zu fangen, bis der Bestand für alle zusammenbricht. Dieses Dilemma heißt Tragik der Allmende.
+p	Aquakultur liefert nach FAO-Angaben inzwischen mehr als die Hälfte aller Fische und Meerestiere. Sie entlastet Wildbestände, sofern nicht gerade Wildfisch verfüttert wird und Abwässer oder gerodete Mangroven neue Schäden verursachen.
+h2	Das Wichtigste.
+p	Schelf: vom Meer überfluteter, flacher Rand des Kontinents bis etwa 200 Meter Tiefe.
+p	Hypsometrische Kurve: Diagramm der Flächenanteile der Erdoberfläche nach Höhenstufen.
+p	Thermohaline Zirkulation: weltweite Strömung durch Temperatur- und Salzunterschiede.
+p	Auftrieb: Aufsteigen kalten, nährstoffreichen Tiefenwassers an die Oberfläche.
+p	Inversion: Temperaturumkehr: wärmere Luft liegt über kälterer und verhindert Aufsteigen.
+p	Küstenwüste: Trockengebiet am Meer durch absinkende Luft und kalte Strömung.
+p	ENSO: gekoppelte Schwankung von Meer und Atmosphäre im tropischen Pazifik.
+p	Ausschließliche Wirtschaftszone: Gebiet bis 200 Seemeilen mit Nutzungsrechten des Küstenstaates.
+p	Aquakultur: Zucht von Fischen, Muscheln, Krebstieren und Algen.
+h2	Aufgaben.

@@ -1,0 +1,88 @@
+h2	Suchen, ohne den genauen Text zu kennen.
+p	Du willst in einem langen Dokument alle Uhrzeiten finden. Die normale Suche hilft nicht, denn du kennst die Uhrzeiten ja nicht. Du kennst nur ihre Form: zwei Ziffern, ein Doppelpunkt, zwei Ziffern. Genau solche Formen beschreibt man mit regulären Ausdrücken, kurz Regex (englisch regular expressions).
+p	Webformulare prüfen damit Postleitzahlen, Texteditoren ersetzen damit Datumsformate in Tausenden Zeilen, und Programmiersprachen zerlegen so ihren Quelltext.
+p	Am Ende kannst du.
+li	Alphabet, Wort und formale Sprache erklären und Syntax von Semantik unterscheiden.
+li	reguläre Ausdrücke lesen und selbst entwickeln.
+li	sie zum Suchen, Ersetzen und Prüfen von Daten einsetzen.
+li	Grenzen nennen, etwa bei beliebig tief verschachtelten Klammern.
+li	eine einfache reguläre Grammatik deuten.
+h2	Was eine formale Sprache ist.
+p	Natürliche Sprachen wie Deutsch sind mehrdeutig und verändern sich. Computer brauchen Sprachen mit festen Regeln, sogenannte formale Sprachen. Drei Begriffe reichen für den Anfang.
+li	Ein Alphabet ist eine endliche Menge erlaubter Zeichen, zum Beispiel 0, 1.
+li	Ein Wort ist eine endliche Folge solcher Zeichen, zum Beispiel 0110. Auch das leere Wort ohne Zeichen gehört dazu.
+li	Eine formale Sprache ist eine Menge von Wörtern über einem Alphabet.
+p	Ein Beispiel ist die Sprache aller Wörter über 0, 1, die mit 1 enden: 1, 01, 11, 001 und so weiter. Sie hat unendlich viele Wörter. Aufzählen kann man sie nicht, beschreiben schon.
+p	Eine Sprache heißt regulär, wenn man sie mit diesen drei Mitteln aus einzelnen Zeichen aufbauen kann.
+p	Für die Auswahl steht ein senkrechter Strich: a oder b bedeutet a oder b. Mit Klammern fasst man zusammen. Alle Wörter aus Nullen und Einsen, die mit 1 enden, beschreibt (0 oder 1) Stern 1: beliebig viele Zeichen, dann eine 1.
+p	Syntax und Semantik bei Regex.
+p	Die Syntax legt fest, wie ein regulärer Ausdruck aufgebaut sein darf. Seine Semantik ist die Menge aller Wörter, auf die er passt.
+p	(ab ist syntaktisch falsch, weil eine Klammer fehlt. aa Stern und a+ sind dagegen verschieden geschrieben, haben aber dieselbe Bedeutung: mindestens ein a.
+h2	Die wichtigsten Zeichen.
+p	In der Praxis kommen Abkürzungen hinzu, die das Schreiben erleichtern.
+p	Ein Zeichen beschreiben.
+p	Wie oft? Diese Quantoren beziehen sich auf das Zeichen oder die Klammer direkt davor.
+p	Wo? Anker prüfen eine Stelle, ohne ein Zeichen zu verbrauchen.
+li	Dach steht für den Anfang, Dollar für das Ende des Textes.
+li	Backslash b ist eine Wortgrenze, also der Übergang zwischen einem Backslash w-Zeichen und etwas anderem.
+p	Zeichen mit Sonderbedeutung wie., Stern, +,?, (und muss man mit einem Backslash Backslash schützen, wenn man sie wörtlich meint. 3.5 passt nämlich auch auf 3x5, erst 3 Backslash.5 meint den Punkt.
+p	Wildcard und Stern verwechselt.
+p	Bei der Dateisuche steht Stern oft allein für irgendetwas. In regulären Ausdrücken wiederholt der Stern nur das Zeichen davor. Beliebiger Text heißt hier. Stern: ein beliebiges Zeichen, beliebig oft.
+h2	Muster ausprobieren.
+p	Im Modell siehst du sofort, welche Textstellen ein Muster findet. Bearbeite diese Aufträge mit dem vorgegebenen Text.
+li	Wähle Uhrzeit. Warum wird 24 zu 15 nicht gefunden? Gib dann das einfachere Muster Backslash d Backslash d: Backslash d Backslash d ein und vergleiche.
+li	Schreibe ein Muster, das alle Wörter findet, die mit einem großen A, B, C oder D beginnen.
+p	Zu 1: Es kommt 12345 hinzu, die ersten fünf Ziffern der Hausnummer 123456. Mit Backslash b muss vor und nach den fünf Ziffern eine Wortgrenze liegen, und mitten in einer Zahl gibt es keine.
+p	Zu 2: (01 Backslash d oder 2 0 bis 3) erlaubt für die Stunde 00 bis 19 oder 20 bis 23. Das einfache Muster findet drei Treffer und damit auch die ungültige Uhrzeit 24 zu 15.
+p	Ein Muster schrittweise entwickeln.
+p	Gesucht ist ein Muster für ein Datum wie 03.10.2026.
+li	Beispiele sammeln: 03.10.2026, 24.12.2025. Gegenbeispiele: 3.10.26, 45.10.2026.
+li	Testen: 45.10.2026 wird jetzt abgelehnt. 31.02.2026 passt immer noch, obwohl es diesen Tag nicht gibt.
+p	Der Ausdruck prüft nur die Form. Ob ein Datum existiert, prüft man besser mit einer Funktion.
+h2	Reguläre Ausdrücke in Python.
+p	Das Modul re stellt die nötigen Funktionen bereit. Das r vor der Zeichenkette sorgt dafür, dass Python den Backslash nicht selbst deutet.
+h3	Suchen.
+p	re.findall liefert alle Fundstellen als Liste.
+p	Ausgabe.
+p	(?:…) ist eine Klammer, die nur zusammenfasst. Mit einer gewöhnlichen Klammer würde findall hier nur den Inhalt der Klammer zurückgeben, also die Stunden.
+h3	Ersetzen.
+p	Was in runden Klammern steht, merkt sich das Programm als Gruppe. Beim Ersetzen greift man mit Backslash 1, Backslash 2 und so weiter darauf zu. So wird aus einem internationalen Datum ein deutsches.
+p	Ausgabe.
+h3	Daten validieren.
+p	Validieren heißt prüfen, ob eine Eingabe eine verlangte Form hat. Dafür muss das Muster auf den ganzen Text passen. re.search reicht nicht, denn es ist mit einer passenden Stelle zufrieden.
+p	Ausgabe.
+p	Ganz oder teilweise?
+p	Wer zum Prüfen nur sucht, lässt zu lange Eingaben durch. Zum Validieren nimmt man re.fullmatch oder setzt das Muster zwischen die Anker Dach und Dollar.
+p	Validieren prüft nur die Form. 99999 hat die Form einer Postleitzahl, ob es sie gibt, weiß der Ausdruck nicht. Zu strenge Muster schaden ebenfalls: Lässt ein Namensfeld nur A-Za-z + zu, werden Müller, O’Neill und Anna-Lena abgewiesen.
+p	Gierig oder genügsam.
+p	Kleine Unterschiede zwischen Programmen.
+p	Die Grundzeichen sind fast überall gleich, Einzelheiten unterscheiden sich. In Python gehört ä zu Backslash w, im Modell oben (es verwendet JavaScript) nicht. Dort findet Backslash w+ im Wort Rückfragen zwei Teile: R und ckfragen. Teste ein Muster deshalb immer in der Umgebung, in der es laufen soll.
+h2	Reguläre Grammatiken und ihre Grenzen.
+p	Ein regulärer Ausdruck beschreibt die Form der Wörter. Eine Grammatik erzeugt sie mit Ersetzungsregeln. Sie besteht aus einem Startzeichen S, weiteren Hilfszeichen (große Buchstaben) und den Zeichen des Alphabets. Der Lehrplan sieht hier einen Ausblick vor.
+p	Eine Grammatik für Wörter, die auf b enden.
+p	Regeln: S, dann aS, S, dann bS, S, dann b.
+p	Das Wort aab entsteht so.
+p	S, dann aS, dann aaS, dann aab.
+p	Mit den ersten beiden Regeln baut man beliebig viele Zeichen a und b auf, die dritte setzt zum Schluss ein b und entfernt das Hilfszeichen. Die gleiche Sprache beschreibt der Ausdruck (a oder b) Stern b.
+p	In einer regulären Grammatik steht links immer genau ein Hilfszeichen. Rechts steht ein Zeichen des Alphabets, dem höchstens ein Hilfszeichen folgt. Reguläre Grammatiken und reguläre Ausdrücke beschreiben genau dieselben Sprachen, nämlich die regulären. (Gehört das leere Wort dazu, braucht die Grammatik dafür eine Zusatzregel.).
+h3	Was damit nicht geht.
+p	Bei der Prüfung, ob zu jeder öffnenden Klammer eine schließende gehört, müsste man beliebig weit zählen können. Ein regulärer Ausdruck hat kein Gedächtnis für beliebig große Zahlen. Schon die Sprache, deren Wörter aus einer Anzahl von a und danach genauso vielen b bestehen, also ab, aabb, aaabbb und so weiter, ist nicht regulär. a+b+ passt zwar auf alle diese Wörter, aber auch auf aab.
+p	Deshalb lassen sich Rechenausdrücke, Programme und verschachtelte HTML-Dokumente mit regulären Ausdrücken allein nicht vollständig prüfen. Dafür gibt es stärkere Grammatiken.
+p	Grenze regulärer Sprachen.
+p	Reguläre Ausdrücke können keine beliebig tiefen Verschachtelungen prüfen, weil sie nicht unbegrenzt zählen können.
+p	Automaten.
+p	Zu jeder regulären Sprache gibt es einen endlichen Automaten. Er liest ein Wort Zeichen für Zeichen und wechselt dabei zwischen endlich vielen Zuständen. Endet er in einem erlaubten Zustand, gehört das Wort zur Sprache. Weil es nur endlich viele Zustände gibt, kann er sich auch nur endlich viel merken.
+h2	Das Wichtigste.
+p	Alphabet: endliche Menge von Zeichen.
+p	Wort: endliche Folge von Zeichen eines Alphabets.
+p	Formale Sprache: Menge von Wörtern über einem Alphabet.
+p	Reguläre Sprache: Sprache, die sich durch Verkettung, Auswahl und Wiederholung beschreiben lässt.
+p	Regulärer Ausdruck: Muster, das eine Menge von Zeichenketten beschreibt.
+p	Quantor: gibt an, wie oft das vorhergehende Zeichen oder die Gruppe vorkommt.
+p	Anker: prüft eine Stelle im Text, zum Beispiel Anfang, Ende oder Wortgrenze.
+p	Gruppe: geklammerter Teil eines Musters, den man beim Ersetzen wiederverwenden kann.
+p	Validieren: prüfen, ob Daten eine verlangte Form haben.
+p	Grammatik: Ersetzungsregeln, mit denen sich die Wörter einer Sprache erzeugen lassen.
+p	Suchen oder prüfen.
+p	Beim Suchen genügt eine passende Stelle. Beim Validieren muss das Muster auf die gesamte Eingabe passen.
+h2	Aufgaben.

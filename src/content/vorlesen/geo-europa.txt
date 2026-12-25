@@ -1,0 +1,77 @@
+h2	Zwei Regionen, ein Kontinent.
+p	Eine Ingenieurin in Luxemburg und ein Ingenieur im Nordwesten Bulgariens haben denselben Beruf, denselben EU-Pass und können in jedem Mitgliedstaat arbeiten. Doch Löhne, Arztpraxen, Bahnverbindungen und Schulen in ihrer Umgebung unterscheiden sich stark. Viele junge Menschen ziehen deshalb weg, und damit wird der Abstand oft noch größer.
+p	Am Ende kannst du.
+li	räumliche Disparitäten mit passenden Indikatoren beschreiben.
+li	ihre Ursachen als sich verstärkenden Prozess erklären.
+li	Raumstrukturmodelle vergleichen und kritisch bewerten.
+li	Maßnahmen der EU einordnen.
+li	die Folgen der Transformation in Russland darstellen.
+h2	Was Disparitäten sind.
+p	Räumliche Disparitäten sind Ungleichheiten der Lebens- und Wirtschaftsbedingungen zwischen Räumen. Es gibt sie auf jeder Maßstabsebene: zwischen Staaten, zwischen Regionen eines Staates und zwischen Stadtteilen.
+p	Man misst sie mit Indikatoren.
+li	wirtschaftlich: Bruttoinlandsprodukt (BIP) pro Kopf, Arbeitslosigkeit, Anteil der Beschäftigten in Forschung.
+li	sozial: Lebenserwartung, Bildungsabschlüsse, Ärzte je Einwohner.
+li	infrastrukturell: Autobahn- und Bahnanschluss, schnelles Internet.
+li	demografisch: Zu- oder Abwanderung, Altersstruktur.
+p	Weil Preise verschieden hoch sind, vergleicht man das BIP pro Kopf meist in Kaufkraftstandards (KKS). Der EU-Durchschnitt wird auf 100 gesetzt. Vorläufige Werte für 2025.
+p	Hoher Wert, hoher Wohlstand?
+p	In Luxemburg erarbeiten viele Pendler aus Nachbarländern einen Teil des BIP, zählen aber nicht zu den Einwohnern. In Irland verbuchen internationale Konzerne hohe Gewinne. Das BIP pro Kopf misst die Wirtschaftsleistung am Ort, nicht das Einkommen der Bewohner. Und ein Landesdurchschnitt verdeckt Unterschiede zwischen Hauptstadt und Provinz.
+h2	Warum sich Ungleichheit verstärkt.
+p	Natürliche Ursachen sind Relief, Klima, Bodenschätze und Lage am Meer oder an Flüssen. Geschichtliche Ursachen sind frühe oder späte Industrialisierung, Grenzen und Wirtschaftssysteme. Wirtschaftliche und politische Ursachen sind Investitionen, Verkehrswege, Bildung und verlässliche Verwaltung.
+p	Ein Vorsprung wächst oft von allein.
+li	In ein Zentrum kommen neue Betriebe, weil dort Fachkräfte, Kunden und Zulieferer sind.
+li	Arbeitsplätze ziehen Menschen an, vor allem junge und gut ausgebildete.
+li	Steuereinnahmen steigen, Verkehr, Schulen und Kultur werden besser.
+li	Der Standort wird noch attraktiver.
+p	In der Peripherie (Randregion) läuft die Spirale umgekehrt: Abwanderung, sinkende Einnahmen, schließende Schulen, weniger Investitionen. Man nennt das kumulative Verursachung. Dem stehen Ausbreitungseffekte gegenüber: Zentren kaufen im Umland ein, Betriebe weichen wegen hoher Mieten aus, Ausgewanderte schicken Geld nach Hause oder kehren mit Erfahrung zurück.
+p	Zentrum und Peripherie.
+p	Zentren ziehen Kapital und Menschen an und verstärken so ihren Vorsprung. Ohne Ausbreitungseffekte oder politische Eingriffe können Randregionen weiter zurückfallen.
+h2	Europa als Banane, Traube und Vieleck.
+p	Raumstrukturmodelle vereinfachen, um ein Muster sichtbar zu machen.
+p	Die Modelle beschreiben also nicht nur, sie lenken auch den Blick. Wer die Banane vor Augen hat, investiert vielleicht im Kern. Wer die Traube im Kopf hat, fördert viele Städte.
+p	Prüffragen für jedes Modell: Von wann ist es? Welche Daten liegen zugrunde? Was lässt es weg? Wem nützt die Darstellung?
+h3	Mit einem GIS selbst prüfen.
+p	Ein Geografisches Informationssystem (GIS) speichert Daten mit Ortsbezug in Ebenen, die man übereinanderlegt. So gehst du vor.
+li	Frage formulieren, zum Beispiel: Liegen wirtschaftsstarke Regionen im Bereich der Blauen Banane?
+li	Karte mit Regionen und Daten zum BIP pro Kopf laden, Jahr notieren.
+li	Klassen und Farben wählen: hell für niedrig, dunkel für hoch.
+li	Eine zweite Ebene ergänzen, etwa Bevölkerungsdichte oder Bahnlinien.
+li	Muster beschreiben, Ausnahmen suchen, Aussagekraft bewerten.
+p	Achte auf die Klassengrenzen: Dieselben Daten können dramatisch oder harmlos aussehen. Und wenn zwei Muster zusammenfallen, ist damit noch keine Ursache bewiesen.
+h2	Was die EU dagegen tut.
+p	Die Kohäsionspolitik (Zusammenhaltspolitik) soll Unterschiede verringern. Von 2021 bis 2027 stehen rund 392 Milliarden Euro bereit. Die wichtigsten Fonds sind.
+li	EFRE (Europäischer Fonds für regionale Entwicklung): Forschung, Betriebe, Digitalisierung, Klimaschutz.
+li	ESF+ (Europäischer Sozialfonds Plus): Ausbildung, Beschäftigung, Teilhabe.
+li	Kohäsionsfonds: Umwelt und Verkehr in Staaten mit einem Bruttonationaleinkommen je Kopf unter 90 % des EU-Durchschnitts.
+li	Fonds für einen gerechten Übergang: Regionen im Kohleausstieg, auch die Lausitz.
+p	Wie viel eine Region erhält, richtet sich vor allem nach ihrem BIP pro Kopf.
+p	Die EU zahlt nur einen Teil, der Staat oder das Land muss mitfinanzieren (Kofinanzierung).
+p	Bilanz: Viele ostmitteleuropäische Staaten haben seit ihrem Beitritt deutlich aufgeholt. Zugleich wuchsen häufig Hauptstadtregionen wie Warschau oder Prag schneller als das übrige Land. Unterschiede zwischen den Staaten nahmen ab, innerhalb mancher Staaten nahmen sie zu. Kritiker bemängeln Bürokratie, Prestigeprojekte und Korruption. Befürworter verweisen auf Straßen, Kläranlagen, Hochschulen und den Binnenmarkt, von dem auch Geberländer profitieren.
+h2	Nach dem Sozialismus: neue Staaten, neue Wege.
+p	Zwischen 1989 und 1993 änderte sich die Landkarte. Aus der Sowjetunion gingen Ende 1991 fünfzehn Staaten hervor. Die Tschechoslowakei teilte sich zum 1. Januar 1993 friedlich in Tschechien und die Slowakei. Jugoslawien zerfiel in Kriegen. Mehr dazu in der Lektion Die Welt nach 1991.
+p	Transformation nennt man den Übergang von der Einparteienherrschaft und Planwirtschaft zu Demokratie und Marktwirtschaft. Er verlief sehr verschieden. Polen, Tschechien, Ungarn und die baltischen Staaten orientierten sich nach Westen und traten 2004 der EU bei. Andere behielten enge Bindungen an Russland oder schwankten.
+h3	Beispiel Russland.
+p	Ausgangslage: Die sowjetische Wirtschaft war auf Schwerindustrie und Rüstung ausgerichtet. Der Staat hatte Städte in Sibirien aufgebaut, die oft von einem einzigen Betrieb lebten (Monostädte). Kosten spielten kaum eine Rolle.
+p	Schocktherapie: Ab 1992 gab die Regierung unter Präsident Jelzin die meisten Preise frei, öffnete den Markt und privatisierte Betriebe. Die Wirkungskette.
+li	Preise stiegen sprunghaft, Ersparnisse wurden fast wertlos.
+li	Lieferbeziehungen zwischen den früheren Sowjetrepubliken rissen ab.
+li	Viele Betriebe waren nicht konkurrenzfähig, Löhne wurden monatelang nicht gezahlt.
+li	Wenige gut vernetzte Unternehmer erwarben günstig Rohstoff- und Industriekonzerne und wurden zu Oligarchen.
+li	Die Produktion sank in den neunziger Jahren um etwa 45 Prozent. Die Lebenserwartung fiel zeitweise von rund 70 auf 65 Jahre.
+li	1998 wertete der Rubel in einer Finanzkrise stark ab.
+p	Erholung und Abhängigkeit: Ab 1999 halfen steigende Preise für Erdöl und Erdgas. Einkommen wuchsen, Armut ging zurück. Unter Präsident Putin gewann der Staat Kontrolle über wichtige Konzerne und Medien zurück, politische Freiheit wurde immer stärker eingeschränkt. Weil die Rohstofferlöse reichlich flossen, blieb die Erneuerung anderer Branchen schwach. Seit dem Angriff auf die gesamte Ukraine 2022 treffen Sanktionen den Handel mit dem Westen. Russland lenkt Exporte nach Asien um und richtet die Wirtschaft stark auf den Krieg aus.
+p	Räumliche Folgen.
+p	Soziale Folgen: Einer kleinen, sehr reichen Gruppe und einer städtischen Mittelschicht standen viele Menschen gegenüber, für die der Umbruch Abstieg bedeutete. Die Erinnerung an die unsicheren neunziger Jahre erklärt mit, warum viele später Stabilität höher bewerteten als demokratische Kontrolle. Sie rechtfertigt weder Unterdrückung noch Krieg.
+p	Transformation in Russland.
+p	Schnelle Freigabe und Privatisierung ohne starke Institutionen führten zu Produktionseinbruch, Armut und Machtkonzentration. Rohstoffe brachten Erholung, aber auch Abhängigkeit. Moskau gewann, viele Industrie- und Randgebiete verloren.
+h2	Das Wichtigste.
+p	Räumliche Disparität: Ungleichheit der Lebens- und Wirtschaftsbedingungen zwischen Räumen.
+p	Kaufkraftstandard: künstliche Einheit, die Preisunterschiede zwischen Ländern ausgleicht.
+p	Peripherie: wirtschaftlich schwächerer, oft schlecht angebundener Randraum.
+p	Kumulative Verursachung: sich selbst verstärkender Auf- oder Abstieg einer Region.
+p	Polyzentrisch: mit mehreren gleichrangigen Zentren.
+p	Kohäsionspolitik: EU-Politik zum Ausgleich regionaler Unterschiede.
+p	GIS: Computersystem, das Daten mit Ortsbezug speichert, verknüpft und als Karte zeigt.
+p	Transformation: Umbau von Planwirtschaft und Einparteienherrschaft zu Markt und Demokratie.
+p	Monostadt: Stadt, deren Wirtschaft von einem Betrieb oder einer Branche abhängt.
+h2	Aufgaben.

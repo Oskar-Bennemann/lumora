@@ -5,7 +5,6 @@ import { Page, Seg } from '../../design-system/ui'
 import { makeBackup, mergeRecords, parseBackup } from '../../storage/backup'
 import { apply, snapshot, useValue, wipe } from '../../storage/store'
 import { OfflineAudio } from '../speech/OfflineAudio'
-import { VoiceSettings } from '../speech/VoiceSettings'
 
 export default function SettingsPage() {
   const [theme, setTheme] = useValue<Theme>('set:theme', 'auto')
@@ -52,7 +51,6 @@ export default function SettingsPage() {
         <p className="small">Lektionen und Modelle sind nach dem ersten Öffnen offline verfügbar. Audio wird beim Abspielen gespeichert oder hier im Voraus.</p>
         <OfflineAudio />
       </section>
-      <VoiceSettings />
       <section className="card stack"><h2 className="h2">Auf dem Home-Bildschirm</h2><p className="small">Öffne Lumora in Safari, tippe auf „Teilen“ und dann auf „Zum Home-Bildschirm“. Die App vom Home-Bildschirm hat einen eigenen Speicher. Übertrage vorhandenen Fortschritt per Export und Import.</p></section>
       <a className="card row" href="#/quellen"><Icon n="book" /><span className="grow">Quellenverzeichnis</span><Icon n="right" size={18} /></a>
       <section className="card stack"><h2 className="h2">Daten löschen</h2><p className="small">Löscht Fortschritt, Notizen, Markierungen und Einstellungen auf diesem Gerät. Exportiere vorher ein Backup.</p>

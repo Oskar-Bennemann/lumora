@@ -1,0 +1,84 @@
+h2	Warum fett noch keine Überschrift ist.
+p	In einer Facharbeit kann man eine Zeile groß und fett machen. Für dich sieht sie dann wie eine Überschrift aus. Ein Programm weiß davon nichts: Es kann kein Inhaltsverzeichnis erstellen, und ein Vorleseprogramm liest die Zeile wie normalen Text.
+p	Eine Auszeichnungssprache (englisch markup language) löst das. Man markiert im Text, welche Aufgabe ein Abschnitt hat, etwa Überschrift, Listenpunkt oder Verweis. Wie er aussieht, wird getrennt davon festgelegt.
+p	Am Ende kannst du.
+li	Auszeichnungssprachen von Programmiersprachen unterscheiden.
+li	ein HTML-Dokument mit Überschriften, Listen, Tabellen und Bildern aufbauen.
+li	Hyperlinks, Quellenangaben und Literaturverzeichnisse richtig einsetzen.
+li	Struktur und Gestaltung trennen und begründen, warum das sinnvoll ist.
+li	ein Dokument auf Barrierefreiheit prüfen.
+h2	Vier Sprachen im Vergleich.
+p	Eine Auszeichnungssprache beschreibt Daten und führt nichts aus. Bedingungen und Schleifen wie in Python gibt es in HTML oder Markdown nicht.
+p	XML gibt keine Elemente vor. Man benennt sie passend zu den Daten.
+p	Diese Lektion arbeitet vor allem mit HTML, weil jeder Browser es anzeigen kann. Der Lehrplan lässt die Wahl offen.
+p	Auszeichnungssprache.
+p	Eine Auszeichnungssprache beschreibt mit Markierungen im Text, welche Struktur und Bedeutung die Inhalte haben. Sie ist keine Programmiersprache.
+h2	Elemente, Attribute und Verschachtelung.
+p	Ein Element besteht in HTML meist aus Start-Tag, Inhalt und End-Tag. Attribute im Start-Tag liefern zusätzliche Angaben.
+li	href ist ein Attribut, sein Wert steht in Anführungszeichen.
+li	Beispielseite ist der Inhalt, also das, was man sieht.
+p	Einige Elemente wie img haben keinen Inhalt und kein End-Tag.
+p	Elemente lassen sich verschachteln. Dabei muss das zuletzt geöffnete zuerst geschlossen werden. So entsteht ein Baum: Jedes Element hat genau ein Elternelement, nur die Wurzel html nicht. Hier ein vollständiges kleines Dokument.
+p	head enthält Angaben über das Dokument, body den sichtbaren Inhalt. lang gleich "de" nennt die Sprache, charset gleich "utf-8" sorgt dafür, dass Umlaute richtig erscheinen.
+p	Über Kreuz geschlossen.
+p	Ob beliebig tief verschachtelte Elemente richtig geschlossen sind, lässt sich mit einem regulären Ausdruck allein nicht prüfen. Dafür gibt es eigene Prüfprogramme, sogenannte Validatoren.
+h2	Inhalte strukturieren.
+h3	Überschriften und Absätze.
+p	Es gibt sechs Ebenen, h1 bis h6. Sie bilden eine Gliederung wie ein Inhaltsverzeichnis. Man wählt die Ebene nach der Bedeutung, nicht nach der Schriftgröße, und überspringt keine Ebene. Absätze stehen in p.
+h3	Aufzählung und Nummerierung.
+p	Ist die Reihenfolge gleichgültig, nimmt man eine Aufzählung (ul). Kommt es auf sie an, eine Nummerierung (ol). Jeder Punkt steht in li.
+p	Der Browser setzt die Nummern selbst. Fügt man einen Schritt ein, stimmt die Zählung weiterhin. Von Hand getippte Nummern müsste man alle ändern.
+h3	Tabellen und Abbildungen beschriften.
+p	Eine Beschriftung gehört fest zu ihrer Tabelle oder Abbildung. caption beschriftet eine Tabelle, figcaption eine Abbildung.
+p	tr ist eine Zeile, th eine Kopfzelle, td eine Datenzelle. Das Attribut alt enthält einen Alternativtext, der das Bild ersetzt, wenn man es nicht sehen kann.
+p	Soll ein Text ein Bild umfließen, spricht man von Umlauf. In HTML-Dokumenten legt man ihn mit der Gestaltungssprache CSS fest, zum Beispiel mit float: right.
+h3	Dasselbe in Markdown.
+p	Markdown kommt mit wenigen Zeichen aus und ist auch ungerendert gut lesbar.
+p	Programme übersetzen das in HTML. Für einfache Texte reicht Markdown, für Feinheiten wie verbundene Tabellenzellen braucht man HTML oder ein anderes System.
+h2	Verweise setzen.
+h3	Hyperlinks.
+p	Ein Hyperlink verbindet Dokumente oder Stellen im selben Dokument.
+p	Für den dritten Fall braucht das Ziel einen Namen: h2 id gleich "ernte" Ernte h2. Eine vollständige Adresse mit https:// heißt absolut. Eine Angabe wie plan.html ist relativ, sie geht vom Ort des aktuellen Dokuments aus und funktioniert weiter, wenn man den ganzen Ordner verschiebt.
+p	Der Linktext soll sagen, wohin es geht. Gartenplan öffnen ist verständlich, hier klicken nicht.
+h3	Literaturverweise.
+p	Wer fremde Gedanken oder Daten nutzt, gibt die Quelle an. Dazu gehören zwei Teile: der kurze Literaturverweis im Text und der vollständige Eintrag im Literaturverzeichnis am Ende. Verbreitet sind drei Zitierarten.
+p	Ein Eintrag im Verzeichnis enthält Verfasser, Titel, Ort oder Verlag und Jahr. Bei Internetquellen kommen die Adresse und das Datum des Abrufs hinzu. Welche Art du verwendest, gibt meist die Schule vor. Entscheidend ist, dass du sie einheitlich durchhältst.
+p	Verweis und Verzeichnis verknüpfen.
+p	Quelle und Zahlen sind erfunden.
+p	Beim Antippen springt der Browser zum passenden Eintrag.
+p	LaTeX und Textverarbeitungen können Verweise automatisch verwalten. Man speichert jede Quelle einmal und verweist mit einem Kürzel darauf, in LaTeX zum Beispiel mit Backslash cite beispiel2024. Nummern und Verzeichnis erzeugt das Programm. Ebenso funktionieren Verweise wie siehe Tabelle 1: Kommt eine Tabelle hinzu, passen sich die Nummern an.
+h2	Struktur und Gestaltung trennen.
+p	Das Aussehen einer Webseite beschreibt man mit CSS (Cascading Style Sheets). Eine Regel nennt zuerst, wofür sie gilt, dann die Eigenschaften.
+p	Diese Regeln färben alle Überschriften zweiter Ebene dunkelgrün und lassen Text die Abbildungen umfließen. Das Dokument selbst bleibt unverändert.
+p	Die Trennung hat drei Vorteile.
+li	Einheitlichkeit: Eine Regel wirkt auf alle passenden Elemente.
+li	Änderbarkeit: Für ein neues Aussehen ändert man eine Stelle statt hundert.
+li	Mehrere Ausgaben: Dasselbe Dokument kann auf dem Handy, auf Papier und als Präsentation verschieden aussehen.
+p	Inhalt und Form.
+p	HTML beschreibt, was ein Inhalt ist. CSS beschreibt, wie er aussieht.
+h3	Ausgabeformate.
+p	Für einen anderen Zweck genügt es nicht, das Format umzuwandeln. Eine Folie mit einem ganzen Aufsatz bleibt unlesbar. Auch der Umfang muss passen.
+h3	Formeln und Grafiken.
+p	wird.
+p	x gleich Bruch mit dem Zähler minus b plus Wurzel aus b Quadrat minus 4ac Ende der Wurzel durch 2a Ende des Bruchs.
+p	Auch Grafiken lassen sich durch Anweisungen beschreiben. SVG ist eine XML-Sprache für Formen. Dieses Beispiel zeichnet ein grünes Rechteck mit einem gelben Kreis darauf.
+p	Der Nullpunkt liegt links oben, y wächst nach unten. Weil nur Formen gespeichert sind und keine einzelnen Bildpunkte, bleibt die Grafik bei jeder Vergrößerung scharf.
+h2	Barrierefreiheit.
+p	Barrierefrei ist ein Dokument, wenn alle es nutzen können, auch Menschen, die nicht oder wenig sehen, keine Maus bedienen oder Texte vorlesen lassen. Eine gute Struktur leistet dafür schon viel. Vorleseprogramme (Screenreader) springen von Überschrift zu Überschrift und nennen bei Listen die Zahl der Punkte. Das klappt nur mit echten Elementen, nicht mit groß formatiertem Text.
+p	Der Alternativtext beschreibt, was für den Zusammenhang wichtig ist. Rein schmückende Bilder erhalten ein leeres alt gleich "", damit sie beim Vorlesen übersprungen werden. Für normalen Text empfehlen die Richtlinien für barrierefreie Webinhalte (WCAG) ein Kontrastverhältnis von mindestens 4,5 zu 1. Schwarz auf Weiß erreicht 21 zu 1.
+p	Vorteile für alle.
+p	Untertitel helfen auch in der lauten Straßenbahn, guter Kontrast hilft in der Sonne. Suchmaschinen werten Überschriften und Alternativtexte aus. Barrierefreie Dokumente sind deshalb meist einfach bessere Dokumente.
+h2	Das Wichtigste.
+p	Auszeichnungssprache: Sprache, die Struktur und Bedeutung von Inhalten durch Markierungen im Text beschreibt.
+p	Element: Baustein eines Dokuments, in HTML meist aus Start-Tag, Inhalt und End-Tag.
+p	Attribut: Zusatzangabe im Start-Tag, zum Beispiel href oder alt.
+p	Hyperlink: anklickbarer Verweis auf ein Dokument oder eine Stelle darin.
+p	Relativer Verweis: Adresse, die vom Ort des aktuellen Dokuments ausgeht.
+p	Literaturverzeichnis: vollständige Liste der verwendeten Quellen am Ende.
+p	CSS: Sprache, die das Aussehen von HTML-Dokumenten beschreibt.
+p	Alternativtext: Beschreibung, die ein Bild ersetzt, wenn man es nicht sehen kann.
+p	Barrierefreiheit: Gestaltung, die allen Menschen die Nutzung ermöglicht.
+p	SVG: XML-Sprache zum Beschreiben von Grafiken aus Formen.
+p	Verschachtelung.
+p	Das zuletzt geöffnete Element wird zuerst geschlossen. Dadurch bildet jedes Dokument einen Baum.
+h2	Aufgaben.

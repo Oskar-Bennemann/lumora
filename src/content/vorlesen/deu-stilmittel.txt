@@ -1,0 +1,71 @@
+h2	Warum das Benennen nicht reicht.
+p	Eine Ärztin, die sagt: Sie haben Fieber, hat etwas gemessen, aber noch keine Diagnose gestellt. Mit Stilmitteln ist es genauso. Hier liegt eine Metapher vor ist eine Messung. Interessant wird es bei der Frage, was die Metapher an dieser Stelle leistet.
+p	Stilmittel sind auffällige sprachliche Gestaltungen. Auffällig heißt: Man hätte es auch einfacher sagen können. In dem Unterschied zwischen der einfachen und der gewählten Fassung steckt die Wirkung.
+p	Am Ende kannst du.
+li	die wichtigsten Stilmittel an Beispielen erkennen.
+li	mit der Ersatzprobe ihre Wirkung herausfinden.
+li	Wortwahl und Satzbau in die Deutung einbeziehen.
+li	Absätze schreiben, die Form und Inhalt verbinden, statt Mittel aufzuzählen.
+h2	Die Ersatzprobe.
+p	Sie besteht aus drei Schritten und funktioniert bei jedem Mittel.
+li	Ersetzen: Wie hieße die Stelle ganz sachlich?
+li	Vergleichen: Was ist verschwunden oder verändert? Gefühl, Tempo, Bild, Wertung, Nachdruck?
+li	Verbinden: Warum ist genau das hier wichtig, für diese Figur, in diesem Augenblick?
+p	Wir probieren es an einem kurzen Prosatext aus.
+p	Nachtschicht. Die Wäscherei atmet. Sie atmet durch Rohre und Klappen, sie atmet weißen Dampf in den Hof, und wer nachts vorbeigeht, hält das Gebäude für ein schlafendes Tier. Drinnen schläft nichts. Drinnen laufen Laken. Laken, Laken, Laken, alle vier Sekunden eines, und am Ende des Bandes steht Oksana und faltet. Kante auf Kante. Ecke auf Ecke. Auf jedem Stück ist der Name eines Hotels eingestickt, in dem sie nie geschlafen hat. Die Maschine ist höflich. Bitte Störung beheben, sagt sie mit der Stimme einer Frau, die nie eine Störung hatte. Oksana sagt nichts. Sie hat vier Sprachen, und in keiner spricht sie mit Maschinen. Um zehn ist das Licht weiß wie Milch. Um zwei ist es weiß wie Papier, auf dem noch nichts steht. Um fünf ist es einfach nur Licht. Um sechs tritt sie vor die Tür. Die Stadt liegt da mit geschlossenen Fenstern, still, warm, glatt gezogen. Überall schlafen die Leute in ihrer Arbeit.
+p	Ersatzprobe an Die Wäscherei atmet.
+p	Ersetzen: Aus der Wäscherei kommt Dampf.
+p	Vergleichen: In der sachlichen Fassung ist das Gebäude ein Ding. Im Text ist es ein Lebewesen, das sogar mit einem Tier verwechselt wird. Das Verb atmet steht dreimal da, sodass ein Rhythmus entsteht, der selbst an Atemzüge erinnert.
+p	Verbinden: Lebendig ist hier das Gebäude, nicht der Mensch darin. Von Oksana erfahren wir zunächst nur, dass sie am Band steht … und faltet (Zeile 5). Die Personifikation bereitet damit die Umkehrung vor, von der der ganze Text lebt: Die Maschine spricht, die Frau schweigt.
+p	Wirkung erklären.
+p	Beantworte zu jedem Stilmittel drei Fragen: Was genau fällt auf? Was ändert sich gegenüber einer sachlichen Fassung? Warum passt das zu dieser Stelle?
+h2	Bilder: Etwas durch anderes zeigen.
+p	Bei Vergleich und Metapher musst du sagen, welche Eigenschaft übertragen wird. Das Licht ist um zehn weiß wie Milch (Zeile 11) und um zwei weiß wie Papier, auf dem noch nichts steht (Zeile 11 f.). Die Farbe bleibt gleich. Verändert hat sich das Gefühl: Milch ist weich und nährt, leeres Papier ist kalt und stumm. So erzählen zwei Vergleiche von wachsender Erschöpfung, ohne dass das Wort müde fällt. Um fünf fehlt der Vergleich ganz. Man kann das so lesen, dass die Kraft nicht mehr für Bilder reicht.
+p	Auch in älterer Dichtung arbeiten Bilder so. In Goethes Gedicht Willkommen und Abschied reitet ein Verliebter durch die Nacht (Rechtschreibung angepasst).
+p	Wo Finsternis aus dem Gesträuche Mit hundert schwarzen Augen sah.
+p	Die Finsternis wird zu einem Wesen, das ihn beobachtet. Die Bedrohung kommt nicht von einem Gegner, sondern aus seiner eigenen erregten Wahrnehmung.
+h2	Wiederholung und Ordnung: Der Bau der Sätze.
+p	Eine Wirkung steht nie von vornherein fest. Ein Parallelismus kann feierlich sein, spöttisch oder ermüdend. In Nachtschicht ahmt Kante auf Kante. Ecke auf Ecke. (Zeile 5 f.) die Handbewegung nach: zweimal dasselbe, ohne Verb und ohne eine Person, die handelt.
+h2	Wortwahl, Klang und versteckte Haltung.
+p	Manche Mittel erkennt man erst, wenn man fragt, was gemeint ist.
+li	Ironie: Gesagt wird etwas anderes, als gemeint ist, und der Zusammenhang verrät es. Dass die Maschine höflich sei, lässt sich ironisch verstehen: Ihre Höflichkeit ist programmiert und gilt niemandem.
+li	Hyperbel: starke Übertreibung, zum Beispiel tausendmal gesagt.
+li	Litotes: Aussage durch Verneinung des Gegenteils, nicht gerade wenig statt sehr viel.
+li	Euphemismus: beschönigender Ausdruck, etwa freisetzen für entlassen.
+li	Neologismus: Wortneuschöpfung.
+li	Alliteration: gleicher Anlaut benachbarter betonter Wörter: laufen Laken (Zeile 4). Das wiederholte L klingt hier so gleichmäßig wie das Band.
+li	Rhetorische Frage: Frage, auf die keine Antwort erwartet wird, weil sie schon feststeht.
+li	Wortfeld: mehrere Wörter aus einem Bereich. In Nachtschicht kehrt das Schlafen immer wieder: das schlafende Tier, Drinnen schläft nichts (Zeile 4), das Hotel, die schlafenden Leute. Nur Oksana schläft nicht.
+p	Achte außerdem auf die Stilebene. Umgangssprache, Fachwörter oder gehobene Ausdrücke sagen etwas über Figur und Lage. Fällt ein Wort aus dem übrigen Stil heraus, lohnt sich fast immer die Frage, warum.
+h2	Vom Mittel zur Deutung.
+p	Aufzählung (schwach).
+p	Der Text hat viele Stilmittel. Am Anfang ist eine Personifikation (Die Wäscherei atmet). Außerdem gibt es eine Wiederholung (Laken, Laken, Laken), einen Parallelismus und zwei Vergleiche. Dadurch wird der Text anschaulicher und der Leser kann sich alles besser vorstellen.
+p	Alle Mittel sind richtig erkannt. Trotzdem erfährt man nichts über den Text, denn anschaulicher passt auf jede Metapher der Welt.
+p	Deutung (stark).
+p	In Nachtschicht sind die Rollen von Mensch und Ding vertauscht. Lebendig wirkt zuerst das Gebäude, denn d ie Wäscherei atmet (Zeile 1), und auch die Maschine besitzt eine Stimme und Manieren. Oksana dagegen wird auf ihre Bewegung verkürzt. Die Ellipsen Kante auf Kante. Ecke auf Ecke. (Zeile 5 f.) kommen ohne sie als Subjekt aus, als falteten sich die Laken von selbst. Dazu passt der Satz, sie spreche in keiner ihrer vier Sprachen mit Maschinen. Er lässt sich als Trotz lesen: Schweigen ist das Einzige, was sie der künstlichen Freundlichkeit entgegensetzt. Umso genauer trifft der Schluss, nach dem die Leute in ihrer Arbeit (Zeile 14) schlafen. Der Ausdruck ist doppeldeutig. Gemeint ist zunächst die Wäsche, die Oksana bearbeitet hat. Zugleich macht er sichtbar, dass die Ruhe der einen auf der Schlaflosigkeit der anderen beruht.
+p	Der zweite Absatz nennt weniger Mittel, aber alle dienen einem Gedanken. So gehst du vor.
+li	Beginne mit der Aussage, nicht mit dem Fachbegriff.
+li	Wähle zwei oder drei Mittel, die dasselbe zeigen.
+li	Zitiere knapp und lege das entscheidende Wort aus.
+li	Schließe mit dem, was daraus für den ganzen Text folgt.
+p	Wirkungen aus dem Baukasten.
+p	Die Anapher macht den Text eindringlicher oder Der Leser wird in die Geschichte hineingezogen sind Leerformeln. Teste deinen Satz: Könntest du ihn unverändert in eine Interpretation eines anderen Textes übernehmen? Dann streiche ihn oder werde genauer.
+h2	Genaue Wörter für deinen eigenen Text.
+p	Wirkungen lassen sich nur mit einem beweglichen Wortschatz beschreiben. Einige Bausteine.
+li	Verben: hervorheben, andeuten, steigern, abschwächen, vorwegnehmen, nachahmen, entlarven, verfremden, Distanz schaffen, Nähe herstellen.
+li	Adjektive für den Ton: nüchtern, gereizt, zärtlich, spöttisch, feierlich, gehetzt, beiläufig, beklemmend.
+li	Vorsichtige Wendungen: Es entsteht der Eindruck, dass …, Der Vergleich legt nahe, dass …, Man kann darin … sehen.
+p	Rechtschreibung der Fachwörter: Metapher, Anapher, Rhythmus, rhetorisch, Parallelismus, Synästhesie, Klimax, Ironie, Atmosphäre. Rhythmus und rhetorisch haben das erste h gleich nach dem R. Im Wörterbuch der deutschen Rechtschreibung, das in der BLF erlaubt ist, kannst du sie nachschlagen.
+p	Komma beim Vergleich: Vor wie und als steht nur dann ein Komma, wenn ein Nebensatz mit gebeugtem Verb folgt. Das Licht ist weiß wie Papier. Aber: Das Licht ist greller, als sie erwartet hatte.
+h2	Das Wichtigste.
+p	Stilmittel: auffällige sprachliche Gestaltung, die eine bestimmte Wirkung erzeugen kann.
+p	Metapher: bildliche Übertragung eines Ausdrucks in einen anderen Bereich ohne Vergleichswort.
+p	Vergleich: Verbindung zweier Bereiche durch wie oder als.
+p	Personifikation: Vermenschlichung von Dingen, Tieren oder Begriffen.
+p	Anapher: Wiederholung am Anfang aufeinanderfolgender Sätze oder Satzteile.
+p	Parallelismus: Wiederholung desselben Satzbaus.
+p	Antithese: Gegenüberstellung gegensätzlicher Begriffe oder Gedanken.
+p	Ellipse: unvollständiger Satz, dessen fehlende Teile man ergänzen kann.
+p	Euphemismus: beschönigender Ausdruck.
+p	Ersatzprobe: Vergleich einer Textstelle mit einer sachlichen Fassung, um die Wirkung zu finden.
+h2	Aufgaben.

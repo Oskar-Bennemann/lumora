@@ -1,0 +1,98 @@
+h2	Warum offener Wein sauer wird.
+p	Steht eine angebrochene Flasche Wein lange offen, schmeckt der Inhalt irgendwann nach Essig. Aus dem Alkohol Ethanol ist Ethansäure geworden, die im Alltag Essigsäure heißt. Am Kohlenstoffgerüst mit zwei Atomen hat sich dabei nichts geändert. Verändert hat sich nur die funktionelle Gruppe, und trotzdem verhält sich der Stoff völlig anders.
+p	Eine funktionelle Gruppe ist ein Teil eines Moleküls, der dessen Reaktionsverhalten wesentlich bestimmt. Kennst du die Gruppe, kannst du vorhersagen, wie ein ganzer Stoff reagiert, auch wenn du ihn nie gesehen hast.
+p	Am Ende kannst du.
+li	Hydroxy- und Carboxygruppe in Formeln erkennen und die Essigsäuregärung beschreiben.
+li	mit dem Donator-Akzeptor-Prinzip erklären, warum Ethansäure in Wasser sauer reagiert.
+li	Reaktionsgleichungen für die Neutralisation und die Reaktion mit unedlen Metallen aufstellen.
+li	begründen, warum Ethansäure eine schwache Säure ist.
+li	Milchsäure, Oxalsäure und Acrylsäure anhand ihrer Gruppen einordnen.
+h2	Von der Hydroxygruppe zur Carboxygruppe.
+p	Ethanol ist ein Alkohol. Seine funktionelle Gruppe ist die Hydroxygruppe Bindung OH. Ethansäure gehört zu den Carbonsäuren. Deren Kennzeichen ist die Carboxygruppe Bindung COOH.
+p	In der Carboxygruppe trägt ein einziges Kohlenstoffatom zwei Sauerstoffatome: Das eine ist über eine Doppelbindung gebunden, das andere über eine Einfachbindung und trägt zusätzlich ein Wasserstoffatom. Die Schreibweise COOH ist eine Kurzform und bedeutet nicht, dass die beiden Sauerstoffatome miteinander verbunden sind.
+p	Suche im Modell zuerst bei Ethanol die Hydroxygruppe. Wechsle dann zu Ethansäure und finde das Kohlenstoffatom mit zwei Bindungen zum selben Sauerstoffatom. Tippe zum Schluss auf Saures H-Atom zeigen und merke dir, an welches Element dieses Wasserstoffatom gebunden ist.
+h3	Die Essigsäuregärung.
+p	Essigsäurebakterien nehmen Ethanol auf und wandeln es mithilfe von Enzymen um. Sie brauchen dazu Sauerstoff aus der Luft.
+p	CH 3 Bindung CH 2 Bindung OH plus O 2 reagiert zu CH 3 Bindung COOH plus H 2 O.
+p	Das Kohlenstoffatom, das die Hydroxygruppe trägt, gibt dabei Wasserstoff ab und nimmt Sauerstoff auf. Es wird oxidiert. So entsteht aus der Hydroxygruppe die Carboxygruppe.
+p	Aus der Gleichung folgt eine praktische Regel: Ohne Sauerstoff läuft die Umwandlung nicht ab. Eine fest verschlossene Flasche hält sich deshalb lange. Bei der technischen Essigherstellung sorgt man umgekehrt für besonders viel Luftkontakt. Speiseessig ist eine verdünnte wässrige Lösung mit mindestens 5 Gramm Säure in 100 Milliliter. Reine Ethansäure ist dagegen stark ätzend.
+p	Eine Zwischenstufe.
+p	Die Oxidation verläuft in zwei Schritten. Zuerst entsteht Ethanal mit der Aldehydgruppe Bindung CHO, daraus dann Ethansäure. Der Name Gärung ist historisch. Im engeren Sinn läuft eine Gärung ohne Sauerstoff ab, wie die alkoholische Gärung, bei der Hefen aus Zucker Ethanol bilden.
+p	Ethanol wird zu Ethansäure.
+p	Bei der Essigsäuregärung oxidieren Bakterien Ethanol mit Luftsauerstoff zu Ethansäure. Aus der Hydroxygruppe wird eine Carboxygruppe.
+h3	Warum Ethansäure höher siedet.
+p	Beide Stoffe bilden Wasserstoffbrücken zwischen ihren Molekülen. Eine Carboxygruppe hat aber mehr passende Stellen als eine Hydroxygruppe. Zwei Ethansäuremoleküle können sich deshalb paarweise fest zusammenlagern. Um die Moleküle voneinander zu trennen, ist mehr Energie nötig, also liegt die Siedetemperatur höher.
+h2	Warum Ethansäure sauer reagiert.
+p	Reine Ethansäure leitet den elektrischen Strom kaum. Gibt man Wasser dazu, steigt die Leitfähigkeit deutlich. Es müssen also Ionen entstanden sein, und zwar durch eine Reaktion mit dem Wasser.
+p	CH 3 COOH plus H 2 O rightleftharpoons CH 3 COO negativ plus H 3 O positiv.
+p	Das Ethansäuremolekül gibt ein Proton H positiv ab. Es ist der Protonendonator, also die Säure. Das Wassermolekül nimmt das Proton an einem freien Elektronenpaar auf. Es ist der Protonenakzeptor, also die Base. Übrig bleiben ein Ethanoat-Ion CH 3 COO negativ (Trivialname Acetat-Ion) und ein Oxonium-Ion H 3 O positiv. Diese Oxonium-Ionen machen die Lösung sauer.
+p	Donator-Akzeptor-Prinzip.
+p	Bei einer Säure-Base-Reaktion gehen Protonen über. Die Säure gibt Protonen ab (Donator), die Base nimmt sie auf (Akzeptor). Freie Protonen treten dabei nicht auf, deshalb braucht jeder Donator einen Akzeptor.
+h3	Warum nur ein bestimmtes Wasserstoffatom abgegeben wird.
+p	Ethansäure enthält vier Wasserstoffatome, gibt aber nur eines ab. Drei sitzen am Kohlenstoff. Kohlenstoff und Wasserstoff ziehen Elektronen fast gleich stark an, die Bindung ist kaum polar. Das vierte sitzt am Sauerstoff. Sauerstoff zieht das gemeinsame Elektronenpaar stark zu sich, und das zweite Sauerstoffatom der Gruppe verstärkt diese Wirkung. Der Wasserstoff ist dadurch deutlich positiv geladen und kann als Proton zum Wassermolekül wechseln.
+p	Ethanol besitzt zwar auch eine O–H-Bindung. Dort fehlt aber das zweite Sauerstoffatom. Es zieht an der Bindung und stabilisiert zudem das entstehende Anion. Deshalb gibt Ethanol an Wasser praktisch keine Protonen ab, und seine Lösung ist neutral.
+h3	Schwach heißt nicht verdünnt.
+p	Der Doppelpfeil rightleftharpoons zeigt an, dass die Reaktion auch rückwärts läuft. In einer Ethansäurelösung mit 0,1 Mol pro Liter hat nur etwa jedes hundertste Molekül sein Proton abgegeben, die übrigen liegen unverändert vor. Eine solche Säure heißt schwache Säure. Chlorwasserstoff gibt dagegen in Wasser praktisch alle Protonen ab, Salzsäure ist eine starke Säure.
+p	Schwach und verdünnt verwechselt.
+p	Stark und schwach beschreiben, wie vollständig ein Stoff Protonen abgibt. Konzentriert und verdünnt beschreiben, wie viel davon gelöst ist. Konzentrierte Ethansäure ist eine schwache Säure und trotzdem gefährlich ätzend.
+h2	Typische Reaktionen der Ethansäure.
+p	Weil in jeder sauren Lösung Oxonium-Ionen vorkommen, zeigt verdünnte Ethansäure die gleichen Reaktionen wie andere saure Lösungen.
+h3	Neutralisation.
+p	Mit Natronlauge entstehen eine Salzlösung und Wasser.
+p	CH 3 COOH plus NaOH reagiert zu CH 3 COONa plus H 2 O.
+p	Das Salz heißt Natriumethanoat (Natriumacetat). Teilchenmäßig wechselt ein Proton zum Hydroxid-Ion.
+p	CH 3 COOH plus OH negativ reagiert zu CH 3 COO negativ plus H 2 O.
+p	Im Unterricht kann man den Verlauf mit einem Sensor aufzeichnen. Der pH-Wert steigt, während Natronlauge zugegeben wird. Auch ein Temperatursensor zeigt einen Anstieg, denn die Neutralisation ist exotherm. Die Leitfähigkeit nimmt ebenfalls zu: Aus überwiegend ungeladenen Säuremolekülen werden Ethanoat-Ionen, und Natrium-Ionen kommen hinzu. Wie daraus ein Messverfahren wird, zeigt die Lektion Titration.
+h3	Reaktion mit unedlen Metallen.
+p	Gibt man Magnesium in verdünnte Ethansäure, steigen Gasblasen auf, und das Metall löst sich auf.
+p	Mg plus 2 CH 3 COOH reagiert zu Mg(CH 3 COO) 2 plus H 2.
+p	Das Gas ist Wasserstoff, die Knallgasprobe ist positiv. Dampft man die Lösung ein, bleibt Magnesiumethanoat zurück. Hier gehen Elektronen über: Das Magnesiumatom gibt zwei Elektronen ab, die Oxonium-Ionen nehmen sie auf.
+p	Mg plus 2 H 3 O positiv reagiert zu Mg zweifach positiv plus H 2 plus 2 H 2 O.
+p	Kupfer reagiert so nicht. Es ist ein edleres Metall und gibt seine Elektronen nicht an Oxonium-Ionen ab.
+p	Mit 1 Mol pro Liter Salzsäure verläuft die Reaktion viel heftiger als mit 1 Mol pro Liter Ethansäure, weil die Konzentration der Oxonium-Ionen größer ist. Bei gleicher Säuremenge und genügend Magnesium entsteht am Ende aber gleich viel Wasserstoff. Sobald Oxonium-Ionen verbraucht sind, geben weitere Ethansäuremoleküle Protonen nach.
+p	Reaktionsgleichung mit Calcium aufstellen.
+li	Ionen bestimmen: Calcium steht in der zweiten Hauptgruppe und bildet Ca zweifach positiv. Das Ethanoat-Ion ist einfach negativ geladen.
+li	Formel des Salzes: Zu einem Ca zweifach positiv gehören zwei Ethanoat-Ionen, also Ca(CH 3 COO) 2.
+li	Ausgleichen: Für zwei Ethanoat-Ionen braucht man zwei Säuremoleküle. Deren zwei saure Wasserstoffatome bilden ein H 2.
+p	Ca plus 2 CH 3 COOH reagiert zu Ca(CH 3 COO) 2 plus H 2.
+p	Entkalken mit Essig.
+p	Kalkablagerungen bestehen vor allem aus Calciumcarbonat. Essigsäure löst sie unter Gasentwicklung auf.
+p	CaCO 3 plus 2 CH 3 COOH reagiert zu Ca(CH 3 COO) 2 plus CO 2 plus H 2 O.
+p	Aus dem gleichen Grund gehören Essig und Zitronensaft nicht auf Marmor, denn auch Marmor ist Calciumcarbonat. Essig darf außerdem niemals mit chlorhaltigen Reinigern zusammenkommen, weil dabei giftiges Chlorgas entstehen kann.
+p	Sicher im Labor.
+p	Beim Umgang mit Säuren und Laugen gilt: Schutzbrille tragen, verdünnte Lösungen verwenden, Spritzer sofort mit viel Wasser abspülen. Wasserstoff bildet mit Luft explosionsfähige Gemische. Solche Versuche gehören in den Chemieunterricht, nicht in die Küche.
+h2	Weitere Carbonsäuren.
+p	Die einfachsten Carbonsäuren unterscheiden sich nur in der Länge ihrer Kohlenstoffkette. Der Name besteht aus dem Namen des Alkans mit gleich vielen Kohlenstoffatomen und der Endung -säure. Das Kohlenstoffatom der Carboxygruppe zählt mit.
+p	Manche Carbonsäuren tragen zusätzlich eine weitere funktionelle Gruppe. Dann zeigen sie die Reaktionen beider Gruppen.
+h3	Milchsäure: Carboxygruppe und Hydroxygruppe.
+p	Milchsäure heißt systematisch 2-Hydroxypropansäure.
+p	CH 3 Bindung CH(OH) Bindung COOH.
+p	Milchsäurebakterien bilden sie aus Zuckern. In Joghurt und Sauerkraut senkt sie den pH-Wert. Viele andere Mikroorganismen können in dieser sauren Umgebung schlecht wachsen, deshalb sind die Lebensmittel länger haltbar.
+h3	Oxalsäure: zwei Carboxygruppen.
+p	Oxalsäure (Ethandisäure) ist die einfachste Carbonsäure mit zwei Carboxygruppen.
+p	HOOC Bindung COOH.
+p	Ein Molekül kann zwei Protonen abgeben. Zur vollständigen Neutralisation braucht man daher doppelt so viel Natronlauge wie bei Ethansäure.
+p	HOOC Bindung COOH plus 2 NaOH reagiert zu NaOOC Bindung COONa plus 2 H 2 O.
+p	Oxalsäure kommt in Rhabarber, Sauerampfer und Spinat vor. In größeren Mengen ist sie gesundheitsschädlich. Mit Calcium-Ionen bildet sie schwer lösliches Calciumoxalat, aus dem viele Nierensteine bestehen.
+h3	Acrylsäure: Carboxygruppe und Doppelbindung.
+p	Acrylsäure (Propensäure) enthält eine Doppelbindung zwischen zwei Kohlenstoffatomen.
+p	CH 2 Doppelbindung CH Bindung COOH.
+p	Über die Doppelbindung können sich viele Moleküle zu langen Ketten verbinden. Aus Acrylsäure und ihrem Natriumsalz stellt man Superabsorber her, die in Windeln ein Vielfaches ihrer eigenen Masse an Wasser binden. Mehr dazu steht in der Lektion Kunststoffe.
+p	Von der Formel zum Verhalten.
+p	Von Acrylsäure kennst du nur die Formel. Trotzdem lässt sich einiges vorhersagen.
+li	Die Carboxygruppe lässt eine saure wässrige Lösung, die Neutralisation mit Laugen und eine Reaktion mit Magnesium erwarten.
+li	Die Doppelbindung lässt eine Addition von Brom erwarten. Die orangebraune Farbe der Bromlösung verschwindet.
+li	Milchsäure würde nur die ersten Reaktionen zeigen, denn sie hat keine Doppelbindung zwischen Kohlenstoffatomen.
+h2	Das Wichtigste.
+p	Funktionelle Gruppe: Teil eines Moleküls, der sein Reaktionsverhalten wesentlich bestimmt.
+p	Hydroxygruppe: –OH, funktionelle Gruppe der Alkohole.
+p	Carboxygruppe: –COOH, funktionelle Gruppe der Carbonsäuren.
+p	Essigsäuregärung: Oxidation von Ethanol zu Ethansäure durch Essigsäurebakterien mit Luftsauerstoff.
+p	Protonendonator: Teilchen, das ein Proton abgibt (Säure).
+p	Protonenakzeptor: Teilchen, das ein Proton aufnimmt (Base).
+p	Oxonium-Ion: H 3 O positiv, verursacht die saure Reaktion einer Lösung.
+p	Ethanoat-Ion: CH 3 COO negativ, Anion der Ethansäure, auch Acetat-Ion.
+p	Schwache Säure: Säure, von der in Wasser nur ein Teil der Moleküle ein Proton abgibt.
+p	Reaktionen der Carbonsäuren.
+p	Mit Wasser entstehen Oxonium-Ionen und Säurerest-Ionen, mit Laugen Salz und Wasser, mit unedlen Metallen Salz und Wasserstoff.
+h2	Aufgaben.

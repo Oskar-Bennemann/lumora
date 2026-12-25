@@ -1,0 +1,84 @@
+h2	How stories and poems work.
+p	Literarische Texte sagen selten direkt, was sie meinen. Sie zeigen eine Szene, ein Bild oder eine Stimme und überlassen den Rest dir. Damit eine Deutung mehr ist als ein Gefühl, brauchst du zwei Dinge: Begriffe, um zu benennen, wie ein Text gemacht ist, und Belege aus dem Text.
+p	Am Ende kannst du.
+li	plot, setting, protagonist, narrator und point of view bestimmen.
+li	einem unzuverlässigen Erzähler auf die Spur kommen.
+li	Bilder und Klang in Gedichten untersuchen.
+li	eine Deutung mit Zitaten auf Englisch belegen.
+li	nach einem literarischen Impuls selbst schreiben.
+h2	The tools: basic terms.
+p	Point of view gibt es vor allem in drei Formen.
+li	First-person narrator: I opened the door. Nah am Geschehen, aber wir erfahren nur, was diese Figur weiß und sagen will.
+li	Third-person limited: She opened the door. Was he angry? Erzählt in der dritten Person, aber aus der Sicht einer Figur.
+li	Omniscient narrator: She did not know that he had already left. Allwissend, kennt alle Gedanken.
+p	Eine short story ist kurz, beginnt oft mitten im Geschehen, hat wenige Figuren, einen entscheidenden Moment und häufig ein offenes oder überraschendes Ende. Ein novel hat dagegen Platz für mehrere Handlungsstränge und die Entwicklung der Figuren über lange Zeit. In einem excerpt (Auszug) fragst du zusätzlich: Was muss vorher geschehen sein, was könnte folgen?
+p	Author und narrator.
+p	Der author ist eine wirkliche Person. Der narrator ist eine erfundene Stimme im Text. Schreibe deshalb the narrator says, nicht the author says. In Gedichten heißt diese Stimme speaker.
+h2	A short story: The Umbrella.
+p	Diese Geschichte ist für die Lektion geschrieben. Lies sie einmal ohne Pause. Lies sie dann noch einmal und achte darauf, was nicht gesagt wird.
+p	The Umbrella. The man in the lost property office did not look up. "Black," he repeated. "Wooden handle. Do you know how many of those I have?" "It was on the 4.40 from Whitby," said Mrs Lowe. "Second carriage, by the window." He sighed and went to the back. She could hear him moving things. On the counter lay a child's glove, very small, very red. She turned it over so that the palm was facing down. He came back with seven black umbrellas and put them in front of her like fish on a market stall. She touched the first handle, then the second. At the fifth she stopped. "That's the one?" he asked. "It has a mark, just here. He used to tap it against the step before he came in. Every evening. Tap, tap. So that I could put the kettle on." The man looked at her for the first time. He pushed a form across the counter. "Name of the owner, please." She held the pen for a while. Outside, a train was leaving, and the window shook a little in its frame. Then she wrote a name that was not her own first name, and next to it, in the box for the telephone number, she drew a short, careful line. "There's a fee," he said. "Three pounds." He looked at the form. He looked at the line. "But the machine's broken today." "Is it?" said Mrs Lowe. The machine on the counter was glowing green. "Since this morning," said the man. It was not raining when she stepped out into the street. She opened the umbrella all the same. At her own front door she closed it again, stood still and listened to the empty house. Then she tapped the step. Twice.
+p	Was der Text zeigt, ohne es zu sagen.
+p	Nirgends steht, dass Mr Lowe gestorben ist. Mehrere Hinweise führen dorthin.
+li	He used to tap it (lines 12 bis 13): eine Gewohnheit, die es nicht mehr gibt.
+li	Sie trägt seinen Namen ein, aber keine Telefonnummer: Er ist nicht mehr erreichbar.
+li	the empty house (line 26).
+p	Diese Technik heißt showing. Der Leser zieht den Schluss selbst und ist dadurch stärker beteiligt.
+h2	A narrator you cannot trust.
+p	Edgar Allan Poe (1809 bis 1849) schrieb einige der berühmtesten Schauergeschichten der amerikanischen Literatur. So beginnt The Tell-Tale Heart aus dem Jahr 1843.
+p	TRUE! lang nervous lang very, very dreadfully nervous I had been and am; but why will you say that I am mad? The disease had sharpened my senses lang not destroyed lang not dulled them. Above all was the sense of hearing acute. I heard all things in the heaven and in the earth. I heard many things in hell. How, then, am I mad?
+p	Dreadfully: schrecklich; mad: wahnsinnig; to dull: abstumpfen; acute: scharf.
+p	The narrator wants to prove that he is perfectly sane. But everything he says makes us doubt it. He claims to have heard "many things in hell", he repeats himself ("very, very"), and the dashes make him sound out of breath. A narrator whose version we cannot believe is called an unreliable narrator. The reader has to listen to two voices at once: what he says, and what he gives away.
+h2	Reading poetry.
+p	Lies ein Gedicht mindestens dreimal: einmal laut für den Klang, einmal für den Inhalt, einmal mit Stift für die Machart. Vier Fragen helfen dir.
+li	Who is speaking, to whom, in what mood?
+li	What happens, stanza by stanza?
+li	How does it sound? Rhyme, rhythm, repetition, alliteration (gleiche Anfangslaute).
+li	Which pictures are used, and what do they stand for?
+h3	William Blake: A Poison Tree.
+p	William Blake (1757 bis 1827) was an English poet and artist. This poem appeared in 1794 in his collection Songs of Experience.
+p	A Poison Tree. I was angry with my friend: I told my wrath, my wrath did end. I was angry with my foe: I told it not, my wrath did grow. And I watered it in fears Night and morning with my tears, And I sunned it with smiles And with soft deceitful wiles. And it grew both day and night, Till it bore an apple bright, And my foe beheld it shine, And he knew that it was mine, – And into my garden stole When the night had veiled the pole; In the morning, glad, I see My foe outstretched beneath the tree.
+p	wrath: Zorn.
+p	foe: Feind.
+p	deceitful wiles: betrügerische Listen.
+p	bore (to bear): trug (hier: Früchte).
+p	beheld (to behold): erblickte.
+p	stole (to steal into): schlich sich hinein.
+p	the pole: hier wohl der Polarstern oder der Himmel.
+p	outstretched: ausgestreckt.
+p	What happens: The speaker talks to his friend about his anger, and it disappears. With his enemy he keeps silent, and the anger grows. In the end the enemy lies dead, or at least helpless, under the tree.
+p	How it is made: The whole poem is one long extended metaphor: anger is a plant. It is watered with fears and tears and sunned with false smiles. This is disturbing, because gardening is usually something gentle. The simple rhyming couplets (friend, end, foe, grow) sound like a nursery rhyme and make the cruel ending even more shocking. The apple in the garden reminds many readers of the Bible, where eating the forbidden fruit brings evil into the world.
+p	Eine Deutung mit Beleg formulieren.
+p	In the first stanza Blake places two situations side by side. The parallel lines "I was angry with my friend" and "I was angry with my foe" show that the feeling is the same in both cases. The difference lies only in what the speaker does with it: he "told" his friend, but he "told it not" to his foe. The poem therefore suggests that anger itself is not dangerous, but silence is.
+p	Aufbau: Behauptung, Zitat, Erklärung, Folgerung für das ganze Gedicht.
+h3	Emily Dickinson: "Hope" is the thing with feathers.
+p	Emily Dickinson (1830 bis 1886) lived a quiet life in Amherst, Massachusetts. Most of her almost 1,800 poems were published only after her death. The text follows the first edition of 1891.
+p	Hope. Hope is the thing with feathers That perches in the soul, And sings the tune without the words, And never stops at all, And sweetest in the gale is heard; And sore must be the storm That could abash the little bird That kept so many warm. I've heard it in the chillest land, And on the strangest sea; Yet, never, in extremity, It asked a crumb of me.
+p	feather: Feder.
+p	to perch: sitzen (bei Vögeln).
+p	gale: starker Wind.
+p	sore: hier: heftig, schlimm.
+p	to abash: beschämen, hier: zum Schweigen bringen.
+p	extremity: äußerste Not.
+p	crumb: Krümel.
+p	Again an abstract feeling becomes a living thing. The metaphor of the bird makes hope visible: it is small and light, but it keeps singing in the storm. The word And at the beginning of several lines makes the poem flow on like the song that "never stops at all". In the last two lines we learn that hope gives without asking for anything in return.
+h2	Writing creatively.
+p	Kreatives Schreiben heißt nicht, auf eine Eingebung zu warten. Arbeite mit einem Muster und verändere es.
+p	1. Gap filling: Eine Lücke im Text füllen, zum Beispiel einen Tagebucheintrag oder inneren Monolog schreiben. Alles muss zum Ausgangstext passen.
+p	2. Change of perspective: Dieselbe Szene aus Sicht einer anderen Figur erzählen.
+p	3. Imitating a form: Ein Gefühl als Tier, Pflanze oder Wetter beschreiben, wie Blake und Dickinson.
+p	Perspektivwechsel: Der Mann im Fundbüro.
+p	Seven black umbrellas. I always bring all of them at once. It saves time. She touched the handles as if they were asleep. When she talked about the kettle, I looked at the form, because one has to look somewhere. Then I saw the little line in the box for the number. My mother used to draw lines like that, in the year after Dad. "The machine's broken," I heard myself say. It was glowing like a Christmas tree. She was kind enough to believe me.
+p	Warum das gelungen ist: Die Ereignisse stimmen mit der Geschichte überein. Neu ist nur, was der Mann denkt. Seine eigene Erfahrung (in the year after Dad) erklärt sein Handeln, ohne dass er von Mitleid spricht.
+h2	Das Wichtigste.
+p	excerpt: Auszug.
+p	stanza: Strophe.
+p	speaker: Sprecherstimme eines Gedichts, vergleichbar mit dem lyrischen Ich.
+p	unreliable narrator: unzuverlässiger Erzähler, dessen Darstellung man nicht glauben kann.
+p	imagery: bildhafte Sprache.
+p	extended metaphor: Metapher, die sich durch einen längeren Text zieht.
+p	rhyming couplet: zwei aufeinanderfolgende Zeilen, die sich reimen.
+p	climax: Höhepunkt der Handlung.
+p	Vom Zitat zur Deutung.
+p	Point, quote, explain: Behauptung aufstellen, kurz und wörtlich zitieren, Wirkung erklären. Ein Zitat allein beweist noch nichts.
+p	Nacherzählen statt untersuchen.
+p	First he is angry, then he grows a tree, then the man dies gibt nur den Inhalt wieder. Eine Untersuchung fragt nach dem Wie und dem Warum: By describing anger as a plant, Blake shows that … Inhaltsangaben und Deutungen stehen im Englischen im simple present.

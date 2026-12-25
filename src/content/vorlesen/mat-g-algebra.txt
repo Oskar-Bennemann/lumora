@@ -1,0 +1,102 @@
+h2	Umformen heißt: anders schreiben, gleich viel meinen.
+p	Algebra besteht aus zwei Tätigkeiten, die leicht verwechselt werden. Einen Term formst du um, damit er übersichtlicher wird. Sein Wert ändert sich dabei nicht. Eine Gleichung formst du um, damit du die Lösung ablesen kannst. Dabei dürfen sich beide Seiten ändern, aber nur gemeinsam.
+p	Fast jede Aufgabe der BLF braucht an irgendeiner Stelle eine dieser beiden Tätigkeiten, ob beim Berechnen einer Nullstelle, beim Umstellen einer Volumenformel oder bei einer Sachaufgabe.
+p	Am Ende kannst du.
+li	Terme ausmultiplizieren, ausklammern und mit binomischen Formeln umformen.
+li	lineare Gleichungen und Formeln umstellen und Sonderfälle erkennen.
+li	lineare Gleichungssysteme mit zwei Unbekannten lösen.
+li	mit Potenzen, Wurzeln und Zehnerpotenzen rechnen.
+li	quadratische Gleichungen lösen und die Anzahl der Lösungen begründen.
+h2	Terme zusammenfassen, ausmultiplizieren, ausklammern.
+p	Zusammenfassen darfst du nur gleichartige Glieder. 3x plus 5x gleich 8x, denn drei Pakete und fünf Pakete der gleichen Sorte sind acht Pakete. 3x plus 5x Quadrat bleibt stehen, weil x und x Quadrat verschiedene Größen sind.
+p	Ausmultiplizieren folgt dem Distributivgesetz a mal (b plus c) gleich a mal b plus a mal c. Jeder Summand in der Klammer wird multipliziert. Ein Minus vor der Klammer ist der Faktor minus 1. Deshalb dreht es jedes Vorzeichen in der Klammer um.
+p	(a plus b)(c plus d) gleich ac plus ad plus bc plus bd.
+p	Ausklammern ist der umgekehrte Weg: Ein gemeinsamer Faktor wird vor die Klammer gezogen. 6x Quadrat minus 15x gleich 3x mal (2x minus 5). Zur Probe multiplizierst du wieder aus. Aus einer Summe ist jetzt ein Produkt geworden. Das hilft beim Kürzen und beim Lösen von Gleichungen.
+p	Minus vor der Klammer.
+p	2(3x minus 4) minus (x minus 5) gleich 6x minus 8 minus x plus 5 gleich 5x minus 3.
+p	Aus minus 5 in der Klammer wird plus 5.
+p	Das zweite Vorzeichen vergessen.
+p	minus (x minus 5) ist nicht minus x minus 5. Setze zur Kontrolle eine Zahl ein, etwa x gleich 5: minus (5 minus 5) gleich 0, aber minus 5 minus 5 gleich minus 10. Eine solche Einsetzprobe deckt die meisten Umformungsfehler auf.
+h2	Binomische Formeln.
+p	Multipliziert man (a plus b)(a plus b) aus, entsteht das Produkt ab zweimal. Anschaulich: Ein Quadrat mit der Seite a plus b besteht aus zwei Quadraten a Quadrat und b Quadrat und zwei Rechtecken a mal b.
+p	Binomische Formeln.
+p	(a plus b) Quadrat gleich a Quadrat plus 2ab plus b Quadrat.
+p	(a minus b) Quadrat gleich a Quadrat minus 2ab plus b Quadrat.
+p	(a plus b)(a minus b) gleich a Quadrat minus b Quadrat.
+p	Sie gelten für alle Zahlen und Terme a und b.
+p	Rückwärts gelesen verwandeln sie Summen in Produkte. x Quadrat minus 10x plus 25: x Quadrat und 25 gleich 5 Quadrat sind Quadrate, das mittlere Glied ist 2 mal x mal 5. Also steht dort (x minus 5) Quadrat. Bei 4x Quadrat minus 9 liegt die dritte Formel vor: (2x plus 3)(2x minus 3).
+p	Das gemischte Glied fehlt.
+p	(x plus 3) Quadrat ist nicht x Quadrat plus 9. Mit x gleich 1 ist (1 plus 3) Quadrat gleich 16, aber 1 plus 9 gleich 10. Es fehlt 2 mal x mal 3 gleich 6x.
+h2	Lineare Gleichungen und Formeln umstellen.
+p	Eine Gleichung ist wie eine Waage. Tust du auf beiden Seiten dasselbe, bleibt sie im Gleichgewicht. Erlaubt sind: auf beiden Seiten dasselbe addieren oder subtrahieren, beide Seiten mit derselben Zahl multiplizieren oder durch dieselbe Zahl dividieren, solange sie nicht 0 ist.
+p	Bewährte Reihenfolge: Klammern auflösen, zusammenfassen, alle x auf eine Seite, alle Zahlen auf die andere, durch den Faktor vor x teilen, Probe.
+p	Mit Bruch.
+p	x durch 3 minus 2 gleich x durch 4; mal 12.
+p	4x minus 24 gleich 3x; minus 3x plus 24.
+p	x gleich 24.
+p	Probe: 24 durch 3 minus 2 gleich 6 und 24 durch 4 gleich 6. Mit dem gemeinsamen Nenner 12 zu multiplizieren beseitigt alle Brüche auf einmal. Auch die minus 2 muss dabei mit 12 multipliziert werden.
+p	Sonderfälle: Verschwindet x beim Umformen, entscheidet die übrige Aussage. 0 gleich 1 ist falsch, also gibt es keine Lösung. 0 gleich 0 ist immer wahr, also ist jede Zahl Lösung.
+p	Formeln stellst du genauso um. Alle anderen Buchstaben behandelst du wie Zahlen. Aus V gleich 1 durch 3 mal G mal h wird durch Multiplizieren mit 3 und Teilen durch G: h gleich 3V durch G.
+p	Ungleichungen löst du fast wie Gleichungen. Der einzige Unterschied: Multiplizierst oder dividierst du mit einer negativen Zahl, dreht sich das Zeichen um. Es gilt 2 kleiner als 5, aber minus 2 größer als minus 5, denn am Zahlenstrahl vertauscht das Minus links und rechts.
+p	Durch die Variable teilen.
+p	Bei x Quadrat gleich 5x teilen viele durch x und finden nur x gleich 5. Für x gleich 0 ist diese Division verboten, und genau diese Lösung geht verloren. Bringe alles auf eine Seite und klammere aus: x(x minus 5) gleich 0.
+h2	Zwei Gleichungen, zwei Unbekannte.
+p	Ein lineares Gleichungssystem verlangt ein Zahlenpaar (x; y), das beide Gleichungen erfüllt. Jede Gleichung beschreibt eine Gerade. Die Lösung ist ihr Schnittpunkt. Daraus folgen drei Fälle.
+p	Ziel jedes Verfahrens ist eine Gleichung mit nur einer Unbekannten.
+li	Einsetzen: gut, wenn eine Variable schon allein steht.
+li	Gleichsetzen: gut, wenn beide Gleichungen nach y aufgelöst sind.
+li	Addieren: gut, wenn sich eine Variable beim Addieren aufhebt. Notfalls multiplizierst du vorher eine Gleichung.
+p	Additionsverfahren.
+p	(I) 3x plus 2y gleich 16 und (II) 5x minus 4y gleich 12.
+p	Verdopple (I): 6x plus 4y gleich 32. Addiere (II): 11x gleich 44, also x gleich 4. Einsetzen in (I): 12 plus 2y gleich 16, also y gleich 2.
+p	Probe in (II): 20 minus 8 gleich 12. Die Probe gehört in die Gleichung, die du zuletzt nicht benutzt hast.
+p	Nur eine Seite multipliziert.
+p	Wer (I) verdoppelt, muss auch die 16 verdoppeln. Sonst beschreibt die neue Gleichung eine andere Gerade.
+h2	Potenzen, Wurzeln und Zehnerpotenzen.
+p	a hoch 4 bedeutet a mal a mal a mal a. Aus diesem Zählen von Faktoren folgen alle Potenzgesetze: Bei a hoch drei mal a Quadrat stehen drei und zwei Faktoren, zusammen fünf.
+p	Potenzgesetze.
+p	a hoch m mal a hoch n gleich a hoch m plus n a hoch m durch a hoch n gleich a hoch m minus n (a hoch m) hoch n gleich a hoch m mal n.
+p	(a mal b) hoch n gleich a hoch n mal b hoch n (a durch b) hoch n gleich a hoch n durch b hoch n.
+p	Für a, b größer als 0 gelten sie für alle rationalen Exponenten.
+p	Damit die Gesetze auch für 0, negative Zahlen und Brüche als Exponenten gelten, muss man diese Potenzen passend festlegen.
+li	a hoch 0 gleich 1, denn a hoch drei durch a hoch drei gleich 1 und nach dem Gesetz a hoch drei minus 3 gleich a hoch 0.
+li	a hoch minus n gleich 1 durch a hoch n, denn a hoch n mal a hoch minus n gleich a hoch 0 gleich 1. Ein negativer Exponent macht die Zahl nicht negativ.
+li	a hoch 1 durch n gleich n. Wurzel aus a, denn (a hoch 1 durch n) hoch n gleich a hoch 1. Allgemein a hoch m durch n gleich (n. Wurzel aus a) hoch m.
+p	Die Quadratwurzel Wurzel aus a ist die nicht negative Zahl, deren Quadrat a ist. Wurzel aus 25 gleich 5, nicht plus minus 5. Die Gleichung x Quadrat gleich 25 hat dagegen zwei Lösungen, 5 und minus 5.
+p	Zehnerpotenzen machen große und kleine Zahlen übersichtlich: 45 000 gleich 4,5 mal 10 hoch 4 und 0,0032 gleich 3,2 mal 10 hoch minus 3. Beim Multiplizieren rechnest du Zahlen und Potenzen getrennt.
+p	Schrittweise vereinfachen.
+p	32 hoch drei durch 5 gleich (5. Wurzel aus 32) hoch drei gleich 2 hoch drei gleich 8 4 hoch minus ein halb gleich 1 durch Wurzel aus 4 gleich ein halb.
+p	Erst die Wurzel, dann die Potenz: So bleiben die Zahlen klein.
+p	Exponenten bei einer Summe addiert.
+p	2 hoch drei plus 2 hoch drei ist nicht 2 hoch 6. Es ist 8 plus 8 gleich 16 gleich 2 hoch 4. Die Potenzgesetze gelten für Produkte und Quotienten, nicht für Summen. Ebenso ist Wurzel aus 9 plus 16 Ende der Wurzel gleich 5 und nicht 3 plus 4 gleich 7.
+p	Wurzelgleichungen löst du durch Quadrieren. Dabei können falsche Lösungen dazukommen, denn aus 3 gleich minus 3 wird beim Quadrieren die wahre Aussage 9 gleich 9. Deshalb ist die Probe hier Pflicht.
+h2	Quadratische Gleichungen.
+p	Nicht jede quadratische Gleichung braucht die Lösungsformel. Schau zuerst auf die Form.
+p	Beim Ausklammern und Faktorisieren nutzt du den Satz vom Nullprodukt: Ein Produkt ist genau dann 0, wenn mindestens ein Faktor 0 ist. Beim Faktorisieren von x Quadrat plus px plus q suchst du zwei Zahlen, deren Produkt q und deren Summe p ist. Für x Quadrat plus 2x minus 3 sind das 3 und minus 1, also (x plus 3)(x minus 1) gleich 0.
+p	Die Lösungsformel entsteht, indem man die linke Seite zu einem Binom ergänzt: x Quadrat plus px plus (p durch 2) Quadrat gleich (p durch 2) Quadrat minus q. Links steht dann (x plus p durch 2) Quadrat, und man zieht die Wurzel.
+p	Lösungsformel für die Normalform.
+p	x Quadrat plus px plus q gleich 0 daraus folgt x 1,2 gleich minus p durch 2 plus minus Wurzel aus (p durch 2) Quadrat minus q Ende der Wurzel.
+p	Vor x Quadrat muss der Faktor 1 stehen. Der Term unter der Wurzel heißt Diskriminante D. Für D größer als 0 gibt es genau zwei Lösungen, für D gleich 0 genau eine, für D kleiner als 0 keine reelle Lösung.
+p	Mit Normieren.
+p	2x Quadrat minus 12x plus 10 gleich 0. Teile zuerst durch 2: x Quadrat minus 6x plus 5 gleich 0, also p gleich minus 6 und q gleich 5.
+p	x 1,2 gleich 3 plus minus Wurzel aus 9 minus 5 Ende der Wurzel gleich 3 plus minus 2.
+p	Die Lösungen sind x 1 gleich 1 und x 2 gleich 5. Probe über Summe und Produkt: 1 plus 5 gleich 6 gleich minus p und 1 mal 5 gleich 5 gleich q.
+p	Vorzeichen von p und q.
+p	Bei x Quadrat minus 6x plus 5 gleich 0 ist p gleich minus 6, also minus p durch 2 gleich plus 3. Außerdem steht unter der Wurzel minus q. Ist q negativ, wird daraus ein Plus.
+h2	Das Wichtigste.
+p	Minus vor der Klammer.
+p	Es dreht jedes Vorzeichen in der Klammer um.
+p	Umformen von Gleichungen.
+p	Immer beide Seiten gleich behandeln, nie durch 0 oder ungeprüft durch eine Variable teilen.
+p	Lösungen eines Gleichungssystems.
+p	Zwei Geraden schneiden sich in genau einem Punkt, sind parallel (keine Lösung) oder identisch (unendlich viele Lösungen).
+p	Negative und gebrochene Exponenten.
+p	a hoch minus n gleich 1 durch a hoch n und a hoch m durch n gleich (n. Wurzel aus a) hoch m für a größer als 0.
+p	Quadratische Gleichung.
+p	Erst auf Normalform bringen. Die Diskriminante entscheidet, ob es zwei, eine oder keine reelle Lösung gibt.
+p	Term: sinnvoller Rechenausdruck aus Zahlen, Variablen und Rechenzeichen, ohne Gleichheitszeichen.
+p	Faktorisieren: eine Summe als Produkt schreiben.
+p	Normalform: quadratische Gleichung x Quadrat plus px plus q gleich 0 mit dem Faktor 1 vor x Quadrat.
+p	Diskriminante: Term unter der Wurzel in der Lösungsformel.
+p	Satz vom Nullprodukt: ein Produkt ist genau dann 0, wenn mindestens ein Faktor 0 ist.
+h2	Gemischte Aufgaben auf Prüfungsniveau.

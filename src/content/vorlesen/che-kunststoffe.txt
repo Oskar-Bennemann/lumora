@@ -1,0 +1,96 @@
+h2	Ein Werkstoff mit vielen Gesichtern.
+p	Eine Einkaufstüte, ein Topfgriff und ein Gummiband bestehen alle aus Kunststoff. Die Tüte schmilzt beim Erhitzen, der Griff bleibt hart, das Band schnellt nach dem Dehnen zurück. Solche Unterschiede lassen sich auf den Bau der Moleküle zurückführen.
+p	Kunststoffe sind Werkstoffe aus sehr großen Molekülen, die ganz oder teilweise künstlich hergestellt werden. Sie sind leicht, haltbar und billig. Gerade die Haltbarkeit wird zum Problem, wenn sie in der Umwelt landen.
+p	Am Ende kannst du.
+li	Thermoplaste, Duroplaste und Elastomere nach Bau und Verhalten unterscheiden.
+li	von Eigenschaften auf geeignete Verwendungen schließen.
+li	Polymerisation und Polykondensation mit Gleichungen beschreiben und vergleichen.
+li	biobasierte und biologisch abbaubare Kunststoffe auseinanderhalten.
+li	Wege der Vermeidung und Verwertung bewerten und Stellung beziehen.
+h2	Vom kleinen zum großen Molekül.
+p	Kunststoffe entstehen, indem sich viele kleine Moleküle zu langen Ketten oder Netzen verbinden. Das kleine Molekül heißt Monomer (griechisch monos: einzeln, meros: Teil), das Produkt Polymer (poly: viel).
+p	Dieses Prinzip gibt es auch in der Natur. Cellulose und Stärke sind Ketten aus Glucosebausteinen, Seide und Wolle bestehen aus Proteinen, Naturkautschuk ist eine lange Kohlenwasserstoffkette.
+p	Je länger die Ketten sind, desto größer sind insgesamt die Anziehungskräfte zwischen ihnen. Deshalb ist Ethen ein Gas, Polyethylen aber ein fester Stoff, obwohl beide nur aus Kohlenstoff und Wasserstoff bestehen.
+h2	Drei Kunststoffarten.
+p	Entscheidend ist, wie die Ketten miteinander verbunden sind. Untersuche das am Modell.
+li	Wähle den Thermoplast und erwärme ihn von Raumtemperatur auf heiß. Ziehe dann daran. Was tun die Ketten im Vergleich zum kalten Zustand?
+li	Stelle Duroplast ein und wiederhole beide Schritte. Suche den Grund, warum sich die Ketten kaum bewegen.
+li	Ziehe am Elastomer und lass wieder los (Zug auf 0 %). Zähle, wie viele Querverbindungen es im Vergleich zum Duroplast gibt.
+li	Erhitze Duroplast und Elastomer bis sehr heiß. Was geschieht statt des Schmelzens?
+p	Thermoplaste bestehen aus langen, nicht miteinander verbundenen Ketten. Zusammengehalten werden sie nur durch zwischenmolekulare Kräfte. Beim Erwärmen bewegen sich die Ketten stärker und gleiten aneinander vorbei. Der Stoff wird weich und lässt sich formen. Beim Abkühlen wird er wieder fest, und das lässt sich wiederholen.
+p	Duroplaste sind engmaschig vernetzt. Zwischen den Ketten bestehen Elektronenpaarbindungen, das ganze Werkstück ist im Grunde ein einziges Riesenmolekül. Die Ketten können nicht gleiten, der Stoff bleibt beim Erwärmen hart. Erst bei sehr hoher Temperatur brechen Bindungen, dann zersetzt er sich. Einmal ausgehärtet, kann man ihn nicht mehr umformen.
+p	Elastomere sind weitmaschig vernetzt. Ihre Ketten liegen geknäuelt vor. Zieht man daran, strecken sie sich, die wenigen Vernetzungsstellen verhindern aber das Abgleiten. Lässt man los, knäueln sie sich wieder, und das Material nimmt seine alte Form an.
+p	Bau bestimmt Verhalten.
+p	Thermoplast: keine Vernetzung, verformbar in der Wärme. Duroplast: enge Vernetzung, dauerhaft hart. Elastomer: weite Vernetzung, gummielastisch.
+p	Aus Kautschuk wird Gummi.
+p	Naturkautschuk ist in der Wärme klebrig. Beim Vulkanisieren erhitzt man ihn mit Schwefel. Schwefelatome verbinden dann die Ketten an einzelnen Stellen. Mit wenig Schwefel entsteht weiches Gummi, mit viel Schwefel Hartgummi.
+h2	Eigenschaften prüfen und Verwendungen ableiten.
+p	Im Unterricht untersucht ihr Kunststoffproben selbst. Typische Versuche und ihre Deutung.
+p	Von der Eigenschaft zur Verwendung.
+p	Topfgriff: Er darf beim Kochen nicht weich werden und muss Wärme schlecht leiten. Ein Thermoplast könnte schmelzen, ein Elastomer wäre zu nachgiebig. Geeignet ist ein Duroplast.
+p	Kanister für Reinigungsmittel: Er muss Säuren und Laugen aushalten, leicht und bruchsicher sein und sich in Form blasen lassen. Geeignet ist Polyethylen.
+p	Dichtungsring: Er muss sich zusammendrücken lassen und zurückfedern. Geeignet ist ein Elastomer.
+p	Sicher im Labor.
+p	Kunststoffe werden nur in kleinen Proben, im Abzug und unter Aufsicht erhitzt. PVC setzt beim Verbrennen Chlorwasserstoff frei, auch andere Kunststoffe können giftige Gase bilden. Zu Hause darf man Kunststoff niemals anzünden.
+h2	Polymerisation: Polyethylen.
+p	Bei der Polymerisation verbinden sich Monomere mit einer C gleich C-Doppelbindung. Eine der beiden Bindungen der Doppelbindung öffnet sich, und die frei werdenden Elektronen bilden neue Einfachbindungen zu den Nachbarn. Es wird kein weiterer Stoff abgespalten.
+p	n CH 2 Doppelbindung CH 2 reagiert zu Bindung CH 2 Bindung CH 2 n Bindung.
+p	Der Buchstabe n gibt an, wie viele Monomere sich verbunden haben. In technischem Polyethylen sind es meist mehrere Tausend.
+p	Vergleiche im Modell Ethen und den Ausschnitt aus Polyethylen. Achte auf die Bindung zwischen den Kohlenstoffatomen und zähle, wie viele Wasserstoffatome jedes Kohlenstoffatom vorher und nachher trägt.
+p	An jedem Kohlenstoffatom sitzen vorher wie nachher zwei Wasserstoffatome. Aus der Doppelbindung ist eine Einfachbindung geworden, dafür ist jedes Kohlenstoffatom nun mit zwei Nachbarn in der Kette verknüpft. Die Kette ist unpolar. Deshalb weist Polyethylen Wasser ab.
+p	Nach demselben Muster entstehen weitere Kunststoffe. Nur ein Substituent am Ethen ändert sich.
+p	Wie die Kette wächst.
+p	Oft startet ein reaktionsfreudiges Teilchen mit einem ungepaarten Elektron, ein Radikal, die Reaktion. Es lagert sich an ein Ethenmolekül an und öffnet die Doppelbindung. Am Ende der neuen Kette sitzt wieder ein ungepaartes Elektron, das das nächste Molekül angreift. Die Kette wächst, bis zwei solche Enden aufeinandertreffen.
+h2	Polykondensation: Polyester und Polyamid.
+p	Bei der Polykondensation haben die Monomere zwei funktionelle Gruppen. Jede Verknüpfung ist eine Kondensation, bei der ein kleines Molekül wie Wasser frei wird. Die Reaktion kennst du von Estern und Peptiden.
+p	Polyester entstehen aus einer Säure mit zwei Carboxygruppen und einem Alkohol mit zwei Hydroxygruppen.
+p	Bei PET ist die Säure Terephthalsäure HOOC Bindung C 6 H 4 Bindung COOH und der Alkohol Ethan-1,2-diol HO Bindung CH 2 Bindung CH 2 Bindung OH. Daraus macht man Getränkeflaschen und Textilfasern.
+p	Polyamide entstehen, wenn statt des Alkohols ein Amin mit zwei Aminogruppen reagiert. Für Nylon nimmt man Hexandisäure und Hexan-1,6-diamin.
+p	Zwischen den Ketten der Polyamide wirken Wasserstoffbrücken. Die Fasern sind deshalb sehr reißfest und eignen sich für Seile und Strümpfe.
+p	Warum müssen es zwei funktionelle Gruppen sein? Mit nur einer wäre nach dem ersten Schritt Schluss, es entstünde ein gewöhnlicher Ester. Haben manche Monomere sogar drei Gruppen, können sich Ketten verzweigen und vernetzen. So erhält man Duroplaste.
+p	Der Nylonfaden im Unterricht.
+p	Beim bekannten Seilversuch zieht man zwischen zwei Flüssigkeitsschichten einen Nylonfaden heraus. Statt der Säure verwendet man dabei ein reaktionsfreudigeres Säurechlorid, abgespalten wird Chlorwasserstoff. Die Stoffe sind ätzend, der Versuch wird unter Anleitung im Chemieraum durchgeführt.
+p	Zwei Wege zum Polymer.
+p	Polymerisation: Doppelbindungen öffnen sich, nichts wird abgespalten. Polykondensation: Monomere mit zwei funktionellen Gruppen verbinden sich, dabei wird ein kleines Molekül frei.
+h2	Biokunststoffe und funktionale Kunststoffe.
+p	Der Begriff Biokunststoff wird für zwei verschiedene Dinge benutzt.
+li	biobasiert: Der Rohstoff stammt aus Pflanzen statt aus Erdöl.
+li	biologisch abbaubar: Mikroorganismen können den Stoff zu Kohlenstoffdioxid, Wasser und Biomasse abbauen.
+p	Polyethylen aus Zuckerrohr verhält sich genau wie das aus Erdöl, denn die Moleküle sind gleich. Polymilchsäure ist ein Polyester aus Milchsäure. Sie zerfällt zügig nur in industriellen Kompostanlagen bei Wärme und Feuchtigkeit, im Wald oder im Meer dagegen sehr langsam. Vorteile biobasierter Kunststoffe sind geringerer Erdölverbrauch und oft geringere Treibhausgasemissionen. Dem stehen Ackerfläche, Dünger und Wasserverbrauch für den Anbau gegenüber.
+p	Funktionale Kunststoffe erfüllen eine besondere Aufgabe.
+li	Superabsorber in Windeln sind weitmaschige Netze mit vielen negativ geladenen Gruppen. Sie ziehen Wassermoleküle an und halten sie als Gel fest.
+li	Leitfähige Kunststoffe haben entlang der Kette abwechselnd Einfach- und Doppelbindungen und werden gezielt mit anderen Stoffen versetzt. Verwandte Kunststoffe leuchten in manchen Bildschirmen.
+li	Membranen in Regenjacken lassen Wasserdampf durch, aber keine Wassertropfen.
+li	Hydrogele in weichen Kontaktlinsen nehmen Wasser auf und lassen Sauerstoff zum Auge.
+h2	Abfall: vermeiden, verwerten, entscheiden.
+p	Nach einer Auswertung der OECD von 2022 werden weltweit nur rund 9 % der Kunststoffabfälle recycelt. Etwa die Hälfte landet auf Deponien, rund ein Fünftel wird verbrannt, ein weiteres Fünftel gelangt ungeordnet in die Umwelt oder wird offen verbrannt. In der Umwelt zerfallen Kunststoffe durch Licht und Reibung in immer kleinere Teile. Teilchen unter 5 Millimeter heißen Mikroplastik.
+p	Das deutsche Kreislaufwirtschaftsgesetz legt eine Rangfolge fest.
+li	Vermeiden: weniger Verpackung, langlebige Produkte.
+li	Wiederverwenden: Mehrwegflaschen, Reparatur.
+li	Recycling: Material wird zu neuem Material.
+li	Sonstige Verwertung: vor allem Verbrennen mit Nutzung der Energie.
+li	Beseitigung: etwa Deponie.
+p	Polyester und Polyamide lassen sich durch Hydrolyse in ihre Monomere zerlegen. Bei Polyethylen geht das nicht so einfach, weil in der Kette keine Gruppe sitzt, an der Wasser angreifen kann.
+p	Was beim Verbrennen entsteht.
+p	Polyethylen verbrennt mit genügend Sauerstoff zu Kohlenstoffdioxid und Wasser.
+p	Bindung C 2 H 4 n Bindung plus 3n O 2 reagiert zu 2n CO 2 plus 2n H 2 O.
+p	28 Gramm Polyethylen (1 Mol Bausteine) ergeben 2 Mol Kohlenstoffdioxid, also 88 Gramm. Für 1 Kilogramm gilt.
+p	m(CO 2) gleich 88 durch 28 mal 1 Kilogramm ungefähr 3,1 Kilogramm.
+p	Bio heißt nicht unbedenklich.
+p	Biokunststoff kann man einfach in die Natur werfen ist falsch. Biobasiert bedeutet nicht abbaubar, und abbaubar heißt meist nur unter den Bedingungen einer Kompostanlage. Auch in die Biotonne dürfen solche Verpackungen meist nicht, die örtlichen Regeln entscheiden.
+h3	Eine Position entwickeln.
+p	In der Diskussion treffen verschiedene Interessen aufeinander. Handel und Industrie achten auf Kosten, Hygiene und Haltbarkeit, Umweltverbände auf Abfall und Klima, Verbraucherinnen und Verbraucher auf Preis und Bequemlichkeit. Eine Folie um eine Gurke erzeugt Abfall, kann aber verhindern, dass Lebensmittel verderben.
+p	Für eine begründete Stellungnahme helfen drei Schritte: Kriterien nennen (etwa Umwelt, Kosten, Gesundheit, Machbarkeit), Argumente mit Fakten belegen und Gegenargumente gewichten. Am Ende steht ein klares Urteil, gern mit Bedingungen.
+h2	Das Wichtigste.
+p	Monomer: kleines Molekül, aus dem ein Polymer aufgebaut wird.
+p	Polymer: sehr großes Molekül aus vielen verbundenen Monomeren.
+p	Thermoplast: Kunststoff aus unvernetzten Ketten, in der Wärme verformbar.
+p	Duroplast: engmaschig vernetzter Kunststoff, dauerhaft hart.
+p	Elastomer: weitmaschig vernetzter, gummielastischer Kunststoff.
+p	Polymerisation: Verknüpfung von Monomeren über ihre C gleich C-Doppelbindungen ohne Abspaltung.
+p	Polykondensation: Verknüpfung von Monomeren mit je zwei funktionellen Gruppen unter Abspaltung kleiner Moleküle.
+p	Biobasiert: aus nachwachsenden Rohstoffen hergestellt.
+p	Biologisch abbaubar: durch Mikroorganismen zu Kohlenstoffdioxid, Wasser und Biomasse zersetzbar.
+p	Mikroplastik: Kunststoffteilchen unter 5 Millimeter.
+p	Werkstoffliches Recycling: Einschmelzen und Neuformen sortenreiner Thermoplaste.
+h2	Aufgaben.

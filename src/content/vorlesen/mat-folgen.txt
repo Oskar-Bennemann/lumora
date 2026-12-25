@@ -1,0 +1,85 @@
+h2	Schritt für Schritt statt fließend.
+p	Ein Ball fällt aus 2 Meter Höhe und springt jedes Mal auf 70 % der vorigen Höhe zurück. Die Höhen 2; 1,4; 0,98; 0,686; … bilden eine Zahlenfolge. Zwischen dem zweiten und dem dritten Aufprall gibt es keinen 2,5ten Aufprall, es zählen nur ganze Nummern.
+p	Folgen beschreiben alles, was in Schritten abläuft: Jahre auf einem Konto, Bilder eines Films, Durchläufe eines Programms. Und sie führen zu einem der wichtigsten Begriffe der Mathematik, dem Grenzwert. Auf ihm baut in der Oberstufe die Differentialrechnung auf.
+p	Am Ende kannst du.
+li	Folgen explizit und rekursiv beschreiben und zwischen beiden Formen wechseln.
+li	arithmetische und geometrische Folgen erkennen.
+li	Monotonie und Schranken untersuchen.
+li	anschaulich erklären, was ein Grenzwert ist, und ihn für einfache Folgen bestimmen.
+p	BLF 2027.
+p	Der Lernbereich 4 Funktionale Zusammenhänge, zu dem die Folgen gehören, ist verbindlicher Stoff der Klasse 10, aber von der BLF Mathematik im Schuljahr 2026 27 ausgenommen.
+h2	Eine Folge ist eine Funktion auf den natürlichen Zahlen.
+p	Eine Zahlenfolge (a n) ordnet jeder Nummer n gleich 1, 2, 3, und so weiter genau eine Zahl a n zu. Sie ist also eine Funktion, deren Definitionsbereich nur aus natürlichen Zahlen besteht. a n heißt Glied der Folge, n seine Nummer (der Index). Manchmal beginnt man auch bei n gleich 0, etwa bei einem Startwert.
+p	Der Graph besteht deshalb aus einzelnen Punkten. Man darf sie nicht verbinden, denn zwischen den Nummern gibt es keine Glieder.
+p	Nummer und Glied verwechselt.
+p	a 4 gleich 11 heißt: Das vierte Glied hat den Wert 11. Es heißt nicht, dass 4 der Wert ist. Bei a n plus 1 wird die Nummer um 1 erhöht, bei a n plus 1 der Wert.
+h2	Explizite und rekursive Bildungsvorschrift.
+p	Eine explizite Vorschrift berechnet a n direkt aus n: Bei a n gleich 3n minus 1 ist a 100 gleich 299, ohne dass man die anderen Glieder kennt.
+p	Eine rekursive Vorschrift nennt das Anfangsglied und die Regel, wie das nächste Glied aus dem vorigen entsteht: a 1 gleich 2, a n plus 1 gleich a n plus 3. Für a 100 müsste man alle 99 Schritte ausführen. Dafür ist die Regel oft leichter zu finden, weil sie beschreibt, was in einem Schritt passiert.
+p	Zwei Typen kommen besonders oft vor. Du kennst sie als lineares und exponentielles Wachstum.
+p	Arithmetische und geometrische Folge.
+p	a 1 ist das erste Glied, n gleich 1, 2, 3, und so weiter die Nummer, q ungleich 0 und a 1 ungleich 0.
+p	Warum n minus 1 und nicht n? Vom ersten bis zum n -ten Glied sind es nur n minus 1 Schritte, so wie zwischen fünf Zaunpfählen nur vier Zwischenräume liegen. Beginnt die Folge bei n gleich 0, sind es n Schritte, dann gilt a n gleich a 0 plus n mal d beziehungsweise a n gleich a 0 mal q hoch n.
+p	Von zwei Gliedern zur Vorschrift.
+p	Eine arithmetische Folge hat a 3 gleich 11 und a 7 gleich 27.
+p	Von Nummer 3 bis Nummer 7 sind es 4 Schritte. Die Zunahme ist 27 minus 11 gleich 16, also d gleich 4. Zwei Schritte zurück liegt a 1 gleich 11 minus 2 mal 4 gleich 3.
+p	Explizit: a n gleich 3 plus (n minus 1) mal 4 gleich 4n minus 1. Probe: a 7 gleich 28 minus 1 gleich 27.
+p	Es gibt auch Folgen, die weder arithmetisch noch geometrisch sind, etwa die Quadratzahlen n Quadrat oder 1 durch n. Mit einem MMS oder einer Tabellenkalkulation lässt sich jede dieser Folgen als Tabelle und als Punktgraph anzeigen.
+h2	Monotonie und Schranken.
+p	Monoton wachsend heißt eine Folge, wenn kein Glied kleiner ist als sein Vorgänger: a n plus 1 größer gleich a n für alle n. Bei größer als spricht man von streng monoton. Fallend ist entsprechend umgekehrt. Zum Nachweis untersucht man das Vorzeichen der Differenz a n plus 1 minus a n.
+p	Eine Zahl S heißt obere Schranke, wenn alle Glieder höchstens so groß sind: a n kleiner gleich S für alle n. Eine untere Schranke liegt entsprechend unter allen Gliedern oder ist gleich einem von ihnen. Hat eine Folge beides, heißt sie beschränkt.
+p	Schranken sind nicht eindeutig: Auch 5 und 1000 sind obere Schranken von 1 durch n. Interessant ist meist die kleinste obere und die größte untere.
+p	Monotonie und Schranke nachweisen.
+p	Untersucht wird a n gleich Bruch mit dem Zähler n durch n plus 1 Ende des Bruchs, also ein halb, 2 durch 3, 3 durch 4, 4 durch 5, und so weiter.
+p	Monotonie.
+p	Zähler und Nenner sind positiv, also ist die Folge streng monoton wachsend.
+p	Schranken: Der Zähler ist immer kleiner als der Nenner, daher ist a n kleiner als 1. Eine obere Schranke ist 1. Wegen der Monotonie ist das erste Glied das kleinste, eine untere Schranke ist ein halb.
+h2	Was ein Grenzwert ist.
+p	Die Glieder von a n gleich Bruch mit dem Zähler n durch n plus 1 Ende des Bruchs rücken immer näher an die 1 heran.
+p	Immer näher reicht als Erklärung aber nicht. Die Glieder kommen auch der Zahl 2 immer näher, ohne dass 2 der Grenzwert wäre. Entscheidend ist, dass der Abstand beliebig klein wird und klein bleibt.
+p	Stell dir einen waagerechten Streifen um die Höhe 1 vor, zum Beispiel von 0,99 bis 1,01. Ab einer bestimmten Nummer liegen alle weiteren Punkte des Graphen in diesem Streifen. Der Abstand zu 1 ist 1 minus Bruch mit dem Zähler n durch n plus 1 Ende des Bruchs gleich Bruch mit dem Zähler 1 durch n plus 1 Ende des Bruchs, und das ist kleiner als 0,01, sobald n plus 1 größer als 100 ist, also ab n gleich 100. Macht man den Streifen zehnmal schmaler, dauert es länger, aber es klappt wieder: ab n gleich 1000. Um die Zahl 2 gelingt das nicht. In den Streifen von 1,9 bis 2,1 kommt kein einziges Glied.
+p	Grenzwert.
+p	Eine Folge hat den Grenzwert g, wenn in jedem noch so schmalen Streifen um g ab einer bestimmten Nummer alle Glieder liegen. Man schreibt lim limits n nach unendlich a n gleich g und sagt: Die Folge konvergiert gegen g.
+p	Eine Folge ohne Grenzwert heißt divergent. Das kann zwei Gründe haben: Die Glieder wachsen über jede Grenze (wie 3n minus 1), oder sie pendeln, ohne sich festzulegen (wie (minus 1) hoch n).
+p	Das Modell zeigt die Funktion 1 durch x. Die Folge 1 durch n besteht aus den Punkten dieses Graphen bei x gleich 1, 2, 3, und so weiter Setze g gleich 1: Wie lautet nun die waagerechte Asymptote, und welchen Grenzwert hat demnach die Folge 1 durch n plus 1? Was ändert sich am Grenzwert, wenn du c gleich 3 oder c gleich minus 1 wählst?
+p	Der Grenzwert der Folge entspricht der Höhe der waagerechten Asymptote. Der Faktor c ändert nur, wie schnell und von welcher Seite sich die Punkte nähern, der Grenzwert von c durch n plus 1 bleibt 1.
+p	Grenzwert als erreichter Wert.
+p	Der Grenzwert muss kein Glied der Folge sein. 1 durch n wird nie 0, hat aber den Grenzwert 0. Umgekehrt ist es nicht verboten, ihn zu erreichen: Die konstante Folge 5; 5; 5; … hat den Grenzwert 5.
+p	Schranke und Grenzwert verwechselt.
+p	Beschränkt heißt nicht konvergent. (minus 1) hoch n hat die Schranken minus 1 und 1, aber keinen Grenzwert. Und nicht jede Schranke ist ein Grenzwert: 5 ist eine obere Schranke von 1 durch n, der Grenzwert ist 0.
+h2	Grenzwerte einfacher Folgen bestimmen.
+p	Drei Bausteine reichen für viele Aufgaben.
+p	Grundgrenzwerte.
+p	lim n nach unendlich 1 durch n gleich 0 lim n nach unendlich q hoch n gleich 0 für minus 1 kleiner als q kleiner als 1.
+p	Ist q größer als 1, wächst q hoch n über jede Grenze. Für q gleich 1 ist die Folge konstant 1, für q kleiner gleich minus 1 hat sie keinen Grenzwert.
+p	Bei Brüchen, in denen n im Zähler und im Nenner steht, teilt man beide durch die höchste Potenz von n.
+p	Bruch vereinfachen.
+p	Bruch mit dem Zähler 4n minus 1 durch 2n plus 3 Ende des Bruchs gleich Bruch mit dem Zähler 4 minus 1 durch n durch 2 plus 3 durch n Ende des Bruchs.
+p	Für großes n gehen 1 durch n und 3 durch n gegen 0. Der Bruch nähert sich 4 durch 2 gleich 2. Also lim limits n nach unendlich Bruch mit dem Zähler 4n minus 1 durch 2n plus 3 Ende des Bruchs gleich 2.
+p	Kontrolle mit einer Zahl: Für n gleich 1000 ist 3999 durch 2003 ungefähr 1,9965.
+p	Mit einem MMS kannst du Grenzwerte direkt berechnen oder Tabellen für sehr große n erzeugen. Eine Tabelle liefert eine gute Vermutung, aber keinen Beweis, denn sie enthält immer nur endlich viele Glieder.
+p	Beschränktes Wachstum als Folge.
+p	In einem Teich leben 500 Fische. Jedes Jahr werden 20 % gefangen, danach setzt man 150 neue ein. Rekursiv: a 0 gleich 500, a n plus 1 gleich 0,8 mal a n plus 150. Das ergibt 500; 550; 590; 622; 647,6.
+p	Kandidat für den Grenzwert: Wenn sich die Zahlen auf g einpendeln, ändert ein weiterer Schritt nichts mehr: g gleich 0,8g plus 150, also 0,2g gleich 150 und g gleich 750.
+p	Explizit: a n gleich 750 minus 250 mal 0,8 hoch n. Weil 0,8 hoch n gegen 0 geht, ist der Grenzwert tatsächlich 750.
+p	Ansatz ohne Prüfung.
+p	Der Ansatz g gleich 0,8g plus 150 findet nur einen Kandidaten. Bei a n plus 1 gleich 2a n minus 3 liefert er g gleich 3, mit a 1 gleich 5 lauten die Glieder aber 5; 7; 11; 19; … und wachsen über jede Grenze. Man muss prüfen, ob es überhaupt einen Grenzwert gibt.
+p	Zwei berühmte Grenzwerte.
+p	Kreiszahl: Der halbe Umfang eines regelmäßigen n-Ecks im Einheitskreis ist n mal Sinus 180° durch n. Für n gleich 6 erhält man 3, für n gleich 12 rund 3,1058, für n gleich 96 rund 3,1410. Der Grenzwert ist Pi. Mit dieser Idee hat Archimedes gearbeitet.
+p	Eulersche Zahl: Die Folge (1 plus 1 durch n) hoch n liefert für n gleich 1 den Wert 2, für n gleich 10 rund 2,5937, für n gleich 1000 rund 2,7169. Ihr Grenzwert ist e ungefähr 2,7183.
+p	Ein nützlicher Satz.
+p	Ist eine Folge monoton und beschränkt, dann hat sie immer einen Grenzwert. Anschaulich: Wer nur steigen darf, aber nicht über eine Decke kommt, muss sich irgendwo unterhalb oder an der Decke einpendeln. Bewiesen wird das erst später.
+h2	Das Wichtigste.
+p	Zahlenfolge: Funktion, deren Definitionsbereich aus natürlichen Zahlen besteht.
+p	Glied: einzelner Wert der Folge mit einer bestimmten Nummer.
+p	Explizite Vorschrift: berechnet das n-te Glied direkt aus n.
+p	Rekursive Vorschrift: Anfangsglied und Regel für den Schritt zum nächsten Glied.
+p	Arithmetische Folge: Folge mit gleicher Differenz benachbarter Glieder.
+p	Geometrische Folge: Folge mit gleichem Quotienten benachbarter Glieder.
+p	Obere Schranke: Zahl, die von keinem Glied übertroffen wird.
+p	Beschränkt: es gibt eine obere und eine untere Schranke.
+p	Konvergent: die Folge hat einen Grenzwert.
+p	Divergent: die Folge hat keinen Grenzwert.
+p	Schritte zählen.
+p	Vom ersten bis zum n -ten Glied sind es n minus 1 Schritte: a n gleich a 1 plus (n minus 1)d und a n gleich a 1 mal q hoch n minus 1.
+h2	Aufgaben.

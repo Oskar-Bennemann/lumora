@@ -1,0 +1,108 @@
+h2	Warum es Millionen Arten gibt.
+p	Bakterien, die ein Antibiotikum überleben. Käfer, die auf dunklem Boden kaum zu sehen sind. Wale, die Luft atmen, obwohl sie im Meer leben. All das lässt sich mit einer Theorie erklären: Lebewesen verändern sich über Generationen, und alle heutigen Arten stammen von früheren ab. Das ist Evolution.
+p	Eine wissenschaftliche Theorie ist keine bloße Vermutung. Sie erklärt viele Beobachtungen zusammenhängend und hat Überprüfungen standgehalten. In dieser Lektion geht es darum, wie die Theorie entstand, welche Vorgänge dahinterstehen und welche Belege es gibt.
+p	Am Ende kannst du.
+li	die Vorstellungen von Linné, Lamarck und Darwin vergleichen.
+li	das Zusammenwirken von Mutation, Rekombination, Selektion und Isolation erklären.
+li	die Entstehung einer neuen Art Schritt für Schritt beschreiben.
+li	Fossilien, Zwischenformen und Homologien als Belege auswerten.
+li	das Alter einer Probe aus der Halbwertszeit berechnen.
+h2	Von unveränderlichen Arten zur Abstammung.
+p	Carl von Linné (1707 bis 1778) ordnete die Lebewesen nach Ähnlichkeit und gab jeder Art einen zweiteiligen lateinischen Namen, zum Beispiel Homo sapiens. Dieses System nutzen wir noch heute. Arten hielt er im Wesentlichen für geschaffen und unveränderlich.
+p	Jean-Baptiste de Lamarck (1744 bis 1829) vertrat 1809 eine ausgearbeitete Theorie des Artenwandels. Das war ein großer Fortschritt. Seine Erklärung: Lebewesen passen sich durch Gebrauch und Nichtgebrauch ihrer Organe an und vererben die erworbenen Eigenschaften. Eine Giraffe streckt den Hals, er wird etwas länger, und die Jungen kommen mit längerem Hals zur Welt.
+p	Charles Darwin (1809 bis 1882) sammelte auf einer fast fünfjährigen Weltreise und danach viele Beobachtungen. 1859 erschien sein Buch über die Entstehung der Arten. Alfred Russel Wallace war unabhängig zu einem ähnlichen Ergebnis gekommen. Darwins Gedankengang.
+li	Überproduktion: Lebewesen haben mehr Nachkommen, als überleben können.
+li	Variation: Nachkommen unterscheiden sich, und viele Unterschiede sind erblich.
+li	Konkurrenz: Nahrung, Raum und Partner sind begrenzt.
+li	Natürliche Selektion: Lebewesen, deren Merkmale besser zur Umwelt passen, haben im Mittel mehr Nachkommen. Ihre Merkmale werden häufiger.
+p	Lamarcks Erklärung scheitert an der Genetik: Trainierte Muskeln oder ein gestreckter Hals sind Modifikationen. Sie ändern die Basenfolge der Keimzellen nicht. Darwin konnte allerdings nicht richtig erklären, wie Merkmale vererbt werden. Mendels Ergebnisse berücksichtigte er nicht. Erst im 20. Jahrhundert verband die Synthetische Evolutionstheorie Darwins Selektion mit der Genetik.
+p	Giraffen bekamen lange Hälse, um an die Blätter zu kommen.
+p	So formuliert klingt es nach Absicht. Mutationen treten zufällig auf, unabhängig davon, was nützlich wäre. Besser: Tiere mit erblich längerem Hals hatten im Mittel mehr Nachkommen. Dadurch nahm die Häufigkeit der entsprechenden Allele zu.
+h2	Art und Population.
+p	Nach dem biologischen Artbegriff gehören Lebewesen zu einer Art, wenn sie sich unter natürlichen Bedingungen miteinander fortpflanzen und fruchtbare Nachkommen haben können. Pferd und Esel können ein Maultier zeugen. Weil Maultiere fast immer unfruchtbar sind, bleiben Pferd und Esel getrennte Arten.
+p	Der Artbegriff hat Grenzen. Auf Fossilien und auf Lebewesen, die sich nur ungeschlechtlich fortpflanzen, lässt er sich nicht anwenden. Dort vergleicht man Bau oder DNA.
+p	Eine Population ist eine Gruppe von Lebewesen einer Art, die zur gleichen Zeit im gleichen Gebiet lebt und sich untereinander fortpflanzt. Alle Allele einer Population bilden ihren Genpool.
+p	Wer sich entwickelt.
+p	Nicht das einzelne Lebewesen entwickelt sich, sondern die Population. Evolution bedeutet, dass sich die Häufigkeit von Allelen im Genpool über Generationen ändert.
+h2	Vier Evolutionsfaktoren wirken zusammen.
+p	Mutation erzeugt neue Allele. Sie ist zufällig und meist selten, aber die einzige Quelle völlig neuer Varianten.
+p	Rekombination mischt vorhandene Allele bei Meiose und Befruchtung. Dadurch entsteht in jeder Generation eine große Vielfalt an Genotypen, also Auswahlmaterial.
+p	Selektion (natürliche Auslese) wirkt auf den Phänotyp. Wer mit den Bedingungen besser zurechtkommt, hat im Durchschnitt mehr Nachkommen. Dieser Fortpflanzungserfolg heißt Fitness. Gemeint ist nicht Sportlichkeit: Ein kleines, gut getarntes Tier mit vielen Jungen hat eine höhere Fitness als ein starkes ohne Nachkommen.
+li	Unbelebte Selektionsfaktoren: Temperatur, Wasser, Licht, Salzgehalt.
+li	Belebte Selektionsfaktoren: Fressfeinde, Krankheitserreger, Konkurrenten, Partnerwahl.
+p	Isolation trennt Populationen, sodass keine Allele mehr ausgetauscht werden. Dann können sie sich verschieden entwickeln.
+p	Mutation und Rekombination liefern also Vielfalt, Selektion gibt eine Richtung, Isolation macht die Trennung dauerhaft.
+h3	Selektion im Modell beobachten.
+p	Im Modell leben helle und dunkle Käfer. Das Allel für Dunkel ist dominant und kommt am Anfang mit einer Häufigkeit von 10 % vor. Trotzdem sind schon 19 % der Käfer dunkel, weil auch heterozygote dunkel sind.
+li	Lass den Boden dunkel, den Nachteil bei 30 % und die Populationsgröße bei 200. Gehe 20 Generationen weiter. Was geschieht mit beiden Kurven?
+li	Setze zurück, wähle hellen Boden und wiederhole den Versuch.
+li	Stelle den Nachteil auf 0 % und die Populationsgröße auf 10. Setze mehrmals zurück und vergleiche mehrere Durchläufe.
+p	Zu 1: Auf dunklem Boden fallen helle Käfer auf und überleben seltener. Der Anteil dunkler Käfer steigt fast immer auf über 85 %. Das Allel für Hell verschwindet aber lange nicht, denn in heterozygoten dunklen Käfern ist es vor der Selektion verborgen.
+p	Zu 2: Auf hellem Boden geht das Allel für Dunkel meist schnell verloren. Dieselbe Farbe ist also nicht gut oder schlecht. Ihr Vorteil hängt von der Umwelt ab.
+p	Zu 3: Ohne Selektion ändert sich die Häufigkeit trotzdem. Oft verschwindet das seltene Allel, manchmal wird es häufig. In kleinen Populationen entscheidet der Zufall. Das heißt Gendrift.
+p	Antibiotikaresistenz.
+p	Unter Milliarden Bakterien besitzt durch zufällige Mutation oder durch Übertragung von anderen Bakterien ein kleiner Teil ein Resistenzgen. Ohne Antibiotikum bringt es keinen Vorteil. Mit Antibiotikum sterben die empfindlichen Bakterien, die resistenten vermehren sich ohne Konkurrenz. Nach kurzer Zeit überwiegen sie.
+p	Das Antibiotikum hat die Resistenz nicht gezielt erzeugt, sondern vorhandene resistente Bakterien ausgelesen. Deshalb sollte man Antibiotika nur bei bakteriellen Infektionen und genau nach ärztlicher Anweisung nehmen.
+h2	Wie eine neue Art entsteht.
+p	Der am besten belegte Weg führt über räumliche Trennung, die allopatrische Artbildung.
+li	Ausgangspopulation: Alle Lebewesen haben einen gemeinsamen Genpool.
+li	Geografische Isolation: Ein Gebirge, ein Meeresarm oder die Besiedlung einer Insel trennt die Population. Der Austausch von Allelen endet.
+li	Getrennte Entwicklung: In beiden Teilen treten verschiedene Mutationen auf. Die Umweltbedingungen und damit die Selektion unterscheiden sich, in kleinen Gruppen kommt Gendrift hinzu. Die Genpools werden immer verschiedener.
+li	Fortpflanzungsisolation: Schließlich unterscheiden sich die Gruppen so stark, dass sie sich nicht mehr erfolgreich miteinander fortpflanzen, etwa wegen anderer Paarungszeiten, anderen Balzverhaltens oder unfruchtbarer Nachkommen.
+li	Zwei Arten: Auch wenn die Trennung später wegfällt, bleiben die Genpools getrennt.
+p	Garnelen beiderseits von Panama.
+p	Vor etwa 3 Millionen Jahren schloss sich die Landbrücke von Panama und trennte Atlantik und Pazifik. Vorher zusammenhängende Populationen vieler Meerestiere waren nun getrennt. Bei den Knallkrebsen, einer Garnelengruppe, findet man heute auf beiden Seiten einander sehr ähnliche Artenpaare. Bringt man Tiere beider Seiten im Aquarium zusammen, reagieren sie meist aggressiv und haben kaum gemeinsamen Nachwuchs.
+p	Besiedeln Nachkommen einer Art viele verschiedene Lebensräume, können in relativ kurzer Zeit viele Arten entstehen. Das heißt adaptive Radiation. Die Darwinfinken der Galápagosinseln stammen von einer Vogelart ab, die vom Festland kam. Heute unterscheiden sich ihre Schnäbel je nach Nahrung. Mehr zu solchen Anpassungen steht in Angepasstheit und Verhalten.
+p	Artbildung.
+p	Räumliche Trennung unterbricht den Genfluss. Mutation, Rekombination, Selektion und Gendrift verändern die Teilpopulationen verschieden. Können sie sich nicht mehr fruchtbar kreuzen, sind zwei Arten entstanden.
+h2	Beleg 1: Fossilien und ihr Alter.
+p	Fossilien sind erhaltene Reste oder Spuren von Lebewesen aus früheren Erdzeitaltern. Sie entstehen selten, denn normalerweise wird ein toter Körper gefressen oder zersetzt. Günstig ist folgender Ablauf.
+li	Das Lebewesen wird rasch von Schlamm, Sand oder Asche bedeckt. So gelangt kaum Sauerstoff an den Körper, die Zersetzung wird gebremst.
+li	Weichteile verschwinden meist, Knochen, Zähne und Schalen bleiben eher erhalten.
+li	Weitere Schichten lagern sich ab. Unter Druck wird das Sediment zu Gestein. Minerale aus dem Wasser füllen Hohlräume oder ersetzen das Material.
+li	Hebung und Abtragung bringen das Fossil wieder an die Oberfläche.
+p	Daneben gibt es Abdrücke, Steinkerne, Einschlüsse in Bernstein, Mumien im Dauerfrostboden und Spuren wie Fußabdrücke. Weil das Entstehen vom Zufall abhängt, ist die Überlieferung lückenhaft.
+h3	Relative Altersbestimmung.
+p	In ungestörten Ablagerungen liegen ältere Schichten unten, jüngere oben. So lässt sich sagen, was älter ist, aber nicht, wie alt es ist. Leitfossilien helfen, Schichten verschiedener Orte zu vergleichen. Sie stammen von Arten, die weit verbreitet und häufig waren, aber nur kurze Zeit lebten, zum Beispiel viele Ammoniten.
+h3	Absolute Altersbestimmung.
+p	Radioaktive Stoffe zerfallen mit einer festen Halbwertszeit. Nach dieser Zeit ist die Hälfte der Atomkerne zerfallen, nach der nächsten wieder die Hälfte des Rests.
+p	Radioaktive Altersbestimmung.
+p	N gleich N 0 mal (ein halb) hoch t durch T.
+p	N: heutige Menge, N 0: Menge am Anfang, t: Alter, T: Halbwertszeit. Die Formel gilt nur, wenn seitdem nichts davon hinzugekommen oder auf andere Weise verloren gegangen ist.
+li	Radiokarbonmethode (C-14): Halbwertszeit etwa 5730 Jahre. Lebewesen nehmen ständig Kohlenstoff auf, darunter ein wenig C-14. Nach dem Tod endet die Aufnahme, C-14 zerfällt. Geeignet für organische Reste bis etwa 50.000 Jahre.
+li	Kalium-Argon-Methode: Halbwertszeit etwa 1,25 Milliarden Jahre. Man datiert Vulkangestein über oder unter dem Fossil und grenzt so dessen Alter ein.
+p	Wie alt ist der Knochen?
+p	Ein Knochen enthält noch 25 % des ursprünglichen C-14-Anteils.
+p	100 %, dann 50 %, dann 25 %: Es sind zwei Halbwertszeiten vergangen. Das Alter beträgt 2 mal 5730 gleich 11 460 Jahre.
+p	Dinosaurier mit C-14 datieren.
+p	Das geht nicht. Nach 66 Millionen Jahren ist praktisch kein ursprüngliches C-14 mehr vorhanden. Für so alte Funde braucht man Stoffe mit viel längerer Halbwertszeit.
+h2	Beleg 2: Zwischenformen.
+p	Zwischenformen (Übergangsformen, Mosaikformen) vereinen Merkmale zweier Gruppen, die man heute deutlich unterscheidet. Sie zeigen, dass die Gruppen miteinander verwandt sind.
+p	Der Urvogel Archaeopteryx lebte vor etwa 150 Millionen Jahren. Die Fossilien stammen aus Kalkstein in Bayern.
+p	Archaeopteryx stützt die Erkenntnis, dass Vögel von Reptilien abstammen, genauer von kleinen Raubdinosauriern. Federn und Gabelbein kennt man inzwischen auch von einigen dieser Dinosaurier. Archaeopteryx muss nicht der direkte Vorfahr heutiger Vögel sein. Er kann auch zu einem ausgestorbenen Seitenzweig gehören.
+p	Fossile Quastenflosser und ihre Verwandten stehen am Übergang von den Fischen zu den Landwirbeltieren. Sie hatten Schuppen, Flossen und Kiemen wie Fische. Ihre paarigen Flossen waren aber fleischig und enthielten kräftige Knochen, die in ihrer Anordnung dem Armskelett der Landwirbeltiere entsprechen. Die nächsten Verwandten der Landtiere lebten in flachen Gewässern und besaßen wahrscheinlich zusätzlich einfache Lungen.
+p	Der lebende Quastenflosser.
+p	Quastenflosser galten als seit der Kreidezeit ausgestorben, bis 1938 vor Südafrika ein lebendes Tier gefangen wurde. Der heutige Latimeria ist kein Vorfahr der Landwirbeltiere, sondern ein lebender Verwandter. Auch seine Linie hat sich seitdem weiter verändert.
+h2	Beleg 3: Homologien.
+p	Vergleiche den Arm des Menschen, das Vorderbein des Pferdes, den Flügel der Fledermaus und die Brustflosse des Wals. Außen haben sie wenig gemeinsam. Innen folgt immer der gleiche Bauplan: ein Oberarmknochen, zwei Unterarmknochen (Elle und Speiche), Handwurzelknochen, Mittelhandknochen, Fingerknochen.
+p	Ein Ingenieur würde Flosse und Flügel nicht nach demselben Plan bauen. Der gemeinsame Plan erklärt sich durch einen gemeinsamen Vorfahren, dessen Gliedmaße je nach Lebensweise abgewandelt wurde. Solche Ähnlichkeiten durch gemeinsame Abstammung heißen Homologien.
+p	Gegenstück sind Analogien: Organe mit gleicher Aufgabe, aber unterschiedlichem Bauplan. Der Flügel eines Schmetterlings besteht aus einer Chitinhaut, der eines Vogels aus Knochen, Muskeln und Federn. Hier führte ähnliche Selektion zu ähnlicher Form. Das heißt Konvergenz und belegt gerade keine enge Verwandtschaft.
+p	Homolog oder analog.
+p	Homolog: gleicher Grundbauplan durch gemeinsame Abstammung, die Aufgabe kann verschieden sein. Analog: gleiche Aufgabe, aber verschiedener Grundbauplan.
+p	Drei Kriterien und weitere Belege.
+p	Homologie erkennt man an der gleichen Lage im Bauplan, an Übereinstimmungen in besonderen Einzelheiten und an Zwischenformen, die unterschiedliche Ausprägungen verbinden. Weitere Belege liefern der Vergleich von DNA-Folgen und zurückgebildete Organe, zum Beispiel die kleinen Beckenknochen der Wale.
+h2	Das Wichtigste.
+p	Evolution: Veränderung der Lebewesen über Generationen durch veränderte Häufigkeit von Allelen.
+p	Biologische Art: Gruppe von Lebewesen, die miteinander fruchtbare Nachkommen haben können.
+p	Population: Lebewesen einer Art in einem Gebiet, die sich miteinander fortpflanzen.
+p	Genpool: Gesamtheit aller Allele einer Population.
+p	Selektion: unterschiedlicher Fortpflanzungserfolg aufgrund erblicher Merkmale.
+p	Fitness: Fortpflanzungserfolg im Vergleich zu anderen der Population.
+p	Isolation: Unterbrechung des Austauschs von Allelen zwischen Populationen.
+p	Gendrift: zufällige Änderung von Allelhäufigkeiten, besonders in kleinen Populationen.
+p	Leitfossil: Fossil, mit dem man Gesteinsschichten zeitlich einordnet.
+p	Homologie: Ähnlichkeit durch gemeinsame Abstammung.
+p	Analogie: Ähnlichkeit durch gleiche Funktion bei verschiedenem Bauplan.
+p	Evolutionsfaktoren.
+p	Mutation erzeugt neue Allele, Rekombination kombiniert sie neu, Selektion verändert ihre Häufigkeit gerichtet, Isolation trennt Genpools.
+h2	Aufgaben.

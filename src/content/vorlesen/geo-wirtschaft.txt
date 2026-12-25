@@ -1,0 +1,81 @@
+h2	Aus der Kohlegrube wird ein Badesee.
+p	Südlich von Leipzig fraßen sich jahrzehntelang Bagger durch die Landschaft. Heute segeln dort Menschen auf gefluteten Tagebauen, und im Norden der Stadt landen nachts Frachtflugzeuge im Minutentakt. Dieselbe Region, aber andere Arbeitsplätze, andere Wege, andere Probleme.
+p	Solche Veränderungen folgen Mustern. Wer sie erkennt, kann erklären, warum Betriebe kommen und gehen.
+p	Am Ende kannst du.
+li	die Wirtschaftssektoren unterscheiden und ihren Wandel mit dem Modell von Fourastié beschreiben.
+li	das Modell auf Deutschland und Sachsen anwenden und kritisieren.
+li	Standortfaktoren für verschiedene Betriebe gewichten.
+li	eine fragengeleitete Raumanalyse durchführen.
+li	den Einfluss der Politik auf einen Wirtschaftsraum beurteilen.
+h2	Vier Sektoren.
+p	In amtlichen Statistiken gehört Bergbau zum sekundären Sektor (Produzierendes Gewerbe), in manchen Lehrbüchern zum primären. Der quartäre Sektor wird meist nicht getrennt ausgewiesen, sondern steckt im tertiären.
+h3	Das Modell von Fourastié.
+p	Der französische Ökonom Jean Fourastié beschrieb 1949 den Weg von der Agrargesellschaft über die Industriegesellschaft zur Dienstleistungsgesellschaft. Er erklärte ihn so.
+li	Technischer Fortschritt steigert die Produktivität. In Landwirtschaft und Industrie leisten Maschinen immer mehr, also braucht man weniger Menschen für dieselbe Menge.
+li	Bedürfnisse verschieben sich. Satt ist man irgendwann. Mit steigendem Einkommen wächst der Wunsch nach Bildung, Gesundheit, Reisen und Beratung.
+li	Bei vielen Diensten lässt sich Arbeit schwerer durch Maschinen ersetzen. Deshalb entstehen dort Arbeitsplätze.
+p	Am Ende erwartete Fourastié rund 10 % der Beschäftigten im primären, 20 % im sekundären und 70 % im tertiären Sektor.
+h3	Passt es auf Deutschland?
+p	Erwerbstätige in Prozent, gerundet.
+p	Die Richtung stimmt: Der primäre Sektor schrumpft, der sekundäre steigt erst und fällt dann, der tertiäre wächst. Sachsen entspricht heute dem Muster.
+p	Grenzen des Modells.
+li	Der primäre Sektor ist mit rund 1 % viel kleiner als erwartet.
+li	Fourastié hoffte auf sichere Arbeit für alle im tertiären Sektor. Automaten, Onlinehandel und künstliche Intelligenz ersetzen aber auch Dienstleistungen.
+li	Auslagerung verzerrt die Statistik: Putzt eine Fremdfirma die Fabrik, zählt die Arbeit plötzlich als Dienstleistung, obwohl sich an der Tätigkeit nichts geändert hat.
+li	Globalisierung fehlt: Industriearbeit verschwindet nicht immer, sie wandert teils in andere Länder.
+li	Nicht jedes Land durchläuft alle Phasen. Manche wechseln von der Landwirtschaft direkt in einfache Dienste.
+p	In Ostdeutschland kam der Wandel nicht allmählich, sondern als Bruch. Nach 1990 verloren zahlreiche Industriebetriebe innerhalb weniger Jahre ihre Märkte.
+p	Sektoraler Wandel.
+p	Mit steigender Produktivität und wachsendem Einkommen verlagert sich Beschäftigung vom primären über den sekundären zum tertiären Sektor. Das Modell zeigt den Trend, nicht jeden Einzelfall.
+h2	Warum steht der Betrieb gerade hier?
+p	Standortfaktoren sind Merkmale eines Ortes, die für die Ansiedlung eines Unternehmens wichtig sind.
+li	Harte Faktoren lassen sich in Kosten oder Erträgen messen: Rohstoffe, Verkehrsanbindung, Flächenpreise, Löhne, Steuern, Fördermittel, Energie, Fachkräfte.
+li	Weiche Faktoren sind schwerer messbar: Image, Kultur, Wohnqualität, Schulen, Umgang der Verwaltung, politisches Klima.
+p	Welche zählen, hängt vom Betrieb ab.
+p	Faktoren verändern sich mit der Zeit. Früher zog Kohle die Industrie an, weil der Transport teuer war. Heute zählen Wissen und Anbindung stärker. Alte Standorte bleiben trotzdem oft bestehen (Persistenz), weil Gebäude, Erfahrung und Netzwerke vor Ort sind.
+p	Sitzen verwandte Betriebe, Forschung und Zulieferer nah beieinander, entsteht ein Cluster. Ein Beispiel ist die Mikroelektronik rund um Dresden, oft Silicon Saxony genannt. Schon in der DDR wurde dort Mikroelektronik entwickelt. Auf diesem Wissen bauten nach 1990 neue Werke auf. Zurzeit errichtet das Unternehmen ESMC, an dem der taiwanische Konzern TSMC die Mehrheit hält, eine Fabrik für rund 10 Milliarden Euro, die 2027 die Produktion aufnehmen soll (Stand 2026). Bis zu 5 Milliarden Euro Beihilfe hat die EU genehmigt.
+h2	Raumanalyse: die Region Leipzig.
+p	Eine fragengeleitete Raumanalyse sammelt nicht einfach alles über einen Raum. Sie folgt einer Leitfrage und verwendet nur, was zur Antwort beiträgt.
+p	Fünf Schritte einer Raumanalyse.
+li	Leitfrage stellen und Vermutung notieren.
+li	Raum abgrenzen und Material suchen: Karten, Statistik, Luftbilder, Presse.
+li	Geofaktoren untersuchen: Lage, Relief, Boden, Verkehr, Bevölkerung, Wirtschaft, Politik.
+li	Verknüpfen: Welche Faktoren bedingen sich gegenseitig?
+li	Leitfrage beantworten, Quellenlage und Grenzen beurteilen.
+p	Leitfrage: Warum wurde Leipzig vom Krisenraum zum wachsenden Wirtschaftsraum, und wie stabil ist dieser Erfolg?
+h3	Herausbildung der Standortfaktoren.
+p	Leipzig liegt in der ebenen Leipziger Tieflandsbucht, wo sich seit dem Mittelalter wichtige Handelswege kreuzten. Daraus entwickelte sich die Messestadt. Im 19. Jahrhundert kamen Eisenbahn, Druckereien und Verlage, Textilindustrie und Maschinenbau hinzu. Braunkohle im Süden lieferte Energie und Rohstoff für Kraftwerke und Chemiebetriebe wie in Böhlen und Espenhain.
+p	In der DDR blieb die Industrie groß, wurde aber zu wenig erneuert. Luft, Flüsse und Böden waren stark belastet.
+h3	Bruch und Neuanfang.
+p	Nach 1990 brachen Absatzmärkte im Osten weg. Betriebe wurden privatisiert oder geschlossen, die meisten Tagebaue und alten Chemieanlagen stillgelegt. Viele Menschen zogen fort, Wohnungen standen leer.
+p	Dann wirkten mehrere Faktoren zusammen.
+li	Lage und Verkehr: Autobahnkreuz, ausgebauter Flughafen mit Nachtflugerlaubnis für Fracht, Bahnknoten.
+li	Fläche: große, ebene, erschlossene Gebiete am nördlichen Stadtrand.
+li	Politik: Fördermittel von Bund, Land und EU, zügige Genehmigungen.
+li	Menschen: Fachkräfte mit Industrieerfahrung, Universität und Hochschulen.
+li	Weiche Faktoren: günstiger Altbau, Kulturszene, Grünflächen.
+p	Porsche und BMW eröffneten in den 2000er Jahren Werke, DHL nahm 2008 sein europäisches Luftfrachtdrehkreuz in Betrieb. Zulieferer und Logistiker folgten.
+h3	Strukturwandel im Süden.
+p	Aus stillgelegten Tagebauen entstand das Leipziger Neuseenland mit Cospudener und Markkleeberger See. Das schafft Erholungsraum und zieht Bewohner an. Tourismus ersetzt allerdings nicht die Zahl und Bezahlung der früheren Industriearbeitsplätze. Zudem dauern Flutung und Sicherung der Ufer Jahrzehnte.
+h3	Europäische Verflechtungen.
+p	Autos werden in viele Länder exportiert, Teile kommen aus ganz Europa. Pakete aus Leipzig erreichen über Nacht andere Kontinente. Der Standort profitiert vom Binnenmarkt und von EU-Fördermitteln. Er spürt aber auch jede Schwäche des Welthandels.
+h3	Antwort auf die Leitfrage.
+p	Der Aufschwung beruht auf dem Zusammenwirken von Lage, Fläche, Infrastruktur, Fachkräften und politischer Förderung. Keiner dieser Faktoren hätte allein gereicht. Stabil ist er unter Bedingungen: Die Region hängt stark von Automobilbau und Logistik ab. Der Umstieg auf Elektroautos, hohe Energiepreise, Fachkräftemangel, steigende Mieten und Fluglärm sind offene Punkte.
+h2	Politik ordnet den Raum.
+p	Raumordnung soll Nutzungen aufeinander abstimmen: Wohnen, Gewerbe, Verkehr, Landwirtschaft, Naturschutz. Leitziel im Bund sind gleichwertige Lebensverhältnisse in allen Teilräumen. Gleichwertig heißt nicht gleich.
+p	Der Landesentwicklungsplan Sachsens (2013, eine Neuaufstellung läuft, Stand 2026) legt zentrale Orte fest.
+li	Oberzentren mit Angeboten für ein großes Umland, etwa Universitätsklinik oder Theater: Leipzig, Dresden, Chemnitz, Zwickau, Plauen und der Oberzentrale Städteverbund Bautzen–Görlitz–Hoyerswerda.
+li	Mittelzentren mit Gymnasium, Krankenhaus, Fachgeschäften.
+li	Grundzentren für den täglichen Bedarf.
+p	Entwicklungsachsen entlang von Bahn und Straße verbinden sie. Die Idee: Angebote bündeln, damit sie auch bei sinkender Bevölkerung erreichbar bleiben.
+p	Wie stark politische Entscheidungen auf den Raum wirken, zeigt die Lausitz. Der Bund beschloss 2020 den Ausstieg aus der Kohleverstromung bis spätestens 2038. Dafür erhalten die Kohleregionen bis zu 40 Milliarden Euro für Verkehr, Forschung und neue Arbeitsplätze. In Görlitz entsteht zum Beispiel ein Großforschungszentrum für Astrophysik.
+h2	Das Wichtigste.
+p	Tertiärisierung: Bedeutungszuwachs der Dienstleistungen in Beschäftigung und Wertschöpfung.
+p	Produktivität: Verhältnis von Produktionsmenge zu eingesetzter Arbeit oder Zeit.
+p	Standortfaktor: Merkmal eines Ortes, das die Ansiedlung eines Unternehmens beeinflusst.
+p	Persistenz: Fortbestehen räumlicher Strukturen, obwohl ihre ursprüngliche Ursache entfallen ist.
+p	Cluster: räumliche Ballung verwandter Betriebe und Forschungseinrichtungen.
+p	Strukturwandel: dauerhafte Veränderung der Branchen und Arbeitsplätze einer Region.
+p	Raumanalyse: Untersuchung eines Raumes anhand einer Leitfrage.
+p	Oberzentrum: Stadt mit hochrangigen Angeboten für ein großes Umland.
+h2	Aufgaben.

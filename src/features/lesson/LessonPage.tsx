@@ -75,7 +75,7 @@ export default function LessonPage({ id, target }: { id: string; target?: string
       <div className="lesson">
         <div ref={text} className={'prose' + (marking ? ' marking' : '') + (reading ? ' reading' : '')} onClick={(e) => {
           const t = e.target as HTMLElement, el = t.closest<HTMLElement>('h2,h3,p,li,.terms > div,tbody tr,blockquote,.math,.src-text')
-          if (reading && !marking && el && !t.closest('a,button,summary,input,select,textarea,.task,.vis,#quellen')) readAloud(id, text.current!, el)
+          if (reading && !marking && el && !t.closest('a,button,summary,input,select,textarea,.task,.vis,#quellen')) void readAloud(id, text.current!, el)
         }}>
           {lesson.sections.map((s) => <section key={s.id} id={s.id} data-lesen><h2>{s.title}</h2><Blocks blocks={s.blocks} ctx={{ lesson: id, marking, tasks }} /></section>)}
           <section id="quellen"><h2>Lehrplanbezug und Quellen</h2>

@@ -1,0 +1,113 @@
+h2	Drei Nährstoffe, ein Bauprinzip.
+p	Ein Käsebrot enthält Stärke, Fett und Eiweiß. Auf den ersten Blick haben diese Stoffe wenig gemeinsam: Fett macht Flecken, Stärke wird mit Iod blau, Eiweiß gerinnt in der Pfanne. Ihr Aufbau folgt aber demselben Prinzip. Kleine Moleküle verbinden sich unter Abspaltung von Wasser zu größeren, und beim Verdauen läuft genau das rückwärts.
+p	Du kennst beide Reaktionen schon von den Estern: Kondensation heißt Verknüpfen unter Wasserabspaltung, Hydrolyse Spalten durch Wasser.
+p	Am Ende kannst du.
+li	den Bau von Fetten, Kohlenhydraten und Eiweißen aus ihren Bausteinen herleiten.
+li	die Bildung und Spaltung eines Fetts und eines Dipeptids als Gleichung formulieren.
+li	Löslichkeit und andere Eigenschaften mit dem Bau begründen.
+li	für jeden Nährstoff einen passenden Nachweis auswählen und auswerten.
+li	erklären, warum Glucose Silber- und Kupfer(II)-Ionen reduziert.
+h2	Hydrophil oder hydrophob.
+p	Zucker löst sich in Tee, Öl schwimmt obenauf. Ob sich ein Stoff in Wasser löst, hängt von den Kräften zwischen den Teilchen ab.
+p	Wassermoleküle sind Dipole und halten durch Wasserstoffbrücken zusammen. Ein Stoff mischt sich gut mit Wasser, wenn seine Moleküle ebenfalls Wasserstoffbrücken bilden können, etwa über Hydroxygruppen. Solche Stoffe heißen hydrophil (wasserliebend). Moleküle mit langen Kohlenwasserstoffketten sind unpolar. Sie können zum Wasser nur schwache Kräfte ausbilden und werden nicht zwischen die Wassermoleküle aufgenommen. Sie sind hydrophob (wassermeidend) und lösen sich dafür in unpolaren Lösungsmitteln wie Heptan.
+p	Löseregel.
+p	Polare Stoffe lösen sich gut in polaren, unpolare in unpolaren Lösungsmitteln. Kurz: Ähnliches löst Ähnliches.
+h2	Fette sind Ester.
+p	Der Alkohol in allen Fetten ist Glycerin (Propan-1,2,3-triol). Er besitzt drei Hydroxygruppen. An jede kann eine Fettsäure gebunden werden, also eine Carbonsäure mit meist langer Kohlenwasserstoffkette. Ein Fettmolekül ist damit ein dreifacher Ester des Glycerins. Man nennt es auch Triglycerid.
+p	begin array l CH 2 Bindung O Bindung CO Bindung R; CH Bindung O Bindung CO Bindung R Strich; CH 2 Bindung O Bindung CO Bindung R Strich Strich end array.
+p	R, R Strich und R zwei Strich sind die Kohlenwasserstoffreste der Fettsäuren. Sie können gleich oder verschieden sein. Natürliche Fette sind immer Gemische verschiedener Triglyceride und haben deshalb einen Schmelzbereich statt eines scharfen Schmelzpunkts.
+p	Mit Stearinsäure lautet die Bildung.
+p	C 3 H 5 (OH) 3 plus 3 C 17 H 35 COOH rightleftharpoons C 3 H 5 (OOCC 17 H 35) 3 plus 3 H 2 O.
+p	Von links nach rechts ist das eine Kondensation, von rechts nach links eine Hydrolyse. Pro Fettmolekül werden drei Wassermoleküle frei, weil drei Estergruppen entstehen.
+p	Fettsäure und Fett verwechselt.
+p	Fettsäuren sind Carbonsäuren, Fette sind Ester. Ein Fett hat keine Carboxygruppe mehr und reagiert deshalb nicht sauer. Ranzige Fette können sauer reagieren, weil durch Hydrolyse Fettsäuren freigeworden sind.
+h3	Gesättigte und ungesättigte Fettsäuren.
+p	Gesättigte Fettsäuren haben zwischen den Kohlenstoffatomen der Kette nur Einfachbindungen, ungesättigte mindestens eine Doppelbindung.
+p	Die Formel verrät die Zahl der Doppelbindungen: Eine gesättigte Kette mit 17 Kohlenstoffatomen trägt 35 Wasserstoffatome. Jede Doppelbindung bedeutet zwei Wasserstoffatome weniger.
+p	Warum schmelzen ungesättigte Fettsäuren früher? Gestreckte Ketten legen sich dicht aneinander, und die Anziehungskräfte zwischen ihnen wirken auf ganzer Länge. In natürlichen Fettsäuren verursacht eine Doppelbindung meist einen Knick. Die Ketten passen schlechter zusammen, die Kräfte sind kleiner, und der Stoff schmilzt bei niedrigerer Temperatur. Deshalb sind Fette mit vielen ungesättigten Fettsäuren bei Raumtemperatur meist flüssig, zum Beispiel Rapsöl. Kokosfett und Butter mit vielen gesättigten Fettsäuren sind fest.
+p	Einige mehrfach ungesättigte Fettsäuren, etwa Linolsäure, kann der Körper nicht selbst herstellen. Sie sind essenziell und müssen mit der Nahrung aufgenommen werden.
+h3	Fette nachweisen.
+li	Fettfleckprobe: Man reibt die Probe auf Papier und lässt es trocknen. Bleibt ein durchscheinender Fleck, war Fett enthalten. Wasser verdunstet dagegen, sein Fleck verschwindet.
+li	Löslichkeit: Fett löst sich nicht in Wasser, wohl aber in Heptan. Die drei langen Kohlenwasserstoffreste bestimmen das Verhalten, die polaren Estergruppen fallen kaum ins Gewicht.
+li	Mehrfachbindungen: Ungesättigte Fette entfärben Bromlösung, denn Brom wird an die C gleich C-Doppelbindung addiert. Auch eine alkalische Kaliumpermanganatlösung verliert dabei ihre violette Farbe.
+h2	Kohlenhydrate: Zucker und ihre Ketten.
+p	Kohlenhydrate bestehen aus Kohlenstoff, Wasserstoff und Sauerstoff. Man teilt sie nach der Zahl ihrer Bausteine ein.
+h3	Glucose und Fructose.
+p	Beide haben dieselbe Summenformel, aber einen anderen Bau. Solche Stoffe heißen Isomere. In der offenen Kettenform sieht man den Unterschied.
+p	Glucose: CH 2 OH Bindung (CHOH) 4 Bindung CHO.
+p	Fructose: CH 2 OH Bindung (CHOH) 3 Bindung CO Bindung CH 2 OH.
+p	Beide Moleküle tragen fünf Hydroxygruppen. Glucose besitzt am Ende der Kette eine Aldehydgruppe Bindung CHO. Bei Fructose liegt die Gruppe C Doppelbindung O im Inneren der Kette, sie heißt dort Ketogruppe. In Lösung liegen fast alle Moleküle als Ringe vor. Ein kleiner Teil ist jeweils offen, und Ring- und Kettenform wandeln sich ständig ineinander um.
+p	Weil Zuckermoleküle viele Hydroxygruppen haben, bilden sie zahlreiche Wasserstoffbrücken zu Wasser. Sie sind hydrophil und lösen sich sehr gut. Beim Erhitzen zersetzen sie sich leicht: Zucker wird braun (Karamell) und verkohlt schließlich.
+h3	Saccharose und Stärke.
+p	Zwei Ringe verbinden sich über ein Sauerstoffatom, dabei wird Wasser frei.
+p	C 6 H 12 O 6 plus C 6 H 12 O 6 reagiert zu C 12 H 22 O 11 plus H 2 O.
+p	Bei der Stärke setzt sich dieses Verknüpfen sehr oft fort.
+p	n C 6 H 12 O 6 reagiert zu H Bindung (C 6 H 10 O 5) n Bindung OH plus (n minus 1) H 2 O.
+p	Stärke ist ein Gemisch aus zwei Stoffen. Amylose besteht aus langen, schraubig gewundenen Ketten, Amylopektin aus verzweigten. Trotz der vielen Hydroxygruppen löst sich Stärke in kaltem Wasser kaum, denn die Moleküle sind sehr groß und halten untereinander fest zusammen. In heißem Wasser quillt sie. Darauf beruht das Andicken von Soßen.
+p	Strukturen deuten.
+p	Dir wird die Struktur eines unbekannten Kohlenhydrats vorgelegt. Geh so vor.
+li	Ringe zählen: ein Ring bedeutet Einfachzucker, zwei Ringe Zweifachzucker, eine Kette vieler Ringe Vielfachzucker.
+li	Bausteine vergleichen: Sind alle Ringe gleich, könnten es nur Glucosebausteine sein. Glucose bildet meist einen Sechsring, Fructose in der Saccharose einen Fünfring.
+li	Verknüpfung suchen: Die Ringe hängen über ein Sauerstoffatom zusammen. An dieser Stelle setzt die Hydrolyse an.
+h3	Warum Glucose reduzierend wirkt.
+p	Die Aldehydgruppe der Glucose lässt sich leicht oxidieren. Dabei wird sie zur Carboxygruppe, die in alkalischer Lösung als Bindung COO negativ vorliegt. Die abgegebenen Elektronen nimmt der Reaktionspartner auf, er wird reduziert. Diese reduzierende Wirkung nutzt man zum Nachweis. R steht für den Rest des Glucosemoleküls.
+p	Fehling-Probe: Die tiefblaue Lösung enthält Kupfer(II)-Ionen. Beim Erwärmen mit Glucose entsteht ein ziegelroter Niederschlag aus Kupfer(I)-oxid.
+p	R Bindung CHO plus 2 Cu zweifach positiv plus 5 OH negativ reagiert zu R Bindung COO negativ plus Cu 2 O plus 3 H 2 O.
+p	Tollens-Probe (Silberspiegelprobe): Aus einer ammoniakalischen Silbernitratlösung scheidet sich elementares Silber ab, das die Glaswand wie ein Spiegel überzieht.
+p	R Bindung CHO plus 2 Ag positiv plus 3 OH negativ reagiert zu R Bindung COO negativ plus 2 Ag plus 2 H 2 O.
+p	In beiden Fällen gibt die Aldehydgruppe zwei Elektronen ab: Zwei Cu zweifach positiv werden zu zwei Cu positiv (im Cu 2 O), oder zwei Ag positiv werden zu zwei Silberatomen.
+p	Kocht man Saccharose vorher mit verdünnter Säure und neutralisiert, wird die Probe positiv. Die Hydrolyse hat Glucose und Fructose freigesetzt.
+p	Reduzierende Wirkung der Glucose.
+p	Die Aldehydgruppe der Glucose wird oxidiert und reduziert dabei Kupfer(II)-Ionen zu rotem Kupfer(I)-oxid oder Silber-Ionen zu Silber.
+p	Stärkenachweis: Eine gelbbraune Iod-Kaliumiodid-Lösung färbt Stärke blau bis blauschwarz, weil sich Iod in die Windungen der Amylose einlagert. Beim Erhitzen verschwindet die Farbe, beim Abkühlen kehrt sie zurück.
+p	Sicher im Labor.
+p	Fehling-Lösung ist stark ätzend. Tollens-Reagenz wird nur frisch und in kleinen Mengen von der Lehrkraft vorbereitet und sofort nach dem Versuch fachgerecht vernichtet, weil sich beim Stehen explosive Silberverbindungen bilden können. Lebensmittel, die im Labor waren, werden nie gegessen.
+h2	Eiweiße: Ketten aus Aminosäuren.
+p	Eiweiße heißen auch Proteine. Ihre Bausteine sind Aminosäuren. Jede davon trägt zwei funktionelle Gruppen am selben Kohlenstoffatom: die Aminogruppe Bindung NH 2 und die Carboxygruppe Bindung COOH. Dazu kommt ein Rest, in dem sich die Aminosäuren unterscheiden.
+p	H 2 N Bindung CHR Bindung COOH.
+li	Glycin (Aminoethansäure): H 2 N Bindung CH 2 Bindung COOH, der Rest ist nur ein Wasserstoffatom.
+li	Alanin (2-Aminopropansäure): H 2 N Bindung CH(CH 3) Bindung COOH, der Rest ist eine Methylgruppe.
+p	In den Proteinen des Menschen kommen vor allem 20 verschiedene Aminosäuren vor. Neun davon kann der Körper nicht oder nicht ausreichend selbst bilden. Das sind die essenziellen Aminosäuren. Glycin und Alanin gehören nicht dazu.
+p	Lass dir im Modell beide funktionellen Gruppen des Glycins zeigen. Suche das Kohlenstoffatom, an dem beide hängen, und überlege, welches der Wasserstoffatome bei Alanin durch eine Methylgruppe ersetzt wäre.
+p	Es ist eines der beiden Wasserstoffatome am mittleren Kohlenstoffatom.
+h3	Die Peptidgruppe.
+p	Die Carboxygruppe der einen Aminosäure reagiert mit der Aminogruppe der nächsten. Es entstehen ein Dipeptid und Wasser.
+p	Die neue Verknüpfung Bindung CO Bindung NH Bindung heißt Peptidgruppe. Auch hier ist die Bildung eine Kondensation, bei der die OH-Gruppe der Carboxygruppe ersetzt wird. Die Umkehrung ist wieder eine Hydrolyse.
+p	Das Dipeptid hat links noch eine Aminogruppe und rechts noch eine Carboxygruppe. Beide können weiterreagieren. So wächst die Kette: über Tripeptide und Polypeptide bis zu Proteinen mit oft mehreren Hundert Aminosäuren.
+p	Auf die Reihenfolge kommt es an.
+p	Aus Glycin und Alanin können zwei verschiedene Dipeptide entstehen.
+li	Gly-Ala: H 2 N Bindung CH 2 Bindung CO Bindung NH Bindung CH(CH 3) Bindung COOH.
+li	Ala-Gly: H 2 N Bindung CH(CH 3) Bindung CO Bindung NH Bindung CH 2 Bindung COOH.
+p	Man beginnt beim Schreiben immer mit der Aminosäure, deren Aminogruppe frei ist. Im Körper legt die DNA die Reihenfolge fest.
+h3	Vom Faden zur Form.
+p	Eine Proteinkette liegt nicht gestreckt vor, sondern faltet sich zu einer bestimmten räumlichen Gestalt. Man unterscheidet vier Ebenen.
+li	Primärstruktur: die Reihenfolge der Aminosäuren.
+li	Sekundärstruktur: regelmäßige Abschnitte wie Schraube (Helix) oder Faltblatt, gehalten durch Wasserstoffbrücken zwischen Peptidgruppen.
+li	Tertiärstruktur: die gesamte räumliche Form einer Kette, gehalten durch Kräfte und Bindungen zwischen den Resten.
+li	Quartärstruktur: der Zusammenschluss mehrerer Ketten, zum Beispiel beim Hämoglobin.
+p	Von dieser Form hängt ab, ob ein Protein seine Aufgabe erfüllen kann.
+h3	Denaturierung.
+p	Beim Braten wird Eiklar weiß und fest. Die Wärme lässt die Moleküle so stark schwingen, dass die schwachen Kräfte zwischen den Kettenteilen nicht mehr ausreichen. Die räumliche Struktur geht verloren, die entfalteten Ketten verhaken sich. Dieser Vorgang heißt Denaturierung. Auch Säuren, Ethanol oder Schwermetall-Ionen lösen sie aus. Die Peptidgruppen bleiben dabei erhalten, also auch die Primärstruktur.
+p	Denaturierung in der Küche und im Krankenhaus.
+p	Fleisch wird beim Garen fester. Roher Fisch wird auch ohne Erhitzen weißlich und fest, wenn er länger in Zitronensaft liegt, weil die Säure seine Proteine denaturiert. Desinfektionsmittel mit Alkohol schädigen Krankheitserreger, unter anderem weil deren Proteine denaturieren.
+h3	Eiweiße nachweisen.
+p	Biuretreaktion: Man versetzt die Probe mit Natronlauge und wenig Kupfer(II)-sulfat-Lösung. Eine Violettfärbung zeigt Eiweiß an. Die Kupfer(II)-Ionen lagern sich dabei an mehrere Peptidgruppen an. Einzelne Aminosäuren und Dipeptide geben die Färbung deshalb nicht.
+h2	Aus dem Essen in den Stoffwechsel.
+p	Die großen Nährstoffmoleküle können die Darmwand kaum passieren. Bei der Verdauung spalten Enzyme sie durch Hydrolyse in ihre Bausteine. Aus ihnen baut der Körper eigene Stoffe auf (Stoffwechsel), oder er oxidiert sie und nutzt die frei werdende Energie (Energiewechsel).
+p	Ein Beispiel für den Energiewechsel ist die Zellatmung.
+p	C 6 H 12 O 6 plus 6 O 2 reagiert zu 6 CO 2 plus 6 H 2 O.
+p	Fett liefert pro Gramm gut doppelt so viel Energie wie Kohlenhydrate. Seine langen Ketten enthalten kaum Sauerstoff und können daher viel Sauerstoff aufnehmen. Glucose ist bereits teilweise oxidiert.
+h2	Das Wichtigste.
+p	Triglycerid: Fettmolekül, dreifacher Ester aus Glycerin und Fettsäuren.
+p	Ungesättigte Fettsäure: Fettsäure mit mindestens einer C gleich C-Doppelbindung.
+p	Isomere: Stoffe mit gleicher Summenformel, aber verschiedenem Bau.
+p	Aldehydgruppe: –CHO, wirkt reduzierend und wird selbst zur Carboxygruppe oxidiert.
+p	Aminosäure: Baustein der Eiweiße mit Amino- und Carboxygruppe.
+p	Peptidgruppe: –CO–NH–, Verknüpfung zweier Aminosäuren.
+p	Denaturierung: Verlust der räumlichen Struktur eines Proteins bei erhaltener Primärstruktur.
+p	Hydrophil: gut mit Wasser mischbar.
+p	Hydrophob: schlecht mit Wasser mischbar.
+p	Essenziell: lebensnotwendig, muss mit der Nahrung aufgenommen werden.
+p	Bauprinzip der Nährstoffe.
+p	Fette, Vielfachzucker und Eiweiße entstehen durch Kondensation aus kleineren Molekülen und werden durch Hydrolyse wieder in diese zerlegt.
+h2	Aufgaben.

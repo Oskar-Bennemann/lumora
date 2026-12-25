@@ -1,0 +1,94 @@
+h2	Warum ein kurzer lateinischer Satz so viel sagt.
+p	Latein verpackt gern einen ganzen Gedanken in zwei oder drei Wörter. Aus urbe capta wird im Deutschen nachdem die Stadt erobert worden war. Zwei Wörter, sechs Wörter, dieselbe Aussage. Solche Ausdrücke heißen satzwertige Konstruktionen: Sie enthalten eine eigene Handlung und einen eigenen Handelnden wie ein Nebensatz, haben aber kein gebeugtes Verb.
+p	Wer sie nicht erkennt, übersetzt Wort für Wort und landet bei Unsinn. Wer sie erkennt, hat den Bauplan des Satzes.
+p	Am Ende kannst du.
+li	einen lateinischen Satz vom Prädikat aus in fester Reihenfolge erschließen.
+li	AcI und NcI unterscheiden und beide zeitlich richtig übersetzen.
+li	Participium coniunctum und Ablativus absolutus auseinanderhalten und passend wiedergeben.
+li	Gerundium und Gerundivum erkennen und übersetzen.
+li	ein Wörterbuch gezielt nutzen, statt die erste Bedeutung zu übernehmen.
+h2	In fünf Schritten vom Text zur Übersetzung.
+p	Bevor du das erste Wort übersetzt, sammelst du Hinweise. Das spart später Irrwege, weil du weißt, welche Bedeutung überhaupt in Frage kommt.
+li	Umfeld prüfen: Überschrift, Einleitung, Autor, Textsorte. Daraus entsteht eine Vermutung über den Inhalt.
+li	Oberfläche prüfen: Eigennamen, wiederkehrende Wörter, Sachfelder (zum Beispiel Krieg, Gericht, Liebe). Die Vermutung wird zur begründeten Hypothese.
+li	Satz gliedern: Zuerst das Prädikat suchen, dann das passende Subjekt, dann die Ergänzungen, die das Verb verlangt. Nebensätze und Konstruktionen einklammern.
+li	Arbeitsübersetzung: wörtlich, auch wenn es holpert.
+li	Endfassung: gutes Deutsch. Dabei prüfst du, ob die Hypothese noch stimmt.
+p	Der dritte Schritt ist der wichtigste. Das Prädikat steht im Zentrum, weil es bestimmt, was der Satz braucht: dare verlangt jemanden, der gibt, etwas, das gegeben wird, und jemanden, der es erhält. Diese Eigenschaft heißt Valenz. Weißt du, was das Verb verlangt, suchst du gezielt nach den passenden Kasus.
+p	Vom Prädikat aus.
+p	Cicero consul civibus periculum ostendit.
+li	Prädikat: ostendit (zeigt, zeigte). Wer zeigt wem was?
+li	Wer: Cicero, dazu consul als nähere Bestimmung.
+li	Wem: civibus (Dativ). Was: periculum (Akkusativ).
+p	Der Konsul Cicero zeigte den Bürgern die Gefahr.
+h3	Was einen Text zusammenhält.
+p	Einzelne Sätze werden durch Kohärenzmittel zum Text. Achte auf Konnektoren (nam denn, igitur also, autem aber, tamen dennoch), auf Pronomina (is, hic, ille) und auf Wiederaufnahmen durch andere Wörter für dieselbe Person. Auch die Tempora gliedern: In Erzählungen steht das Perfekt für die Handlungsschritte im Vordergrund, das Imperfekt für Zustände und Hintergrund. Diese Verteilung heißt Tempusrelief.
+h3	Das Wörterbuch richtig benutzen.
+li	Erst die Form bestimmen, dann nachschlagen. reliquisse findest du unter relinquere, relinquo, reliqui, relictum.
+li	Die Konstruktionsangabe lesen: petere mit Akkusativ heißt je nach Objekt bitten um, sich bewerben um, angreifen oder aufsuchen. consulatum petere ist also sich um das Konsulat bewerben.
+li	Die Bedeutung wählen, die zum Sachfeld passt, nicht die erste.
+h2	AcI und NcI: Aussagen in den Satz einbauen.
+p	Der AcI (accusativus cum infinitivo) steht nach Verben des Sagens, Meinens, Wissens und Wahrnehmens und nach Ausdrücken wie constat (es steht fest). Der Akkusativ ist das Subjekt der eingebauten Aussage, der Infinitiv ihr Prädikat. Im Deutschen wird daraus meist ein dass-Satz.
+p	Marcus amicum venire videt. Marcus sieht, dass der Freund kommt.
+p	Der Infinitiv sagt nicht, wann etwas absolut geschieht, sondern nur im Verhältnis zum Hauptverb. Deshalb ändert sich die deutsche Zeitform mit dem Hauptsatz.
+p	Weil hier jemand etwas behauptet, ist im Deutschen auch der Konjunktiv der indirekten Rede möglich: Cicero sagt, Catilina habe die Stadt verlassen. Damit hältst du Abstand zur fremden Meinung.
+p	Reflexivpronomen: se im AcI meint das Subjekt des Hauptsatzes. Catilina dicit se innocentem esse: Catilina sagt, dass er (Catilina selbst) unschuldig sei. Stünde eum, ginge es um einen anderen.
+h3	Der NcI: dieselbe Aussage im Passiv.
+p	Steht das Verb des Sagens im Passiv, wird aus dem Akkusativ ein Nominativ. Das ist der NcI (nominativus cum infinitivo).
+p	Dicunt Homerum caecum fuisse. Man sagt, dass Homer blind gewesen sei. (AcI).
+p	Homerus caecus fuisse dicitur. Homer soll blind gewesen sein. (NcI).
+p	Der Grund: Im Passiv wird das Objekt zum Subjekt. Homerus ist jetzt Subjekt von dicitur, und das Verb richtet sich nach ihm. Im Plural heißt es daher milites fugisse dicuntur. Auch das Prädikatsnomen caecus steht nun im Nominativ.
+p	AcI oder NcI.
+p	Aktives Verb des Sagens oder Meinens: Subjekt der Aussage im Akkusativ (AcI). Persönliches Passiv dieser Verben: Subjekt der Aussage im Nominativ (NcI). dicitur mit Infinitiv übersetzt man oft mit soll.
+p	Homer wird gesagt.
+p	Wer Homerus dicitur wörtlich überträgt, erhält kein deutsches Satzmuster. Das Deutsche braucht man sagt, dass …, angeblich oder soll. Dieses soll bedeutet ein Gerücht oder eine Überlieferung, keine Pflicht.
+h2	Partizipien: wer tut nebenbei was?
+p	Ein Partizip ist ein Verb, das sich wie ein Adjektiv verhält. Es richtet sich in Kasus, Numerus und Genus nach einem Bezugswort.
+p	Beim Participium coniunctum (PC) gehört das Partizip zu einem Wort, das im Satz schon eine Aufgabe hat.
+p	Milites ab hostibus circumventi fortiter pugnaverunt.
+p	circumventi gehört zu milites, dem Subjekt. Das Partizip lässt offen, wie beide Handlungen zusammenhängen. Du musst die Sinnrichtung aus dem Kontext erschließen.
+li	temporal: Als die Soldaten von den Feinden umzingelt worden waren, kämpften sie tapfer.
+li	konzessiv: Obwohl sie umzingelt waren, kämpften sie tapfer.
+li	kausal: Weil sie umzingelt waren, kämpften sie tapfer.
+p	Drei Wiedergaben stehen dir offen: Nebensatz (als, weil, obwohl, wenn), Beiordnung (Die Soldaten wurden umzingelt und kämpften trotzdem tapfer) oder ein Präpositionalausdruck (trotz der Umzingelung).
+p	Deponentien und Semideponentien.
+p	Deponentien haben passive Formen, aber aktive Bedeutung: hortari ermahnen, cohortatus nachdem er ermahnt hatte. Semideponentien tun das nur zur Hälfte. Bei audere, audeo, ausus sum (wagen), gaudere, gaudeo, gavisus sum (sich freuen) und solere, soleo, solitus sum (gewohnt sein) sind Präsens, Imperfekt und Futur aktiv gebildet, das Perfekt passiv. ausus est heißt also er hat gewagt.
+h2	Ablativus absolutus: ein eigener Satz im Ablativ.
+p	Beim Ablativus absolutus (Abl. abs.) hat die Nebenhandlung einen eigenen Handelnden, der im übrigen Satz nicht vorkommt. Beides steht im Ablativ und ist vom Rest losgelöst (absolutus).
+p	Coniuratione patefacta cives consulem laudaverunt.
+p	coniuratione kommt im Hauptsatz nicht mehr vor. Es ist das Subjekt der eingebauten Aussage, patefacta ihr Prädikat: Nachdem die Verschwörung aufgedeckt worden war, lobten die Bürger den Konsul. Oder mit Substantiv: Nach der Aufdeckung der Verschwörung.
+p	Mit PPA ist die Handlung gleichzeitig: Cicerone dicente omnes tacebant. Während Cicero sprach, schwiegen alle.
+p	Statt eines Partizips kann auch ein Substantiv stehen: Cicerone consule, wörtlich mit Cicero als Konsul, also unter dem Konsulat Ciceros. Das ist die nominale Form.
+p	PC oder Abl. abs.? Der Test.
+p	Frage: Hat das Bezugswort des Partizips eine Aufgabe im Hauptsatz?
+li	Catilina a senatu accusatus urbem reliquit. Bezugswort Catilina ist Subjekt des Hauptsatzes. Also PC: Als Catilina vom Senat angeklagt worden war, verließ er die Stadt.
+li	Catilina accusato senatus gaudebat. Catilina (Ablativ) hat im Hauptsatz keine Aufgabe. Also Abl. abs.: Als Catilina angeklagt worden war, freute sich der Senat.
+p	PC und Ablativus absolutus.
+p	Participium coniunctum: Das Bezugswort ist zugleich Satzglied des Hauptsatzes. Ablativus absolutus: Bezugswort und Partizip stehen im Ablativ und bilden eine eigene Aussage mit eigenem Subjekt.
+h2	Gerundium und Gerundivum: die nd-Formen.
+p	Erkennungszeichen ist -nd-. Die beiden Formen haben verschiedene Aufgaben.
+p	Das Gerundium ist ein gebeugter Infinitiv, also ein Substantiv aus einem Verb. Es ist aktiv und kommt nur im Singular vor.
+p	Das Gerundivum ist ein Adjektiv und richtet sich nach einem Substantiv. Zwei Verwendungen sind wichtig.
+li	Attributiv, ohne Notwendigkeit: consilium urbis delendae, der Plan, die Stadt zu zerstören. ad urbem defendendam, um die Stadt zu verteidigen. Wörtlich wäre es der Plan der zu zerstörenden Stadt. Gemeint ist der Plan zur Handlung.
+li	Prädikativ mit esse: Es drückt aus, was getan werden muss. Epistula legenda est. Der Brief muss gelesen werden. Mit non heißt es darf nicht: Amicus non deserendus est. Ein Freund darf nicht im Stich gelassen werden.
+p	Wer etwas tun muss, steht dabei im Dativ (dativus auctoris): Senatui consilium capiendum est. Wörtlich: Vom Senat muss ein Entschluss gefasst werden. Besser: Der Senat muss einen Entschluss fassen.
+p	nd-Formen.
+p	Gerundium: Substantiv, das Tun (ars dicendi). Gerundivum mit esse: muss getan werden, verneint darf nicht getan werden, der Handelnde steht im Dativ.
+h2	Alles zusammen an einem Text.
+p	Der folgende Übungstext ist selbst verfasst. Er greift die Ereignisse des Jahres 63 vor Christus auf, die auch in der Lektion Cicero vorkommen.
+p	De Catilina. Catilina, vir nobilis sed pravus, consulatum petiverat. A civibus non electus consilium rei publicae opprimendae cepit. Amicis noctu convocatis dixit se urbem incensurum esse. Cicero autem, consul vigilans, omnia comperisse dicitur. Senatu convocato orationem habuit, ut coniuratos terreret. Catilina verbis Ciceronis commotus nocte urbem reliquit. Tum Cicero civibus dixit coniuratos puniendos esse.
+p	Markiere zuerst in jedem Satz das Prädikat und klammere die Konstruktionen ein. Übersetze dann selbst und vergleiche.
+p	In Zeile 3 wird aus dem passiven amicis convocatis (nachdem die Freunde zusammengerufen worden waren) im Deutschen ein aktiver Satz. Das ist erlaubt, wenn klar ist, wer gehandelt hat. Gleichwertig heißt nicht wortgleich.
+h2	Das Wichtigste.
+p	Satzwertige Konstruktion: Ausdruck ohne gebeugtes Verb, der den Inhalt eines ganzen Satzes trägt.
+p	Valenz: Eigenschaft des Verbs, bestimmte Ergänzungen zu verlangen.
+p	AcI: Akkusativ mit Infinitiv nach Verben des Sagens, Meinens, Wahrnehmens; meist dass-Satz.
+p	NcI: Nominativ mit Infinitiv beim persönlichen Passiv dieser Verben; soll, scheint.
+p	Participium coniunctum: Partizip, dessen Bezugswort im Hauptsatz eine Aufgabe hat.
+p	Ablativus absolutus: losgelöste Aussage aus Substantiv und Partizip (oder zweitem Nomen) im Ablativ.
+p	Sinnrichtung: gedankliches Verhältnis zum Hauptsatz, zum Beispiel temporal, kausal, konzessiv.
+p	Gerundium: gebeugter Infinitiv, Verbalsubstantiv.
+p	Gerundivum: Verbaladjektiv; mit esse Ausdruck der Notwendigkeit.
+p	Dativus auctoris: Dativ der Person, die beim Gerundivum handeln muss.
+p	Tempusrelief: Verteilung von Vordergrund (Perfekt) und Hintergrund (Imperfekt).
+h2	Aufgaben.

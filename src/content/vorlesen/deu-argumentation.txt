@@ -1,0 +1,69 @@
+h2	Eine Meinung ist noch kein Argument.
+p	Die Bibliothek sollte am Sonntag öffnen. Das ist eine Forderung. Man kann nicken oder den Kopf schütteln, mehr nicht. Erst mit einem weil entsteht etwas, worüber man vernünftig streiten kann. Argumentieren heißt, einer strittigen Aussage Gründe zu geben, die auch jemanden überzeugen könnten, der anders denkt.
+p	Du brauchst das in der BLF, wenn du einen pragmatischen Text erörterst, und jedes Mal, wenn dich eine Rede, ein Kommentar oder eine Werbung von etwas überzeugen will.
+p	Am Ende kannst du.
+li	These, Begründung, Beleg und Folgerung in einem Text unterscheiden.
+li	Argumenttypen erkennen und ihre Stärke einschätzen.
+li	häufige Denkfehler und unfaire Tricks benennen.
+li	den Aufbau eines Textes in eigenen Worten wiedergeben.
+li	eine Argumentation nach klaren Kriterien beurteilen.
+h2	Wie ein Argument gebaut ist.
+p	Ein ausgeführtes Argument besteht meist aus vier Teilen.
+p	Dazwischen steckt oft etwas Unausgesprochenes, die Voraussetzung. Hier lautet sie: Eine öffentliche Einrichtung soll für möglichst viele erreichbar sein. Wer das bestreitet, den überzeugt auch die beste Begründung nicht. Beim Prüfen lohnt es sich deshalb, die Voraussetzung ans Licht zu holen.
+p	Beleg und Beispiel.
+p	Ein Beispiel veranschaulicht, es beweist nicht. Ein Beleg stützt eine Behauptung mit nachprüfbaren Tatsachen. Ein einzelner Fall reicht nie für eine allgemeine Aussage, kann aber eine allgemeine Aussage widerlegen.
+h2	Welche Arten von Argumenten es gibt.
+p	In guten Texten arbeiten mehrere Arten zusammen. Ein normatives Argument sagt, was wichtig ist. Ein Faktenargument zeigt, dass der Fall wirklich betroffen ist.
+h2	Woran Argumente scheitern.
+li	Voreilige Verallgemeinerung: Mein Nachbar ist trotz Bibliotheksausweis nie dort. Die Leute lesen eben nicht mehr. Ein Fall, eine Aussage über alle.
+li	Zirkelschluss: Sonntagsöffnung ist überflüssig, weil man sie nicht braucht. Die Begründung wiederholt die These.
+li	Zusammenhang statt Ursache: Seit es das neue Café gibt, kommen weniger Leser. Das Café schadet der Bibliothek. Dass zwei Dinge zeitlich zusammenfallen, sagt noch nicht, dass eines das andere verursacht.
+li	Falsches Entweder-oder: Entweder wir öffnen sonntags, oder wir können gleich ganz schließen. Dazwischen gibt es vieles.
+li	Strohmann: Man greift eine Position an, die niemand vertritt: Meine Gegner wollen, dass Kinder nie ein Buch sehen.
+li	Angriff auf die Person: Das sagt ausgerechnet jemand, der selbst kein Buch besitzt. Ob ein Grund stimmt, hängt nicht davon ab, wer ihn nennt.
+li	Dammbruch: Erst die Bibliothek, dann die Ämter, am Ende arbeiten alle sieben Tage. Eine Kette von Folgen wird behauptet, ohne dass ihre Glieder begründet werden.
+p	Ein schwaches Argument widerlegt die These nicht.
+p	Wer zeigt, dass ein Text schlecht begründet ist, hat noch nicht gezeigt, dass er unrecht hat. Für dieselbe These kann es bessere Gründe geben. Schreibe deshalb: Dieses Argument trägt nicht, nicht: Damit ist die These falsch.
+h2	Einen Text untersuchen.
+p	Lies den folgenden Kommentar zweimal. Beim ersten Mal suchst du die These, beim zweiten notierst du zu jedem Absatz, was er leistet.
+p	Sonntags geschlossen (Kommentar). Unsere Stadtbibliothek hat eine neue Tür. Sie öffnet sich von selbst, lautlos und breit genug für zwei Kinderwagen. Am Sonntag öffnet sie sich nicht. Dabei wäre der Sonntag der Tag, für den man eine Bibliothek erfinden müsste, wenn es sie nicht schon gäbe. Wer unter der Woche bis sechs arbeitet, kommt vor verschlossene Regale. Wer zu viert in drei Zimmern wohnt, sucht am Sonntag nichts so sehr wie einen Tisch, an dem es still ist. Und nirgendwo sonst in der Innenstadt darf man zwei Stunden sitzen, ohne etwas zu kaufen. Eine öffentliche Bibliothek wird von allen bezahlt. Also muss sie auch für alle da sein, nicht nur für die, deren Leben zufällig zu den Öffnungszeiten passt. Das Schwimmbad hat übrigens seit Jahren am Sonntag geöffnet, und niemand sieht darin den Untergang des Abendlandes. Was dem Körper recht ist, sollte dem Kopf billig sein. Der stärkste Einwand kommt von den Beschäftigten: Auch sie haben ein Recht auf ihr Wochenende. Das stimmt, und wer es beiseitewischt, macht es sich zu leicht. Aber niemand verlangt, dass immer dieselben arbeiten. Drei Stunden am Nachmittag, im Wechsel und mit einem freien Tag dafür, wären ein Anfang. Die neue Tür hat viel Geld gekostet. Es wäre schade, wenn sie nur gut aussähe.
+h3	Den Gedankengang wiedergeben.
+p	Eine Paraphrase gibt den Gedanken in eigenen Worten wieder. Sie kürzt, ohne zu verfälschen, und zeigt, wie die Schritte zusammenhängen. Verben machen die Funktion sichtbar: behauptet, begründet, vergleicht, räumt ein, schlägt vor.
+p	Wiedergabe des Aufbaus.
+p	Der Kommentar fordert, die Stadtbibliothek auch sonntags zu öffnen. Er beginnt mit einer Beobachtung zur neuen Tür, die gerade an diesem Tag verschlossen bleibe. Anschließend begründet er die Forderung mit dem Nutzen für Berufstätige und für Menschen, die zu Hause keine Ruhe fänden. Er stützt sie zusätzlich auf einen Grundsatz: Was alle bezahlten, müsse allen offenstehen. Ein Vergleich mit dem Schwimmbad soll zeigen, dass Sonntagsarbeit anderswo längst üblich sei. Den Einwand, die Beschäftigten brauchten ihr Wochenende, erkennt er an, entschärft ihn aber durch den Vorschlag wechselnder kurzer Dienste mit Freizeitausgleich. Zum Schluss greift er das Bild der Tür wieder auf.
+h3	Kriterien für ein begründetes Urteil.
+p	Ob eine Argumentation gut ist, entscheidest du nicht nach Gefühl, sondern mit Kriterien.
+p	Aus diesen Einzelurteilen entsteht ein Gesamturteil: Der Kommentar überzeugt durch anschauliche Fälle und einen fairen Umgang mit dem wichtigsten Einwand. Offen bleibt, ob die Nachfrage groß genug ist und wer die Dienste bezahlt.
+h3	Inhalt und Form zusammen sehen.
+p	Sprachliche Mittel sind in pragmatischen Texten kein Schmuck. Sie sollen die Zustimmung erleichtern. Frage deshalb: Unterstützt das Mittel ein Argument, oder ersetzt es eines?
+li	Der Satz Am Sonntag öffnet sie sich nicht (Zeile 2) ist nach der langen Beschreibung auffällig kurz. Der Kontrast unterstützt die These, denn er macht das Problem in einem Bild sichtbar.
+li	Untergang des Abendlandes (Zeile 12) ist eine ironische Übertreibung. Sie macht Gegner lächerlich, bevor sie etwas gesagt haben. Hier ersetzt die Form einen Grund.
+h2	Selbst überzeugend argumentieren.
+li	These genau fassen. Die Bibliothek sollte sonntags von 13 bis 16 Uhr öffnen lässt sich besser begründen als Die Bibliothek muss moderner werden.
+li	Voraussetzung prüfen. Teilt dein Gegenüber den Wert, auf den du dich stützt?
+li	Beispiel suchen, das wirklich passt. Es soll die Begründung zeigen, nicht nur das Thema.
+li	Stärksten Einwand auswählen. Wer nur schwache Einwände widerlegt, wirkt unsicher. Gib ihn fair wieder und sage dann, wie weit er trägt.
+li	Ordnen. Vom schwächeren zum stärkeren Argument, der Einwand davor oder dazwischen, das beste Argument am Schluss.
+p	Mit einem Einwand umgehen.
+p	Abwehren: Die Kosten sind doch egal. Damit überzeugt man niemanden.
+p	Einschränken: Zusätzliche Dienste kosten Geld. Dieser Einwand trifft aber vor allem eine Öffnung, die zur bisherigen Zeit hinzukommt. Verlegt man drei Stunden von einem schwach besuchten Vormittag auf den Sonntag, bleiben die Mehrkosten überschaubar.
+p	Die zweite Fassung nimmt den Einwand auf, grenzt seine Geltung ein und nennt eine Lösung.
+h3	Sprachliche Bausteine und ihre Kommas.
+p	Verknüpfungen zeigen, wie zwei Aussagen zusammenhängen. Dabei entscheiden Konjunktion und Adverb über Satzbau und Zeichensetzung.
+li	weil, da, obwohl, sodass, während leiten Nebensätze ein. Das Verb steht am Ende, ein Komma ist Pflicht: Die Nachfrage ist hoch, weil es kaum ruhige Orte gibt.
+li	denn, aber, sondern können Hauptsätze verbinden. Davor steht ein Komma: Die Nachfrage ist hoch, denn es gibt kaum ruhige Orte.
+li	deshalb, dennoch, allerdings, folglich sind Adverbien und zählen als Satzglied. Am Satzanfang folgt sofort das Verb und kein Komma: Es gibt kaum ruhige Orte. Deshalb ist die Nachfrage hoch.
+p	Wähle das Bindewort nach dem Sinn. Obwohl kündigt einen Widerspruch an, weil einen Grund. Wer beides verwechselt, sagt etwas Falsches.
+h2	Das Wichtigste.
+p	These: strittige Behauptung, für die argumentiert wird.
+p	Begründung: Aussage, die erklärt, warum die These gelten soll.
+p	Beleg: nachprüfbare Tatsache, die eine Begründung stützt.
+p	Voraussetzung: meist unausgesprochene Annahme, auf der ein Argument beruht.
+p	Normatives Argument: Argument, das sich auf Werte oder Regeln beruft.
+p	Analogisierendes Argument: Argument, das sich auf einen vergleichbaren Fall stützt.
+p	Zirkelschluss: Begründung, die das zu Beweisende schon voraussetzt.
+p	Strohmann: verzerrte Fassung der Gegenposition, die sich leicht angreifen lässt.
+p	Paraphrase: sinngemäße Wiedergabe in eigenen Worten.
+p	Argumentation beurteilen.
+p	Prüfe Relevanz, Vollständigkeit, Aufbau, Verständlichkeit, Nachprüfbarkeit und Fairness. Begründe jedes Urteil an einer Textstelle.
+h2	Aufgaben.

@@ -1,0 +1,95 @@
+h2	Eine junge Art auf einem alten Planeten.
+p	In Laetoli in Tansania liefen vor rund 3,7 Millionen Jahren mehrere Wesen über frische, feuchte Vulkanasche. Ihre Fußspuren blieben erhalten. Sie gingen auf zwei Beinen wie wir, hatten aber ein Gehirn, das kaum größer war als das eines Schimpansen.
+p	Das zeigt schon eine wichtige Erkenntnis: Der Mensch entstand nicht auf einen Schlag. Seine Merkmale erschienen nacheinander und in verschiedenen Linien. Wer die Vorgänge der Evolution kennt, kann auch die Geschichte des Menschen verstehen.
+p	Am Ende kannst du.
+li	wichtige Stationen des Lebens in die Erdzeitalter einordnen.
+li	Menschen und andere Menschenaffen in Bau und Verhalten vergleichen.
+li	wichtige Hominiden nach Merkmalen, Alter und Fundorten unterscheiden.
+li	das Zusammenwirken biologischer und kultureller Evolution erklären.
+li	biologisch begründen, warum es keine menschlichen Rassen gibt.
+h2	Leben im Lauf der Erdzeitalter.
+p	Die Erde ist etwa 4,6 Milliarden Jahre alt. Die Grenzen der Zeitalter hängen oft mit großen Veränderungen der Lebewelt zusammen.
+p	Am Ende des Erdaltertums und des Erdmittelalters starben in Massenaussterben sehr viele Arten aus. Vor 66 Millionen Jahren verschwanden die Dinosaurier mit Ausnahme der Vögel, ausgelöst vor allem durch einen Asteroideneinschlag. Frei gewordene Lebensräume konnten danach unter anderem Säugetiere besiedeln.
+p	Die Erdgeschichte als ein Jahr.
+p	Verkürzt man 4,6 Milliarden Jahre auf ein Jahr mit 525.600 Minuten, dann erscheint Homo sapiens vor etwa 300.000 Jahren an dieser Stelle.
+p	300 000 durch 4 600 000 000 mal 525 600 Minuten ungefähr 34 Minuten.
+p	Unsere Art gäbe es also erst seit etwa 23 Uhr 26 am 31. Dezember.
+h2	Wo der Mensch im System der Lebewesen steht.
+p	Zur Familie der Menschenaffen gehören heute Orang-Utans, Gorillas, Schimpansen, Bonobos und Menschen. Unsere nächsten lebenden Verwandten sind Schimpanse und Bonobo.
+p	Der Mensch stammt vom Schimpansen ab.
+p	Falsch. Mensch und Schimpanse haben gemeinsame Vorfahren, die vor ungefähr 6 bis 7 Millionen Jahren in Afrika lebten. Seitdem haben sich beide Linien weiterentwickelt. Der heutige Schimpanse ist so wenig unser Vorfahr, wie eine Cousine deine Großmutter ist.
+h3	Vergleich im Körperbau.
+p	Fast alle Unterschiede im Skelett hängen damit zusammen, dass der Mensch dauerhaft aufrecht auf zwei Beinen geht und ein großes Gehirn hat.
+p	Vergleicht man direkt einander entsprechende DNA-Abschnitte, unterscheiden sich Mensch und Schimpanse an nur etwa 1,2 % der Basen. Rechnet man eingefügte und verlorene Abschnitte mit, ist der Unterschied größer.
+h3	Vergleich im Verhalten.
+li	Lernen und Werkzeuge: Schimpansen angeln mit zurechtgemachten Stöckchen Termiten und knacken Nüsse mit Steinen. Verschiedene Gruppen haben verschiedene Techniken, die durch Lernen weitergegeben werden. Menschen stellen Werkzeuge mit Werkzeugen her, verbessern sie von Generation zu Generation und lehren gezielt.
+li	Kommunikation: Schimpansen verständigen sich mit Lauten, Mimik und Gesten. Die menschliche Sprache kombiniert Wörter nach Regeln und kann über Vergangenes, Zukünftiges und Erfundenes sprechen.
+li	Jagd: Schimpansen jagen mitunter gemeinsam kleinere Affen und teilen Fleisch. Menschen planen Jagden voraus und nutzen Waffen.
+li	Aggression: Bei Schimpansen gibt es Rangkämpfe und tödliche Auseinandersetzungen zwischen Gruppen, aber auch Versöhnung. Bonobos lösen Spannungen oft durch soziale und sexuelle Kontakte. Menschen sind ebenfalls zu Gewalt und zu ausgeprägter Zusammenarbeit fähig. Sie können Regeln vereinbaren und ihr Handeln moralisch beurteilen.
+p	Die Unterschiede sind groß, viele Grundlagen aber gemeinsam. Wie Verhalten und Lernen untersucht werden, zeigt Angepasstheit und Verhalten.
+h2	Vom Australopithecus zum Homo sapiens.
+p	Hominiden nennt man im Unterricht oft die Linie des Menschen seit der Trennung von der Schimpansenlinie. In der heutigen Fachsprache heißt diese Gruppe genauer Homininen, denn zu den Hominiden zählen auch die anderen Menschenaffen.
+p	Gehe die Zeitleiste durch und beantworte: Welches Merkmal war zuerst da, der aufrechte Gang oder das große Gehirn? Welche Arten lebten zeitweise gleichzeitig? Vergleiche dazu die angegebenen Zeiträume, denn jeder Punkt markiert nur eine Stelle und nicht die ganze Lebensdauer einer Art.
+p	Was die Zeitleiste zeigt: Der aufrechte Gang entstand Millionen Jahre vor dem großen Gehirn. Und mehrere Arten lebten zeitweise nebeneinander, zum Beispiel Homo habilis und Homo erectus oder Neandertaler und Homo sapiens.
+p	Warum sich Jahreszahlen ändern.
+p	Jeder neue Fund kann den bekannten Zeitraum einer Art erweitern. So stuft man einen 2,8 Millionen Jahre alten Kiefer aus Äthiopien bereits als frühe Form der Gattung Homo ein, und Schädelreste aus Südafrika, die etwa 2 Millionen Jahre alt sind, als Homo erectus. Auch die Einteilung in Arten ist manchmal umstritten. Die Angaben sind daher gerundete Werte.
+h3	Kein gerader Weg, sondern ein Busch.
+p	Ein Stammbaum ist ein Modell. Er fasst zusammen, was Fossilien und DNA derzeit nahelegen, und wird bei neuen Funden angepasst. Stark vereinfacht.
+p	Das bekannte Bild vom Affen, der sich in einer Reihe zum Menschen aufrichtet, ist falsch. Es gab viele Seitenzweige. Dass heute nur noch eine Menschenart lebt, ist eher eine Ausnahme.
+p	Neandertaler als dumpfe Vorfahren.
+p	Neandertaler stellten schwierige Werkzeuge her, versorgten Verletzte und bestatteten zumindest manche Tote. Sie sind auch nicht unsere Vorgängerart, sondern eine Schwestergruppe. Als Homo sapiens sich ausbreitete, bekamen beide gemeinsame Kinder. Deshalb stammen bei den meisten Menschen, deren Vorfahren außerhalb Afrikas lebten, etwa 1 bis 2 % der DNA von Neandertalern.
+h3	Die Ausbreitung über die Erde.
+p	Homo erectus lebte vor etwa 1,8 Millionen Jahren schon in Georgien. Homo sapiens entstand in Afrika. Nach ersten Vorstößen verließen vor ungefähr 50.000 bis 70.000 Jahren Gruppen den Kontinent, von denen der größte Teil der heutigen Menschen außerhalb Afrikas abstammt. Sie erreichten Australien vor mindestens etwa 50.000, Europa vor etwa 45.000 und Amerika vor mindestens etwa 15.000 Jahren.
+p	Zwei Arten von Belegen passen zusammen: Die ältesten Fossilien von Homo sapiens stammen aus Afrika, und die genetische Vielfalt ist dort am größten.
+h2	Warum der aufrechte Gang ein Vorteil war.
+p	Vor etwa 8 bis 2 Millionen Jahren wurde das Klima in Ostafrika insgesamt trockener und wechselhafter. Geschlossene Wälder gingen zurück, es entstanden Mischgebiete aus Bäumen und Grasland, später ausgedehnte Savannen. Die Selektionsbedingungen änderten sich.
+p	Für den aufrechten Gang werden mehrere Vorteile diskutiert, die sich nicht ausschließen.
+li	weniger Energieverbrauch beim Gehen über weite Strecken zwischen den Baumgruppen.
+li	freie Hände zum Tragen von Nahrung und Kindern.
+li	weniger Aufheizung, weil die Mittagssonne eine kleinere Fläche trifft.
+li	besserer Überblick im hohen Gras.
+p	Die ersten Zweibeiner lebten noch in teilweise bewaldeter Umgebung. Die Savanne allein erklärt den Anfang also nicht. Es war auch keine Absicht: Unter vielen Varianten hatten diejenigen mehr Nachkommen, die unter diesen Bedingungen besser zurechtkamen.
+p	Der Umbau hat bis heute Nachteile. Bandscheiben und Knie werden stark belastet. Ein zum Gehen geeignetes Becken und der große Kopf des Kindes machen Geburten beim Menschen schwieriger als bei Schimpansen.
+h2	Biologische und kulturelle Evolution verstärken einander.
+p	Biologische Evolution verändert Allele über Generationen. Kulturelle Evolution ist die Weitergabe und Veränderung von Wissen, Fähigkeiten und Regeln durch Lernen.
+p	Beide beeinflussen sich gegenseitig.
+li	Werkzeug und Jagd: Freie Hände ermöglichten den Gebrauch von Werkzeugen. Mit scharfen Steinen ließ sich Fleisch von Kadavern schneiden und Knochenmark gewinnen. Später kamen Waffen und gemeinsame Jagd hinzu. Rund 300.000 Jahre alte hölzerne Speere aus Schöningen in Niedersachsen zeugen davon.
+li	Feuer und Nahrung: Frühmenschen nutzten Feuer wahrscheinlich schon vor rund einer Million Jahren zeitweise, regelmäßig ab etwa 400.000 Jahren. Gekochtes ist leichter zu kauen und zu verdauen und liefert mehr nutzbare Energie. Feuer wärmt, schützt und verlängert den Tag, um beisammen zu sein.
+li	Gehirn: Es verbraucht beim heutigen Menschen in Ruhe etwa 20 % der Energie bei nur rund 2 % der Körpermasse. Energiereiche Nahrung machte ein großes Gehirn eher bezahlbar. Dieses ermöglichte bessere Werkzeuge und Zusammenarbeit, was wiederum mehr Nahrung brachte.
+li	Lange Kindheit: Menschenkinder werden unreif geboren und lange versorgt. Das kostet viel, gibt aber Zeit zum Lernen.
+li	Von der Jagd zum Feldbau: Vor rund 11.000 bis 12.000 Jahren begannen Menschen im Nahen Osten, Getreide anzubauen und Tiere zu halten, später unabhängig davon auch in anderen Regionen. Es entstanden Vorräte, feste Siedlungen und Berufe. Nachteile waren einseitigere Kost und mehr Infektionskrankheiten.
+p	Kultur verändert Gene: Milch trinken.
+p	Ursprünglich bildeten Menschen nur als Kleinkinder viel Laktase, das Enzym zum Verdauen von Milchzucker. Mit der Milchviehhaltung (kulturell) wurde ein Allel vorteilhaft, durch das Laktase lebenslang gebildet wird. Es breitete sich in mehreren Hirtenkulturen durch Selektion stark aus (biologisch). In vielen Teilen der Welt vertragen die meisten Erwachsenen bis heute wenig Milchzucker. Das ist der ursprüngliche Zustand und keine Krankheit.
+p	Doppelte Evolution.
+p	Biologische Evolution gibt Allele weiter, kulturelle Evolution Gelerntes. Beim Menschen wirken beide zusammen, die kulturelle verläuft viel schneller.
+h2	Sozialverhalten zwischen Biologie und Kultur.
+p	Menschen sind auf Gemeinschaft angewiesen. Biologische Grundlagen und kulturelle Prägung wirken dabei zusammen.
+li	Kommunikation: Grundlegende Gesichtsausdrücke wie Lächeln werden in sehr vielen Kulturen verstanden. Sprache, viele Gesten und Höflichkeitsregeln sind gelernt.
+li	Rollenverhalten: Welche Aufgaben Frauen und Männer übernehmen, unterscheidet sich stark zwischen Kulturen und Zeiten. Auch wenn es biologische Unterschiede gibt, folgt daraus nicht, wie Menschen leben sollen.
+li	Sexualität: Sie dient beim Menschen nicht nur der Fortpflanzung, sondern auch Bindung und Nähe. Sexuelle Orientierungen sind vielfältig. Maßstab des Umgangs sind Einvernehmen und Respekt.
+li	Medien und Werbung: Werbung nutzt Signale, auf die viele Menschen schnell reagieren, etwa Gesichter, Kindchenschema oder die Zugehörigkeit zu einer Gruppe. Wer das erkennt, kann bewusster entscheiden.
+li	Mode: Sie zeigt Gruppenzugehörigkeit, Rang oder Eigenständigkeit. Was als schön gilt, ist stark kulturell geprägt und ändert sich schnell.
+p	Das ist natürlich, also ist es richtig.
+p	Aus einer biologischen Beschreibung folgt keine Wertung. Dass Aggression bei vielen Primaten vorkommt, rechtfertigt keine Gewalt. Menschen können ihr Verhalten überdenken und Regeln ändern.
+h2	Eine Menschheit: Vielfalt ohne Rassen.
+p	Als sich Homo sapiens über die Erde ausbreitete, lebten Gruppen lange weit voneinander entfernt. Durch diese geografische Isolation, unterschiedliche Selektion und Zufall entstanden regionale Unterschiede. Die Trennung war aber nie vollständig und dauerte entwicklungsgeschichtlich nur kurz. Immer wieder wanderten Menschen und hatten gemeinsame Nachkommen. Alle heutigen Menschen gehören deshalb zu einer Art und sind genetisch sehr ähnlich.
+p	Hautfarbe als Beispiel: In Gebieten mit starker UV-Strahlung ist viel Melanin vorteilhaft. Es schützt die Haut und das für die Schwangerschaft wichtige Vitamin Folat. In Gebieten mit wenig UV-Strahlung kann der Körper mit heller Haut leichter Vitamin D bilden. Hautfarben gehen weltweit fließend ineinander über. An ihnen sind nur vergleichsweise wenige Gene beteiligt. Sie sagen nichts über andere Eigenschaften wie Begabung oder Charakter.
+p	Warum die Biologie den Begriff Rasse für Menschen ablehnt.
+li	Zwei beliebige Menschen stimmen in ihrer DNA-Folge zu ungefähr 99,9 % überein.
+li	Der weitaus größte Teil der genetischen Unterschiede, rund 85 bis 90 %, besteht zwischen Menschen innerhalb derselben Bevölkerungsgruppe, nur ein kleiner Teil zwischen Gruppen.
+li	Merkmale verändern sich allmählich über die Kontinente. Es gibt keine natürlichen Grenzen, und verschiedene Merkmale ergeben verschiedene Einteilungen.
+p	Die Einteilung in Rassen war nicht das Ergebnis neutraler Forschung. Sie diente dazu, Kolonialismus, Sklaverei und die Verbrechen des Nationalsozialismus zu rechtfertigen. Rassismus erzeugte die Vorstellung von Rassen, nicht umgekehrt.
+p	Die gleiche Würde aller Menschen hängt nicht von genetischer Ähnlichkeit ab. Sie ist ein Grundsatz des Humanismus und steht in Artikel 1 des Grundgesetzes. Die Biologie kann aber zeigen, dass rassistische Behauptungen auch sachlich falsch sind.
+p	Einheit und Vielfalt.
+p	Alle heutigen Menschen gehören zu einer Art mit gemeinsamem Ursprung in Afrika. Genetische Unterschiede bestehen überwiegend innerhalb von Bevölkerungsgruppen. Menschliche Rassen gibt es biologisch nicht.
+h2	Das Wichtigste.
+p	Primaten: Säugetierordnung, zu der Lemuren, Affen und Menschen gehören.
+p	Hominiden: Familie der Menschenaffen einschließlich des Menschen, im Unterricht oft nur für die Linie des Menschen verwendet.
+p	Homininen: Arten auf der Linie zum Menschen nach der Trennung von den Schimpansen.
+p	Hinterhauptsloch: Öffnung der Schädelunterseite, durch die das Rückenmark verläuft.
+p	Australopithecinen: frühe, aufrecht gehende Homininen Afrikas mit kleinem Gehirn.
+p	Kulturelle Evolution: Weitergabe und Veränderung von Wissen und Fähigkeiten durch Lernen.
+p	Laktase: Enzym, das Milchzucker spaltet.
+p	Reihenfolge wichtiger Schritte.
+p	Zuerst der aufrechte Gang, dann Steinwerkzeuge, danach die starke Zunahme des Gehirnvolumens, spät Ackerbau und Schrift.
+h2	Aufgaben.

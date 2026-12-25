@@ -1,0 +1,110 @@
+h2	Zwei Arten zu wachsen.
+p	Auf einem Sparbuch liegen 200 €. Bekommst du jedes Jahr 10 € geschenkt, wächst der Betrag anders, als wenn du jedes Jahr 5 % Zinsen auf das gesamte Guthaben erhältst. Am Anfang merkt man fast nichts davon, denn 5 % von 200 € sind ebenfalls 10 €. Nach vielen Jahren ist der Unterschied riesig.
+p	Dasselbe Muster steckt in Bakterienkulturen, Bevölkerungszahlen, Medikamenten im Blut und radioaktiven Stoffen. Wer es erkennt, kann aus wenigen Angaben Vorhersagen berechnen und beurteilen, wie weit man ihnen trauen darf.
+p	Am Ende kannst du.
+li	an einer Tabelle erkennen, ob ein Vorgang linear oder exponentiell verläuft.
+li	einen Wachstumsvorgang rekursiv und explizit beschreiben.
+li	Eigenschaften von Exponentialfunktionen nennen und den Einfluss von Parametern erklären.
+li	beschränktes Wachstum mit einer Sättigungsgrenze beschreiben.
+li	mit einer exponentiellen Regression aus Messwerten eine Funktion gewinnen und ihre Grenzen beurteilen.
+h2	Gleiche Differenz oder gleicher Quotient.
+p	Hier sind beide Sparmodelle nebeneinander (gerundet auf Cent).
+p	In der ersten Zeile ist die Differenz benachbarter Werte immer 10. Das ist lineares Wachstum.
+p	In der zweiten Zeile werden die Differenzen größer: 10; 10,50; 11,03; … Gleich bleibt dort der Quotient: 210 durch 200 gleich 220,50 durch 210 gleich 1,05. Das ist exponentielles Wachstum. Der Grund: Der Zuwachs ist immer derselbe Anteil vom aktuellen Bestand. Ist der Bestand größer, wird also auch der Zuwachs größer.
+p	Die Zahl 1,05 heißt Wachstumsfaktor a. Man erhält sie aus dem Prozentsatz: Nach einem Jahr sind noch alle 100 % da und 5 % kommen hinzu, zusammen 105 % gleich 1,05.
+p	Linear oder exponentiell.
+p	Bei gleichen Zeitschritten gilt: Gleiche Differenz bedeutet lineares Wachstum, gleicher Quotient bedeutet exponentielles Wachstum.
+p	Prozentsatz statt Faktor eingesetzt.
+p	Bei 4 % Zunahme mit a gleich 0,04 zu rechnen, lässt den Bestand auf 4 % schrumpfen. Mit a gleich 1,4 wären es 40 % Zunahme. Richtig ist a gleich 1,04.
+p	Prozentrechnung wiederholst du in Rechnen, Brüche, Prozente.
+h2	Rekursiv oder explizit beschreiben.
+p	Es gibt zwei Wege, denselben Vorgang aufzuschreiben.
+p	Rekursiv heißt: Man gibt den Startwert an und sagt, wie aus einem Wert der nächste entsteht. B(n) ist der Bestand nach n Schritten.
+li	linear: B(n plus 1) gleich B(n) plus d, im Beispiel B(0) gleich 200 und B(n plus 1) gleich B(n) plus 10.
+li	exponentiell: B(n plus 1) gleich a mal B(n), im Beispiel B(0) gleich 200 und B(n plus 1) gleich 1,05 mal B(n).
+p	Explizit heißt: Man berechnet B(n) direkt aus n, ohne die Zwischenwerte. Die explizite Form folgt aus der rekursiven. Nach einem Schritt ist mit a einmal multipliziert worden, nach zwei Schritten zweimal, nach n Schritten n -mal.
+p	B(1) gleich a mal B(0), B(2) gleich a mal a mal B(0) gleich a Quadrat mal B(0), und so weiter, B(n) gleich B(0) mal a hoch n.
+p	Lineares und exponentielles Wachstum.
+p	linear: B(n) gleich B(0) plus d mal n exponentiell: B(n) gleich B(0) mal a hoch n.
+p	B(0) ist der Anfangswert, n die Zahl der Zeitschritte, d die Änderung pro Schritt, a der Wachstumsfaktor pro Schritt (a größer als 0, a ungleich 1). n und a müssen zum selben Zeitschritt gehören.
+p	Die rekursive Form passt gut zu einer Tabellenkalkulation, weil jede Zelle auf die Zelle darüber zugreift. Die explizite Form ist besser, wenn man nur einen fernen Wert braucht oder auch Zwischenzeiten wie 2,5 Jahre einsetzen will.
+h2	Die Exponentialfunktion und ihre Eigenschaften.
+p	Lässt man für den Exponenten alle reellen Zahlen zu, entsteht aus dem Wachstum eine Funktion.
+p	Eine Funktion mit f(x) gleich a hoch x und a größer als 0, a ungleich 1 heißt Exponentialfunktion zur Basis a. Die Variable steht im Exponenten. Das unterscheidet sie von der Potenzfunktion x Quadrat, bei der die Variable in der Basis steht.
+p	Aus der Tabelle und den Potenzgesetzen folgen die Eigenschaften.
+li	Definitionsbereich ist R, Wertebereich sind alle positiven reellen Zahlen. Eine positive Basis hoch irgendeine Zahl bleibt positiv. Es gibt daher keine Nullstellen.
+li	Alle Graphen gehen durch (0 mid 1), denn a hoch 0 gleich 1, und durch (1 mid a).
+li	Für a größer als 1 ist die Funktion streng monoton wachsend, für 0 kleiner als a kleiner als 1 streng monoton fallend.
+li	Die x-Achse ist Asymptote: Für a größer als 1 kommt der Graph ihr nach links beliebig nahe, für 0 kleiner als a kleiner als 1 nach rechts.
+li	Die Graphen von a hoch x und (1 durch a) hoch x sind Spiegelbilder an der y-Achse, denn (1 durch a) hoch x gleich a hoch minus x.
+p	Häufige Basen sind ein halb (Halbierung), 2 (Verdopplung), 10 (Stellenwerte) und die eulersche Zahl e ungefähr 2,71828. Sie ist irrational wie Pi. Für die Funktion e hoch x gilt alles, was für andere Basen über 1 gilt. Ihr Graph liegt für x größer als 0 zwischen denen von 2 hoch x und 3 hoch x.
+p	Exponentialfunktion mit Potenzfunktion verwechselt.
+p	2 hoch x und x Quadrat stimmen zwar bei x gleich 2 und x gleich 4 überein, verlaufen aber völlig verschieden. x Quadrat ist symmetrisch zur y-Achse und hat eine Nullstelle, 2 hoch x nicht. Für große x wächst 2 hoch x viel schneller: 2 hoch 20 gleich 1 048 576, aber 20 Quadrat gleich 400.
+h2	Was Parameter mit dem Graphen machen.
+p	Das Modell zeigt f(x) gleich c mal 2 hoch d mal x plus e plus g und gestrichelt die Grundfunktion 2 hoch x. Verändere immer nur einen Regler und stelle ihn danach zurück. Beobachte dabei, wo der Graph die y-Achse schneidet und wo die Asymptote liegt.
+li	Wähle c gleich 3, dann c gleich minus 1.
+li	Wähle g gleich minus 2. Hat die Funktion jetzt eine Nullstelle?
+li	Wähle e gleich 1. Vergleiche danach mit e gleich 0 und c gleich 2.
+li	Wähle d gleich 2, dann d gleich minus 1.
+p	Warum verschiebt f(x plus c) nach links? Der Funktionswert, den f an der Stelle 3 hat, wird bei f(x plus 1) schon bei x gleich 2 erreicht. Alles geschieht um 1 früher.
+p	Bei Exponentialfunktionen gibt es zwei Besonderheiten, beide folgen aus den Potenzgesetzen.
+li	2 hoch x plus 1 gleich 2 hoch 1 mal 2 hoch x gleich 2 mal 2 hoch x. Eine Verschiebung in x-Richtung lässt sich also auch als Streckung in y-Richtung lesen.
+li	2 hoch 3x gleich (2 hoch drei) hoch x gleich 8 hoch x. Eine Stauchung in x-Richtung ist dasselbe wie eine neue Basis.
+p	Einen Funktionsterm aus zwei Punkten bestimmen.
+p	Der Graph von f(x) gleich c mal a hoch x geht durch P(0 mid 3) und Q(2 mid 12).
+p	Aus P folgt c mal a hoch 0 gleich c gleich 3. Aus Q folgt 3 mal a Quadrat gleich 12, also a Quadrat gleich 4. Weil die Basis positiv sein muss, ist a gleich 2. Damit gilt f(x) gleich 3 mal 2 hoch x.
+p	Probe: f(2) gleich 3 mal 4 gleich 12.
+h2	Verdopplungszeit und Halbwertszeit.
+p	Bei exponentiellem Wachstum dauert eine Verdopplung immer gleich lang, egal bei welchem Bestand man anfängt. Denn B(0) mal a hoch n gleich 2 mal B(0) führt nach dem Teilen durch B(0) auf a hoch n gleich 2, und darin kommt der Anfangswert nicht mehr vor. Diese Zeit heißt Verdopplungszeit. Bei exponentiellem Zerfall gibt es entsprechend die Halbwertszeit, die Lösung von a hoch n gleich ein halb.
+p	Rechnen mit der Halbwertszeit.
+p	B(t) gleich B(0) mal (ein halb) hoch t durch T.
+p	T ist die Halbwertszeit, t die vergangene Zeit in derselben Einheit. Der Exponent t durch T zählt, wie viele Halbwertszeiten vergangen sind. Bei einer Verdopplungszeit steht 2 statt ein halb.
+p	Iod-131.
+p	Iod-131 hat eine Halbwertszeit von rund 8 Tagen. Eine Probe hat zu Beginn die Aktivität 200 Megabecquerel (Megabecquerel). Wie groß ist sie nach 20 Tagen?
+p	B(20) gleich 200 mal 0,5 hoch 20 durch 8 gleich 200 mal 0,5 hoch 2,5 ungefähr 35,4.
+p	Es sind noch rund 35,4 Megabecquerel. Kontrolle: Nach 16 Tagen sind es 50 Megabecquerel, nach 24 Tagen 25 Megabecquerel. Das Ergebnis liegt dazwischen.
+p	Der Faktor für einen Tag ist 0,5 hoch 1 durch 8 ungefähr 0,917. Die Aktivität nimmt täglich um rund 8,3 % ab.
+p	Gleichungen wie 1,05 hoch n gleich 2, bei denen die Unbekannte im Exponenten steht, löst du hier auf drei Wegen: im Kopf, wenn sich beide Seiten als Potenz derselben Basis schreiben lassen (2 hoch x gleich 32 gleich 2 hoch 5, also x gleich 5), durch systematisches Probieren mit einer Wertetabelle oder grafisch beziehungsweise mit dem Gleichungslöser deines digitalen Hilfsmittels. In Sachsen heißt dieses Hilfsmittel MMS (modulares Mathematiksystem). Den rechnerischen Weg über Logarithmen lernst du in Umkehrfunktion und Logarithmus.
+h2	Wachstum mit einer Grenze.
+p	Kein Bestand wächst für immer exponentiell. Futter, Platz oder Temperatur setzen eine Grenze. Nähert sich ein Bestand einer solchen Sättigungsgrenze S, spricht man von beschränktem Wachstum.
+p	Eine Limonade kommt mit 5 Grad Celsius aus dem Kühlschrank in einen 25 Grad Celsius warmen Raum. Der Temperaturunterschied zum Raum beträgt anfangs 20 Grad und nimmt alle 10 Minuten um 20 % ab. Die Limonade wird also schnell wärmer, solange der Unterschied groß ist, und immer langsamer, je näher sie der Raumtemperatur kommt.
+p	Rekursiv: In jedem Schritt kommt ein fester Anteil k des noch fehlenden Restes S minus B(n) hinzu.
+p	B(n plus 1) gleich B(n) plus k mal (S minus B(n)).
+p	Hier ist S gleich 25 und k gleich 0,2. Kontrolle: B(1) gleich 5 plus 0,2 mal 20 gleich 9.
+p	Explizit: Betrachte nur den Rest R(n) gleich S minus B(n). Kommt der Anteil k davon zum Bestand hinzu, bleibt vom Rest der Anteil 1 minus k übrig.
+p	R(n plus 1) gleich S minus B(n plus 1) gleich S minus B(n) minus k mal (S minus B(n)) gleich (1 minus k) mal R(n).
+p	Der Rest zerfällt also exponentiell, R(n) gleich R(0) mal (1 minus k) hoch n. Setzt man B(n) gleich S minus R(n) ein, erhält man die explizite Form.
+p	Beschränktes Wachstum.
+p	B(n plus 1) gleich B(n) plus k mal (S minus B(n)) B(n) gleich S minus (S minus B(0)) mal (1 minus k) hoch n.
+p	S ist die Sättigungsgrenze, k mit 0 kleiner als k kleiner als 1 der Anteil des Restes, der pro Schritt hinzukommt. Liegt B(0) über S, beschreibt dieselbe Formel eine Abnahme bis zur Grenze, zum Beispiel das Abkühlen von Kaffee.
+p	Für die Limonade gilt B(n) gleich 25 minus 20 mal 0,8 hoch n. Der Graph ist eine gespiegelte und verschobene Exponentialfunktion mit der Asymptote y gleich 25.
+p	Logistisches Wachstum.
+p	Viele Populationen wachsen anfangs fast exponentiell und werden erst später gebremst. Dafür gibt es ein Modell, bei dem der Zuwachs zum Bestand und zum freien Rest proportional ist: B(n plus 1) gleich B(n) plus k mal B(n) mal (S minus B(n)). Mit B(0) gleich 20, S gleich 800 und k gleich 0,001 erhält man gerundet 20, 36, 63, 109, 185, 298, 448, 605, 723, 779, … Der Graph hat die Form eines langgestreckten S. Der Lehrplan nennt es als Beispiel für beschränktes Wachstum, ausführlich ist es ein Wahlthema.
+h2	Aus Messwerten eine Funktion machen.
+p	Messwerte liegen nie genau auf einem Graphen. Eine Regression sucht diejenige Funktion eines gewählten Typs, die insgesamt am wenigsten von den Messpunkten abweicht. Bei der exponentiellen Regression liefert das MMS die Zahlen c und a für y gleich c mal a hoch x.
+p	Zerfall von Schaum.
+p	In einem Glas wird die Schaumhöhe eines Malzgetränks gemessen (erfundene, aber typische Werte).
+p	1. Typ prüfen: Die Quotienten benachbarter Werte sind 0,84; 0,83; 0,85; 0,83; 0,85. Sie sind fast gleich, also passt ein exponentielles Modell.
+p	2. Regression: Zeiten und Höhen als zwei Listen eingeben, exponentielle Regression wählen. Ergebnis: y ungefähr 12,0 mal 0,839 hoch x.
+p	3. Deuten: Zu Beginn sind es rund 12 Zentimeter. Pro Minute nimmt die Höhe um etwa 16 % ab.
+p	4. Prüfen: Punkte und Graph gemeinsam anzeigen. Für x gleich 3 liefert die ungerundete Funktion 7,08 Zentimeter, gemessen wurden 7,1 Zentimeter.
+p	5. Vorhersagen: Nach 10 Minuten ergibt sich ungefähr 12,0 mal 0,839 hoch 10 ungefähr 2,1 Zentimeter.
+p	Eine Vorhersage innerhalb des gemessenen Zeitraums ist meist zuverlässig. Außerhalb davon ist sie nur so gut wie die Annahme, dass sich nichts Wesentliches ändert.
+p	Wo das Modell an Grenzen stößt.
+p	Modelle zur Weltbevölkerung, zum Energieverbrauch oder zur Verbreitung einer Krankheit rechnen oft über kurze Zeit exponentiell. Über lange Zeit ändern sich die Bedingungen: Geburtenraten sinken, Rohstoffe werden knapp, Menschen werden immun. Deshalb gehört zu jeder Vorhersage die Angabe, welche Annahme dahintersteckt. Mehr dazu in Bevölkerung.
+h2	Das Wichtigste.
+p	Lineares Wachstum: Änderung um denselben Betrag pro Zeitschritt.
+p	Exponentielles Wachstum: Änderung um denselben Faktor pro Zeitschritt.
+p	Wachstumsfaktor: Zahl, mit der der Bestand pro Schritt multipliziert wird, bei p % Zunahme 1 plus p/100.
+p	Rekursive Beschreibung: Startwert und Regel, wie ein Wert aus dem vorigen entsteht.
+p	Explizite Beschreibung: Term, der den Wert direkt aus der Zahl der Schritte berechnet.
+p	Halbwertszeit: Zeit, in der ein exponentiell zerfallender Bestand auf die Hälfte sinkt.
+p	Asymptote: Gerade, der sich ein Graph beliebig nähert.
+p	Sättigungsgrenze: Wert, dem sich ein beschränkt wachsender Bestand nähert.
+p	Regression: Verfahren, das zu Messwerten die am besten passende Funktion eines Typs bestimmt.
+p	Eigenschaften von a hoch x.
+p	f(x) gleich a hoch x hat den Definitionsbereich R, nur positive Werte, keine Nullstelle und die x-Achse als Asymptote. Der Graph geht durch (0 mid 1) und (1 mid a).
+p	Drei Wachstumsarten.
+p	Linear: gleicher Zuwachs. Exponentiell: Zuwachs proportional zum Bestand. Beschränkt: Zuwachs proportional zum Rest bis zur Grenze.
+h2	Aufgaben.
+p	Aufgaben mit dem Zusatz ohne Hilfsmittel entsprechen dem Stil von Teil A der BLF. Dort sind weder MMS noch Formelsammlung erlaubt.

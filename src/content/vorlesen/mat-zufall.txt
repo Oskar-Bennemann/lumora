@@ -1,0 +1,107 @@
+h2	Was auf lange Sicht herauskommt.
+p	Auf dem Schulfest dreht man für 2 € ein Glücksrad. Manche gewinnen 8 €, viele gehen leer aus. Ob die nächste Person gewinnt, kann niemand vorhersagen. Wie viel der Stand nach 500 Spielen ungefähr eingenommen hat, dagegen recht gut.
+p	Genau diese Verbindung ist das Thema: Der einzelne Ausgang ist zufällig, die Verteilung vieler Ausgänge folgt Regeln. Mit ihnen beurteilt man Glücksspiele, Versicherungen und Aussagen wie 70 % Regenwahrscheinlichkeit.
+p	Am Ende kannst du.
+li	zu einem Zufallsversuch eine Zufallsgröße und ihre Wahrscheinlichkeitsverteilung aufstellen.
+li	Wahrscheinlichkeiten für genau, mindestens und höchstens berechnen.
+li	Erwartungswert, Varianz und Standardabweichung berechnen und deuten.
+li	entscheiden, ob ein Spiel fair ist, und Aussagen über Zufall prüfen.
+p	BLF 2027.
+p	Dieser Lernbereich gehört zum verbindlichen Stoff der Klasse 10, ist aber von der BLF Mathematik im Schuljahr 2026 27 ausgenommen. Für Klassenarbeiten und die Oberstufe brauchst du ihn trotzdem. Das Grundwissen zu Wahrscheinlichkeiten aus den früheren Klassen kann in der BLF vorkommen: Daten und Zufall.
+h2	Vom Ergebnis zur Zahl.
+p	Bei einem Zufallsversuch interessiert oft nicht das genaue Ergebnis, sondern eine Zahl, die dazugehört: der Gewinn, die Anzahl der Treffer, die Augensumme. Eine Zufallsgröße X ordnet jedem Ergebnis eines Zufallsversuchs eine reelle Zahl zu.
+p	Wirft man drei Münzen und zählt die Wappen, dann ist X die Anzahl der Wappen. Zu den Ergebnissen WZZ, ZWZ und ZZW gehört jeweils derselbe Wert X gleich 1. Kann X nur einzelne, abzählbare Werte annehmen, heißt die Zufallsgröße diskret. Die Körpergröße einer zufällig gewählten Person ist dagegen nicht diskret, denn zwischen zwei Größen sind beliebig viele weitere möglich.
+p	Die Wahrscheinlichkeitsverteilung gibt zu jedem Wert x i an, mit welcher Wahrscheinlichkeit P(X gleich x i) er auftritt.
+p	Drei Münzen.
+p	Es gibt 2 mal 2 mal 2 gleich 8 gleich wahrscheinliche Ergebnisse. Man zählt, wie viele zu jedem Wert gehören.
+p	Die Summe ist 1 durch 8 plus 3 durch 8 plus 3 durch 8 plus 1 durch 8 gleich 1.
+p	Kontrolle jeder Verteilung.
+p	Die Wahrscheinlichkeiten aller Werte einer Zufallsgröße ergeben zusammen 1.
+h3	So stellst du eine Verteilung auf.
+li	Alle Werte notieren, die X annehmen kann.
+li	Zu jedem Wert die passenden Ergebnisse suchen.
+li	Ihre Wahrscheinlichkeiten berechnen, entweder durch Abzählen (wenn alle Ergebnisse gleich wahrscheinlich sind) oder mit den Pfadregeln.
+li	Prüfen, ob die Summe 1 ist.
+p	Zur Erinnerung die beiden Pfadregeln am Baumdiagramm: Längs eines Pfades wird multipliziert. Gehören mehrere Pfade zu einem Ereignis, werden ihre Wahrscheinlichkeiten addiert.
+p	Kugeln ziehen ohne Zurücklegen.
+p	In einer Urne liegen 4 rote und 6 blaue Kugeln. Man zieht nacheinander 3 Kugeln, ohne sie zurückzulegen. X ist die Anzahl der roten.
+p	P(X gleich 0) gleich 6 durch 10 mal 5 durch 9 mal 4 durch 8 gleich 120 durch 720 gleich 1 durch 6.
+p	P(X gleich 1) gleich 3 mal 4 durch 10 mal 6 durch 9 mal 5 durch 8 gleich 360 durch 720 gleich ein halb. Der Faktor 3 steht da, weil die rote Kugel an erster, zweiter oder dritter Stelle kommen kann. Alle drei Pfade haben dieselbe Wahrscheinlichkeit.
+p	P(X gleich 2) gleich 3 mal 4 durch 10 mal 3 durch 9 mal 6 durch 8 gleich 216 durch 720 gleich 3 durch 10.
+p	P(X gleich 3) gleich 4 durch 10 mal 3 durch 9 mal 2 durch 8 gleich 24 durch 720 gleich 1 durch 30.
+p	Kontrolle: 5 durch 30 plus 15 durch 30 plus 9 durch 30 plus 1 durch 30 gleich 1.
+h2	Verteilungen zeichnen.
+p	Es gibt zwei übliche Darstellungen.
+li	Im Stabdiagramm steht über jedem Wert ein dünner Stab. Seine Höhe ist die Wahrscheinlichkeit.
+li	Im Histogramm stehen Rechtecke lückenlos nebeneinander. Die Wahrscheinlichkeit ist ihre Fläche. Haben alle Rechtecke die Breite 1, stimmen Fläche und Höhe zahlenmäßig überein. Die Gesamtfläche ist 1.
+p	Das Modell zeigt die Verteilung der Augensumme mehrerer Würfel. Die Balken sind die berechneten Wahrscheinlichkeiten, die Punkte die gewürfelten relativen Häufigkeiten. Bearbeite nacheinander.
+li	Stelle 2 Würfel ein. Warum ist die 7 am wahrscheinlichsten?
+li	Würfle erst 10-mal, dann mehrmals 1000-mal. Was passiert mit den Punkten?
+li	Vergleiche danach 1, 2 und 5 Würfel. Wie ändert sich die Form?
+p	Zur 7 gehören sechs der 36 möglichen Paare: (1;6), (2;5), (3;4), (4;3), (5;2), (6;1). Zur 2 gehört nur (1;1). Bei wenigen Würfen streuen die Punkte stark, bei vielen rücken sie an die Balken heran. Das ist das empirische Gesetz der großen Zahlen: Die relative Häufigkeit stabilisiert sich bei sehr vielen Wiederholungen in der Nähe der Wahrscheinlichkeit.
+h2	Genau, mindestens, höchstens.
+p	Diese Wörter entscheiden darüber, welche Wahrscheinlichkeiten addiert werden. Beispiel: X kann die Werte 0, 1, 2, 3, 4 annehmen.
+p	Oft spart das Gegenereignis Arbeit. Mindestens 1 ist das Gegenteil von keins, daher gilt P(X größer gleich 1) gleich 1 minus P(X gleich 0).
+p	Raten im Test.
+p	Ein Test hat 4 Fragen mit je 3 Antworten, von denen genau eine stimmt. Leo rät alle. Er trifft jede Frage mit 1 durch 3 und verfehlt sie mit 2 durch 3. X ist die Anzahl der richtigen Antworten.
+p	Genau 3: Die eine falsche Antwort kann bei jeder der vier Fragen liegen, das sind 4 Pfade.
+p	P(X gleich 3) gleich 4 mal (1 durch 3) hoch drei mal 2 durch 3 gleich 8 durch 81.
+p	Mindestens 3: P(X größer gleich 3) gleich P(X gleich 3) plus P(X gleich 4) gleich 8 durch 81 plus 1 durch 81 gleich 9 durch 81 gleich 1 durch 9 ungefähr 11,1 %.
+p	Mindestens 1: P(X größer gleich 1) gleich 1 minus (2 durch 3) hoch 4 gleich 1 minus 16 durch 81 gleich 65 durch 81 ungefähr 80,2 %.
+p	Das falsche Gegenereignis.
+p	Das Gegenteil von mindestens 2 ist nicht höchstens 2, sondern höchstens 1. Der Wert 2 darf nicht auf beiden Seiten vorkommen.
+p	Verteilungsfunktion.
+p	Addiert man der Reihe nach auf, erhält man zu jedem Wert x die Wahrscheinlichkeit P(X kleiner gleich x). Diese Zuordnung heißt Verteilungsfunktion. Bei den drei Münzen: P(X kleiner gleich 0) gleich 1 durch 8, P(X kleiner gleich 1) gleich 4 durch 8, P(X kleiner gleich 2) gleich 7 durch 8, P(X kleiner gleich 3) gleich 1. In einer Tabellenkalkulation ist das eine Spalte mit fortlaufenden Summen.
+h2	Der Erwartungswert als Durchschnitt auf lange Sicht.
+p	Aus der Statistik kennst du das arithmetische Mittel. Hat man die Werte schon ausgezählt, multipliziert man jeden Wert mit seiner relativen Häufigkeit und addiert.
+p	bar x gleich x 1 mal h 1 plus x 2 mal h 2 plus und so weiter plus x k mal h k.
+p	Bei sehr vielen Wiederholungen liegen die relativen Häufigkeiten h i nahe bei den Wahrscheinlichkeiten P(X gleich x i). Ersetzt man sie, wird aus dem Mittelwert der Daten eine Vorhersage für den Mittelwert. Das ist der Erwartungswert.
+p	Erwartungswert.
+p	E(X) gleich My gleich x 1 mal P(X gleich x 1) plus x 2 mal P(X gleich x 2) plus und so weiter plus x k mal P(X gleich x k).
+p	x i sind die Werte der Zufallsgröße. E(X) gibt an, welcher Durchschnittswert bei sehr vielen Wiederholungen zu erwarten ist.
+p	Beim Wurf eines Würfels ist E(X) gleich Bruch mit dem Zähler 1 plus 2 plus 3 plus 4 plus 5 plus 6 durch 6 Ende des Bruchs gleich 3,5.
+p	Erwartungswert wörtlich genommen.
+p	Erwartungswert 3,5 heißt nicht, dass man eine 3,5 würfeln kann oder dass 3,5 das wahrscheinlichste Ergebnis ist. Gemeint ist der Durchschnitt vieler Würfe. Prüfe das im Modell mit einem Würfel: Der Mittelwert der Würfe nähert sich 3,5.
+h2	Varianz und Standardabweichung messen das Risiko.
+p	Zwei Spiele mit je 1 € Einsatz.
+li	Spiel A: Mit Wahrscheinlichkeit ein halb macht man 1 € Gewinn, sonst 1 € Verlust.
+li	Spiel B: Mit Wahrscheinlichkeit 1 durch 100 macht man 99 € Gewinn, sonst 1 € Verlust.
+p	Beide haben den Erwartungswert 0 €, denn 1 mal ein halb minus 1 mal ein halb gleich 0 und 99 mal 1 durch 100 minus 1 mal 99 durch 100 gleich 0. Trotzdem fühlen sie sich völlig verschieden an. Der Unterschied liegt darin, wie weit die Werte vom Erwartungswert entfernt liegen können.
+p	Die Varianz misst das: Man nimmt die Abweichung jedes Wertes von My, quadriert sie und bildet den Erwartungswert dieser Quadrate. Quadriert wird, weil sich positive und negative Abweichungen sonst aufheben würden. Die Standardabweichung ist die Wurzel daraus und hat wieder dieselbe Einheit wie X.
+p	Varianz und Standardabweichung.
+p	V(X) gleich (x 1 minus My) Quadrat mal P(X gleich x 1) plus und so weiter plus (x k minus My) Quadrat mal P(X gleich x k) Sigma gleich Wurzel aus V(X).
+p	My ist der Erwartungswert. Je größer Sigma, desto stärker streuen die Werte um My.
+p	Spiel A: V gleich (1 minus 0) Quadrat mal ein halb plus (minus 1 minus 0) Quadrat mal ein halb gleich 1, also Sigma gleich 1 €.
+p	Spiel B: V gleich 99 Quadrat mal 1 durch 100 plus (minus 1) Quadrat mal 99 durch 100 gleich 98,01 plus 0,99 gleich 99, also Sigma ungefähr 9,95 €.
+p	Spiel B hat bei gleichem Erwartungswert eine fast zehnmal so große Standardabweichung, also ein viel höheres Risiko.
+p	Rechnen mit der Tabelle.
+p	X ist die Anzahl der Wappen bei drei Münzen.
+p	Sigma gleich Wurzel aus 0,75 ungefähr 0,87. Genau diese Spalten legst du auch in einer Tabellenkalkulation an. Erst muss My feststehen, dann folgt die vierte Spalte.
+h2	Wann ein Spiel fair ist.
+p	Bei Glücksspielen untersucht man den Gewinn G aus Sicht der spielenden Person: Auszahlung minus Einsatz. Er kann negativ sein.
+p	Faires Spiel.
+p	Ein Spiel ist fair, wenn der Erwartungswert des Gewinns null ist, wenn also Einsatz und erwartete Auszahlung gleich groß sind.
+p	Das Glücksrad vom Schulfest.
+p	Einsatz 2 €. Auf 1 durch 8 des Rades steht 8 €, auf 3 durch 8 stehen 2 €, auf der übrigen Hälfte 0 €.
+p	E(G) gleich 6 mal 1 durch 8 plus 0 mal 3 durch 8 minus 2 mal ein halb gleich minus 0,25.
+p	Pro Spiel verliert man im Durchschnitt 25 Cent. Das Spiel ist nicht fair, sondern bringt dem Stand bei 500 Spielen ungefähr 125 € ein.
+p	Fair machen: Der Hauptpreis z muss 1 durch 8 z plus 3 durch 8 mal 2 gleich 2 erfüllen. Das ergibt 1 durch 8 z gleich 1,25, also z gleich 10 €. Oder man senkt den Einsatz auf 1,75 €.
+p	Alle gewerblichen Glücksspiele sind aus Sicht der Spielenden unfair, sonst könnte der Anbieter nicht davon leben. Beim Roulette gibt es 37 gleich wahrscheinliche Felder, 18 rote, 18 schwarze und die grüne Null. Setzt man 1 € auf Rot, ist E(G) gleich 1 mal 18 durch 37 minus 1 mal 19 durch 37 gleich minus 1 durch 37 ungefähr minus 0,027 €. Das klingt nach wenig. Wer den Einsatz aber immer wieder neu setzt, zahlt diesen Anteil bei jeder Runde.
+h2	Was Aussagen über Zufall wirklich bedeuten.
+p	Versicherung als unfaires Spiel.
+p	Auch bei einer Versicherung ist der Erwartungswert für die Kundschaft negativ, denn Verwaltung und Gewinn müssen bezahlt werden. Trotzdem kann sie sinnvoll sein: Sie tauscht ein seltenes, aber ruinöses Risiko gegen einen kleinen, sicheren Betrag. Bei Schäden, die man selbst bezahlen könnte, lohnt sie sich im Durchschnitt nicht. Der Erwartungswert allein entscheidet also nicht, aber er gehört zur Entscheidung dazu.
+h2	Das Wichtigste.
+p	Zufallsgröße: Zuordnung, die jedem Ergebnis eines Zufallsversuchs eine reelle Zahl gibt.
+p	Diskret: nur einzelne, abzählbare Werte sind möglich.
+p	Wahrscheinlichkeitsverteilung: Zuordnung der Wahrscheinlichkeiten zu allen Werten einer Zufallsgröße.
+p	Histogramm: Darstellung mit aneinanderstoßenden Rechtecken, deren Flächen die Wahrscheinlichkeiten sind.
+p	Gegenereignis: alles, was nicht zum betrachteten Ereignis gehört; seine Wahrscheinlichkeit ist 1 minus die des Ereignisses.
+p	Erwartungswert: mit den Wahrscheinlichkeiten gewichteter Durchschnitt der Werte.
+p	Varianz: erwartete quadratische Abweichung vom Erwartungswert.
+p	Standardabweichung: Wurzel aus der Varianz, Maß für Streuung und Risiko.
+p	Faires Spiel: Spiel, bei dem der Erwartungswert des Gewinns null ist.
+p	Pfadregeln.
+p	Längs eines Pfades multiplizieren, verschiedene Pfade eines Ereignisses addieren.
+p	Mindestens eins.
+p	P(mindestens ein Treffer) gleich 1 minus P(kein Treffer).
+h2	Aufgaben.

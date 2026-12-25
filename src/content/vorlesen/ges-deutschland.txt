@@ -1,0 +1,80 @@
+h2	Ein Land, zwei Antworten.
+p	1950 lebte eine Familie in Plauen und ihre Verwandtschaft im nahen Hof. Zwischen beiden Städten liegen etwa 25 Kilometer. Bald gehörten sie zu zwei Staaten mit verschiedenem Geld, verschiedenen Schulbüchern und verschiedenen Vorstellungen davon, was ein gutes Leben ist. Später trennte sie eine tödlich gesicherte Grenze.
+p	Beide Staaten beanspruchten, die richtige Lehre aus dem Nationalsozialismus gezogen zu haben. Diese Lektion prüft, was aus dem Anspruch wurde.
+p	Am Ende kannst du.
+li	erklären, wie aus vier Besatzungszonen zwei Staaten wurden.
+li	West- und Ostintegration gegenüberstellen.
+li	Wirtschafts- und Sozialpolitik beider Staaten vergleichen.
+li	den Umgang mit Andersdenkenden an Beispielen beurteilen.
+li	die Phasen der deutsch-deutschen Beziehungen darstellen.
+li	Spielfilm und Dokumentation als Geschichtsdarstellung prüfen.
+h2	Besatzung: gleiche Ziele, verschiedene Wege.
+p	Nach der Kapitulation im Mai 1945 übernahmen die vier Siegermächte die Regierungsgewalt. In Potsdam vereinbarten sie gemeinsame Grundsätze. Jede Macht setzte sie in ihrer Zone aber so um, wie es zum eigenen System passte.
+p	In der SBZ bestanden außerdem sowjetische Speziallager, teils an den Orten früherer Konzentrationslager wie Buchenwald. Inhaftiert wurden NS-Funktionsträger, aber auch willkürlich Beschuldigte und politische Gegner, meist ohne ordentliches Verfahren. Mehrere Zehntausend starben, vor allem an Hunger und Krankheiten.
+p	Sachsen in der SBZ.
+p	Die Bodenreform enteignete Grundbesitz über 100 Hektar und den Besitz von Kriegsverbrechern und führenden Nationalsozialisten ohne Entschädigung. Land erhielten Landarbeiter, Kleinbauern und Vertriebene. Viele der kleinen Höfe waren kaum lebensfähig.
+p	Am 30. Juni 1946 stimmten in Sachsen in einem Volksentscheid rund 78 Prozent der Abstimmenden für die Enteignung von Kriegs- und Naziverbrechern. Das Ergebnis diente als Vorbild für die übrige Zone. Unter dem weit gefassten Begriff verloren auch Unternehmer ihren Betrieb, deren Schuld nicht einzeln geprüft wurde. 1952 löste die DDR das Land Sachsen auf und ersetzte es durch die Bezirke Dresden, Leipzig und Chemnitz (ab 1953 Karl-Marx-Stadt).
+h2	Die Berlin-Blockade als Fall.
+p	Auslöser: Die Westmächte wollten ihre Zonen wirtschaftlich aufbauen. Am 20. Juni 1948 führten sie dort die D-Mark ein. Wenig später folgte die Ausdehnung auf West-Berlin, während die SBZ eine eigene Währung bekam.
+p	Handlung: Am 24. Juni 1948 sperrte die Sowjetunion alle Land- und Wasserwege nach West-Berlin. Stalin wollte die Bildung eines Weststaates verhindern oder die Westmächte aus der Stadt drängen.
+p	Reaktion: Die USA und Großbritannien versorgten rund zwei Millionen Menschen über eine Luftbrücke. Ein gewaltsamer Durchbruch auf dem Landweg hätte Krieg bedeuten können, ein Abzug wäre als Niederlage verstanden worden.
+p	Ergebnis: Am 12. Mai 1949 endete die Blockade. Stalin hatte das Gegenteil seines Ziels erreicht: Aus den Besatzern wurden in den Augen vieler Westdeutscher Beschützer, die Gründung der NATO und des Weststaates beschleunigte sich, Berlin war gespalten.
+h2	Zwei Staatsgründungen im Jahr 1949.
+p	Bundesrepublik Deutschland: Der Parlamentarische Rat, dessen Mitglieder von den Landtagen gewählt worden waren, arbeitete das Grundgesetz aus. Es wurde am 23. Mai 1949 verkündet. Im August folgte eine freie Bundestagswahl. Erster Kanzler wurde Konrad Adenauer (CDU). Das Wort Grundgesetz statt Verfassung sollte zeigen, dass die Teilung als vorläufig galt.
+p	Deutsche Demokratische Republik: Am 7. Oktober 1949 trat ihre Verfassung in Kraft. Zu den Wahlen von 1949 und 1950 gab es nur eine Einheitsliste, der man insgesamt zustimmen oder die man ablehnen konnte. Die Verteilung der Sitze stand vorher fest. Der mächtigste Politiker war Walter Ulbricht, der die SED führte.
+p	Legitimation.
+p	Eine Regierung ist demokratisch legitimiert, wenn sie aus freien, gleichen und geheimen Wahlen mit echten Alternativen hervorgeht. Das traf auf die Bundesrepublik zu, auf die DDR vor 1990 nicht.
+h3	Eingebunden in zwei Blöcke.
+p	Adenauers Kurs war umstritten. Er argumentierte, nur ein starker, fest im Westen verankerter Staat sei frei und könne die Einheit später erreichen. Kritiker, vor allem in der SPD, warfen ihm vor, die Teilung zu vertiefen. Ein Prüfstein war 1952 die Stalin-Note, die ein neutrales, vereintes Deutschland anbot. Die Westmächte und Adenauer lehnten ab, weil sie ein Störmanöver vermuteten. Ob es eine ernsthafte Chance war, wird bis heute diskutiert. Die Mehrheit der Forschung ist skeptisch.
+p	Verschaffe dir jetzt einen Überblick. Tippe die Ereignisse nacheinander an und ordne sie in drei Gruppen: Teilung vertieft, Verständigung, Umbruch.
+h2	Wirtschaft und Sozialpolitik im Vergleich.
+p	Bundesrepublik: Ludwig Erhard setzte auf die Soziale Marktwirtschaft: Wettbewerb und freie Preise, dazu soziale Absicherung durch den Staat. In den 50er-Jahren wuchs die Wirtschaft stark. Ursachen waren die Währungsreform, der Nachholbedarf nach dem Krieg, gut ausgebildete Arbeitskräfte einschließlich vieler Vertriebener, der Marshall-Plan und der wachsende Welthandel. Vom Wirtschaftswunder profitierten viele, Vermögen blieb aber ungleich verteilt. Ab 1955 wurden ausländische Arbeitskräfte angeworben. In den 70er-Jahren kehrten mit den Ölkrisen Arbeitslosigkeit und Zukunftssorgen zurück.
+p	DDR: In der Planwirtschaft legte der Staat fest, was in welcher Menge produziert wurde und was es kostete. Grundnahrungsmittel, Mieten und Nahverkehr waren billig, Arbeitsplätze sicher. Weil Preise keine Knappheit anzeigten und Betriebe Pläne statt Kundenwünsche erfüllten, fehlten viele Waren. Auf ein Auto wartete man oft mehr als zehn Jahre. Unter Erich Honecker, der 1971 Ulbricht ablöste, hieß die Leitlinie Einheit von Wirtschafts- und Sozialpolitik: Wohnungsbau und Sozialleistungen sollten Zufriedenheit schaffen. Finanziert wurde das zunehmend mit Schulden, während Betriebe, Altbauten und Umwelt verfielen.
+p	Vollbeschäftigung als Beweis für Erfolg.
+p	Statistiken der DDR muss man auf ihre Entstehung prüfen. Offiziell gab es keine Arbeitslosigkeit, viele Betriebe hatten aber mehr Personal als nötig. Außerdem waren Wirtschaftsdaten politisch wichtig und wurden geschönt. Frage bei jeder Statistik: Wer hat sie erhoben, was wird gezählt, wozu wurde sie veröffentlicht?
+h2	Umgang mit Andersdenkenden.
+h3	DDR: Der 17. Juni 1953.
+p	1952 hatte die SED den Aufbau des Sozialismus beschlossen: Vorrang für die Schwerindustrie, Druck auf Bauern, Handwerker und Kirchen. Die Versorgung verschlechterte sich, viele Menschen flohen. Im Mai 1953 erhöhte die Regierung die Arbeitsnormen um etwa zehn Prozent. Das bedeutete mehr Arbeit für gleichen Lohn.
+p	Am 16. Juni streikten Bauarbeiter in Ost-Berlin. Am 17. Juni protestierten Menschen in Hunderten Orten, auch in Leipzig, Dresden und Görlitz. Aus der Forderung nach niedrigeren Normen wurde der Ruf nach freien Wahlen und Einheit. Sowjetische Panzer schlugen den Aufstand nieder. Mindestens 55 Menschen starben, Tausende wurden verhaftet. Die SED sprach von einem faschistischen Putschversuch aus dem Westen. Die Bundesrepublik machte den Tag zum Feiertag.
+p	Die Folge war doppelt: Die Führung wusste nun, dass sie ohne sowjetische Truppen nicht sicher war. Sie senkte die Normen und verbesserte die Versorgung, baute aber zugleich den Überwachungsapparat aus.
+h3	Das Ministerium für Staatssicherheit.
+p	Das 1950 gegründete MfS (Stasi) war Geheimpolizei und Geheimdienst und verstand sich als Schild und Schwert der Partei. 1989 hatte es rund 91.000 hauptamtliche Mitarbeiter und weit über 150.000 inoffizielle Mitarbeiter (IM), die ihre Umgebung ausspähten. Eine unabhängige Kontrolle durch Gerichte oder Presse gab es nicht.
+p	Seit den 70er-Jahren setzte das MfS neben Haft auf Zersetzung: Gerüchte streuen, Freundschaften und Karrieren zerstören, Menschen verunsichern, ohne dass der Urheber erkennbar wurde.
+h3	Opposition und Kirchen.
+p	Offene Opposition war gefährlich, verschwand aber nie. 1976 bürgerte die DDR den Liedermacher Wolf Biermann aus, was viele Künstler zum Protest brachte. Die evangelischen Kirchen waren die einzigen größeren Einrichtungen außerhalb der direkten Kontrolle der SED. Unter ihrem Dach entstanden seit Ende der 70er-Jahre Friedens-, Umwelt- und Menschenrechtsgruppen. Das bekannte Zeichen Schwerter zu Pflugscharen wurde an Schulen verboten. In der Leipziger Nikolaikirche fanden seit 1982 regelmäßig Friedensgebete statt.
+h3	Bundesrepublik: Die 68er-Bewegung.
+p	In den 60er-Jahren stieß eine junge Generation auf Eltern und Lehrer, die über die NS-Zeit schwiegen. Studierende forderten Aufarbeitung, Mitbestimmung an den Hochschulen, ein Ende des Vietnamkriegs und wandten sich gegen die Notstandsgesetze. Zuspitzungen waren die Tötung des Studenten Benno Ohnesorg durch einen Polizisten am 2. Juni 1967 und das Attentat auf Rudi Dutschke im April 1968.
+p	Der Staat reagierte teils hart, etwa mit Polizeigewalt, teils offen: Gerichte, Parlament und freie Presse konnten sein Handeln überprüfen. Langfristig veränderte die Bewegung Erziehung, Geschlechterrollen und politische Beteiligung. Eine sehr kleine Gruppe ging in den Terrorismus. Die Rote Armee Fraktion ermordete ab den 70er-Jahren mehr als 30 Menschen.
+p	Demokratie und Diktatur unterscheiden.
+p	Auch in einer Demokratie gibt es Unrecht und Polizeigewalt. Der Unterschied liegt darin, ob Betroffene sich wehren können: durch unabhängige Gerichte, freie Presse, Opposition und die Möglichkeit, die Regierung abzuwählen. In der DDR fehlte all das.
+h3	Wie beide mit der NS-Zeit umgingen.
+p	Die DDR erklärte sich zum antifaschistischen Staat, der mit dem Nationalsozialismus nichts zu tun habe. Geehrt wurden vor allem kommunistische Widerstandskämpfer, der Mord an den Juden kam nur am Rand vor. Verantwortung schob man dem Westen zu.
+p	Die Bundesrepublik übernahm als Rechtsnachfolger Verantwortung und leistete seit den 50er-Jahren Zahlungen an Israel und an Überlebende. Zugleich blieben viele Belastete in Verwaltung, Justiz und Wirtschaft. Erst die Frankfurter Auschwitz-Prozesse ab 1963 und die Debatten der 68er brachten breitere Auseinandersetzung.
+p	Jede Seite nutzte die Versäumnisse der anderen, um sich als das bessere Deutschland darzustellen.
+h2	Zwischen Konfrontation und Verständigung.
+p	Phase 1, Abgrenzung (bis Mitte der 60er-Jahre). Die Bundesrepublik erhob den Alleinvertretungsanspruch: Nur sie sei frei gewählt und spreche für alle Deutschen. Nach der Hallstein-Doktrin von 1955 drohte sie Staaten, die die DDR anerkannten, mit dem Abbruch der Beziehungen. Die DDR vertrat dagegen die Zwei-Staaten-Theorie: Es gebe zwei gleichberechtigte deutsche Staaten.
+p	Der Mauerbau. Bis 1961 verließen rund 2,7 Millionen Menschen die DDR, viele davon jung und gut ausgebildet. Der Wirtschaft drohte der Zusammenbruch. Der offene Weg führte über Berlin. Am 13. August 1961 ließ die SED mit Zustimmung Moskaus die Grenze abriegeln. Offiziell hieß die Mauer antifaschistischer Schutzwall. Sie richtete sich aber nach innen, gegen die eigene Bevölkerung. Allein an der Berliner Mauer starben mindestens 140 Menschen. Der Westen protestierte, griff jedoch nicht ein, um keinen Krieg zu riskieren.
+p	Phase 2, Neue Ostpolitik (ab 1969). Bundeskanzler Willy Brandt (SPD) ging von einer einfachen Überlegung aus: Die Teilung lässt sich vorerst nicht aufheben, also muss man sie für die Menschen erträglicher machen. Sein Mitarbeiter Egon Bahr hatte dafür 1963 die Formel Wandel durch Annäherung geprägt.
+li	1970 Verträge mit Moskau und Warschau: Gewaltverzicht und Achtung der bestehenden Grenzen. In Warschau kniete Brandt vor dem Denkmal für die Opfer des Ghettoaufstands.
+li	1971 Viermächteabkommen: Die Bindungen West-Berlins an den Bund werden gesichert.
+li	1972 Grundlagenvertrag: Beide Staaten erkennen ihre Selbstständigkeit an und tauschen Ständige Vertretungen aus, keine Botschafter. Bonn erkennt die DDR ausdrücklich nicht als Ausland an.
+li	18. September 1973: Beide Staaten werden in die UNO aufgenommen.
+p	Die Opposition aus CDU und CSU warnte, damit werde die Teilung anerkannt. Befürworter verwiesen auf mehr Besuche, Telefonverbindungen und sicheren Verkehr nach Berlin. Beides enthält Richtiges: Die SED wurde international aufgewertet, zugleich wuchsen die Kontakte.
+p	Phase 3, Nähe und Abgrenzung (70er- und 80er-Jahre). Honecker brauchte westliches Geld und betonte zugleich die Eigenständigkeit der sozialistischen Nation. 1987 empfing ihn Bundeskanzler Helmut Kohl in Bonn. Wie es zur Öffnung der Mauer am 9. November 1989 kam, zeigt die Lektion Friedliche Revolution.
+h2	Wenn Geschichte zum Film wird.
+p	Spielfilme und Dokumentationen prägen unser Bild der DDR oft stärker als Schulbücher. Beide stellen Geschichte dar, keiner zeigt sie einfach.
+p	Beachte immer drei Zeitebenen: die dargestellte Zeit, die Entstehungszeit des Films und deine eigene Gegenwart. Das Leben der Anderen (2006) spielt im Ost-Berlin der 80er-Jahre. Der Stasi-Offizier, der sein Opfer schützt, ist erfunden. Historiker kritisierten das als unwahrscheinlich. Andere lobten, dass der Film die Atmosphäre der Überwachung einem großen Publikum verständlich machte.
+h2	Das Wichtigste.
+p	Bodenreform: entschädigungslose Enteignung großer Güter in der SBZ ab 1945.
+p	Einheitsliste: Wahlvorschlag mit vorher festgelegter Sitzverteilung in der DDR.
+p	Westintegration: Einbindung der Bundesrepublik in westliche Bündnisse und Gemeinschaften.
+p	Planwirtschaft: Wirtschaftsordnung mit staatlicher Festlegung von Produktion und Preisen.
+p	MfS: Ministerium für Staatssicherheit, Geheimpolizei und Geheimdienst der DDR.
+p	Zersetzung: verdeckte Zerstörung von Ansehen und Beziehungen Oppositioneller durch das MfS.
+p	Alleinvertretungsanspruch: Anspruch der Bundesrepublik, allein für alle Deutschen zu sprechen.
+p	Zwei-Staaten-Theorie: Auffassung der DDR und UdSSR, es gebe zwei gleichberechtigte deutsche Staaten.
+p	Neue Ostpolitik: Verständigungspolitik der Regierung Brandt mit Osteuropa und der DDR.
+p	Grundlagenvertrag: Vertrag von 1972 über die Beziehungen beider deutscher Staaten.
+p	Ursachenkette zur Teilung.
+p	Unterschiedliche Umsetzung der Potsdamer Beschlüsse, Marshall-Plan und Währungsreform im Westen, Blockade durch die Sowjetunion, zwei Staatsgründungen 1949, Einbindung in zwei Militärbündnisse 1955.
+h2	Aufgaben.

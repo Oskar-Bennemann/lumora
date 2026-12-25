@@ -1,0 +1,87 @@
+h2	Zwei Verse, ein ganzer Widerspruch.
+p	Odi et amo. Ich hasse und ich liebe. Mit drei Wörtern beginnt eines der bekanntesten Gedichte der Antike. Es hat nur zwei Verse und erklärt nichts: Der Sprecher weiß selbst nicht, warum er so fühlt. Er stellt nur fest, dass es geschieht und dass es quält.
+p	Gaius Valerius Catullus lebte etwa von 84 bis 54 vor Christus Er stammte aus einer wohlhabenden Familie in Verona und gehörte in Rom zu einem Kreis junger Dichter. Rund 115 Gedichte sind erhalten. Es ist dieselbe Zeit, in der Cicero Reden hält und Caesar aufsteigt. Catull schreibt über etwas anderes: über Freundschaft, Liebe, Kränkung und Trauer.
+p	Am Ende kannst du.
+li	zwischen Autor und lyrischem Ich unterscheiden.
+li	erklären, was die Neoteriker anders machten.
+li	ausgewählte Gedichte übersetzen und deuten.
+li	ein elegisches Distichon skandieren.
+li	Beispiele für Catulls Wirkung in Literatur und Musik nennen.
+h2	Klein, gelehrt, neu: die Neoteriker.
+p	Cicero nannte die jungen Dichter spöttisch die Neuen. Daraus wurde der Begriff Neoteriker. Drei Merkmale verbinden sie.
+li	Rückzug ins Private: Traditionelle römische Dichtung pries Helden und Vorfahren. Die Neoteriker nehmen eigene Gefühle ernst, ohne sich dafür zu entschuldigen. In einer Zeit politischer Krise ist das auch eine Absage an die übliche Karriere.
+li	Qualität statt Menge: Nach griechischem Vorbild gilt das kurze, sorgfältig gefeilte Gedicht mehr als das lange Epos. Catull nennt sein Buch lepidum novum libellum, ein hübsches neues Büchlein.
+li	poeta doctus: Der gelehrte Dichter kennt die griechische Literatur und spielt mit ihr. Was spontan klingt, ist genau gebaut.
+p	Catulls Werk umfasst verschiedene Textsorten: lyrische Kurzgedichte, Epigramme (kurze, zugespitzte Gedichte im Distichon), Invektiven (Schmähgedichte) und ein Epyllion, ein Kleinepos über die Hochzeit von Peleus und Thetis.
+p	Zwei Verse gegen den mächtigsten Mann Roms.
+p	Nil nimium studeo, Caesar, tibi velle placere, nec scire utrum sis albus an ater homo. (c. 93).
+p	Ich bemühe mich nicht besonders, Caesar, dir gefallen zu wollen, und auch nicht zu wissen, ob du ein weißer oder ein schwarzer Mensch bist.
+p	Die Redensart nicht wissen, ob jemand weiß oder schwarz ist bedeutet: Du bist mir völlig gleichgültig. In einer Gesellschaft, in der Karriere von mächtigen Freunden abhing, ist betontes Desinteresse eine Provokation.
+h2	Wer spricht, wenn Catull ich sagt?
+p	Viele Gedichte richten sich an Lesbia. Der Name ist erfunden und erinnert an die Dichterin Sappho von der Insel Lesbos. Der antike Autor Apuleius nennt als wirklichen Namen Clodia. Welche Clodia gemeint war, ist nicht sicher. Oft vermutet man die Schwester des Politikers Clodius.
+p	Verlockend ist es, die Gedichte als Tagebuch zu lesen. Das führt in die Irre. Im Gedicht spricht ein lyrisches Ich, eine gestaltete Stimme. Sie kann Catull heißen und trotzdem übertreiben, spielen oder sich verstellen. Deshalb schreibst du in einer Deutung der Sprecher oder das lyrische Ich.
+p	Besonders deutlich wird die Trennung, wenn der Sprecher sich selbst anredet.
+p	Catull, c. 8, Verse 1 bis 2 und 9 bis 12. Miser Catulle, desinas ineptire, et quod vides perisse perditum ducas. … nunc iam illa non vult: tu quoque impotens noli, nec quae fugit sectare, nec miser vive, sed obstinata mente perfer, obdura. vale, puella, iam Catullus obdurat.
+p	desinas und ducas sind auffordernde Konjunktive, noli und obdura Imperative (siehe Konjunktiv im Hauptsatz). Das Ich spaltet sich: Eine vernünftige Stimme befiehlt, eine verliebte müsste gehorchen. Gerade die Häufung der Befehle verrät, dass sie nicht wirken. Danach malt sich der Sprecher im Gedicht aus, wen Lesbia künftig küssen wird, und muss sich im letzten Vers noch einmal ermahnen. Darin steckt Selbstironie.
+p	Lyrisches Ich.
+p	Der Sprecher im Gedicht ist eine gestaltete Stimme und nicht automatisch der Autor. Selbstanrede schafft Abstand zum eigenen Gefühl und macht einen inneren Konflikt sichtbar.
+h2	Leben und lieben: c. 5.
+p	Catull, c. 5. Vivamus, mea Lesbia, atque amemus, rumoresque senum severiorum omnes unius aestimemus assis. soles occidere et redire possunt: nobis cum semel occidit brevis lux, nox est perpetua una dormienda. da mi basia mille, deinde centum, dein mille altera, dein secunda centum, deinde usque altera mille, deinde centum. dein, cum milia multa fecerimus, conturbabimus illa, ne sciamus, aut ne quis malus invidere possit, cum tantum sciat esse basiorum.
+p	Hilfen: rumores Gerede; severior allzu streng; unius assis einen As wert (Genitivus pretii); occidere untergehen; mi gleich mihi; basium Kuss; conturbare durcheinanderbringen; invidere neidisch sein, mit bösem Blick schaden.
+p	Das Gedicht hat drei Teile, die auseinander folgen.
+li	Aufforderung (1 bis 3): Vivamus und amemus rahmen den ersten Vers. Leben und Lieben fallen zusammen. Der Gegner sind die senes severiores, die für die alte Sitte stehen, den mos maiorum. Ihre Meinung ist nichts wert.
+li	Begründung (4 bis 6): Die Natur kehrt wieder, der Mensch nicht. brevis lux am Versende und nox am Versanfang stoßen direkt aufeinander. lux ist einsilbig und kurz wie das Leben. nox est … dormienda ist ein Gerundivum: Dem Tod kann niemand ausweichen.
+li	Folgerung (7 bis 13): Weil die Zeit knapp ist, werden die Küsse maßlos. Der Sprecher benutzt die Sprache der Buchführung (mille, centum, conturbare) und zerstört die Rechnung am Schluss. Liebe lässt sich nicht abrechnen.
+p	Vor Liebe sprachlos: c. 51.
+p	Im 51. Gedicht überträgt Catull ein griechisches Gedicht Sapphos. Es beginnt: Ille mi par esse deo videtur, Jener scheint mir einem Gott gleich zu sein (ein NcI). Gemeint ist ein Mann, der Lesbia gegenübersitzen und ihr Lachen hören kann, während dem Sprecher die Sinne schwinden: lingua sed torpet, die Zunge ist gelähmt. In der letzten Strophe redet er sich selbst mit Catulle an und warnt sich vor dem Müßiggang. Hier siehst du den poeta doctus: Übersetzung, Huldigung an Sappho und eigenes Bekenntnis in einem.
+h2	Rollen auf den Kopf gestellt.
+p	Ein römischer Mann der Oberschicht sollte sich beherrschen, Karriere machen und seiner Familie vorstehen. Verliebtheit galt als jugendliche Schwäche. In Catulls Gedichten ist es umgekehrt: Die Frau entscheidet, der Mann ist abhängig, leidet und bittet. Für diese Haltung gibt es den Begriff servitium amoris, Sklavendienst der Liebe. Ausgebaut wird das Motiv von den Liebesdichtern nach Catull.
+p	Zwei Dinge gehören dabei auseinandergehalten. Das Rollenspiel stellt gesellschaftliche Normen in Frage, denn Liebe wird zum höchsten Wert. Zugleich bleibt Lesbia eine Figur aus männlicher Sicht. Sie kommt kaum selbst zu Wort, und dort, wo ihre Worte berichtet werden, werden sie angezweifelt. So in c. 70.
+p	Catull, c. 70. Nulli se dicit mulier mea nubere malle quam mihi, non si se Iuppiter ipse petat. dicit: sed mulier cupido quod dicit amanti, in vento et rapida scribere oportet aqua.
+p	Übersetzung: Keinen, sagt meine Frau, wolle sie lieber heiraten als mich, auch nicht, wenn Jupiter selbst um sie werbe. Das sagt sie. Doch was eine Frau einem begehrlich Liebenden sagt, muss man in den Wind und ins reißende Wasser schreiben.
+p	Aus der Enttäuschung über eine Person (mulier mea) wird im dritten Vers ein Urteil über die Frau (mulier). Das ist ein Klischee: Die Unbeständigkeit der Frauen war in der antiken Literatur ein beliebtes Motiv. Als Aussage über wirkliche Frauen taugt der Vers nicht, wohl aber als Zeugnis dafür, wie der Sprecher seine Kränkung verallgemeinert.
+p	Lesbia als Quelle über die römische Frau.
+p	Lesbia ist eine literarische Figur, gesehen durch einen verletzten Liebenden. Aus den Gedichten lässt sich viel über Vorstellungen und Klischees erfahren, aber wenig Sicheres über Clodia oder über den Alltag römischer Frauen.
+h2	Das elegische Distichon skandieren.
+p	Lateinische Verse beruhen nicht auf Betonung und Reim, sondern auf dem Wechsel langer (lang) und kurzer (kurz) Silben. Skandieren heißt, diesen Rhythmus zu bestimmen.
+p	Das elegische Distichon ist ein Verspaar aus Hexameter und Pentameter. Grundbaustein ist der Daktylus (lang kurz kurz). Zwei Kürzen dürfen oft durch eine Länge ersetzt werden, dann entsteht ein Spondeus (lang lang).
+p	x bedeutet: kurz oder lang. Regeln zum Ersetzen.
+li	Im Hexameter können die ersten vier Daktylen durch Spondeen ersetzt werden. Der fünfte Fuß ist fast immer ein Daktylus.
+li	Im Pentameter ist die Ersetzung nur in der ersten Hälfte erlaubt. Die zweite Hälfte bleibt immer rein daktylisch. In der Mitte liegt ein fester Einschnitt, die Dihärese (oder).
+h3	Wann ist eine Silbe lang?
+li	Von Natur, wenn ihr Vokal lang ist oder ein Diphthong (ae, au, oe) vorliegt: lūx, aestimēmus, aestimare.
+li	Durch Position, wenn auf den Vokal zwei oder mehr Konsonanten folgen, auch über die Wortgrenze hinweg: id faciam, i vor d und f.
+p	Folgt auf p, b, t, d, c, g ein l oder r, kann die Silbe kurz bleiben. h zählt nicht als Konsonant.
+p	Elision: Endet ein Wort auf Vokal (oder Vokal plus m) und beginnt das nächste mit Vokal oder h, fällt die Endsilbe weg: odi et wird od’et.
+p	c. 85 Schritt für Schritt.
+p	Odi et amo. quare id faciam, fortasse requiris.
+p	nescio, sed fieri sentio et excrucior.
+p	Schritt 1, Elisionen: od(i) et, quar(e) id, senti(o) et.
+p	Schritt 2, sichere Längen: id vor f, -am vor f, for-, -tas-, nes-, sed vor f, sent-, ex- stehen vor mehreren Konsonanten.
+p	Schritt 3, vom Versende her: -tasse re- ist der fünfte Daktylus, -quiris der sechste Fuß.
+p	Schritt 4, Rest einsetzen. Ergebnis.
+p	Der Strich über id meint die Silbenlänge durch Position, der Vokal selbst ist kurz.
+p	Metrum und Inhalt arbeiten zusammen. Der erste Vers wechselt zwischen schnellen und schweren Füßen, so wie Liebe und Hass. Er enthält eine Frage von außen (requiris). Der Pentameter antwortet mit einem einzigen Wort, nescio, und läuft dann ohne schweren Fuß auf excrucior zu. Dieses Verb enthält crux, das Marterkreuz: Ich werde gefoltert.
+p	Elegisches Distichon.
+p	Hexameter plus Pentameter. Im Hexameter ist der fünfte Fuß in der Regel ein Daktylus. Im Pentameter steht nach dem dritten Longum die Dihärese, die zweite Hälfte hat keine Spondeen.
+h3	Der Bau von c. 85.
+p	Acht Verben und kein einziges Adjektiv stehen in vierzehn Wörtern. odi und amo eröffnen das Gedicht, excrucior schließt es. Die Formen erzählen eine Geschichte: Von den aktiven odi, amo, faciam geht es zum passiven fieri und excrucior. Der Sprecher handelt nicht, ihm geschieht etwas.
+h2	Diminutive und Nachleben.
+p	Eine Besonderheit von Catulls Dichtersprache sind Diminutive, Verkleinerungsformen auf -ulus, -olus, -ellus. Sie drücken selten Größe aus, meist Zärtlichkeit, Mitleid oder Spott. Im Trauergedicht auf Lesbias Spatz (c. 3) hat das Mädchen turgiduli ocelli, verweinte, leicht geschwollene Äuglein (turgidus, oculus). Der pathetische Ton für einen kleinen Vogel wirkt zugleich zärtlich und leise komisch.
+p	Catull war im Mittelalter fast vergessen. Seine Gedichte überlebten durch eine Handschrift aus Verona, die um 1300 wieder auftauchte und kurz darauf verloren ging. Alle vollständigen Texte gehen auf ihre Abschriften zurück. Seitdem wirkt er weiter.
+li	Musik: Carl Orff vertonte in Catulli Carmina (1943) eine Auswahl, darunter Odi et amo. Orff macht daraus eine Bühnenhandlung um Catull und Lesbia. Wiederholte Töne und Rhythmen verstärken das Kreisen der Gefühle.
+li	Literatur: Thornton Wilder lässt Catull und Clodia in seinem Roman The Ides of March (1948, deutsch Die Iden des März) auftreten, der aus erfundenen Briefen besteht. Wilder verschiebt die Zeit: Der historische Catull war beim Mord an Caesar 44 vor Christus vermutlich schon rund zehn Jahre tot.
+p	Beide Werke deuten Catull. Wer sie untersucht, fragt: Was wurde ausgewählt, was verändert, und welches Bild von Liebe entsteht dadurch?
+h2	Das Wichtigste.
+p	Neoteriker: junge Dichter des 1. Jahrhunderts vor Christus, die kleine, gelehrte, private Dichtung bevorzugten.
+p	poeta doctus: gelehrter Dichter, der griechische Vorbilder kennt und umformt.
+p	lyrisches Ich: gestaltete Sprecherstimme eines Gedichts.
+p	servitium amoris: Vorstellung des Liebenden als Sklaven der Geliebten.
+p	mos maiorum: Sitte der Vorfahren, überlieferte Werte und Normen.
+p	Epigramm: kurzes, zugespitztes Gedicht, meist in Distichen.
+p	Invektive: Schmähgedicht.
+p	Elision: Wegfall einer Endsilbe vor Vokal oder h.
+p	Daktylus, Spondeus: lang kurz kurz, lang lang.
+p	Dihärese: fester Einschnitt in der Mitte des Pentameters.
+p	Diminutiv: Verkleinerungsform, oft Ausdruck von Zuneigung oder Spott.
+h2	Aufgaben.

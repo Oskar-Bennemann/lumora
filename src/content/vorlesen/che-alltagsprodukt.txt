@@ -1,0 +1,84 @@
+h2	Vom Nachweis zur Untersuchung.
+p	Du kennst einzelne Nachweise und die Titration. In der Praxis steht am Anfang aber keine Anleitung, sondern eine Frage: Enthält dieser Dünger wirklich Ammonium? Wie viel Säure steckt im Essigreiniger? Ist der Bach hinter dem Feld mit Nitrat belastet?
+p	Dann musst du selbst entscheiden, welche Versuche etwas aussagen, in welcher Reihenfolge du sie durchführst und wie sicher dein Ergebnis ist. Der Lehrplan lässt offen, welches Produkt ihr untersucht. Möglich sind zum Beispiel Dünge-, Wasch-, Reinigungs- und Körperpflegemittel sowie Boden- und Wasserproben.
+p	Am Ende kannst du.
+li	eine Untersuchung von der Frage bis zur Bewertung planen.
+li	zu einem Produkt passende Nachweise auswählen und begründen.
+li	Messergebnisse in Milligramm pro Liter und Millimol pro Liter umrechnen und mit Grenzwerten vergleichen.
+li	Fehlerquellen bei Probenahme und Auswertung benennen.
+li	Folgen für Umwelt und Alltag sachlich beurteilen.
+h2	Der Weg einer Untersuchung.
+li	Frage stellen: So genau, dass ein Versuch sie beantworten kann. Ist der Dünger gut? geht nicht, Enthält er Ammonium-Ionen? schon.
+li	Informieren: Etikett, Gefahrensymbole, Sicherheitsdatenblatt. Welche Inhaltsstoffe sind angegeben?
+li	Planen: Für jede Vermutung einen Nachweis, dazu Blindprobe und Vergleichsprobe. Aufgaben im Team verteilen.
+li	Probe nehmen und vorbereiten: Die Probe muss repräsentativ sein, also für das Ganze stehen.
+li	Untersuchen: erst Vorproben, dann Nachweise, dann Mengenbestimmung.
+li	Auswerten: Ergebnisse rechnen, mit Angaben oder Grenzwerten vergleichen, Unsicherheiten nennen.
+li	Bewerten und darstellen: Was folgt daraus, und was lässt sich nicht sagen?
+p	Trennung im Protokoll.
+p	Beobachtung ist, was man sieht oder misst. Auswertung ist, was man daraus schließt. Weißer Niederschlag ist eine Beobachtung, Sulfat-Ionen enthalten eine Schlussfolgerung.
+h3	Warum die Probenahme so wichtig ist.
+p	Ein Fehler bei der Probenahme lässt sich durch die beste Messung nicht mehr ausgleichen. Bei einem Feld nimmt man deshalb Boden an vielen Stellen aus gleicher Tiefe und vermischt ihn zu einer Mischprobe. Eine Wasserprobe füllt man in ein sauberes, mehrmals mit dem Probenwasser gespültes Gefäß. Ort, Datum, Uhrzeit und Wetter werden notiert. Wasser sollte man bald untersuchen, denn Mikroorganismen verändern zum Beispiel den Nitratgehalt.
+p	Feststoffe wie Boden oder Dünger müssen vorbereitet werden. Man rührt eine abgewogene Menge mit destilliertem Wasser auf und filtriert. Im klaren Filtrat sind die löslichen Ionen enthalten. Trübe oder gefärbte Lösungen würden die Farbreaktionen überdecken. Leitungswasser ist ungeeignet, weil es selbst Chlorid-, Sulfat- und Calcium-Ionen enthält.
+h2	Sicherheit geht vor.
+p	Auch Produkte aus dem Supermarkt können gefährlich sein. Rohrreiniger enthält oft Natriumhydroxid und verätzt Haut und Augen. Die Gefahrensymbole auf der Verpackung zeigen, worauf zu achten ist.
+p	Reiniger mischen.
+p	Reiniger dürfen niemals gemischt werden. Chlorhaltige Reiniger enthalten Hypochlorit-Ionen und oft auch Chlorid-Ionen. Mit sauren Reinigern bildet sich giftiges Chlorgas.
+p	ClO negativ plus Cl negativ plus 2 H 3 O positiv reagiert zu Cl 2 plus 3 H 2 O.
+p	Auch natürlicher Essig oder Citronensäure reicht dafür aus.
+p	Alle hier beschriebenen Versuche gehören in den Chemieraum unter Aufsicht, mit Schutzbrille und fachgerechter Entsorgung. Zu Hause sinnvoll und ungefährlich sind Teststäbchen für Leitungswasser und das Auswerten von Etiketten.
+h2	Welcher Nachweis zu welchem Produkt passt.
+h3	Ammonium-Ionen nachweisen.
+p	Für Dünger brauchst du einen zusätzlichen Nachweis. Man gibt Natronlauge zur Probe und erwärmt vorsichtig.
+p	NH 4 positiv plus OH negativ reagiert zu NH 3 plus H 2 O.
+p	Das Hydroxid-Ion nimmt vom Ammonium-Ion ein Proton auf. Das entstehende Ammoniak ist gasförmig und riecht stechend. Hält man feuchtes Indikatorpapier in den Gasraum, ohne das Glas zu berühren, färbt es sich blau. Ammoniak reagiert nämlich mit dem Wasser im Papier und bildet Hydroxid-Ionen.
+p	NH 3 plus H 2 O rightleftharpoons NH 4 positiv plus OH negativ.
+h2	Beispiel 1: Was steckt im Blaukorn?
+p	Qualitative Untersuchung eines Mineraldüngers.
+p	Frage: Welche der angegebenen Ionen lassen sich nachweisen? Vorbereitung: Einige Körner zerreiben, in destilliertem Wasser lösen, filtrieren.
+p	Ergebnis: Der Dünger enthält Kalium-, Ammonium-, Sulfat- und Nitrat-Ionen. Über die Menge sagen diese Versuche nichts aus. Auf Phosphat wurde nicht geprüft.
+p	Pflanzen brauchen diese Ionen: Stickstoff zum Beispiel für Eiweiße und DNA, Kalium für den Wasserhaushalt. Die Zahlen auf der Packung, etwa 12 bis 8 bis 16, geben die Massenanteile für Stickstoff, Phosphat und Kalium an, wobei Phosphor und Kalium nach alter Gewohnheit auf die Oxide P 2 O 5 und K 2 O umgerechnet werden.
+h3	Zu viel Dünger im Wasser.
+p	Nitrat-Ionen sind sehr gut löslich und werden im Boden kaum festgehalten. Was die Pflanzen nicht aufnehmen, spült der Regen in das Grundwasser. In Seen und Flüssen fördern Nitrat und Phosphat das Wachstum von Algen. Sterben diese ab, verbrauchen Bakterien beim Abbau Sauerstoff, und Fische können ersticken. Dieser Vorgang heißt Eutrophierung. Bedarfsgerechtes Düngen setzt deshalb eine Bodenuntersuchung voraus.
+h2	Beispiel 2: Wie viel Säure enthält ein Essigreiniger?
+p	Quantitative Untersuchung durch Titration.
+p	Frage: Wie groß ist der Gehalt an Essigsäure? Es wird angenommen, dass sie die einzige Säure im Reiniger ist.
+p	5,0 Milliliter Reiniger werden mit etwa 50 Milliliter destilliertem Wasser verdünnt und mit Natronlauge (c gleich 0,20 Mol pro Liter) gegen Phenolphthalein titriert. Der mittlere Verbrauch beträgt 25,0 Milliliter.
+p	n(NaOH) gleich 0,20 Mol pro Liter mal 25,0 Milliliter gleich 5,0 Millimol.
+p	Essigsäure ist einwertig, also ist auch n(CH 3 COOH) gleich 5,0 Millimol, enthalten in 5,0 Milliliter Reiniger.
+p	c(CH 3 COOH) gleich 5,0 Millimol durch 5,0 Milliliter gleich 1,0 Mol pro Liter.
+p	Mit M gleich 60 Gramm pro Mol sind das 60 Gramm je Liter oder 6,0 Gramm in 100 Milliliter.
+p	Bewertung: Der Reiniger enthält etwas mehr Säure als Speiseessig mit 5 Gramm in 100 Milliliter. Ist er gefärbt, wäre die Leitfähigkeitstitration sicherer, weil die Farbe den Umschlag verdecken kann.
+h2	Beispiel 3: Wasserproben beurteilen.
+p	Teststäbchen und Wasserwerke geben Gehalte meist als Massenkonzentration in Milligramm pro Liter an. Zum Vergleichen von Teilchenzahlen rechnet man in Millimol pro Liter um.
+p	c gleich Massenkonzentration durch M.
+p	Setzt man Milligramm pro Liter und Gramm pro Mol ein, erhält man Millimol pro Liter.
+p	Wasserhärte.
+p	Calcium- und Magnesium-Ionen machen das Wasser hart. Ein Wasser enthält 100 Milligramm pro Liter Calcium-Ionen (M gleich 40 Gramm pro Mol) und 12 Milligramm pro Liter Magnesium-Ionen (M gleich 24 Gramm pro Mol).
+p	c(Ca zweifach positiv) gleich 100 durch 40 Millimol pro Liter gleich 2,5 Millimol pro Liter c(Mg zweifach positiv) gleich 12 durch 24 Millimol pro Liter gleich 0,5 Millimol pro Liter.
+p	Zusammen sind das 3,0 Millimol pro Liter. Als hart gilt Wasser über 2,5 Millimol pro Liter, als weich unter 1,5 Millimol pro Liter. Dieses Wasser ist also hart.
+p	Hartes Wasser ist nicht ungesund. Es hinterlässt aber Kalk in Geräten, und Waschmittel wirken darin schlechter. Viele Waschmittel enthalten deshalb Stoffe, die Calcium-Ionen binden. Carbonat-Ionen fällen sie zum Beispiel aus.
+p	Ca zweifach positiv plus CO 3 zweifach negativ reagiert zu CaCO 3.
+p	Richtig dosieren.
+p	Auf Waschmittelpackungen steht für weiches Wasser eine kleinere Menge als für hartes. Wer den Härtebereich kennt, spart Waschmittel und belastet das Abwasser weniger. Den Wert gibt das örtliche Wasserwerk an.
+h2	Wie sicher ist das Ergebnis?
+p	Zu jeder Auswertung gehört eine Fehlerbetrachtung. Prüfe besonders.
+li	Störungen: Kann ein anderer Stoff dieselbe Beobachtung hervorrufen? Carbonat täuscht ohne Ansäuern Sulfat vor.
+li	Nachweisgrenze: Nicht nachweisbar heißt nicht nicht enthalten.
+li	Genauigkeit der Methode: Ein Teststäbchen mit den Stufen 25 und 50 Milligramm pro Liter kann nicht entscheiden, ob 45 oder 52 Milligramm pro Liter vorliegen.
+li	Zufall: Mehrere Messungen durchführen und mitteln.
+li	Übertragbarkeit: Eine Wasserprobe gilt für einen Ort und einen Zeitpunkt, nicht für den ganzen Fluss.
+p	Eine gute Bewertung trennt Messwert und Meinung. Die Probe enthält etwa 25 Milligramm pro Liter Nitrat und liegt damit unter dem Grenzwert für Trinkwasser ist belegbar. Das Wasser ist gesund ist es nicht, denn andere Stoffe und Keime wurden nicht untersucht.
+h2	Das Wichtigste.
+p	Repräsentative Probe: Probe, deren Zusammensetzung der des untersuchten Ganzen entspricht.
+p	Mischprobe: aus vielen Einzelproben vermischte Probe.
+p	Filtrat: klare Flüssigkeit, die durch den Filter gelaufen ist.
+p	Massenkonzentration: Masse des gelösten Stoffs pro Volumen der Lösung, zum Beispiel in Milligramm pro Liter.
+p	Wasserhärte: Konzentration der Calcium- und Magnesium-Ionen im Wasser.
+p	Eutrophierung: Überangebot an Nährstoffen in Gewässern mit starkem Algenwachstum und Sauerstoffmangel als Folge.
+p	Fehlerbetrachtung: Einschätzung, welche Störungen und Ungenauigkeiten das Ergebnis beeinflussen.
+p	Untersuchungsweg.
+p	Frage, Information, Plan, Probenahme, Vorproben und Nachweise, Mengenbestimmung, Auswertung mit Fehlerbetrachtung, Bewertung.
+p	Ammoniumnachweis.
+p	Natronlauge setzt aus Ammonium-Ionen Ammoniak frei. Das Gas riecht stechend und färbt feuchtes Indikatorpapier blau.
+h2	Aufgaben.

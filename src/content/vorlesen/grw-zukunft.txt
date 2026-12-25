@@ -1,0 +1,67 @@
+h2	Eine Ordnung im Umbau.
+p	Die Soziale Marktwirtschaft entstand in einer Zeit von Kohle, Fließband und wachsender Bevölkerung. Heute schreibt Software Texte, fehlen Pflegekräfte, schließt in manchem Dorf der letzte Laden, und Fabriken sollen ohne Kohle und Erdgas auskommen.
+p	Was soll bleiben, was muss sich ändern? Dazu gibt es verschiedene vernünftige Antworten. Diese Lektion gibt dir keine Meinung vor, sondern Werkzeuge für dein eigenes Urteil. Die Grundlagen findest du in der Lektion Soziale Marktwirtschaft.
+p	Am Ende kannst du.
+li	Sach- und Werturteil unterscheiden.
+li	Argumente zu fünf Streitfragen darstellen.
+li	erklären, wie Preise, Verbote und Förderung auf den Klimaschutz wirken.
+li	Zielkonflikte offenlegen.
+li	eine eigene Position mit Kriterien vertreten.
+h2	So kommst du zu einem Urteil.
+p	Ein Sachurteil fragt: Stimmt das, funktioniert das? Ein Werturteil fragt: Ist das gerecht, ist es gewollt? Beides gehört zusammen. Ohne Sachurteil bleibt ein Werturteil Bauchgefühl, ohne Werturteil gibt es keine Entscheidung.
+p	Gehe in fünf Schritten vor.
+li	Frage klären: Worüber genau wird entschieden? Welche Begriffe sind unklar?
+li	Fakten und Interessen sammeln: Wer gewinnt, wer verliert, wer zahlt?
+li	Kriterien festlegen: zum Beispiel Wirksamkeit, Kosten, Freiheit, Gerechtigkeit, Nachhaltigkeit, Umsetzbarkeit.
+li	Abwägen: auch das stärkste Gegenargument nennen.
+li	Position formulieren: mit Begründung und Bedingungen.
+p	Gutes Urteil.
+p	Ein gutes Urteil nennt seine Kriterien, gewichtet sie offen und geht auf das stärkste Gegenargument ein. Zwei Menschen können mit denselben Fakten zu verschiedenen gut begründeten Urteilen kommen.
+h2	Streitfrage 1: Bedingungsloses Grundeinkommen?
+p	Beim bedingungslosen Grundeinkommen (BGE) erhielte jeder Mensch monatlich denselben Betrag, ohne Prüfung von Bedarf und ohne Pflicht zur Arbeit.
+p	Heute gilt das Bedarfsprinzip: Grundsicherung erhält, wer seinen Lebensunterhalt nicht selbst decken kann und an der Arbeitssuche mitwirkt. Für Alleinstehende beträgt der Regelbedarf im Jahr 2026 monatlich 563 Euro, dazu kommen angemessene Wohnkosten.
+p	Was weiß man? In einem deutschen Pilotprojekt erhielten 122 Menschen drei Jahre lang monatlich 1200 Euro. Laut der 2025 veröffentlichten Auswertung arbeiteten sie kaum weniger als die Vergleichsgruppe und waren zufriedener. Kritiker wenden ein, die Gruppe sei klein und nicht repräsentativ gewesen. Zudem war die Zahlung befristet und musste nicht von den Teilnehmenden über höhere Steuern finanziert werden. Ob ein BGE für alle so wirken würde, bleibt offen.
+p	Größenordnung überschlagen.
+p	1000 Euro im Monat für 83,5 Millionen Menschen.
+p	83,5 Millionen mal 1000 Euro mal 12 gleich 1002 Milliarden Euro.
+p	Das sind rund 1 Billion Euro im Jahr, mehr als ein Fünftel des BIP von rund 4,5 Billionen Euro (2025). Dem stehen eingesparte Sozialleistungen und höhere Steuerzahlungen vieler Empfänger gegenüber. Die Nettokosten wären also geringer. Wie viel, hängt vom Modell ab.
+h2	Streitfrage 2: Digitalisierung und künstliche Intelligenz.
+p	Technik ersetzt selten ganze Berufe, häufiger einzelne Tätigkeiten. Routinearbeit am Bildschirm ist heute ebenso betroffen wie früher Handarbeit in der Fabrik. Zugleich entstehen neue Aufgaben, und in Branchen mit Fachkräftemangel kann Technik entlasten.
+p	Herausforderungen für die Soziale Marktwirtschaft.
+li	Wettbewerb: Plattformen werden mit jedem Nutzer attraktiver (Netzwerkeffekt). Dadurch können wenige Konzerne Märkte beherrschen. Die EU reagiert mit Regeln für große Plattformen.
+li	Soziale Sicherung: Wer über eine App Aufträge annimmt, ist oft formal selbstständig, ohne Kündigungsschutz und mit eigener Vorsorge.
+li	Tarifautonomie: Wer verhandelt, wenn Beschäftigte sich nie begegnen?
+li	Bildung: Wer einmal gelernt hat, muss sich mehrmals weiterbilden.
+li	Freiheit: Datenauswertung kann Dienste verbessern und Menschen überwachen.
+p	Die einen setzen auf Freiraum, damit neue Ideen und Unternehmen entstehen. Andere verlangen früh klare Regeln, weil Marktmacht später schwer zu brechen ist. Ein Mittelweg reguliert nach Risiko: Ein Musikvorschlag braucht weniger Kontrolle als ein System, das über Kredite entscheidet.
+h2	Streitfrage 3: Wie viel Hilfe für das Land?
+p	Ländliche Räume sind verschieden. Dörfer im Umland von Leipzig wachsen, entlegene Gemeinden im Erzgebirge schrumpfen. Das Grundgesetz nennt in Artikel 72 die gleichwertigen Lebensverhältnisse im Bundesgebiet. Daraus folgt kein Anspruch auf eine Buslinie, aber ein politischer Auftrag.
+p	Förderung kann heißen: schnelles Internet, Landarztstipendien, Dorfläden als Genossenschaft, Bahnstrecken, Ansiedlung von Behörden, Hilfe für Betriebe.
+p	Eine dritte Position bündelt: nicht überall alles, aber gut erreichbare zentrale Orte. Mehr dazu in der Lektion Bevölkerung im Wandel.
+h2	Streitfrage 4: Klimaschutz mit Markt, Verbot oder Förderung?
+p	Wer CO 2 ausstößt, verursacht Schäden, die andere tragen. Das sind externe Kosten. Weil sie im Preis fehlen, wird zu viel ausgestoßen. Man spricht von Marktversagen. Der Staat hat drei Arten von Werkzeugen.
+p	Beim Emissionshandel legt der Staat eine sinkende Gesamtmenge fest. Unternehmen brauchen für jede Tonne ein Zertifikat und dürfen damit handeln. Wer billig einsparen kann, tut es und verkauft Zertifikate. Die Gesamtmenge ist sicher, der Preis schwankt.
+p	Ziele: Deutschland will nach dem Klimaschutzgesetz seine Treibhausgase bis 2030 um mindestens 65 % gegenüber 1990 senken und bis 2045 klimaneutral sein. 2025 waren rund 48 % erreicht. Seit 1994 steht der Umweltschutz als Staatsziel im Grundgesetz (Artikel 20a).
+p	2021 entschied das Bundesverfassungsgericht: Wer Klimaschutz zu weit aufschiebt, beschränkt die Freiheit der Jüngeren, weil diese später umso härter sparen müssten. Freiheit hat damit auch eine zeitliche Seite.
+h2	Streitfrage 5: Energiepolitik.
+p	Energiepolitik verfolgt drei Ziele, die sich teils widersprechen, das energiepolitische Zieldreieck.
+li	Versorgungssicherheit: Strom und Wärme sind jederzeit da.
+li	Bezahlbarkeit: für Haushalte und Unternehmen.
+li	Umweltverträglichkeit: wenig Treibhausgase, Abfall und Landschaftsverbrauch.
+p	Stand: Erneuerbare Energien deckten 2025 rund 55 % des Bruttostromverbrauchs, 2000 waren es etwa 6 %. Beim Heizen und im Verkehr liegt ihr Anteil deutlich niedriger. Die letzten Atomkraftwerke gingen 2023 vom Netz, die Kohleverstromung soll spätestens 2038 enden.
+p	Zielkonflikte.
+li	Sonne und Wind haben keine Brennstoffkosten, schwanken aber. Gebraucht werden Netze, Speicher, flexible Verbraucher und Reservekraftwerke.
+li	Heimische Kohle ist verfügbar, belastet aber Klima und Landschaft.
+li	Kernkraft stößt im Betrieb kaum CO 2 aus, Neubauten sind teuer, dauern lange, und die Endlagerung ist ungelöst.
+li	Ein Windrad nützt allen und stört vielleicht die Anwohner. Beteiligung an Einnahmen kann Akzeptanz erhöhen.
+p	Zwischen Parteien und Verbänden ist vor allem strittig, wie schnell der Umbau gehen soll, welche Technik gefördert wird und wer zahlt.
+h2	Das Wichtigste.
+p	Sachurteil: begründete Aussage über Richtigkeit oder Wirksamkeit.
+p	Werturteil: begründete Bewertung nach Maßstäben wie Gerechtigkeit oder Freiheit.
+p	Bedingungsloses Grundeinkommen: gleiche regelmäßige Zahlung an alle ohne Bedarfsprüfung und Gegenleistung.
+p	Bedarfsprinzip: Hilfe richtet sich danach, was jemand braucht und nicht selbst aufbringen kann.
+p	Netzwerkeffekt: Ein Angebot wird mit steigender Nutzerzahl nützlicher.
+p	Externe Kosten: Kosten, die nicht der Verursacher, sondern andere tragen.
+p	Emissionshandel: Handel mit begrenzten Rechten zum Ausstoß von Treibhausgasen.
+p	Zieldreieck: Versorgungssicherheit, Bezahlbarkeit, Umweltverträglichkeit.
+h2	Aufgaben.

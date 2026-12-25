@@ -1,0 +1,85 @@
+h2	Woher der Geruch nach Banane und Ananas kommt.
+p	Viele Früchte riechen nach Estern. Das sind Stoffe, die aus einer Säure und einem Alkohol entstehen. Ester stecken auch in Klebstoffen und Nagellackentfernern, und alle Speisefette gehören dazu.
+p	An der Esterbildung lässt sich etwas Grundsätzliches lernen. Mischt man Säure und Alkohol, reagieren sie nie vollständig. Egal wie lange man wartet: Ein Teil der Ausgangsstoffe bleibt übrig. Der Grund ist nicht, dass die Reaktion aufhört. Sie läuft gleichzeitig in beide Richtungen.
+p	Am Ende kannst du.
+li	die Bildung eines Esters mit Reaktionsgleichung beschreiben und den Ester benennen.
+li	Kondensation und Hydrolyse als Umkehrung voneinander erklären.
+li	Eigenschaften von Estern aus ihrem Bau ableiten.
+li	das dynamische Gleichgewicht anhand der Reaktionsgeschwindigkeiten erklären.
+li	Diagramme zur Einstellung des Gleichgewichts deuten.
+h2	Wie ein Ester entsteht.
+p	Wird Ethansäure mit Ethanol und wenigen Tropfen Schwefelsäure erwärmt, bildet sich ein Stoff, der nach Klebstoff riecht.
+p	CH 3 COOH plus C 2 H 5 OH rightleftharpoons CH 3 COOC 2 H 5 plus H 2 O.
+p	Der neue Stoff heißt Ethansäureethylester, im Alltag auch Essigester. Die Carboxygruppe der Säure und die Hydroxygruppe des Alkohols reagieren miteinander. Dabei verbindet sich der Säurerest mit dem Alkoholrest über die Estergruppe Bindung COO Bindung. Als zweites Produkt entsteht Wasser.
+p	Eine Reaktion, bei der sich zwei Moleküle unter Abspaltung eines kleinen Moleküls verbinden, heißt Kondensation. Das kleine Molekül ist hier Wasser. Man kann sie auch als Substitution auffassen: An der Carboxygruppe wird die OH-Gruppe durch den Rest Bindung O Bindung C 2 H 5 des Alkohols ersetzt.
+p	Allgemein, mit R und R Strich für beliebige Kohlenwasserstoffreste.
+p	R Bindung COOH plus HO Bindung R Strich rightleftharpoons R Bindung COO Bindung R Strich plus H 2 O.
+p	Vergleiche im Modell die drei Moleküle. Beginne mit dem Ester und lass dir die Estergruppe zeigen. Prüfe dann, welche Atome von Ethansäure und Ethanol im Ester nicht mehr vorkommen, und zähle, wie viele O–H-Bindungen der Ester besitzt.
+p	Im Ester fehlen insgesamt zwei Wasserstoffatome und ein Sauerstoffatom, genau die Bestandteile eines Wassermoleküls. O–H-Bindungen gibt es im Ester keine mehr.
+p	Ester.
+p	Säure und Alkohol reagieren in einer Kondensation zu Ester und Wasser. Säurerest und Alkoholrest sind über die Estergruppe –COO– verbunden.
+p	Woher das Sauerstoffatom des Wassers stammt.
+p	Markiert man den Sauerstoff im Alkohol mit einem schwereren Isotop, findet man ihn im Ester wieder und nicht im Wasser. Die Säure gibt also ihre OH-Gruppe ab, der Alkohol nur ein Wasserstoffatom.
+h3	Ester benennen.
+p	Der Name besteht aus drei Teilen: Name der Säure plus Alkylrest des Alkohols plus ester.
+p	Propansäurepropylester.
+p	Er entsteht aus Propansäure und Propan-1-ol.
+p	C 2 H 5 COOH plus C 3 H 7 OH rightleftharpoons C 2 H 5 COOC 3 H 7 plus H 2 O.
+p	Um umgekehrt aus einer Esterformel den Namen abzuleiten, trennt man an der Estergruppe.
+li	Der Teil mit C Doppelbindung O stammt von der Säure. In C 2 H 5 Bindung CO Bindung O Bindung C 3 H 7 sind das C 2 H 5 Bindung CO, also drei Kohlenstoffatome: Propansäure.
+li	Der Teil hinter dem einfach gebundenen Sauerstoff stammt vom Alkohol: C 3 H 7, also Propyl.
+p	Säure- und Alkoholteil vertauscht.
+p	CH 3 COOC 3 H 7 ist Ethansäurepropylester, nicht Propansäuremethylester. Das Kohlenstoffatom der Estergruppe gehört immer zur Säure und wird beim Zählen mitgerechnet.
+h2	Wie der Bau die Eigenschaften bestimmt.
+p	Das Estermolekül ist das schwerste der drei, trotzdem siedet der Ester am niedrigsten. Estermoleküle haben keine O–H-Bindung und können deshalb untereinander keine Wasserstoffbrücken bilden. Zwischen ihnen wirken nur schwächere Kräfte. Sie verdunsten leicht, und so gelangen genügend Moleküle in die Nase.
+p	Auch die geringe Löslichkeit folgt aus dem Bau. Die unpolaren Kohlenwasserstoffreste überwiegen, und Wassermoleküle ziehen einander stärker an als den Ester. Im Versuch schwimmt der Ester deshalb als eigene Schicht auf dem Wasser.
+h3	Ester als Aromastoffe.
+p	Ein echtes Fruchtaroma besteht aus sehr vielen Stoffen. Einzelne Ester erinnern nur an die Frucht. In Lebensmitteln und Kosmetik werden sie trotzdem häufig eingesetzt, weil schon kleine Mengen deutlich riechen.
+h2	Der Weg zurück: Hydrolyse.
+p	Erwärmt man einen Ester mit Wasser und etwas Säure, entstehen wieder Carbonsäure und Alkohol.
+p	CH 3 COOC 2 H 5 plus H 2 O rightleftharpoons CH 3 COOH plus C 2 H 5 OH.
+p	Diese Spaltung durch Wasser heißt Hydrolyse. Sie ist die Umkehrung der Kondensation. Im Versuch erkennt man sie daran, dass der pH-Wert sinkt, weil sich neue Carbonsäure bildet. Will man das mit einem Indikator verfolgen, muss man von einer neutralen Mischung ausgehen. Ohne zugesetzten Katalysator dauert es dann entsprechend lange.
+p	Reaktionen, die unter gleichen Bedingungen in beide Richtungen ablaufen können, heißen umkehrbar (reversibel). Die Richtung von links nach rechts nennt man Hinreaktion, die andere Rückreaktion.
+p	Kondensation und Hydrolyse.
+p	Kondensation verknüpft zwei Moleküle und setzt Wasser frei. Hydrolyse spaltet eine Verbindung unter Aufnahme von Wasser. Beide Reaktionen sind Umkehrungen voneinander.
+p	So wird im Unterricht gearbeitet.
+p	Die konzentrierte Schwefelsäure ist stark ätzend und wird unter Aufsicht der Lehrkraft und mit Schutzbrille und Handschuhen verwendet. Alkohol und Ester sind leicht entzündlich, deshalb erwärmt man im Wasserbad im Abzug und ohne offene Flamme. Gerochen wird nur durch vorsichtiges Zufächeln.
+h2	Warum der Umsatz unvollständig bleibt.
+p	Mischt man 1 Mol Ethansäure mit 1 Mol Ethanol, erhält man höchstens etwa 0,67 Mol Ester. Rund ein Drittel der Ausgangsstoffe ist noch da. Startet man umgekehrt mit 1 Mol Ester und 1 Mol Wasser, zerfällt nur etwa ein Drittel. In beiden Fällen liegt am Ende die gleiche Mischung vor.
+p	Das erklärt sich mit der Reaktionsgeschwindigkeit. Sie gibt an, wie viel Stoff in einer bestimmten Zeit umgesetzt wird. Eine Reaktion kann nur stattfinden, wenn die richtigen Teilchen zusammenstoßen. Je mehr davon in einem Volumen vorhanden sind, desto häufiger geschieht das.
+li	Beginn: Es gibt nur Säure und Alkohol. Die Hinreaktion ist schnell. Eine Rückreaktion gibt es noch nicht, weil Ester und Wasser fehlen.
+li	Danach: Säure und Alkohol werden weniger, die Hinreaktion wird langsamer. Ester und Wasser werden mehr, die Rückreaktion wird schneller.
+li	Schließlich: Beide Geschwindigkeiten sind gleich. In jeder Sekunde bildet sich genauso viel Ester, wie zerfällt.
+p	Von diesem Zeitpunkt an ändern sich die Stoffmengen nicht mehr. Dieser Zustand heißt chemisches Gleichgewicht. Weil die Reaktionen weiterlaufen, spricht man von einem dynamischen Gleichgewicht.
+p	Dynamisches Gleichgewicht.
+p	Im chemischen Gleichgewicht laufen Hin- und Rückreaktion gleich schnell ab. Die Stoffmengen bleiben deshalb konstant, obwohl ständig Teilchen reagieren. Die Stoffmengen müssen dabei nicht gleich groß sein.
+p	Zwei Fähren.
+p	Auf einer Insel und dem Festland stehen Autos. Zu Beginn sind alle auf dem Festland, dann legen von beiden Seiten Fähren ab. Sobald in jeder Stunde in beide Richtungen gleich viele Autos übersetzen, bleibt die Zahl auf der Insel konstant. Trotzdem sind es immer andere Autos. Ob auf der Insel 20 oder 200 Autos stehen, ist damit nicht gesagt.
+h2	Die Einstellung des Gleichgewichts untersuchen.
+p	Bearbeite mit dem Modell nacheinander diese Aufträge und notiere jeweils den Wert Ester nach 10 Stunden.
+li	Lass die Starteinstellung mit 1 Mol Säure und 1 Mol Alkohol stehen. Wechsle zur Ansicht Geschwindigkeiten. Welche Kurve beginnt bei null, und was geschieht am Ende mit beiden?
+li	Setze Säure und Alkohol auf 0 und Ester und Wasser auf 1 Mol. Vergleiche das Ergebnis mit dem ersten Versuch.
+li	Nimm wieder 1 Mol Säure, 0 Mol Ester und Wasser, aber 2 Mol Alkohol.
+li	Schalte den Katalysator aus und beobachte die Zeit bis zum Gleichgewicht.
+p	Zu 1 und 2: Die Geschwindigkeit der Rückreaktion startet bei null, am Ende verlaufen beide Kurven gleich hoch. Von beiden Seiten aus stellt sich dieselbe Zusammensetzung ein, etwa 0,67 Mol Ester.
+p	Zu 3: Mit doppelt so viel Alkohol erhält man etwa 0,85 Mol Ester. Säureteilchen treffen häufiger auf Alkoholteilchen, die Hinreaktion bleibt länger im Vorteil. Den gleichen Effekt hat es, wenn man laufend Wasser entfernt: Dann wird die Rückreaktion gebremst, und es entsteht mehr Ester.
+p	Zu 4: Ohne Katalysator ist das Gleichgewicht nach 10 Stunden noch nicht erreicht. Der Katalysator beschleunigt Hin- und Rückreaktion gleichermaßen. Das Gleichgewicht stellt sich dadurch schneller ein, die Zusammensetzung bleibt aber dieselbe.
+p	Ein Gleichgewicht stellt sich nur ein, wenn kein beteiligter Stoff entweicht oder dazukommt. Verdunstet der Ester aus einem offenen Gefäß, wird ständig neuer nachgebildet.
+p	Woher die Zahl 0,67 kommt.
+p	Für jede Temperatur gilt im Gleichgewicht ein fester Zusammenhang der Stoffmengen. Bei Ethansäure und Ethanol ist.
+p	K gleich Bruch mit dem Zähler n(Ester) mal n(Wasser) durch n(Säure) mal n(Alkohol) Ende des Bruchs ungefähr 4.
+p	Entstehen aus je 1 Mol Säure und Alkohol x mol Ester, dann ist x Quadrat gleich 4 mal (1 minus x) Quadrat. Wurzelziehen ergibt x gleich 2 mal (1 minus x), also x gleich 2 durch 3 ungefähr 0,67. Mit solchen Konstanten rechnest du erst in der Oberstufe.
+p	Das Gleichgewicht ist kein Stillstand.
+p	Oft heißt es: Im Gleichgewicht ist die Reaktion beendet oder Es liegen 50 % Ester und 50 % Säure vor. Beides ist falsch. Gleich sind die Geschwindigkeiten von Hin- und Rückreaktion, nicht die Stoffmengen.
+h2	Das Wichtigste.
+p	Ester: Reaktionsprodukt aus Säure und Alkohol mit der Estergruppe –COO–.
+p	Kondensation: Verknüpfung zweier Moleküle unter Abspaltung eines kleinen Moleküls, hier Wasser.
+p	Hydrolyse: Spaltung einer Verbindung durch Reaktion mit Wasser.
+p	Umkehrbare Reaktion: Reaktion, die unter gleichen Bedingungen in beide Richtungen abläuft.
+p	Reaktionsgeschwindigkeit: umgesetzte Stoffmenge pro Zeit (bezogen auf ein bestimmtes Volumen).
+p	Chemisches Gleichgewicht: Zustand, in dem Hin- und Rückreaktion gleich schnell sind und die Stoffmengen konstant bleiben.
+p	Katalysator: beschleunigt die Einstellung des Gleichgewichts, ohne dessen Lage zu ändern.
+p	Veresterung und Hydrolyse.
+p	R Bindung COOH plus HO Bindung R Strich rightleftharpoons R Bindung COO Bindung R Strich plus H 2 O.
+p	R und R Strich sind Kohlenwasserstoffreste, R kann bei Methansäure auch ein Wasserstoffatom sein. Von links nach rechts ist es eine Kondensation, von rechts nach links eine Hydrolyse.
+h2	Aufgaben.

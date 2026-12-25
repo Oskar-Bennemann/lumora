@@ -1,0 +1,86 @@
+h2	Vier weiße Pulver.
+p	Kochsalz, Soda, Glaubersalz und Kaliumbromid sind weiße Feststoffe. Mit bloßem Auge kann man sie nicht unterscheiden. Trotzdem lässt sich in wenigen Minuten klären, was in welchem Glas ist, wenn man die richtigen Reaktionen kennt.
+p	Solche Untersuchungen gehören zur qualitativen Analyse. Sie beantwortet die Frage: Was ist enthalten? Wie viel enthalten ist, klärt die quantitative Analyse, zum Beispiel eine Titration.
+p	Am Ende kannst du.
+li	Metalle anhand von Flammenfärbung und Phosphorsalzperle zuordnen und die Grenzen dieser Vorproben nennen.
+li	Halogenid-, Sulfat- und Carbonat-Ionen nachweisen und die Ionengleichungen aufstellen.
+li	begründen, warum Proben angesäuert werden.
+li	Indikatoren und Teststäbchen richtig auswerten.
+li	einen Untersuchungsplan für eine unbekannte Probe entwerfen.
+h2	Was einen guten Nachweis ausmacht.
+p	Eine Nachweisreaktion führt zu einer deutlich erkennbaren Veränderung, die möglichst nur bei einem bestimmten Stoff auftritt. Typische Zeichen sind ein Niederschlag, eine Farbe oder ein Gas.
+p	Damit ein Ergebnis aussagekräftig ist, macht man zwei zusätzliche Versuche.
+li	Blindprobe: Der Versuch wird mit destilliertem Wasser statt mit der Probe durchgeführt. Bleibt die Reaktion aus, sind die Chemikalien sauber.
+li	Vergleichsprobe: Der Versuch wird mit einem Stoff durchgeführt, der das gesuchte Ion sicher enthält. So sieht man, wie ein positives Ergebnis aussieht.
+p	Ein negatives Ergebnis bedeutet nur, dass das Ion nicht nachweisbar ist. Seine Konzentration kann unter der Nachweisgrenze liegen, also unter der kleinsten Menge, die die Methode noch anzeigt.
+h2	Vorproben mit der Flamme.
+p	Vorproben sind schnelle Versuche, die einen ersten Hinweis geben. Danach folgen genauere Nachweise.
+h3	Flammenfärbung.
+p	Ein Magnesiastäbchen wird ausgeglüht, bis es die Flamme nicht mehr färbt. Dann taucht man es in verdünnte Salzsäure und in die Probe und hält es in die nicht leuchtende Brennerflamme. Bestimmte Metall-Ionen färben sie.
+p	Die Farbe entsteht in der Elektronenhülle. Durch die Wärme gelangen Außenelektronen auf ein höheres Energieniveau. Beim Zurückfallen geben sie die Energie als Licht ab. Weil die Abstände der Energieniveaus für jedes Element typisch sind, ist es auch die Farbe des Lichts.
+p	Natrium stört häufig. Schon Spuren färben die Flamme kräftig gelb und überdecken das schwache Violett des Kaliums. Durch ein blaues Cobaltglas betrachtet verschwindet das gelbe Licht, und das Violett wird sichtbar. Eindeutiger ist der Blick durch ein Spektroskop, denn dort zeigt jedes Element eigene farbige Linien.
+p	Feuerwerk.
+p	Die Farben von Feuerwerk beruhen auf Vorgängen in der Elektronenhülle. Strontiumsalze ergeben Rot, Bariumsalze Grün, Natriumsalze Gelb.
+h3	Phosphorsalzperle.
+p	Diese Vorprobe eignet sich für Verbindungen vieler Nebengruppenmetalle. Phosphorsalz ist Natriumammoniumhydrogenphosphat. Beim Erhitzen am Magnesiastäbchen gibt es Ammoniak und Wasser ab und schmilzt zu einer klaren, glasartigen Perle.
+p	NaNH 4 HPO 4 reagiert zu NaPO 3 plus NH 3 plus H 2 O.
+p	Man berührt mit der heißen Perle eine winzige Menge der Probe und glüht erneut. Das Metalloxid löst sich in der Schmelze, beispielsweise.
+p	NaPO 3 plus CoO reagiert zu NaCoPO 4.
+p	Nach dem Abkühlen zeigt die Perle eine typische Farbe. In der Oxidationsflamme erhält man.
+p	Zu viel Probe macht die Perle schwarz und das Ergebnis unbrauchbar. Die Farbe kann außerdem davon abhängen, in welchem Teil der Flamme man glüht und ob die Perle noch heiß ist.
+p	Vorproben.
+p	Flammenfärbung und Phosphorsalzperle geben Hinweise auf Metalle. Weil sich Farben überdecken können, ersetzen sie keinen sicheren Nachweis.
+h2	Anionen durch Fällung nachweisen.
+p	Bei einer Fällungsreaktion treffen gelöste Ionen zusammen, die ein schwer lösliches Salz bilden. Es fällt als Niederschlag aus. In der Ionengleichung schreibt man nur die Teilchen auf, die sich verändern. Alle anderen Ionen bleiben gelöst und heißen Begleit-Ionen.
+h3	Halogenid-Ionen mit Silbernitrat.
+p	Die Probe wird mit verdünnter Salpetersäure angesäuert, dann gibt man Silbernitratlösung zu.
+p	Ag positiv plus Cl negativ reagiert zu AgCl.
+p	Die drei Farbtöne sind einander ähnlich. Erst die Löslichkeit in Ammoniaklösung macht die Zuordnung sicher. Silberchlorid und Silberbromid werden im Licht allmählich grauviolett, weil sich feines Silber bildet.
+h3	Sulfat-Ionen mit Bariumchlorid.
+p	Man säuert mit verdünnter Salzsäure an und gibt Bariumchloridlösung zu. Ein weißer, feiner Niederschlag zeigt Sulfat an.
+p	Ba zweifach positiv plus SO 4 zweifach negativ reagiert zu BaSO 4.
+h3	Carbonat-Ionen mit Säure und Kalkwasser.
+p	Hier wird aus der Probe zuerst ein Gas freigesetzt. Man gibt Salzsäure darauf, und es schäumt.
+p	CO 3 zweifach negativ plus 2 H 3 O positiv reagiert zu CO 2 plus 3 H 2 O.
+p	Schäumen allein beweist noch kein Carbonat, denn auch andere Gase können entstehen. Man leitet das Gas deshalb in klares Kalkwasser, eine Lösung von Calciumhydroxid. Trübt es sich weiß, ist es Kohlenstoffdioxid. Die Trübung ist ein Niederschlag aus Calciumcarbonat.
+p	Ca(OH) 2 plus CO 2 reagiert zu CaCO 3 plus H 2 O.
+p	Drei Anionennachweise.
+p	Halogenid-Ionen: Silbernitrat, Niederschlag weiß bis gelb. Sulfat-Ionen: Bariumchlorid, weißer Niederschlag. Carbonat-Ionen: Säure setzt Kohlenstoffdioxid frei, das Kalkwasser trübt.
+h3	Warum vorher angesäuert wird.
+p	Auch Carbonat-Ionen bilden mit Silber- und mit Barium-Ionen helle Niederschläge.
+p	Ba zweifach positiv plus CO 3 zweifach negativ reagiert zu BaCO 3.
+p	Ohne Säure könnte man also Sulfat mit Carbonat verwechseln. Oxonium-Ionen zersetzen Carbonat zu Kohlenstoffdioxid und Wasser, die Störung ist beseitigt. Bariumsulfat bleibt dagegen auch in Säure ungelöst.
+p	Die Wahl der Säure ist entscheidend. Für den Halogenidnachweis nimmt man Salpetersäure. Salzsäure enthält selbst Chlorid-Ionen und würde immer ein positives Ergebnis liefern. Aus dem gleichen Grund darf für den Sulfatnachweis keine Schwefelsäure verwendet werden.
+p	Mit der falschen Säure angesäuert.
+p	Wer eine Probe mit Salzsäure ansäuert und danach Silbernitrat zugibt, weist die Chlorid-Ionen der Säure nach. Die Säure darf das gesuchte Ion nicht mitbringen.
+p	Sicher im Labor.
+p	Silbernitrat verätzt die Haut und hinterlässt dunkle Flecken. Lösliche Bariumsalze sind giftig. Schutzbrille tragen, Spritzer abspülen, Reste in den Behälter für Schwermetallabfälle geben. Diese Versuche gehören in den Chemieraum.
+h2	Farbreaktionen: Indikatoren und Teststäbchen.
+p	Indikatoren sind Farbstoffe, deren Farbe vom pH-Wert abhängt. Sie sind selbst schwache Säuren oder Basen. Das Teilchen mit Proton und das Teilchen ohne dieses Proton haben verschiedene Farben.
+p	Ein einzelner Indikator zeigt nur, ob der pH-Wert über oder unter seinem Umschlagsbereich liegt. Bleibt Phenolphthalein farblos, kann die Lösung also sauer, neutral oder sogar schwach basisch sein. Universalindikator ist ein Gemisch mehrerer Farbstoffe. Er zeigt über einen großen Bereich abgestufte Farben, die man mit einer Skala vergleicht.
+p	Teststäbchen beruhen ebenfalls auf Farbreaktionen. Auf einem Feld sitzen Stoffe, die mit einem bestimmten Ion, etwa Nitrat, einen Farbstoff bilden. Je mehr davon vorhanden ist, desto kräftiger wird die Farbe. Beim Vergleich mit der Farbskala liest man einen Bereich ab, zum Beispiel zwischen 10 und 25 Milligramm pro Liter. Das Ergebnis ist halbquantitativ: mehr als ein Ja oder Nein, aber ungenauer als eine Messung. Wichtig sind die angegebene Wartezeit, gutes Licht und das Haltbarkeitsdatum.
+h2	Eine unbekannte Probe systematisch untersuchen.
+p	Bei einer unbekannten Probe geht man planvoll vor.
+li	Beschreiben: Farbe, Geruch (nur zufächeln), Löslichkeit in Wasser.
+li	Vorproben: Flammenfärbung, bei farbigen Salzen auch Phosphorsalzperle, pH-Wert.
+li	Nachweise: Für jeden Versuch eine frische Teilprobe verwenden. Sonst stören die vorher zugegebenen Stoffe.
+li	Vergleichen: Blindprobe und Vergleichsprobe mitführen.
+li	Schließen: Die nachgewiesenen Kationen und Anionen zu einem Stoff zusammensetzen und prüfen, ob alles zusammenpasst.
+p	Die vier weißen Pulver.
+p	In vier Gläsern sind Natriumchlorid, Natriumcarbonat (Soda), Natriumsulfat (Glaubersalz) und Kaliumbromid.
+p	Auswertung: Glas 3 färbt die Flamme violett, enthält also Kalium. Der gelbliche Niederschlag passt zu Bromid: Kaliumbromid. Glas 2 setzt Kohlenstoffdioxid frei: Natriumcarbonat. Glas 1 gibt einen Niederschlag mit Barium-Ionen: Natriumsulfat. In Glas 4 bleibt Natriumchlorid, bestätigt durch den weißen Niederschlag mit Silbernitrat.
+p	Einen Stoff nur durch Ausschluss zu bestimmen, ist riskant, denn es könnte ein fünfter Stoff im Glas sein. Deshalb gehört zu jedem Ergebnis eine Bestätigung. Wie du das Vorgehen auf Dünger oder Reiniger überträgst, zeigt die Lektion Alltagsprodukte untersuchen.
+h2	Das Wichtigste.
+p	Qualitative Analyse: untersucht, welche Stoffe oder Ionen enthalten sind.
+p	Quantitative Analyse: untersucht, wie viel davon enthalten ist.
+p	Vorprobe: schneller Versuch, der einen ersten Hinweis gibt.
+p	Fällungsreaktion: Reaktion gelöster Ionen zu einem schwer löslichen Salz.
+p	Niederschlag: ausgefallener, schwer löslicher Feststoff.
+p	Ionengleichung: Reaktionsgleichung, die nur die reagierenden Ionen und ihr Produkt zeigt.
+p	Blindprobe: Versuch ohne die Probe, prüft die Reinheit der Chemikalien.
+p	Vergleichsprobe: Versuch mit einem Stoff, der das gesuchte Ion sicher enthält.
+p	Nachweisgrenze: kleinste Menge, die eine Methode noch anzeigt.
+p	Indikator: Farbstoff, dessen Farbe vom pH-Wert abhängt.
+p	Regel zum Ansäuern.
+p	Vor Fällungsreaktionen wird angesäuert, damit Carbonat-Ionen nicht stören. Die Säure darf das gesuchte Ion nicht enthalten: Salpetersäure beim Halogenidnachweis, Salzsäure beim Sulfatnachweis.
+h2	Aufgaben.

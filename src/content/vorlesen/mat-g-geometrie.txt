@@ -1,0 +1,116 @@
+h2	Geometrie: erst Skizze, dann Formel.
+p	Fast jede Geometrieaufgabe wird leichter, wenn du zuerst zeichnest, was bekannt ist. In der Skizze suchst du nach Figuren, für die du einen Satz kennst: parallele Geraden, gleichschenklige Dreiecke, rechte Winkel, ähnliche Dreiecke. Erst danach kommt die Formel.
+p	In Teil A geht es um Winkel, einfache Flächen und bekannte Zahlentripel. In Teil B kommen zusammengesetzte Körper und Vermessungsaufgaben dazu.
+p	Am Ende kannst du.
+li	Winkel an Geraden, in Dreiecken und am Kreis begründet bestimmen.
+li	Flächen von Dreiecken, Vierecken, Kreisen und Kreisteilen berechnen.
+li	mit ähnlichen Figuren und den Faktoren k, k Quadrat und k hoch drei umgehen.
+li	den Satz des Pythagoras und die Winkelfunktionen im rechtwinkligen Dreieck anwenden.
+li	Volumen und Oberflächeninhalt von Prisma, Pyramide, Zylinder, Kegel und Kugel berechnen.
+h2	Winkel an Geraden und im Dreieck.
+p	Schneiden sich zwei Geraden, sind Scheitelwinkel (gegenüber) gleich groß. Nebenwinkel ergänzen sich zu 180°, weil sie zusammen einen gestreckten Winkel bilden.
+p	Schneidet eine dritte Gerade zwei parallele Geraden, sind Stufenwinkel und Wechselwinkel gleich groß. Ohne Parallelität gilt das nicht.
+p	Daraus folgt der Innenwinkelsatz: Zeichnet man durch die Ecke C eines Dreiecks die Parallele zur Seite c, liegen an C drei Winkel nebeneinander. Der mittlere ist Gamma, die äußeren sind Wechselwinkel zu Alpha und Beta. Zusammen ergeben sie 180°.
+p	Winkelsummen.
+p	Im Dreieck beträgt die Summe der Innenwinkel 180°, im Viereck 360°. Ein Außenwinkel im Dreieck ist so groß wie die Summe der beiden nicht anliegenden Innenwinkel.
+p	Drei weitere Aussagen über Dreiecke brauchst du oft.
+li	Basiswinkelsatz: In einem gleichschenkligen Dreieck sind die beiden Winkel an der Basis gleich groß.
+li	Seiten und Winkel: Der größeren Seite liegt der größere Winkel gegenüber.
+li	Dreiecksungleichung: Zwei Seiten sind zusammen immer länger als die dritte. Sonst treffen sich die Seiten nicht.
+p	Welcher Winkel ist der an der Spitze?
+p	Ist in einem gleichschenkligen Dreieck ein Winkel von 40° gegeben, kommt es auf seine Lage an. Liegt er an der Spitze, sind die Basiswinkel je 70°. Liegt er an der Basis, ist der Winkel an der Spitze 100°.
+h2	Winkel am Kreis.
+p	Wähle auf einem Kreis eine Sehne AB quer und einen dritten Kreispunkt C. Der Winkel angle ACB heißt Peripheriewinkel über der Sehne AB quer. Der Winkel am Mittelpunkt angle AMB heißt Zentriwinkel.
+li	Peripheriewinkelsatz: Alle Peripheriewinkel über derselben Sehne auf derselben Seite sind gleich groß.
+li	Zentri-Peripheriewinkelsatz: Der Zentriwinkel ist doppelt so groß wie der zugehörige Peripheriewinkel.
+li	Satz des Thales: Ist AB quer ein Durchmesser, dann ist angle ACB gleich 90°. Das ist der Sonderfall mit dem Zentriwinkel 180°.
+li	Sehnenviereck: Liegen alle vier Ecken eines Vierecks auf einem Kreis, ergänzen sich gegenüberliegende Winkel zu 180°.
+p	Warum der Satz des Thales gilt.
+p	AB quer ist ein Durchmesser mit dem Mittelpunkt M, C liegt auf dem Kreis. Dann sind MA quer, MB quer und MC quer gleich lange Radien.
+p	Die Dreiecke AMC und BMC sind also gleichschenklig. Nach dem Basiswinkelsatz ist angle ACM gleich Alpha und angle BCM gleich Beta. Bei C liegt damit der Winkel Alpha plus Beta.
+p	Winkelsumme im Dreieck ABC: Alpha plus Beta plus (Alpha plus Beta) gleich 180°, also Alpha plus Beta gleich 90°.
+p	Satz und Umkehrung.
+p	Der Satz des Thales setzt einen Durchmesser voraus. Über einer beliebigen Sehne ist der Winkel nicht 90°. Die Umkehrung gilt ebenfalls: Hat das Dreieck bei C einen rechten Winkel, liegt C auf dem Kreis über der Hypotenuse als Durchmesser.
+h2	Flächen von Dreiecken und Vierecken.
+p	Alle Formeln lassen sich auf das Rechteck zurückführen. Ein Parallelogramm wird durch Abschneiden und Ansetzen eines Dreiecks zum Rechteck. Ein Dreieck ist ein halbes Parallelogramm. Ein Trapez ergibt verdoppelt ein Parallelogramm mit der Grundseite a plus c.
+p	Seite statt Höhe.
+p	Beim Parallelogramm mit den Seiten 8 Zentimeter und 5 Zentimeter ist der Flächeninhalt nicht automatisch 40 Quadratzentimeter. Kippt man es, bleiben die Seiten gleich, aber die Höhe und damit die Fläche wird kleiner.
+h2	Ähnlichkeit: gleiche Form, andere Größe.
+p	Zwei Figuren sind ähnlich, wenn die eine aus der anderen durch maßstäbliches Vergrößern oder Verkleinern entsteht. Dann sind entsprechende Winkel gleich groß, und alle entsprechenden Seiten haben dasselbe Verhältnis k.
+p	Bei Dreiecken genügt der Hauptähnlichkeitssatz: Stimmen zwei Dreiecke in zwei Winkeln überein, sind sie ähnlich. Der dritte Winkel stimmt dann wegen der Winkelsumme von selbst.
+p	Vergrößern mit dem Faktor k.
+p	Längen werden mit k multipliziert, Flächeninhalte mit k Quadrat, Volumen mit k hoch drei.
+p	a Strich gleich k mal a A Strich gleich k Quadrat mal A V Strich gleich k hoch drei mal V.
+p	Der Grund: In einer Flächenformel stehen zwei Längen als Faktoren, in einer Volumenformel drei. Jede bringt einmal den Faktor k mit.
+p	Schattenmethode.
+p	Ein 1,5 Meter hoher Stab wirft einen 2 Meter langen Schatten. Zur selben Zeit ist der Schatten eines Mastes 10 Meter lang. Die Sonnenstrahlen sind parallel, Stab und Mast stehen senkrecht. Beide Dreiecke stimmen also in zwei Winkeln überein und sind ähnlich.
+p	h durch 1,5 gleich 10 durch 2 daraus folgt h gleich 5 mal 1,5 gleich 7,5.
+p	Der Mast ist 7,5 Meter hoch.
+p	Fläche nur mit k multipliziert.
+p	Ein Poster in doppelter Länge und Breite braucht viermal so viel Papier, nicht doppelt so viel.
+h2	Satz des Pythagoras und seine Verwandten.
+p	In einem rechtwinkligen Dreieck heißt die Seite gegenüber dem rechten Winkel Hypotenuse. Sie ist die längste Seite. Die beiden anderen heißen Katheten.
+p	Satzgruppe des Pythagoras.
+p	Für ein Dreieck mit Gamma gleich 90°, Hypotenuse c, Katheten a und b, Höhe h auf c und den Hypotenusenabschnitten p (an a) und q (an b) gilt.
+p	a Quadrat plus b Quadrat gleich c Quadrat a Quadrat gleich c mal p b Quadrat gleich c mal q h Quadrat gleich p mal q.
+p	Die zweite und dritte Gleichung heißen Kathetensatz, die vierte heißt Höhensatz.
+p	Der Beweis über Ähnlichkeit ist kurz. Die Höhe h zerlegt das Dreieck in zwei kleinere. Beide haben einen rechten Winkel und je einen Winkel mit dem großen gemeinsam, sind ihm also ähnlich. Daraus folgt a durch c gleich p durch a, also a Quadrat gleich c mal p, und genauso b Quadrat gleich c mal q. Addiert man beide, entsteht a Quadrat plus b Quadrat gleich c mal (p plus q) gleich c Quadrat, denn p und q bilden zusammen die Hypotenuse.
+p	Umkehrung: Gilt a Quadrat plus b Quadrat gleich c Quadrat für die drei Seiten eines Dreiecks, dann liegt gegenüber von c ein rechter Winkel. Damit prüft man, ob eine Ecke rechtwinklig ist.
+p	Diese Tripel sparen in Teil A viel Zeit: 3 bis 4 bis 5, 5 bis 12 bis 13, 8 bis 15 bis 17, 7 bis 24 bis 25 und ihre Vielfachen wie 6 bis 8 bis 10.
+p	Verschiebe im Modell eine Ecke, bis der Winkel bei A genau 90° beträgt. Vergleiche dann a Quadrat mit b Quadrat plus c Quadrat. Verkleinere den Winkel anschließend und prüfe, welcher der beiden Werte jetzt größer ist.
+p	Bei 90° sind beide Werte gleich (kleine Abweichungen kommen vom Runden). Dort ist a die Hypotenuse, weil der rechte Winkel bei A liegt. Ist der Winkel kleiner als 90°, ist a Quadrat kleiner als b Quadrat plus c Quadrat. Den Ausgleich liefert der Kosinussatz.
+p	Pythagoras mit falscher Hypotenuse.
+p	Ist die Hypotenuse gegeben, wird subtrahiert, nicht addiert: a gleich Wurzel aus c Quadrat minus b Quadrat Ende der Wurzel. Kontrolle: Die Hypotenuse muss länger sein als jede Kathete.
+h2	Sinus, Kosinus, Tangens.
+p	Alle rechtwinkligen Dreiecke mit dem gleichen spitzen Winkel Alpha sind ähnlich. Deshalb hängen die Verhältnisse ihrer Seiten nur vom Winkel ab und nicht von der Größe des Dreiecks. Diese Verhältnisse haben Namen.
+p	Winkelfunktionen im rechtwinkligen Dreieck.
+p	Sinus Alpha gleich Gegenkathete durch Hypotenuse Kosinus Alpha gleich Ankathete durch Hypotenuse Tangens Alpha gleich Gegenkathete durch Ankathete.
+p	Die Gegenkathete liegt dem Winkel gegenüber, die Ankathete ist der Schenkel, der nicht Hypotenuse ist. Die Formeln gelten nur im rechtwinkligen Dreieck.
+p	Vorgehen: Winkel markieren, Seiten benennen, dann die Funktion wählen, in der die gegebene und die gesuchte Größe vorkommen. Ist der Winkel gesucht, brauchst du die Umkehrung, auf dem Rechner Tangens hoch minus 1 oder arctan. Der Rechner muss auf Gradmaß stehen.
+p	Einige Werte lassen sich ohne Rechner herleiten. Halbiert man ein gleichseitiges Dreieck mit der Seite 2, entsteht ein rechtwinkliges Dreieck mit den Seiten 1, Wurzel aus 3 und 2 und den Winkeln 30° und 60°. Ein halbes Quadrat liefert 45°.
+p	Leiter an der Wand.
+p	Eine 5 Meter lange Leiter lehnt an einer Wand und steht unter 70° zum Boden. Die Leiter ist die Hypotenuse. Die Höhe liegt dem Winkel gegenüber.
+p	h gleich 5 mal Sinus 70° ungefähr 4,70.
+p	Der Abstand von der Wand ist die Ankathete: 5 mal Kosinus 70° ungefähr 1,71. Die Leiter reicht rund 4,70 Meter hoch und steht rund 1,71 Meter von der Wand entfernt.
+p	Eine Steigung von 12 % bedeutet 12 Meter Höhe auf 100 Meter waagerechte Strecke. Das ist der Tangens des Steigungswinkels.
+p	Gegenkathete ist keine feste Seite.
+p	Für Alpha ist a die Gegenkathete, für Beta ist es b. Die Namen hängen vom betrachteten Winkel ab. Fest liegt nur die Hypotenuse.
+h2	Kreis, Kreisring und Kreissektor.
+p	Die Zahl Pi ungefähr 3,14159 ist das Verhältnis von Umfang zu Durchmesser. Es ist für jeden Kreis gleich, weil alle Kreise zueinander ähnlich sind.
+p	Kreis.
+p	u gleich 2 Pi r gleich Pi d A gleich Pi r Quadrat.
+p	r ist der Radius, d gleich 2r der Durchmesser. Für einen Sektor mit dem Winkel Alpha gilt der Anteil Alpha durch 360°, sowohl für den Bogen als auch für die Fläche.
+p	b gleich Alpha durch 360° mal 2 Pi r A S gleich Alpha durch 360° mal Pi r Quadrat.
+p	Durchmesser eingesetzt.
+p	In Aufgaben ist oft der Durchmesser gegeben, in A gleich Pi r Quadrat steht der Radius. Wer d einsetzt, erhält die vierfache Fläche. Umfang und Fläche unterscheidest du an der Einheit: cm oder cm Quadrat.
+h2	Körper: Volumen und Oberfläche.
+p	Alle Körper in der Tabelle gehören zu drei Familien.
+p	A G ist die Grundfläche, A M der Mantel, s die Mantellinie des Kegels.
+li	Gerade Körper (Prisma, Zylinder): Jede Schicht ist gleich groß, also Grundfläche mal Höhe. Der Mantel ist abgerollt ein Rechteck mit den Seiten Umfang und Höhe.
+li	Spitze Körper (Pyramide, Kegel): genau ein Drittel des geraden Körpers mit gleicher Grundfläche und Höhe.
+li	Kugel: Nur der Radius zählt.
+p	Stelle im Modell den Zylinder mit r gleich 2 Zentimeter und h gleich 3 Zentimeter ein und notiere das Volumen. Wechsle zum Kegel mit denselben Maßen. In welchem Verhältnis stehen die Volumen? Lies danach die Mantellinie s ab und rechne sie mit Pythagoras nach.
+p	Der Zylinder hat 37,7 Kubikzentimeter, der Kegel 12,57 Kubikzentimeter, also ein Drittel. Für die Mantellinie gilt s gleich Wurzel aus r Quadrat plus h Quadrat Ende der Wurzel gleich Wurzel aus 13 ungefähr 3,61 Zentimeter, denn Radius, Höhe und Mantellinie bilden ein rechtwinkliges Dreieck.
+p	Masse berechnest du mit der Dichte: m gleich varrho mal V. Achte darauf, dass die Volumeneinheiten zusammenpassen.
+p	Quadratische Pyramide.
+p	Grundkante a gleich 6 Zentimeter, Höhe h gleich 4 Zentimeter. Für den Mantel brauchst du die Höhe h s einer Seitenfläche. Sie ist Hypotenuse zu h und a durch 2: h s gleich Wurzel aus 4 Quadrat plus 3 Quadrat Ende der Wurzel gleich 5 Zentimeter.
+p	V gleich 1 durch 3 mal 6 Quadrat mal 4 gleich 48 A O gleich 6 Quadrat plus 4 mal ein halb mal 6 mal 5 gleich 36 plus 60 gleich 96.
+p	Volumen 48 Kubikzentimeter, Oberflächeninhalt 96 Quadratzentimeter.
+p	Drei verschiedene Höhen.
+p	Bei der Pyramide sind Körperhöhe h, Seitenhöhe h s und Seitenkante verschieden lang. Ins Volumen gehört die Körperhöhe, in den Mantel die Seitenhöhe. Beim Kegel gehört in den Mantel die Mantellinie s, nicht h.
+h2	Das Wichtigste.
+p	Satz des Pythagoras.
+p	Im rechtwinkligen Dreieck ist die Summe der Kathetenquadrate gleich dem Hypotenusenquadrat. Umgekehrt folgt aus dieser Gleichung der rechte Winkel.
+p	Winkel am Kreis.
+p	Über einem Durchmesser liegt ein rechter Winkel (Thales). Der Zentriwinkel ist doppelt so groß wie der Peripheriewinkel über derselben Sehne.
+p	Ähnliche Figuren.
+p	Längenfaktor k, Flächenfaktor k Quadrat, Volumenfaktor k hoch drei.
+p	Spitze Körper.
+p	Pyramide und Kegel haben ein Drittel des Volumens von Prisma und Zylinder mit gleicher Grundfläche und Höhe.
+p	Hypotenuse: Seite gegenüber dem rechten Winkel, längste Seite.
+p	Ankathete: Kathete, die an dem betrachteten spitzen Winkel anliegt.
+p	Peripheriewinkel: Winkel mit Scheitel auf dem Kreis über einer Sehne.
+p	Sehne: Strecke zwischen zwei Punkten eines Kreises.
+p	Mantellinie: Verbindungsstrecke von der Kegelspitze zum Rand der Grundfläche.
+p	Kongruent: deckungsgleich, also ähnlich mit dem Faktor 1.
+h2	Gemischte Aufgaben auf Prüfungsniveau.

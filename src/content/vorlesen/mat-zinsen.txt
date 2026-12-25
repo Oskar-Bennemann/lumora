@@ -1,0 +1,102 @@
+h2	Geld hat einen Preis.
+p	Wer Geld verleiht, kann es in dieser Zeit nicht selbst ausgeben und trägt das Risiko, es nicht zurückzubekommen. Dafür verlangt er einen Preis: die Zinsen. Legst du Geld bei einer Bank an, verleihst du es an die Bank und erhältst Zinsen. Nimmst du einen Kredit auf, zahlst du sie.
+p	Die Mathematik dahinter kennst du schon: Prozentrechnung und exponentielles Wachstum. Neu ist, wie beides zusammenspielt und wie man damit eigene Entscheidungen prüft, vom Sparkonto bis zur Ratenzahlung für ein Handy.
+p	Am Ende kannst du.
+li	Zinsen für ein Jahr und für einen Teil des Jahres berechnen.
+li	Kapitalentwicklung ohne und mit Zinseszins unterscheiden und begründen, welche linear und welche exponentiell ist.
+li	Anfangskapital, Zinssatz und Laufzeit bestimmen.
+li	einen Tilgungsplan aufstellen, auch mit einer Tabellenkalkulation.
+li	Kreditangebote rechnerisch vergleichen und begründet bewerten.
+p	BLF 2027.
+p	Der Lernbereich 5 Vernetzung: Zinsrechnung ist verbindlicher Stoff der Klasse 10, aber von der BLF Mathematik im Schuljahr 2026 27 ausgenommen. Prozentrechnung und exponentielles Wachstum selbst gehören zum Prüfungsstoff.
+h2	Zinsen sind Prozentrechnung mit Zeit.
+p	Drei Begriffe der Prozentrechnung bekommen hier neue Namen.
+p	Ein Zinssatz gilt immer für einen Zeitraum, normalerweise für ein Jahr. Das wird mit p. a. abgekürzt (lateinisch per annum, pro Jahr). Ohne diese Angabe sagt ein Zinssatz nichts aus.
+p	Jahreszinsen.
+p	Z gleich K mal p durch 100.
+p	K ist das Kapital, p die Prozentzahl des jährlichen Zinssatzes, Z sind die Zinsen für ein ganzes Jahr.
+p	Liegt das Geld nur einen Teil des Jahres auf dem Konto, gibt es nur den entsprechenden Teil der Zinsen. In vielen Schulaufgaben rechnet man mit 30 Tagen je Monat und 360 Tagen im Jahr. Banken benutzen auch andere Zählweisen, etwa die tatsächlichen Kalendertage.
+p	Zinsen für 75 Tage.
+p	1200 € werden zu 4 % p. a. für 75 Tage angelegt, gerechnet mit 360 Tagen im Jahr.
+p	Zinsen für ein Jahr: 1200 mal 0,04 gleich 48 €. Anteil des Jahres: 75 durch 360.
+p	Z gleich 48 mal 75 durch 360 gleich 10.
+p	Es gibt 10 € Zinsen.
+p	Den Zeitraum übersehen.
+p	1 % Zinsen klingt wenig. Sind es 1 % im Monat, wächst eine unbezahlte Schuld in einem Jahr auf das 1,01 hoch 12 ungefähr 1,127-Fache. Das sind rund 12,7 % im Jahr. Vergleiche nur Zinssätze, die sich auf denselben Zeitraum beziehen.
+h2	Ohne Zinseszins wächst Kapital linear, mit Zinseszins exponentiell.
+p	Was geschieht mit den Zinsen am Ende des Jahres? Es gibt zwei Möglichkeiten.
+p	Ohne Zinseszins: Die Zinsen werden ausgezahlt oder getrennt gesammelt. Verzinst wird immer nur das Anfangskapital K 0. In jedem Jahr kommt deshalb derselbe Betrag dazu. Gleicher Zuwachs in gleichen Zeiten bedeutet lineares Wachstum.
+p	Mit Zinseszins: Die Zinsen bleiben auf dem Konto und werden im nächsten Jahr mitverzinst. In jedem Jahr wird das vorhandene Kapital mit demselben Faktor multipliziert. Gleicher Faktor in gleichen Zeiten bedeutet exponentielles Wachstum.
+p	Bei 3 % Zinsen sind nach einem Jahr 103 % des Kapitals da. Der Zinsfaktor ist q gleich 1 plus 3 durch 100 gleich 1,03. Nach zwei Jahren hat man K 0 mal 1,03 mal 1,03, nach n Jahren K 0 mal 1,03 hoch n.
+p	Kapital nach n Jahren.
+p	Ohne Zinseszins.
+p	K n gleich K 0 mal (1 plus n mal p durch 100).
+p	Mit Zinseszins.
+p	K n gleich K 0 mal q hoch n mit q gleich 1 plus p durch 100.
+p	K 0 ist das Anfangskapital, n die Zahl der ganzen Jahre. Beide Formeln setzen einen gleichbleibenden Zinssatz voraus und dass nichts eingezahlt oder abgehoben wird.
+p	2000 € zu 3 Prozent.
+p	Nach einem Jahr gibt es keinen Unterschied, weil noch keine Zinsen da sind, die sich verzinsen könnten. Später wächst der Abstand immer schneller.
+p	Rekursiv geschrieben sieht man den Unterschied sofort: K n plus 1 gleich K n plus K 0 mal p durch 100 ohne Zinseszins (immer derselbe Summand) und K n plus 1 gleich K n mal q mit Zinseszins (immer derselbe Faktor). Das sind eine arithmetische und eine geometrische Zahlenfolge.
+p	Stelle im Modell Sparen 5000 € und zuerst 2 %, dann 4 % ein. Notiere jeweils das Kapital mit Zinseszins nach 30 Jahren. Verdoppelt sich der Gewinn, wenn sich der Zinssatz verdoppelt?
+p	Bei 2 % werden aus 5000 € nach 30 Jahren 9057 €, das ist ein Gewinn von 4057 €. Bei 4 % sind es 16 217 €, also 11 217 € Gewinn. Der Gewinn ist mehr als doppelt so groß, weil auch auf die Zinsen früherer Jahre mehr Zinsen kommen. Ohne Zinseszins wäre er genau doppelt so groß.
+h2	Kapital, Zinssatz und Laufzeit zurückrechnen.
+p	Die Zinseszinsformel enthält vier Größen. Kennst du drei davon, kannst du die vierte bestimmen.
+li	Anfangskapital: durch q hoch n teilen, K 0 gleich K n durch q hoch n.
+li	Zinssatz: durch K 0 teilen, dann die n -te Wurzel ziehen, q gleich n. Wurzel aus K n durch K 0.
+li	Laufzeit: Die Unbekannte steht im Exponenten. Das löst du mit dem Logarithmus, grafisch oder durch Probieren.
+p	Wann hat sich das Kapital verdoppelt?
+p	Zinssatz 3 % p. a. mit Zinseszins. Gesucht ist n mit K 0 mal 1,03 hoch n gleich 2 mal K 0. Das Anfangskapital kürzt sich.
+p	1,03 hoch n gleich 2 daraus folgt n gleich natürlicher Logarithmus 2 durch natürlicher Logarithmus 1,03 ungefähr 23,4.
+p	Probe: 1,03 hoch 23 ungefähr 1,97 und 1,03 hoch 24 ungefähr 2,03. Bei jährlicher Zinszahlung ist das Doppelte erstmals nach 24 Jahren erreicht. Wie viel Geld anfangs da war, spielt keine Rolle.
+p	Die 72er-Regel.
+p	Für einen Überschlag teilt man 72 durch die Prozentzahl. Bei 3 % ergibt das 72 zu 3 gleich 24 Jahre. Für Zinssätze von wenigen Prozent bis etwa 10 % passt die Regel gut.
+p	Prozente über mehrere Jahre teilen.
+p	Wächst ein Kapital in 2 Jahren um 10,25 %, sind das nicht 5,125 % im Jahr. Zinsfaktoren werden multipliziert. Deshalb zieht man die Wurzel: Wurzel aus 1,1025 gleich 1,05, also 5 % im Jahr.
+p	Zinsen und Preise.
+p	Steigen die Preise, kann man sich für dasselbe Geld weniger kaufen. Bei 3 % Zinsen und 5 % Preissteigerung wächst das Guthaben auf das 1,03-Fache, die Preise auf das 1,05-Fache. Die Kaufkraft beträgt nur noch 1,03 durch 1,05 ungefähr 98,1 %. Man hat mehr Euro, kann sich aber weniger leisten.
+h2	Ein Kredit: Die Rate besteht aus Zinsen und Tilgung.
+p	Ein Kredit wird meist in gleich hohen Raten zurückgezahlt. Jede Rate hat zwei Teile.
+li	Zinsen auf die Schuld, die noch offen ist.
+li	Tilgung, der Rest der Rate. Nur sie verkleinert die Schuld.
+p	Weil die Restschuld sinkt, werden die Zinsen von Jahr zu Jahr kleiner. Die Rate bleibt gleich, also wird die Tilgung größer. Eine solche gleichbleibende Rate heißt Annuität.
+p	Aufbau einer Rate.
+p	Rate gleich Zinsen plus Tilgung. Nur die Tilgung verringert die Restschuld.
+p	Tilgungsplan für 3000 €.
+p	Zinssatz 6 % p. a., Rate 1000 € am Ende jedes Jahres.
+p	So entsteht eine Zeile: Zinsen 3000 mal 0,06 gleich 180. Tilgung 1000 minus 180 gleich 820. Restschuld 3000 minus 820 gleich 2180. Die letzte Rate ist kleiner, weil nur noch Restschuld und Zinsen offen sind.
+p	Gezahlt werden insgesamt 3412,82 €. Der Kredit kostet also 412,82 €.
+p	Schalte im Modell auf Kredit tilgen. Stelle 5000 €, 4 % und eine Rate von 800 € ein und lies Laufzeit und Zinsen ab. Halbiere dann die Rate auf 400 €. Senke sie zuletzt auf 200 €.
+p	Mit 800 € ist der Kredit nach 8 Jahren getilgt und kostet 871 € Zinsen. Mit 400 € dauert es 18 Jahre und kostet 2071 €. Die halbe Rate verlängert die Laufzeit auf mehr als das Doppelte, denn am Anfang gehen schon 200 € jeder Rate für Zinsen weg. Bei 200 € deckt die Rate nur noch die Zinsen. Die Schuld wird dann nie kleiner.
+p	Gesamtzinsen aus der Anfangsschuld berechnen.
+p	3000 mal 0,06 mal 4 gleich 720 € wäre im Beispiel zu viel. Zinsen fallen nur auf die Restschuld an, und die sinkt mit jeder Rate.
+h2	Mit der Tabellenkalkulation planen.
+p	Zinspläne bestehen aus vielen gleichen Schritten. Das ist eine typische Aufgabe für eine Tabellenkalkulation: Du schreibst jede Formel einmal und kopierst sie nach unten.
+p	Im folgenden Tilgungsplan stehen der Zinssatz 0,06 in H1 und die Rate 1000 in H2.
+li	B2 ist ein relativer Bezug. Beim Kopieren nach unten wird daraus B3, B4 und so weiter.
+li	Dollar H Dollar 1 ist ein absoluter Bezug. Die Dollarzeichen halten ihn fest, weil der Zinssatz für alle Jahre in derselben Zelle steht.
+p	Der Vorteil: Änderst du Zinssatz oder Rate, rechnet sich der ganze Plan neu. In der letzten Zeile musst du aufpassen. Ist die Restschuld mit den Zinsen kleiner als die Rate, liefert die Formel eine negative Restschuld. Dann wird nur noch der offene Betrag gezahlt.
+p	Regelmäßig sparen.
+p	Wird am Ende jedes Jahres zusätzlich ein fester Betrag R eingezahlt, gilt K n plus 1 gleich K n mal q plus R. Mit 1000 € Startkapital, 3 % Zinsen und 300 € im Jahr hat man nach einem Jahr 1330 €, nach zwei Jahren 1669,90 € und nach drei Jahren rund 2020 €. Ein Kredit folgt derselben Vorschrift, nur wird die Rate abgezogen: K n plus 1 gleich K n mal q minus R.
+h2	Kreditangebote bewerten.
+p	Ein Kredit ist weder gut noch schlecht. Er macht möglich, etwas sofort zu nutzen und später zu bezahlen. Das kann sinnvoll sein, zum Beispiel bei einer Ausbildung oder einer Wohnung. Für eine begründete Entscheidung helfen diese Fragen.
+li	Was kostet er insgesamt? Summe aller Zahlungen minus Kreditbetrag.
+li	Was sagt der effektive Jahreszins? Er berücksichtigt außer den Zinsen weitere vorgeschriebene Kosten und den Zeitpunkt der Zahlungen. Deshalb eignet er sich zum Vergleichen besser als der reine Sollzinssatz.
+li	Kann ich die Rate auch dann zahlen, wenn etwas dazwischenkommt?
+li	Hält die Sache länger als der Kredit? Wer eine Reise drei Jahre lang abbezahlt, zahlt noch, wenn sie längst vorbei ist.
+p	Nur 25 € im Monat.
+p	Werbung nennt gern die kleine Monatsrate und nicht die Summe. 25 € im Monat über 36 Monate sind 900 €. Kostet das Gerät bei Barzahlung 750 €, beträgt der Aufpreis 150 €, also 20 % des Barpreises.
+h2	Das Wichtigste.
+p	Kapital: Geldbetrag, der verzinst wird, als Guthaben oder als Schuld.
+p	Zinssatz: Prozentsatz, der angibt, welcher Anteil des Kapitals je Zeitraum als Zinsen anfällt.
+p	Zinseszins: Zinsen auf Zinsen, die auf dem Konto geblieben sind.
+p	Zinsfaktor: q gleich 1 plus p durch 100, Faktor für die Entwicklung in einem Jahr.
+p	Tilgung: Teil der Rate, der die Schuld verringert.
+p	Restschuld: Teil des Kredits, der noch zurückgezahlt werden muss.
+p	Annuität: gleichbleibende jährliche Zahlung aus Zinsen und Tilgung.
+p	Linear oder exponentiell.
+p	Ohne Zinseszins kommt jedes Jahr derselbe Betrag dazu (linear). Mit Zinseszins wird jedes Jahr mit demselben Faktor multipliziert (exponentiell).
+p	Zinsfaktoren über mehrere Jahre.
+p	Zinsfaktoren mehrerer Jahre werden multipliziert, Prozentsätze nicht addiert.
+p	Zu kleine Rate.
+p	Ist die Rate nicht größer als die Zinsen des ersten Jahres, wird ein Kredit nie getilgt.
+h2	Aufgaben.
