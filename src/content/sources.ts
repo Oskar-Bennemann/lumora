@@ -1,0 +1,46 @@
+export interface Source { title: string; org: string; url: string; kind: 'Lehrpläne und amtliche Vorgaben' | 'Fachquellen' | 'Werke und Software'; note?: string }
+const LP = 'Sächsisches Staatsministerium für Kultus'
+const lp = (title: string, id: number, sc: string, note?: string): Source => ({ title, org: LP, kind: 'Lehrpläne und amtliche Vorgaben', url: `https://www.schulportal.sachsen.de/lplandb/index.php?lplanid=${id}&lplansc=${sc}`, note })
+const f = (title: string, org: string, url: string, note?: string): Source => ({ title, org, url, note, kind: 'Fachquellen' })
+
+/** Die Lehrpläne und die BLF-Vorschrift wurden am 24.12.2026 im Original gelesen. */
+export const SOURCES: Record<string, Source> = {
+  'lp-bio': { ...lp('Lehrplan Gymnasium Biologie (Fassung 2025)', 0, ''), url: 'https://www.schulportal.sachsen.de/lplandb/lehrplan/file/522/OF2Vfum2JVmFeuc2FOuf' },
+  'lp-che': lp('Lehrplan Gymnasium Chemie (Überarbeitung 2025)', 521, 'lnuYavMOfLLQRd2MlehG'),
+  'lp-phy': lp('Lehrplan Gymnasium Physik (Überarbeitung 2026)', 523, 'brEvxekIvE368J1fdpso'),
+  'lp-mat': lp('Lehrplan Gymnasium Mathematik (Überarbeitung 2021)', 461, 'SPos4aG4oIhjKYDcHVW8'),
+  'lp-deu': lp('Lehrplan Gymnasium Deutsch (Überarbeitung 2022)', 135, 'f3QLnBqlLcQXq3XngWT5'),
+  'lp-eng': lp('Lehrplan Gymnasium Englisch (Überarbeitung 2022)', 816, 'Ot016RpUeeLWYkna0Y8m'),
+  'lp-lat': lp('Lehrplan Gymnasium Latein (Überarbeitung 2019)', 116, 'MLOSQ7710uwoLPeItHYx', 'Zugrunde liegt die Lektürephase Klasse 10 der zweiten Fremdsprache'),
+  'lp-ges': lp('Lehrplan Gymnasium Geschichte', 65, 'aCaTu4iKflh2vcW3XobR'),
+  'lp-geo': lp('Lehrplan Gymnasium Geographie (Überarbeitung 2019)', 74, 'TW0vpUfkS9CpWtVqUl1f'),
+  'lp-grw': lp('Lehrplan Gymnasium Gemeinschaftskunde/Rechtserziehung/Wirtschaft (2019)', 76, '1IrLTgST5OTPa55GLt6b'),
+  'lp-inf': lp('Lehrplan Gymnasium Informatik (2022)', 630, 'fTqTlkXseYZLUMB5l3pV'),
+  'lp-spo': lp('Lehrplan Gymnasium Sport (Überarbeitung 2019)', 198, 'ULToon4uOU368iEb8G9f'),
+  'vwv-blf': { title: 'VwV BEL 2026/2027: Besondere Leistungsfeststellung Klassenstufe 10', org: LP + ' (REVOSax)', kind: 'Lehrpläne und amtliche Vorgaben', url: 'https://www.recht.sachsen.de/vorschrift/21573', note: 'Gültig ab 1. August 2026' },
+  'blf-termine': { title: 'Besondere Leistungsfeststellungen: Termine', org: LP, kind: 'Lehrpläne und amtliche Vorgaben', url: 'https://www.schule.sachsen.de/besondere-leistungsfeststellungen-am-gymnasium-4726.html' },
+  'archives-us': f('Voting Rights Act (1965)', 'U.S. National Archives', 'https://www.archives.gov/milestone-documents/voting-rights-act', 'Englisch'),
+  'npr-colvin': f('Claudette Colvin, who helped spark the civil rights movement, has died', 'NPR', 'https://www.npr.org/2026/01/14/nx-s1-5676284/claudette-colvin-who-helped-spark-the-civil-rights-movement-has-died', 'Englisch, 14. Januar 2026'),
+  'nps-greenbook': f('The Green Book: An Historic Context', 'National Park Service', 'https://www.nps.gov/articles/000/the-green-book-an-historic-context.htm', 'Englisch'),
+  'nhgri': f('Talking Glossary of Genomic and Genetic Terms', 'National Human Genome Research Institute', 'https://www.genome.gov/genetics-glossary', 'Englisch'),
+  'openstax-bio': f('Biology 2e', 'OpenStax, Rice University', 'https://openstax.org/details/books/biology-2e', 'Freies Lehrbuch, Englisch'),
+  'openstax-che': f('Chemistry 2e', 'OpenStax, Rice University', 'https://openstax.org/details/books/chemistry-2e', 'Freies Lehrbuch, Englisch'),
+  'openstax-phy': f('College Physics 2e', 'OpenStax, Rice University', 'https://openstax.org/details/books/college-physics-2e', 'Freies Lehrbuch, Englisch'),
+  'openstax-ast': f('Astronomy 2e', 'OpenStax, Rice University', 'https://openstax.org/details/books/astronomy-2e', 'Freies Lehrbuch, Englisch'),
+  'openstax-mat': f('Precalculus 2e', 'OpenStax, Rice University', 'https://openstax.org/details/books/precalculus-2e', 'Freies Lehrbuch, Englisch'),
+  'smithsonian': f('Human Origins', 'Smithsonian National Museum of Natural History', 'https://humanorigins.si.edu/', 'Englisch'),
+  'nasa-sonne': f('Planetary Fact Sheets', 'NASA Goddard Space Flight Center', 'https://nssdc.gsfc.nasa.gov/planetary/factsheet/', 'Englisch'),
+  'noaa-enso': f('El Niño and La Niña', 'NOAA Climate.gov', 'https://www.climate.gov/enso', 'Englisch'),
+  'bpb': f('Dossier Deutsche Teilung, deutsche Einheit', 'Bundeszentrale für politische Bildung', 'https://www.bpb.de/themen/deutsche-einheit/deutsche-teilung-deutsche-einheit/'),
+  'lemo': f('Lebendiges Museum Online', 'Stiftung Haus der Geschichte, Deutsches Historisches Museum, Bundesarchiv', 'https://www.dhm.de/lemo/'),
+  'eu-inst': f('Organe, Einrichtungen und sonstige Stellen der EU', 'Europäische Union', 'https://european-union.europa.eu/institutions-law-budget/institutions-and-bodies_de'),
+  'stabg': f('Gesetz zur Förderung der Stabilität und des Wachstums der Wirtschaft', 'Bundesministerium der Justiz', 'https://www.gesetze-im-internet.de/stabg/'),
+  'bpb-wirtschaft': f('Duden Wirtschaft von A bis Z', 'Bundeszentrale für politische Bildung', 'https://www.bpb.de/kurz-knapp/lexika/lexikon-der-wirtschaft/'),
+  'latinlib': f('The Latin Library', 'Lateinische Originaltexte', 'https://www.thelatinlibrary.com/'),
+  'mdn-regex': f('Reguläre Ausdrücke', 'MDN Web Docs', 'https://developer.mozilla.org/de/docs/Web/JavaScript/Guide/Regular_expressions'),
+  'python': f('Das Python-Tutorial', 'Python Software Foundation', 'https://docs.python.org/3/tutorial/', 'Englisch'),
+  'faust': f('Johann Wolfgang Goethe: Faust. Der Tragödie erster Teil', 'Projekt Gutenberg', 'https://www.gutenberg.org/ebooks/2229', 'Gemeinfrei'),
+  'kokoro': { title: 'Kokoro-82M', org: 'hexgrad, Apache-Lizenz 2.0', kind: 'Werke und Software', url: 'https://github.com/hexgrad/kokoro', note: 'Computerstimmen der englischen Hörtexte. Die Texte sind selbst geschrieben' },
+  'three': { title: 'three.js', org: 'MIT-Lizenz', kind: 'Werke und Software', url: 'https://threejs.org', note: '3D-Darstellung' },
+  'katex': { title: 'KaTeX', org: 'MIT-Lizenz', kind: 'Werke und Software', url: 'https://katex.org', note: 'Formelsatz' },
+}

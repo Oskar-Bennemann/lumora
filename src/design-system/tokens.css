@@ -1,0 +1,42 @@
+/* Lumora-Designsystem: Farben, Typografie, Abstände. Beide Modi teilen dieselben Namen. */
+:root {
+  color-scheme: light;
+  --bg: #f4f5f7; --surface: #fff; --surface-2: #eceef2; --surface-3: #e1e4ea;
+  --text: #15171c; --text-2: #545a66; --text-3: #6d7380; --line: #dcdfe6;
+  --accent: #1f55c0; --on-accent: #fff; --lamp: #ffc94d;
+  --good: #1a7a43; --good-bg: #e4f4ea; --bad: #b3261e; --bad-bg: #fbe9e7; --warn: #8a5300; --warn-bg: #fdf1dc;
+  --bio: #1d7a4c; --che: #8a4b00; --phy: #1f55c0; --mat: #6a3fc0; --deu: #b0304f; --eng: #0b6f85; --lat: #8c3b2a;
+  --ges: #7a5a12; --geo: #2b7466; --grw: #4a5a86; --inf: #3a5f8f; --spo: #a84300;
+  --s1: #1f66d1; --s2: #c8500a; --s3: #14804a; --s4: #a23a9c; --s5: #8a6a00;
+  --shadow: 0 1px 2px rgb(20 25 40 / .05), 0 6px 20px rgb(20 25 40 / .05);
+  --r-s: 10px; --r-m: 16px; --r-l: 22px;
+  --sans: -apple-system, BlinkMacSystemFont, 'SF Pro Text', system-ui, 'Segoe UI', Roboto, 'Liberation Sans', sans-serif;
+  --serif: ui-serif, 'New York', Georgia, 'Liberation Serif', serif;
+  --mono: ui-monospace, 'SF Mono', Menlo, 'Liberation Mono', monospace;
+  --scale: 1;
+}
+/* Der dunkle Modus steht zweimal: Systemeinstellung und manuelle Wahl. */
+@media (prefers-color-scheme: dark) {
+:root:not([data-theme='light']) {
+  color-scheme: dark;
+  --bg: #0b0c0f; --surface: #17191e; --surface-2: #22252c; --surface-3: #2e323b;
+  --text: #f0f1f4; --text-2: #b0b5c0; --text-3: #8d93a0; --line: #2c3039;
+  --accent: #7fa8ff; --on-accent: #0b1530;
+  --good: #6fd198; --good-bg: #14301f; --bad: #ff9a90; --bad-bg: #3a1916; --warn: #f3be6b; --warn-bg: #35270f;
+  --bio: #6fd198; --che: #f0ab5c; --phy: #7fa8ff; --mat: #b79bff; --deu: #ff8fa8; --eng: #63c8de; --lat: #f09a86;
+  --ges: #dcb75e; --geo: #6cc7b5; --grw: #a3b4e6; --inf: #8fb9ee; --spo: #ff9f66;
+  --s1: #79adff; --s2: #ff9d5c; --s3: #62cf92; --s4: #e58fe0; --s5: #e2c04f;
+  --shadow: none;
+}
+}
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --bg: #0b0c0f; --surface: #17191e; --surface-2: #22252c; --surface-3: #2e323b;
+  --text: #f0f1f4; --text-2: #b0b5c0; --text-3: #8d93a0; --line: #2c3039;
+  --accent: #7fa8ff; --on-accent: #0b1530;
+  --good: #6fd198; --good-bg: #14301f; --bad: #ff9a90; --bad-bg: #3a1916; --warn: #f3be6b; --warn-bg: #35270f;
+  --bio: #6fd198; --che: #f0ab5c; --phy: #7fa8ff; --mat: #b79bff; --deu: #ff8fa8; --eng: #63c8de; --lat: #f09a86;
+  --ges: #dcb75e; --geo: #6cc7b5; --grw: #a3b4e6; --inf: #8fb9ee; --spo: #ff9f66;
+  --s1: #79adff; --s2: #ff9d5c; --s3: #62cf92; --s4: #e58fe0; --s5: #e2c04f;
+  --shadow: none;
+}
