@@ -1,0 +1,177 @@
+[
+ {
+  "wo": "bio-evolution/10",
+  "q": 0.86,
+  "seed": 7,
+  "soll": "Carl von Linné (1707 bis 1778) ordnete die Lebewesen nach Ähnlichkeit und gab jeder Art einen zweiteiligen lateinischen Namen, zum Beispiel Homo sapiens. Dieses System nutzen wir noch heute. Arten hielt er im Wesentlichen für geschaffen und unveränderlich.",
+  "ist": "ordnete die Lebewesen nach Ähnlichkeit und gab jeder Art einen zweiteiligen lateinischen Namen, zum Beispiel Homo sapiens. Dieses System nutzen wir noch heute. Arten hielt er im Wesentlichen für geschaffen und unveränderlich."
+ },
+ {
+  "wo": "bio-evolution/11",
+  "q": 0.87,
+  "seed": 42,
+  "soll": "Jean-Baptiste de Lamarck (1744 bis 1829) vertrat 1809 eine ausgearbeitete Theorie des Artenwandels. Das war ein großer Fortschritt. Seine Erklärung: Lebewesen passen sich durch Gebrauch und Nichtgebrauch ihrer Organe an und vererben die erworbenen Eigenschaften. Eine Giraffe streckt den Hals, er wird etwas länger, und die Jungen kommen mit längerem Hals zur Welt.",
+  "ist": "Jean-Baptiste de Lamarck, seine ausgearbeitete Theorie des Artenwandels. Das war ein großer Fortschritt. Seine Erklärung, Lebewesen passen sich durch Gebrauch und Nichtgebrauch ihrer Organe an und vererben die erworbenen Eigenschaften. Eine Giraffe streckt den Hals, er wird etwas länger und die Jungen kommen mit längerem Hals zur Welt."
+ },
+ {
+  "wo": "bio-evolution/12",
+  "q": 0.92,
+  "seed": 42,
+  "soll": "Charles Darwin (1809 bis 1882) sammelte auf einer fast fünfjährigen Weltreise und danach viele Beobachtungen. 1859 erschien sein Buch über die Entstehung der Arten. Alfred Russel Wallace war unabhängig zu einem ähnlichen Ergebnis gekommen. Darwins Gedankengang.",
+  "ist": "Charles Darwin, I've 108er Dirtels, sammelte auf einer fast fünfjährigen Weltreise und danach viele Beobachtungen. 1859 erschien sein Buch über die Entstehung der Arten. Alfred Russell Wallace war unabhängig zu einem ähnlichen Ergebnis gekommen. Darwins Gedankengang."
+ },
+ {
+  "wo": "bio-evolution/69",
+  "q": 0.88,
+  "seed": 21,
+  "soll": "N gleich N 0 mal (ein halb) hoch t durch T.",
+  "ist": "n gleich n n mal 1 hoch t durch t."
+ },
+ {
+  "wo": "bio-evolution/71",
+  "q": 0.86,
+  "seed": 42,
+  "soll": "Radiokarbonmethode (C-14): Halbwertszeit etwa 5730 Jahre. Lebewesen nehmen ständig Kohlenstoff auf, darunter ein wenig C-14. Nach dem Tod endet die Aufnahme, C-14 zerfällt. Geeignet für organische Reste bis etwa 50.000 Jahre.",
+  "ist": "Radiokarbon-Methode. Herr Ömer, das leistet und ist da nicht reist. Skötjes. Lebewesen nehmen ständig Kohlenstoff auf, darunter ein wenig C14. Nach dem Tod endet die Aufnahme. C14 zerfällt. Geeignet für organische Reste bis etwa 50.000 Jahre."
+ },
+ {
+  "wo": "bio-evolution/76",
+  "q": 1.0,
+  "seed": 21,
+  "soll": "Dinosaurier mit C-14 datieren.",
+  "ist": "Dinosaurier mit C14 datieren."
+ },
+ {
+  "wo": "bio-evolution/78",
+  "q": 1.0,
+  "seed": 21,
+  "soll": "Beleg 2: Zwischenformen.",
+  "ist": "Beleg 2 Zwischenformen."
+ },
+ {
+  "wo": "bio-evolution/79",
+  "q": 0.89,
+  "seed": 7,
+  "soll": "Zwischenformen (Übergangsformen, Mosaikformen) vereinen Merkmale zweier Gruppen, die man heute deutlich unterscheidet. Sie zeigen, dass die Gruppen miteinander verwandt sind.",
+  "ist": "Zwischenformen, Übergangsformen, Mosaikformen, Mosaikformen, Masse Oste bei es Mefton. Mosainen Merkmale zweier Gruppen, die man heute deutlich unterscheidet. Sie zeigen, dass die Gruppen miteinander verwandt sind."
+ },
+ {
+  "wo": "bio-evolution/85",
+  "q": 0.97,
+  "seed": 21,
+  "soll": "Beleg 3: Homologien.",
+  "ist": "Beleg 3 Homologie"
+ },
+ {
+  "wo": "mat-sinus/21",
+  "q": 0.32,
+  "seed": 42,
+  "soll": "P gleich (Kosinus Alpha mid Sinus Alpha).",
+  "ist": "P-gleich-hiver-tex-scherz-scherz."
+ },
+ {
+  "wo": "mat-sinus/22",
+  "q": 0.96,
+  "seed": 21,
+  "soll": "Der Sinus ist die y-Koordinate, der Kosinus die x-Koordinate des Punktes P, der zum Winkel Alpha gehört. Das gilt für jeden Winkel, auch über 90°, über 360° und für negative Winkel (Drehung im Uhrzeigersinn).",
+  "ist": "Der Sinus ist die H-Koordinat. Der Kosinus die X-Koordinat des Punktes P, der zum Winkel Alpha gehört. Das gilt für jeden Winkel, auch über 90 Degrés, über 360 Degrés und für negative Winkel, Drehung im Uhrzeigersinn."
+ },
+ {
+  "wo": "mat-sinus/24",
+  "q": 0.94,
+  "seed": 7,
+  "soll": "Der größte Wert ist 1 bei 90°, der kleinste minus 1 bei 270°. Den Wert 0,5 findest du bei 30° und bei 150°. Unterhalb der x-Achse, also zwischen 180° und 360°, ist der Sinus negativ.",
+  "ist": "Der größte Wert ist 1 bei 90. Der kleinste minus 1 bei 270. Den Wert 0,5 findest du bei 30. Und bei 150. Unterhalb der x-Achse, also zwischen 180. Und 360. Ist der Sinus negativ."
+ },
+ {
+  "wo": "mat-sinus/29",
+  "q": 0.95,
+  "seed": 168,
+  "soll": "Der ganze Umfang des Einheitskreises ist 2 Pi mal 1 gleich 2 Pi. Also gehört zu 360° das Bogenmaß 2 Pi, zu 180° gehört Pi, zu 90° gehört Pi durch 2. Alles andere ist ein Dreisatz.",
+  "ist": "Der ganze Umfang des Einheitskreises ist 2π mal 1 gleich 2π. Also gehört zu 360 d' das Bogenmaß 2π, zu 180 d' gehört π, zu 90 d' gehört π durch 2. Alles andere ist ein Dreisatz."
+ },
+ {
+  "wo": "mat-sinus/30",
+  "q": 1.0,
+  "seed": 21,
+  "soll": "Umrechnung zwischen Gradmaß und Bogenmaß.",
+  "ist": "Umrechnung zwischen Gradmaß und Bogenmaß."
+ },
+ {
+  "wo": "mat-sinus/31",
+  "q": 0.94,
+  "seed": 21,
+  "soll": "x gleich Alpha durch 180° mal Pi Alpha gleich x durch Pi mal 180°.",
+  "ist": "x gleich alpha durch 180 Degrés mal pi alpha gleich x durch pi mal 180 Degrés."
+ },
+ {
+  "wo": "mat-sinus/41",
+  "q": 0.94,
+  "seed": 168,
+  "soll": "Der Graph von y gleich Kosinus x sieht genauso aus, ist aber um Pi durch 2 nach links verschoben: Kosinus x gleich Sinus (x plus Pi durch 2). Er beginnt bei x gleich 0 mit dem Wert 1.",
+  "ist": "Der Graph von Ixu gleich Cosinus x sieht genauso aus, ist aber um Pi durch 2 nach links verschoben, Cosinus x gleich Sinus plus Pi plus 2. Er beginnt bei x gleich 0 mit dem Wert 1."
+ },
+ {
+  "wo": "mat-sinus/47",
+  "q": 0.94,
+  "seed": 7,
+  "soll": "Warum ist die Periode von Sinus (c mal x) gleich 2 Pi durch lvert c rvert? Eine Welle ist fertig, wenn das Argument um 2 Pi gewachsen ist. Bei Sinus (2x) geschieht das schon, wenn x um Pi zunimmt. Ein großer Faktor bedeutet also eine kurze Periode.",
+  "ist": "Warum ist die Periode von Sinus gleich 2π durch Ledwetserftert? Eine Welle ist fertig, wenn das Argument um 2π gewachsen ist. Bei Sinus 2x geschieht das schon, wenn x um π zunimmt. Ein großer Faktor bedeutet also eine kurze Periode."
+ },
+ {
+  "wo": "mat-sinus/49",
+  "q": 0.97,
+  "seed": 42,
+  "soll": "f(x) gleich a mal Sinus (b mal (x minus c)) plus d p gleich 2 Pi durch b.",
+  "ist": "Gleich a mal Sinus b mal x minus c plus d Pi gleich 2 Pi durch b."
+ },
+ {
+  "wo": "mat-sinus/61",
+  "q": 0.98,
+  "seed": 21,
+  "soll": "h(t) gleich 1,6 mal Sinus (2 Pi durch 12,4 mal (t minus 0,9)) plus 2,2.",
+  "ist": "Gleich 1,6 mal Sinus 2 Pi durch 12,4 mal minus 0,9 plus 2,2."
+ },
+ {
+  "wo": "mat-sinus/68",
+  "q": 1.0,
+  "seed": 21,
+  "soll": "Der Rechner liefert im Bogenmaß x 1 gleich Sinus hoch minus 1 (0,6) ungefähr 0,644. Am Einheitskreis liegt gegenüber auf gleicher Höhe der Winkel Pi minus x 1, also x 2 ungefähr 3,142 minus 0,644 gleich 2,498.",
+  "ist": "Der Errechner liefert im Bogenmaß x1 gleich Sinus hoch minus 1 0,6, ungefähr 0,644. Am Einheitskreis liegt gegenüber auf gleicher Höhe der Winkel Pi minus x1, also x2 ungefähr 3,142 minus 0,644, gleich 2,498."
+ },
+ {
+  "wo": "mat-sinus/80",
+  "q": 0.95,
+  "seed": 21,
+  "soll": "Radiant: Einheit des Bogenmaßes; 180° entsprechen Pi.",
+  "ist": "Radiant, Einheit des Bogenmasses, 180 degrös entsprechen Pi."
+ },
+ {
+  "wo": "mat-sinus/82",
+  "q": 0.95,
+  "seed": 21,
+  "soll": "Sinus Alpha ist die y-Koordinate und Kosinus Alpha die x-Koordinate des Punktes auf dem Einheitskreis, der zum Winkel Alpha gehört.",
+  "ist": "Senna-Alpha ist die y-Koordinat und Cosinus-Alpha die x-Koordinat des Punktes auf dem Einheitskreis, der zum Winkel Alpha gehört."
+ },
+ {
+  "wo": "mat-sinus/84",
+  "q": 0.96,
+  "seed": 21,
+  "soll": "Es gilt Sinus (180° minus Alpha) gleich Sinus Alpha, im Bogenmaß Sinus (Pi minus x) gleich Sinus x. Deshalb hat Sinus x gleich w mit minus 1 kleiner als w kleiner als 1 in jeder Periode zwei Lösungen.",
+  "ist": "Es gilt Sinus 180 gleich Sinus Alpha. Im Bogenmaß Sinus Phi minus X gleich Sinus X. Deshalb hat Sinus X gleich W mit minus 1 kleiner als W, kleiner als 1 in jeder Periode zwei Lösungen."
+ },
+ {
+  "wo": "mat-sinus/85",
+  "q": 0.93,
+  "seed": 21,
+  "soll": "Periode von sin(bx).",
+  "ist": "Periode von SenBX"
+ },
+ {
+  "wo": "mat-sinus/86",
+  "q": 0.82,
+  "seed": 42,
+  "soll": "y gleich Sinus (b mal x) hat die Periode 2 Pi durch lvert b rvert. Je größer lvert b rvert, desto kürzer die Periode.",
+  "ist": "Also gleich Sinus hat die Periode 2π durch Lertfährt, BR fährt. Je größer Lertfährt BR fährt, desto kürzer die Periode."
+ }
+]

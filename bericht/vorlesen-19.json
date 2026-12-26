@@ -1,0 +1,184 @@
+[
+ {
+  "wo": "phy-bremsen/24",
+  "q": 0.82,
+  "seed": 21,
+  "soll": "t B gleich v durch a.",
+  "ist": "Tipp B gleich Fu durch A."
+ },
+ {
+  "wo": "phy-bremsen/31",
+  "q": 0.96,
+  "seed": 21,
+  "soll": "s R gleich v mal t R s B gleich v Quadrat durch 2a s A gleich v mal t R plus v Quadrat durch 2a.",
+  "ist": "SA gleich V mal TA SB gleich V Quadrat durch 2ASA gleich V mal TA plus V Quadrat durch 2A."
+ },
+ {
+  "wo": "phy-bremsen/38",
+  "q": 0.94,
+  "seed": 21,
+  "soll": "Trockene Straße mit a gleich 8 Meter pro Sekunde Quadrat, Reaktionszeit 1 Sekunde. Umrechnen: v gleich 50 zu 3,6 gleich 13,89 Meter pro Sekunde.",
+  "ist": "Trockene Straße mit A gleich 8 m pro Sekunde Quadrat. Reaktionszeit 1 Sekunde. Umrechnen. Vergleich 50 zu 3,6 gleich 13,98 m pro Sekunde."
+ },
+ {
+  "wo": "phy-bremsen/40",
+  "q": 0.58,
+  "seed": 7,
+  "soll": "s B gleich Bruch mit dem Zähler (13,89 Meter pro Sekunde) Quadrat durch 2 mal 8 Meter pro Sekunde Quadrat Ende des Bruchs ungefähr 12,1 Meter.",
+  "ist": "Quadrat durch 2 mal 8 Meter pro Sekunde Quadrat, Ende des Bruchs ungefähr 12,1 Meter."
+ },
+ {
+  "wo": "phy-bremsen/41",
+  "q": 0.94,
+  "seed": 21,
+  "soll": "s A ungefähr 25,9 Meter.",
+  "ist": "S.A. ungefähr 25,9 m."
+ },
+ {
+  "wo": "phy-bremsen/53",
+  "q": 0.9,
+  "seed": 168,
+  "soll": "m mal a max gleich My mal m mal g daraus folgt a max gleich My mal g.",
+  "ist": "Mal A max gleich mai mal mal daraus folgt a max gleich mai mal."
+ },
+ {
+  "wo": "phy-bremsen/61",
+  "q": 1.0,
+  "seed": 21,
+  "soll": "Das Lineal fällt frei, also gilt s gleich g durch 2 t Quadrat. Umstellen nach der Zeit.",
+  "ist": "Das Lineal fällt frei, also gilt's gleich g durch 2t². Umstellen nach der Zeit."
+ },
+ {
+  "wo": "phy-bremsen/67",
+  "q": 0.37,
+  "seed": 21,
+  "soll": "Faustregeln (v in Kilometer pro Stunde, Weg in m).",
+  "ist": "Faustregeln"
+ },
+ {
+  "wo": "phy-bremsen/72",
+  "q": 1.0,
+  "seed": 21,
+  "soll": "Bei 50 Kilometer pro Stunde liefert das 15 Meter Reaktionsweg und 25 Meter Bremsweg, zusammen 40 Meter. Bei einer Gefahrenbremsung sind es 15 Meter plus 12,5 Meter gleich 27,5 Meter, was gut zur Rechnung oben passt.",
+  "ist": "Bei 50 km pro Stunde liefert das 15 Meter Reaktionsweg und 25 Meter Bremsweg zusammen 40 Meter. Bei einer Gefahrenbremsung sind es 15 Meter plus 12,5 Meter gleich 27,5 Meter, was gut zur Rechnung oben passt."
+ },
+ {
+  "wo": "phy-bremsen/76",
+  "q": 0.92,
+  "seed": 7,
+  "soll": "Bremsweg: (0,36 v) Quadrat gleich 0,1296 v Quadrat. Vergleicht man mit v Quadrat durch 2a, folgt a gleich Bruch mit dem Zähler 1 durch 2 mal 0,1296 Ende des Bruchs ungefähr 3,9 Meter pro Sekunde Quadrat. Das ist eine normale, kräftige Bremsung.",
+  "ist": "Quadrat gleich 0,1296 Bushm². Vergleicht man mit Fa² durch 2a, folgt er gleich Bruch mit dem Zähler 1 durch 2 mal 0,1296. Ende des Bruchs ungefähr 3,9 m pro Sekunde Quadrat. Das ist eine normale, kräftige Bremsung."
+ },
+ {
+  "wo": "phy-bremsen/82",
+  "q": 0.98,
+  "seed": 21,
+  "soll": "F gleich Bruch mit dem Zähler m mal v Quadrat durch 2 Sekunden Ende des Bruchs.",
+  "ist": "f gleich Bruch mit dem Zähler m mal f² durch 2 Sekunden Ende des Bruchs."
+ },
+ {
+  "wo": "phy-bremsen/87",
+  "q": 0.95,
+  "seed": 21,
+  "soll": "a gleich Bruch mit dem Zähler (13,89 Meter pro Sekunde) Quadrat durch 2 mal 0,60 Meter Ende des Bruchs ungefähr 161 Meter pro Sekunde Quadrat F gleich 70 Kilogramm mal 161 Meter pro Sekunde Quadrat ungefähr 11 Kilonewton.",
+  "ist": "Vergleich Bruch mit dem Zähler 13,80 m pro Sekunde Quadrat durch 2 mal 0,60 m Ende des Bruchs ungefähr 161 m pro Sekunde Quadrat f gleich 70 kg mal 161 m pro Sekunde Quadrat ungefähr 11 Kilone ton."
+ },
+ {
+  "wo": "phy-bremsen/89",
+  "q": 0.97,
+  "seed": 21,
+  "soll": "a ungefähr 1900 Meter pro Sekunde Quadrat F ungefähr 135 Kilonewton.",
+  "ist": "A ungefähr 1900 m pro Sekunde Quadrat F ungefähr 135 Kilone ton."
+ },
+ {
+  "wo": "phy-bremsen/97",
+  "q": 0.95,
+  "seed": 7,
+  "soll": "Ein Körper erreicht beim freien Fall aus der Höhe h gleich v Quadrat durch 2g die Geschwindigkeit v. Für 50 Kilometer pro Stunde sind das Bruch mit dem Zähler (13,89 Meter pro Sekunde) Quadrat durch 2 mal 9,81 Meter pro Sekunde Quadrat Ende des Bruchs ungefähr 9,8 Meter. Ein Aufprall mit 50 Kilometer pro Stunde entspricht also einem Sturz aus etwa dem dritten Stock. Niemand kann sich dabei mit den Armen abstützen.",
+  "ist": "Armkörper erreicht beim freien Fall aus der Höhe E gleich 4² durch 2 G die Geschwindigkeit V. Für 50 km pro Stunde sind das Bruch mit dem Zähler 13,8 Np. Quadrat durch 2 mal 9,8 Nm pro Sekunde Quadrat Ende des Bruchs ungefähr 9,8 m. Ein Aufprall mit 50 km pro Stunde entspricht also einem Sturz aus etwa dem dritten Stock. Niemand kann sich dabei mit den Armen abstützen."
+ },
+ {
+  "wo": "phy-bremsen/105",
+  "q": 0.9,
+  "seed": 21,
+  "soll": "v Rest gleich Wurzel aus v Quadrat minus 2 a s Ende der Wurzel.",
+  "ist": "Wähl Rest gleich Wurzel aus für Quadrat minus 2a ist Ende der Wurzel."
+ },
+ {
+  "wo": "phy-bremsen/108",
+  "q": 0.91,
+  "seed": 7,
+  "soll": "Die Formel folgt aus der Energiebilanz: ein halb mv Rest Quadrat gleich ein halb mv Quadrat minus m a s. Teilt man durch ein halb m und zieht die Wurzel, steht sie da.",
+  "ist": "Die Formel folgt aus der Energiebilanz. ½ mV-Restquadrat gleich ½ mV-Quadrat minus mA. Teilt man durch ½ m und zieht die Wurzel, steht sie da."
+ },
+ {
+  "wo": "bio-mendel/14",
+  "q": 0.87,
+  "seed": 42,
+  "soll": "Homozygot (reinerbig): beide Allele sind gleich, AA oder aa.",
+  "ist": "Homozygott, beide Allelle sind gleich AA oder AA."
+ },
+ {
+  "wo": "bio-mendel/15",
+  "q": 0.82,
+  "seed": 42,
+  "soll": "Heterozygot (mischerbig): die Allele sind verschieden, Aa.",
+  "ist": "Heterosi Gott, die allele sind verschieden. A.A."
+ },
+ {
+  "wo": "bio-mendel/22",
+  "q": 0.9,
+  "seed": 168,
+  "soll": "Gregor Mendel (1822 bis 1884) lebte als Mönch im Augustinerkloster in Brünn. Ab 1856 kreuzte er dort über mehrere Jahre Erbsen. Viele vor ihm hatten Pflanzen gekreuzt, aber nur beschrieben, was herauskam. Mendels Vorgehen war aus vier Gründen erfolgreich.",
+  "ist": "Gregor Mendel eit 1800 Sektwacht als Mönch im Augustinerkloster in Brünn. Ab 1856 kreuzte er dort über mehrere Jahre Erbsen. Viele vor ihm hatten Pflanzen gekreuzt, aber nur beschrieben, was herauskam. Mendels Vorgehen war aus vier Gründen erfolgreich."
+ },
+ {
+  "wo": "bio-mendel/31",
+  "q": 0.79,
+  "seed": 7,
+  "soll": "1. Mendelsche Regel (Uniformitätsregel).",
+  "ist": "Wynn. Mendelsche Regel Uniformitäts."
+ },
+ {
+  "wo": "bio-mendel/36",
+  "q": 0.71,
+  "seed": 7,
+  "soll": "2. Mendelsche Regel (Spaltungsregel).",
+  "ist": "2. Mändelsche Regel"
+ },
+ {
+  "wo": "bio-mendel/43",
+  "q": 0.93,
+  "seed": 21,
+  "soll": "Kreuze Aa mal aa. Welches Verhältnis entsteht?",
+  "ist": "Kreuse A am Mal. Welches Verhältnis entsteht?"
+ },
+ {
+  "wo": "bio-mendel/46",
+  "q": 0.97,
+  "seed": 21,
+  "soll": "Bei einem Versuch zählte Mendel in der F 2 5474 runde und 1850 runzlige Samen. Passt das zu 3 zu 1?",
+  "ist": "Bei einem Versuch zählte Mendel in der F2 5.454 Runde und 1850 runzlige Samen. Passt das zu 3 zu 1?"
+ },
+ {
+  "wo": "bio-mendel/47",
+  "q": 0.94,
+  "seed": 42,
+  "soll": "5474 durch 1850 ungefähr 2,96.",
+  "ist": "5.465 durch 1850, ungefähr 2,96."
+ },
+ {
+  "wo": "bio-mendel/48",
+  "q": 0.97,
+  "seed": 21,
+  "soll": "Das Verhältnis beträgt 2,96 zu 1 und liegt damit sehr nahe an 3 zu 1. Erwartet hätte man bei 7324 Samen genau 5493 runde und 1831 runzlige.",
+  "ist": "Das Verhältnis beträgt 2,96 zu 1 und liegt damit sehr nahe an 3 zu 1. Erwartet hätte man bei 7344 Samen genau 5193 Runde und 1831 Runzlige."
+ },
+ {
+  "wo": "bio-mendel/60",
+  "q": 0.71,
+  "seed": 168,
+  "soll": "3. Mendelsche Regel (Unabhängigkeitsregel).",
+  "ist": "3. Mendelsche Regel Tor"
+ }
+]

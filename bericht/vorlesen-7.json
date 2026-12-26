@@ -1,0 +1,149 @@
+[
+ {
+  "wo": "deu-eroerterung/24",
+  "q": 0.99,
+  "seed": 21,
+  "soll": "Sie ist eine Quittung (Zeile 19 f.) ist eine Metapher. Sie rückt die schnelle Antwort in die Nähe eines Geschäfts und wertet sie ab.",
+  "ist": "Sie ist eine Quittung, Zeile 19. Ist eine Metapher. Sie rückt die schnelle Antwort in die Nähe eines Geschäfts und wertet sie ab."
+ },
+ {
+  "wo": "deu-eroerterung/54",
+  "q": 0.99,
+  "seed": 21,
+  "soll": "Zunächst räumt er ein, dass Erreichbarkeit nützlich sei, etwa bei Verspätungen oder wenn jemand sich einsam fühle. Dann folgen zwei Argumente. Zum einen leide die Konzentration, denn eine Nachricht koste den Absender Sekunden, den Empfänger aber den Gedanken, bei dem er gerade war (Zeile 14 f.).",
+  "ist": "Zunächst räumt er ein, dass Erreichbarkeit nützlich sei, etwa bei Verspätungen oder wenn jemand sich einsam fühle. Dann folgen zwei Argumente. Zum einen leide die Konzentration, denn eine Nachricht koste den Absender Sekunden, den Empfänger aber den Gedanken, bei dem er gerade war, Zeile 14 vor C."
+ },
+ {
+  "wo": "deu-eroerterung/77",
+  "q": 1.0,
+  "seed": 21,
+  "soll": "Ich-Form: Im erörternden Teil ist sie erlaubt, im analytischen Teil nicht nötig.",
+  "ist": "Ich-Form. Im erörternden Teil ist sie erlaubt, im analytischen Teil nicht nötig."
+ },
+ {
+  "wo": "deu-eroerterung/80",
+  "q": 0.92,
+  "seed": 168,
+  "soll": "These: strittige Behauptung, die begründet werden muss.",
+  "ist": "Dies trittig Behauptung, die begründet werden muss."
+ },
+ {
+  "wo": "che-zusatzstoffe/6",
+  "q": 1.0,
+  "seed": 21,
+  "soll": "eine Zutatenliste auswerten.",
+  "ist": "Eine Zutatenliste auswerten."
+ },
+ {
+  "wo": "che-zusatzstoffe/7",
+  "q": 1.0,
+  "seed": 21,
+  "soll": "eine Dokumentation zu einem Lebensmittel sinnvoll gliedern.",
+  "ist": "Eine Dokumentation zu einem Lebensmittel sinnvoll gliedern."
+ },
+ {
+  "wo": "che-zusatzstoffe/18",
+  "q": 0.95,
+  "seed": 21,
+  "soll": "Für Benzoesäure wird ein ADI von 5 Milligramm je kg Körpermasse angesetzt. Eine Person wiegt 60 Kilogramm.",
+  "ist": "Für Benzoesäure wird ein ADI von 5 mg je KG-Körpermasse angesetzt. Eine Person wiegt 60 kg."
+ },
+ {
+  "wo": "che-zusatzstoffe/19",
+  "q": 0.88,
+  "seed": 42,
+  "soll": "m max gleich 5 Milligramm durch kg mal 60 Kilogramm gleich 300 Milligramm pro Tag.",
+  "ist": "Mmax gleich 5 mg durch KG mal 60 kg gleich 300 mg pro Tag."
+ },
+ {
+  "wo": "che-zusatzstoffe/21",
+  "q": 0.95,
+  "seed": 7,
+  "soll": "Bewertungen können sich ändern, wenn neue Erkenntnisse vorliegen. Der weiße Farbstoff Titandioxid (E 171) war lange erlaubt. 2022 wurde er in der EU für Lebensmittel verboten, weil sich eine Schädigung des Erbguts nicht ausschließen ließ.",
+  "ist": "Bewertungen können sich ändern, wenn neue Erkenntnisse vorliegen. Der weiße Farbstoff Titandioxid war lange erlaubt. 2022 wurde er in der EU für Lebensmittel verboten, weil sich eine Schädigung des Erbguts nicht ausschließen ließ."
+ },
+ {
+  "wo": "che-zusatzstoffe/29",
+  "q": 0.85,
+  "seed": 168,
+  "soll": "C 17 H 35 Bindung COO Bindung CH 2 Bindung CH(OH) Bindung CH 2 OH.",
+  "ist": "C. 17H35 Bindung COO Bindung CH2 Bindung CHOH Bindung CH2OH"
+ },
+ {
+  "wo": "che-zusatzstoffe/36",
+  "q": 0.98,
+  "seed": 21,
+  "soll": "C 2 H 5 COOH plus H 2 O rightleftharpoons C 2 H 5 COO negativ plus H 3 O positiv.",
+  "ist": "C2H5COOH plus H2O right-left-tharpoons. C2H5COO negative plus H3O positive."
+ },
+ {
+  "wo": "che-zusatzstoffe/48",
+  "q": 0.8,
+  "seed": 168,
+  "soll": "C 12 H 22 O 11 plus H 2 O reagiert zu 4 CH 3 Bindung CH(OH) Bindung COOH.",
+  "ist": "C12H22O11 plus H2O reagiert zu 4CH3-Bindung CHTOH, Bindung KOO in each."
+ },
+ {
+  "wo": "bio-meiose/17",
+  "q": 0.94,
+  "seed": 7,
+  "soll": "Das 23. Paar sind die Geschlechtschromosomen (Gonosomen), meist XX oder XY.",
+  "ist": "Das 23. Paar sind die Geschlechtschromosomen meist XX oder XY."
+ },
+ {
+  "wo": "bio-meiose/18",
+  "q": 0.96,
+  "seed": 84,
+  "soll": "Zellen mit doppeltem Satz sind diploid (2n gleich 46). Keimzellen haben nur einen einfachen Satz und sind haploid (n gleich 23). Ein geordnetes Bild aller Chromosomen einer Zelle heißt Karyogramm.",
+  "ist": "Sellen mit doppeltem Satz sind Diploid N, gleich 46. Keimzellen haben nur einen einfachen Satz und sind Haploid N, gleich 23. Ein geordnetes Bild aller Chromosomen einer Zelle heißt Kariogramm."
+ },
+ {
+  "wo": "bio-meiose/31",
+  "q": 0.9,
+  "seed": 21,
+  "soll": "Meiose: vier verschiedene Keimzellen.",
+  "ist": "Myose via verschiedene Keimzellen."
+ },
+ {
+  "wo": "bio-meiose/35",
+  "q": 1.0,
+  "seed": 21,
+  "soll": "Metaphase I: Die Paare ordnen sich in der Zellmitte an. Welcher Partner auf welcher Seite liegt, ist zufällig.",
+  "ist": "Metaphase I, die Paare ordnen sich in der Zellmitte an. Welcher Partner auf welcher Seite liegt, ist zufällig."
+ },
+ {
+  "wo": "bio-meiose/38",
+  "q": 0.92,
+  "seed": 42,
+  "soll": "Meiose II: Die Chromatiden werden getrennt.",
+  "ist": "Meosetivum. Die Chromatiden werden getrennt."
+ },
+ {
+  "wo": "bio-meiose/64",
+  "q": 0.69,
+  "seed": 168,
+  "soll": "Proximat (unmittelbar, von lateinisch proximus: der Nächste) fragt nach dem Wie: Welche Vorgänge laufen im Körper ab?",
+  "ist": "Proximat Weigwag nach dem Wie, welche Vorgänge laufen im Körper ab."
+ },
+ {
+  "wo": "bio-meiose/65",
+  "q": 0.85,
+  "seed": 168,
+  "soll": "Ultimat (von lateinisch ultimus: der Letzte) fragt nach dem Wozu im Sinne der Evolution: Welchen Vorteil für Überleben und Fortpflanzung brachte das?",
+  "ist": "Ultimat wagt nach dem Wozu im Sinne der Evolution. Welchen Vorteil für Überleben und Fortpflanzung brachte das?"
+ },
+ {
+  "wo": "bio-meiose/69",
+  "q": 1.0,
+  "seed": 21,
+  "soll": "Wenn die Verteilung misslingt.",
+  "ist": "wenn die Verteilung misslingt."
+ },
+ {
+  "wo": "bio-meiose/75",
+  "q": 0.86,
+  "seed": 84,
+  "soll": "Diploid: mit doppeltem Chromosomensatz (2n).",
+  "ist": "Deployed. Mit doppeltem Chromosomensatz."
+ }
+]

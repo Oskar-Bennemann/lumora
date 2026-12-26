@@ -1,0 +1,114 @@
+[
+ {
+  "wo": "grw-marktwirtschaft/18",
+  "q": 0.77,
+  "seed": 84,
+  "soll": "Freiheit: Berufsfreiheit (Artikel 12), Eigentum und Erbrecht (Artikel 14), Recht, Gewerkschaften und Arbeitgeberverbände zu bilden (Artikel 9).",
+  "ist": "Freiheit, Berufsfreiheit, Eigentum und Erbrecht Nickel 14. Recht Gewerkschaften und Erweitgeber."
+ },
+ {
+  "wo": "grw-marktwirtschaft/23",
+  "q": 0.66,
+  "seed": 21,
+  "soll": "Sozial absichern: Fünf Sozialversicherungen (Kranken-, Pflege-, Renten-, Arbeitslosen-, Unfallversicherung) und die Grundsicherung fangen Risiken auf.",
+  "ist": "Sozial absichern. 5 Sozialversicherungen Krankenpflege. Da merkt es halt nicht drin, dafür in K.N.K."
+ },
+ {
+  "wo": "grw-marktwirtschaft/41",
+  "q": 0.92,
+  "seed": 84,
+  "soll": "Preise haben also Aufgaben. Sie zeigen Knappheit an (Signalfunktion), lenken Kapital und Arbeit dorthin, wo etwas gebraucht wird (Lenkungsfunktion), gleichen Angebot und Nachfrage aus (Ausgleichsfunktion) und verdrängen Anbieter mit zu hohen Kosten (Auslesefunktion).",
+  "ist": "Preise haben also Aufgaben. Sie zeigen Knappheit an Lenkenkapital und Arbeit dorthin, wo etwas gebraucht wird, Leichenangebot und Nachfrage aus Ausgleichsfunktion. Verdrängen Anbieter mit zu hohen Kosten. Auslesefunktion."
+ },
+ {
+  "wo": "grw-marktwirtschaft/53",
+  "q": 0.98,
+  "seed": 42,
+  "soll": "2500 plus 500 gleich 2000 plus 600 plus S daraus folgt S gleich 400.",
+  "ist": "2.100 plus 500 gleich 2.000 plus 600 plus S daraus folgt S gleich 400."
+ },
+ {
+  "wo": "grw-marktwirtschaft/55",
+  "q": 0.95,
+  "seed": 42,
+  "soll": "Die Rollen haben Folgen für das Ganze. Sparen Haushalte aus Angst vor Arbeitslosigkeit mehr, sinkt der Konsum. Unternehmen verkaufen weniger und stellen weniger ein. Damit kann gerade das eintreten, wovor die Menschen Angst hatten. Die Konsumneigung (Anteil des Einkommens für Konsum) ist deshalb wichtig für die Konjunktur.",
+  "ist": "Die Rollen haben Folgen für das Ganze. Sparen Haushalte aus Angst vor Arbeitslosigkeit mehr, sinkt der Konsum. Unternehmen verkaufen weniger und stellen weniger ein. Damit kann gerade das eintreten, wovor die Menschen Angst hatten. Die Konsumneigung Anteil des Einkommens für Konsumteigen."
+ },
+ {
+  "wo": "grw-marktwirtschaft/71",
+  "q": 0.65,
+  "seed": 7,
+  "soll": "Regelmäßige Prognosen liefern die großen Wirtschaftsforschungsinstitute (Frühjahrs- und Herbstgutachten) und der Sachverständigenrat, dessen Mitglieder oft Wirtschaftsweise genannt werden, mit seinem Jahresgutachten.",
+  "ist": "Regelmässige Prognosen liefern die grossen Wirtschaftsforschungsinstitute mit seinem Jahresgutachten."
+ },
+ {
+  "wo": "grw-marktwirtschaft/81",
+  "q": 0.92,
+  "seed": 21,
+  "soll": "Lage in Deutschland 2025, gerundet.",
+  "ist": "Lage in Deutschland 2020. Gerundet."
+ },
+ {
+  "wo": "grw-marktwirtschaft/84",
+  "q": 0.9,
+  "seed": 7,
+  "soll": "Mehr Wachstum schafft oft Arbeitsplätze (Harmonie).",
+  "ist": "Mehr Wachstum schafft oft Arbeitsplätze."
+ },
+ {
+  "wo": "grw-marktwirtschaft/85",
+  "q": 0.74,
+  "seed": 7,
+  "soll": "Starke Nachfrage im Boom kann die Preise treiben (Konflikt mit der Preisstabilität).",
+  "ist": "Starke Nachfrage im Boom kann die Preise treiben."
+ },
+ {
+  "wo": "grw-marktwirtschaft/86",
+  "q": 0.79,
+  "seed": 42,
+  "soll": "Höhere Zinsen bremsen die Inflation, verteuern aber Kredite für Unternehmen (Konflikt mit Wachstum und Beschäftigung).",
+  "ist": "Höhere Zinsen bremsen die Inflation, verteuern aber Kredite für Unternehmen."
+ },
+ {
+  "wo": "che-kunststoffe/4",
+  "q": 1.0,
+  "seed": 21,
+  "soll": "Thermoplaste, Duroplaste und Elastomere nach Bau und Verhalten unterscheiden.",
+  "ist": "Thermoplaste, Duroplaste und Elastomere nach Bau und Verhalten unterscheiden."
+ },
+ {
+  "wo": "che-kunststoffe/10",
+  "q": 0.95,
+  "seed": 42,
+  "soll": "Kunststoffe entstehen, indem sich viele kleine Moleküle zu langen Ketten oder Netzen verbinden. Das kleine Molekül heißt Monomer (griechisch monos: einzeln, meros: Teil), das Produkt Polymer (poly: viel).",
+  "ist": "Kunststoffe entstehen, indem sich viele kleine Moleküle zu langen Ketten oder Netzen verbinden. Das kleine Molekül heißt Monomer, griechisch Monos, einzeln das Produkt Polymer."
+ },
+ {
+  "wo": "che-kunststoffe/26",
+  "q": 1.0,
+  "seed": 21,
+  "soll": "Eigenschaften prüfen und Verwendungen ableiten.",
+  "ist": "Eigenschaften prüfen und Verwendungen ableiten."
+ },
+ {
+  "wo": "che-kunststoffe/46",
+  "q": 0.91,
+  "seed": 84,
+  "soll": "Bei PET ist die Säure Terephthalsäure HOOC Bindung C 6 H 4 Bindung COOH und der Alkohol Ethan-1,2-diol HO Bindung CH 2 Bindung CH 2 Bindung OH. Daraus macht man Getränkeflaschen und Textilfasern.",
+  "ist": "Bei PIT ist die Säure Tereftalsäure HOC-Bindung C6H4-COO und der Alkohol Ethan I-Cum-2-Diol-HO-Bindung CH2-Bindung CH2-OA. Daraus macht man Getränkeflaschen und Textilfasern."
+ },
+ {
+  "wo": "che-kunststoffe/76",
+  "q": 0.93,
+  "seed": 168,
+  "soll": "28 Gramm Polyethylen (1 Mol Bausteine) ergeben 2 Mol Kohlenstoffdioxid, also 88 Gramm. Für 1 Kilogramm gilt.",
+  "ist": "81 Gramm Polyethylen, 1 Moll Baustein, ergeben 2 Moll Kohlenstoffdioxid, also 88 Gramm. Für 1 Kilogramm gilt,"
+ },
+ {
+  "wo": "che-kunststoffe/77",
+  "q": 0.95,
+  "seed": 84,
+  "soll": "m(CO 2) gleich 88 durch 28 mal 1 Kilogramm ungefähr 3,1 Kilogramm.",
+  "ist": "Gleich 88 durch 28 mal 1 kg ungefähr 3,1 kg."
+ }
+]

@@ -1,0 +1,93 @@
+[
+ {
+  "wo": "phy-kosmos/20",
+  "q": 0.9,
+  "seed": 21,
+  "soll": "L gleich S mal 4 Pi r Quadrat gleich 1361 Watt pro Quadratmeter mal 4 Pi mal (1,496 mal 10 hoch 11 Meter) Quadrat ungefähr 3,83 mal 10 hoch 26 Watt.",
+  "ist": "LAL gleich S mal 4πr² gleich 1300 Isegs Watt pro Quadratmeter mal 4π mal 1Ot und Sorts mal 10 hoch 11 Meter Quadrat ungefähr 3,83 miz. mal 10 hoch 26 Watt."
+ },
+ {
+  "wo": "phy-kosmos/27",
+  "q": 0.96,
+  "seed": 42,
+  "soll": "m gleich E durch c Quadrat gleich Bruch mit dem Zähler 3,83 mal 10 hoch 26 Joule durch (3,00 mal 10 hoch 8 Meter pro Sekunde) Quadrat Ende des Bruchs ungefähr 4,3 mal 10 hoch 9 Kilogramm.",
+  "ist": "Quadrei E durch C² gleich Bruch mit dem Zähler 3,830 mal 10 hoch 26 Joule durch 3,0 mal 10 hoch 8 Meter pro Sekunde Quadratende des Bruchs ungefähr 4,3 mal 10 hoch 9 Kilogramm."
+ },
+ {
+  "wo": "phy-kosmos/35",
+  "q": 0.88,
+  "seed": 42,
+  "soll": "Gesteinsplaneten (Merkur, Venus, Erde, Mars): klein, dicht, feste Oberfläche, höchstens zwei Monde.",
+  "ist": "Gesteins Planeten. Merkleindicht. Feste Oberfläche. Höchstens zwei Monde."
+ },
+ {
+  "wo": "phy-kosmos/36",
+  "q": 0.29,
+  "seed": 84,
+  "soll": "Riesenplaneten (Jupiter, Saturn, Uranus, Neptun): groß, geringe Dichte, dicke Gashülle, viele Monde und Ringe. Uranus und Neptun nennt man auch Eisriesen.",
+  "ist": "Riesenplaneten Fredi Imbobank. Drängen alle jemmerd. Begassen blieferdämts erregigen."
+ },
+ {
+  "wo": "phy-kosmos/43",
+  "q": 0.93,
+  "seed": 7,
+  "soll": "Wir sehen immer dieselbe Seite, weil der Mond sich in derselben Zeit einmal um sich selbst dreht, in der er einmal um die Erde läuft (gebundene Rotation).",
+  "ist": "Wir sehen immer dieselbe Seite, weil der Mond sich in derselben Zeit einmal um sich selbst dreht, in der er einmal um die Erde läuft."
+ },
+ {
+  "wo": "phy-kosmos/50",
+  "q": 0.89,
+  "seed": 168,
+  "soll": "Die Höhe eines Gestirns ist der Winkel zwischen Horizont und Gestirn (0° bis 90°).",
+  "ist": "Die Höhe eines Gestirns ist der Winkel zwischen Horizont und Gestirn, nüßt 90."
+ },
+ {
+  "wo": "phy-kosmos/61",
+  "q": 0.93,
+  "seed": 21,
+  "soll": "Stelle 51° und den 21. Juni ein. Schiebe die Zeit über den ganzen Tag. In welcher Richtung geht die Sonne auf, wie hoch steht sie um 12 Uhr?",
+  "ist": "Stelle 5 und ich Degree und den 21. Juni ein. Schiebe die Zeit über den ganzen Tag. In welcher Richtung geht die Sonne auf? Wie hoch steht sie um 12 Uhr?"
+ },
+ {
+  "wo": "phy-kosmos/64",
+  "q": 0.93,
+  "seed": 7,
+  "soll": "Verschiebe die geographische Breite auf 0° und auf 90°. Was macht der Polarstern?",
+  "ist": "Verschiebe die geografische Breite auf 0 degros und auf 90 degros. Was macht der Polarstern?"
+ },
+ {
+  "wo": "phy-kosmos/76",
+  "q": 0.95,
+  "seed": 7,
+  "soll": "In einer Stunde dreht sich der Himmel um etwa 15°, in zwei Wochen verschiebt er sich zur gleichen Uhrzeit um knapp 14°.",
+  "ist": "In einer Stunde dreht sich der Himmel um etwa 15 Degris. In zwei Wochen verschiebt er sich zur gleichen Uhrzeit um knapp 14 Degris."
+ },
+ {
+  "wo": "phy-kosmos/105",
+  "q": 1.0,
+  "seed": 21,
+  "soll": "Kepler beschrieb, wie sich Planeten bewegen. Warum sie das tun, erklärte Newton 1687. Alle Körper ziehen sich aufgrund ihrer Masse gegenseitig an.",
+  "ist": "Kepler beschrieb, wie sich Planeten bewegen. Warum sie das tun, erklärte Newton 1687. Alle Körper ziehen sich aufgrund ihrer Masse gegenseitig an."
+ },
+ {
+  "wo": "phy-kosmos/109",
+  "q": 0.93,
+  "seed": 42,
+  "soll": "m 1, m 2: Massen der beiden Körper.",
+  "ist": "Emun, M2, Massen der beiden Körper."
+ },
+ {
+  "wo": "phy-kosmos/128",
+  "q": 0.95,
+  "seed": 84,
+  "soll": "Lichtjahr: Strecke, die Licht in einem Jahr zurücklegt, rund 9,46 Billionen km.",
+  "ist": "Lichtjahr, Strecke, die Licht in einem Jahr zurücklegt, rund 9,46 Billionen Ka'anjahr."
+ },
+ {
+  "wo": "phy-kosmos/132",
+  "q": 0.95,
+  "seed": 21,
+  "soll": "Zenit: Punkt der Himmelskugel senkrecht über dem Beobachter.",
+  "ist": "Punkt der Himmelskugel senkrecht über dem Beobachter."
+ }
+]

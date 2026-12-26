@@ -1,0 +1,128 @@
+[
+ {
+  "wo": "deu-faust/14",
+  "q": 0.73,
+  "seed": 21,
+  "soll": "Es irrt der Mensch, solang er strebt. (V. 317).",
+  "ist": "Es irrt der Mensch, solange er strebt."
+ },
+ {
+  "wo": "deu-faust/49",
+  "q": 0.93,
+  "seed": 21,
+  "soll": "Wie es ausgeht: das Ende von Faust II.",
+  "ist": "Wie es ausgeht. Das Ende von Faust 2."
+ },
+ {
+  "wo": "deu-faust/54",
+  "q": 0.87,
+  "seed": 7,
+  "soll": "Rollentext (Haupttext): was die Figuren sprechen.",
+  "ist": "Rollentext – was die Figuren sprechen"
+ },
+ {
+  "wo": "deu-faust/65",
+  "q": 0.97,
+  "seed": 21,
+  "soll": "Faust: Marthens Garten (Ausschnitt). MARGARETE. Nun sag, wie hast du’s mit der Religion? Du bist ein herzlich guter Mann, Allein ich glaub, du hältst nicht viel davon. FAUST. Laß das, mein Kind! Du fühlst, ich bin dir gut; Für meine Lieben ließ’ ich Leib und Blut, Will niemand sein Gefühl und seine Kirche rauben. MARGARETE.",
+  "ist": "Faust, Martens Garten. Margärte, nun sag, wie hast du's mit der Religion? Du bist ein herzlich guter Mann. Allein ich glaub, du hältst nicht viel davon. Faust, lass das, mein Kind. Du fühlst, ich bin dir gut. Für meine Lieben ließ ich Leib und Blut, will niemand sein Gefühl und seine Kirche rauben. Margärte."
+ },
+ {
+  "wo": "phy-schwingungen/21",
+  "q": 0.81,
+  "seed": 42,
+  "soll": "Das y(t)-Diagramm lesen.",
+  "ist": "das Applikatdiagramm lesen,"
+ },
+ {
+  "wo": "phy-schwingungen/33",
+  "q": 0.92,
+  "seed": 42,
+  "soll": "E pot plus E kin gleich konstant.",
+  "ist": "Epot plus Iken gleich konstant."
+ },
+ {
+  "wo": "phy-schwingungen/37",
+  "q": 0.92,
+  "seed": 42,
+  "soll": "Ohne Reibung gilt m g h gleich ein halb m v Quadrat. Die Masse kürzt sich.",
+  "ist": "Ohne Reibung gilt im Karakleich ein Halbmv². Die Masse kürzt sich."
+ },
+ {
+  "wo": "phy-schwingungen/38",
+  "q": 0.93,
+  "seed": 42,
+  "soll": "v gleich Wurzel aus 2 g h gleich Wurzel aus 2 mal 9,81 Meter pro Sekunde Quadrat mal 0,050 Meter Ende der Wurzel ungefähr 0,99 Meter pro Sekunde.",
+  "ist": "W gleich Wurzel aus 2GH gleich Wurzel aus 2 mal 9,88 m pro Sekunde Quadrat mal 0,050 m. Ende der Wurzel ungefähr 0,99 m pro Sekunde."
+ },
+ {
+  "wo": "phy-schwingungen/42",
+  "q": 1.0,
+  "seed": 21,
+  "soll": "Dämpfung, die man haben will.",
+  "ist": "Dämpfung, die man haben will."
+ },
+ {
+  "wo": "phy-schwingungen/50",
+  "q": 1.0,
+  "seed": 42,
+  "soll": "T gleich 2 Pi Wurzel aus l durch g.",
+  "ist": "t gleich 2 Pi Wurzel aus L durch G."
+ },
+ {
+  "wo": "phy-schwingungen/51",
+  "q": 0.93,
+  "seed": 21,
+  "soll": "l: Pendellänge vom Aufhängepunkt bis zum Schwerpunkt des Körpers in m.",
+  "ist": "N-Lap in der Länge vom Aufhängepunkt bis zum Schwerpunkt des Körpers in A."
+ },
+ {
+  "wo": "phy-schwingungen/52",
+  "q": 0.96,
+  "seed": 42,
+  "soll": "g: Fallbeschleunigung am Ort, bei uns 9,81 Meter pro Sekunde Quadrat.",
+  "ist": "In Fallbeschleunigung am Ort. Bei uns 9,8 Meter pro Sekunde Quadrat."
+ },
+ {
+  "wo": "phy-schwingungen/53",
+  "q": 0.94,
+  "seed": 21,
+  "soll": "Gilt für kleine Auslenkwinkel (bis etwa 10°), einen Faden mit vernachlässigbarer Masse, einen Körper, der klein gegen die Fadenlänge ist, und schwache Dämpfung.",
+  "ist": "Gilt für kleine Auslenkwinkel, einen Faden mit vernachlässigbarer Masse, einen Körper, der klein gegen die Fadenlänge ist, und schwache Dämpfung."
+ },
+ {
+  "wo": "phy-schwingungen/57",
+  "q": 0.92,
+  "seed": 21,
+  "soll": "l gleich g T Quadrat durch 4 Pi Quadrat gleich Bruch mit dem Zähler 9,81 Meter pro Sekunde Quadrat mal (2,0 Sekunden) Quadrat durch 4 Pi Quadrat Ende des Bruchs ungefähr 0,994 Meter.",
+  "ist": "Kärleich geht Quadrat durch 4π² gleich. Bruch mit dem Zähler 9,88 m pro Sekunde Quadrat mal 2,0 Sekunden Quadrat durch 4π² Ende des Bruchs. Ungefähr 0,901 von 4s Meter."
+ },
+ {
+  "wo": "phy-schwingungen/60",
+  "q": 0.98,
+  "seed": 21,
+  "soll": "Ein Federschwinger ist ein Körper an einer elastischen Feder. Für die Feder gilt das Hooke’sche Gesetz: F gleich D mal s. Die Federkonstante D gibt an, wie viel Newton man je Meter Verlängerung braucht. Eine große Federkonstante bedeutet eine harte Feder.",
+  "ist": "Ein Federschwinger ist ein Körper an einer elastischen Feder. Für die Feder gilt das huckische Gesetz F gleich D mal. Die Federkonstante D gibt an, wie viel Newton man je Meter Verlängerung braucht. Eine große Federkonstante bedeutet eine harte Feder."
+ },
+ {
+  "wo": "phy-schwingungen/64",
+  "q": 0.91,
+  "seed": 21,
+  "soll": "m: Masse des schwingenden Körpers in kg.",
+  "ist": "Man. Mass des schwingenden Körpers in Kegar."
+ },
+ {
+  "wo": "phy-schwingungen/76",
+  "q": 0.95,
+  "seed": 21,
+  "soll": "Auswertung: Aus 1,42 Sekunden werden 2,84 Sekunden, also bei vierfacher Länge das Doppelte. Die Amplitude hat im Modell keinen Einfluss, weil es mit der Formel für kleine Winkel rechnet. In Wirklichkeit dauert eine Schwingung mit 20° Auslenkung schon knapp 1 % länger.",
+  "ist": "Aus 1,420 Sekunden werden 2,80 Sekunden, also bei vierfacher Länge das Doppelte. Die Amplitude hat im Modell keinen Einfluss, weil es mit der Formel für kleine Winkel rechnet. In Wirklichkeit dauert eine Schwingung mit 20-Degra-Auslenkung schon knapp 1% länger."
+ },
+ {
+  "wo": "phy-schwingungen/82",
+  "q": 0.98,
+  "seed": 84,
+  "soll": "Stimmt die Erregerfrequenz (nahezu) mit der Eigenfrequenz überein, wird die Amplitude einer erzwungenen Schwingung besonders groß. Je schwächer die Dämpfung, desto höher und schmaler ist die Resonanzkurve.",
+  "ist": "Stimmt die Erregerfrequenz mit der Eigenfrequenz überein, wird die Amplitude einer erzwungenen Schwingung besonders groß. Je schwächer die Dämpfung, desto höher und schmaler ist die Resonanzkurve."
+ }
+]

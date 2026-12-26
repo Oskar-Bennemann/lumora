@@ -1,0 +1,72 @@
+[
+ {
+  "wo": "deu-interpretation/32",
+  "q": 1.0,
+  "seed": 42,
+  "soll": "Formuliere in Stichworten das Thema (worum es im Allgemeinen geht) und den Konflikt (was gegeneinander steht). Das Thema von Zählerstand ist nicht Wasser ablesen. Das ist die Handlung. Thema ist, wie ein Mensch nach einem Verlust versucht, die gemeinsame Zeit festzuhalten. Der Konflikt: Herr Harnisch will, dass eine Zahl stehen bleibt. Mirjas Aufgabe setzt voraus, dass sie sich ändert.",
+  "ist": "Formuliere in Stichworten das Thema, worum im Allgemeinen geht und den Konflikt, was gegeneinander steht. Das Thema von Zählerstand ist nicht Wasser ablesen, das ist die Handlung. Thema ist, wie ein Mensch nach einem Verlust versucht, die gemeinsame Zeit festzuhalten. Der Konflikt, Herr Hanisch will, dass eine Zahl stehen bleibt. Mirjas Aufgabe setzt voraus, dass sie sich ändert."
+ },
+ {
+  "wo": "deu-interpretation/43",
+  "q": 0.54,
+  "seed": 21,
+  "soll": "Nach Gesichtspunkten (aspektorientiert): Du ordnest nach Figuren, Erzählweise, Motiven. Das wirkt geordneter, verlangt aber einen Plan.",
+  "ist": "Nach Gesichtspunkten. Späck dir, wie, ich erzähle. Erzählprende und späckte, er ist drei."
+ },
+ {
+  "wo": "deu-interpretation/73",
+  "q": 1.0,
+  "seed": 21,
+  "soll": "Eine vollständige Beispielinterpretation.",
+  "ist": "Eine vollständige Beispielinterpretation."
+ },
+ {
+  "wo": "deu-interpretation/88",
+  "q": 0.98,
+  "seed": 21,
+  "soll": "Auf dem Zähler selbst sollen die 412 stehen bleiben (vergleiche Z. 38 bis 40). Als sie fragt, warum, sagt er: Die 412, … die sind noch von uns beiden. (Zeile 46) Das unscheinbare noch trägt den ganzen Verlust, denn es bedeutet, dass alles, was danach kommt, nur noch von ihm allein wäre. Mehr wird nicht erklärt.",
+  "ist": "Auf dem Zähler selbst sollen die 412 stehen bleiben. Er gleicht. 38 bis 40. Als sie fragt, warum, sagt er. Die 412, die sind noch von uns beiden. Zeile 46. Das Unscheinbare noch trägt den ganzen Verlust, denn es bedeutet, dass alles, was danach kommt, nur noch von ihm allein wäre. Mehr wird nicht erklärt."
+ },
+ {
+  "wo": "deu-interpretation/92",
+  "q": 0.95,
+  "seed": 21,
+  "soll": "Zugleich tippt Harnisch so vorsichtig in den Strahl, als könne er sich verbrennen (vergleiche Z. 55 bis 57). Der Alltag, den er zurückholt, ist auch etwas, das wehtun kann.",
+  "ist": "Zugleich tippt Hanisch so vorsichtig in den Strahl, als könne er sich verbrennen. 55 bis 57. Der Alltag, den er zurückholt, ist auch etwas, das wehtun kann."
+ },
+ {
+  "wo": "deu-interpretation/107",
+  "q": 0.93,
+  "seed": 84,
+  "soll": "Sprache: Tempuswechsel (war, hat), Umgangssprache (halt), das statt dass nach zeigt, zwei fehlende Kommas vor dass.",
+  "ist": "Sprache, Tempuswechsel, Umgangssprache, das statt, das nach zeigt, zwei fehlende Kommas vor das."
+ },
+ {
+  "wo": "deu-interpretation/114",
+  "q": 0.93,
+  "seed": 21,
+  "soll": "Erster Durchgang, Inhalt und Aufbau (etwa 7 Minuten).",
+  "ist": "Erster Durchgang. Inhalt und Aufbau. Sieb Minuten."
+ },
+ {
+  "wo": "deu-interpretation/119",
+  "q": 1.0,
+  "seed": 42,
+  "soll": "Zweiter Durchgang, Sprache (etwa 8 Minuten), am besten Satz für Satz von hinten nach vorn.",
+  "ist": "Zweiter Durchgang, Sprache etwa acht Minuten, am besten Satz für Satz von hinten nach vorn."
+ },
+ {
+  "wo": "deu-interpretation/137",
+  "q": 0.64,
+  "seed": 84,
+  "soll": "Zu einem Zitat gehören die Beobachtung (Was genau fällt auf?), die Wirkung (Was bewirkt es?) und die Verbindung zur Deutung (Was folgt daraus für das Ganze?).",
+  "ist": "Zu einem Zitat gehören die Beobachtung. Was folgt daraus für das Ganze?"
+ },
+ {
+  "wo": "bio-verhalten/39",
+  "q": 1.0,
+  "seed": 21,
+  "soll": "2 durch 6000 ungefähr 0,00033 gleich 0,033 %.",
+  "ist": "2 durch 6000 ungefähr 0,00033. Gleich 0,033%."
+ }
+]

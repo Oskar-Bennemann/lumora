@@ -1,0 +1,170 @@
+[
+ {
+  "wo": "phy-licht/23",
+  "q": 1.0,
+  "seed": 21,
+  "soll": "Sinus Alpha durch Sinus Beta gleich c 1 durch c 2.",
+  "ist": "Sinus Alpha durch Sinus Beta gleich C1 durch C2."
+ },
+ {
+  "wo": "phy-licht/25",
+  "q": 1.0,
+  "seed": 42,
+  "soll": "Sinus Alpha durch Sinus Beta gleich c 1 durch c 2 gleich n 2 durch n 1.",
+  "ist": "Sinus alpha durch Sinus beta gleich c1 durch c2 gleich n2 durch n1."
+ },
+ {
+  "wo": "phy-licht/28",
+  "q": 1.0,
+  "seed": 42,
+  "soll": "n 1, n 2: Brechzahlen der Stoffe.",
+  "ist": "N1, N2 – Brechzahlen der Stoffe"
+ },
+ {
+  "wo": "phy-licht/33",
+  "q": 0.96,
+  "seed": 21,
+  "soll": "Sinus Beta gleich Sinus Alpha mal n 1 durch n 2 gleich Sinus 40° durch 1,5 ungefähr 0,4285 daraus folgt Beta ungefähr 25,4°.",
+  "ist": "Sinabeta gleich Sinus Alpha mal n1 durch n2 gleich Sinus 40 Degrés durch 1,5 ungefähr 0,4285, daraus folgt Beta ungefähr 25,4 Degrés."
+ },
+ {
+  "wo": "phy-licht/37",
+  "q": 0.93,
+  "seed": 7,
+  "soll": "Herleitung: Setze im Brechungsgesetz Beta gleich 90° ein. Wegen Sinus 90° gleich 1 bleibt.",
+  "ist": "Herleitung setze im Brechungsgesetz Beta gleich 90 Degrees ein. Wegen Sinus 90 Degrees gleich 1 bleibt."
+ },
+ {
+  "wo": "phy-licht/38",
+  "q": 1.0,
+  "seed": 21,
+  "soll": "Sinus Alpha G gleich c 1 durch c 2.",
+  "ist": "Sinus alpha g gleich c1 durch c2."
+ },
+ {
+  "wo": "phy-licht/42",
+  "q": 0.86,
+  "seed": 168,
+  "soll": "Das Licht kommt aus dem optisch dichteren Stoff (c 1 kleiner als c 2, also n 1 größer als n 2).",
+  "ist": "Das Licht kommt aus dem optisch dichteren Stoff. Sai-Tai. Das Ai als zwei, also N angrösser als N zwei."
+ },
+ {
+  "wo": "phy-licht/45",
+  "q": 0.97,
+  "seed": 21,
+  "soll": "Oben Luft, unten Glas: Vergrößere den Winkel bis 89°. Verschwindet der gebrochene Strahl jemals?",
+  "ist": "Oben Luft, unten Glas. Vergrössere den Winkel bis 89 Degru. Verschwindet der gebrochene Strahl jemals?"
+ },
+ {
+  "wo": "phy-licht/81",
+  "q": 0.96,
+  "seed": 42,
+  "soll": "Delta s gleich b mal Sinus Alpha k.",
+  "ist": "Delta ist gleich B mal Sinus Alpha K."
+ },
+ {
+  "wo": "phy-licht/85",
+  "q": 1.0,
+  "seed": 42,
+  "soll": "Tangens Alpha k gleich s k durch e.",
+  "ist": "Tangens Alpha K gleich SK durch E."
+ },
+ {
+  "wo": "phy-licht/88",
+  "q": 0.99,
+  "seed": 21,
+  "soll": "k: Ordnung des Maximums, k gleich 0 ist die Mitte.",
+  "ist": "Ordnung des Maximums. K gleich 0 ist die Mitte."
+ },
+ {
+  "wo": "phy-licht/103",
+  "q": 0.96,
+  "seed": 84,
+  "soll": "Auswertung: Sinus Alpha 1 gleich Bruch mit dem Zähler 633 mal 10 hoch minus 9 Meter durch 20 mal 10 hoch minus 6 Meter Ende des Bruchs gleich 0,03165, also Alpha 1 ungefähr 1,81° und s 1 gleich 2 Meter mal Tangens 1,81° ungefähr 6,33 Zentimeter.",
+  "ist": "Auswertung Sinus Alpha 1. Gleich Bruch mit dem Zähler 633 mal 10 hoch minus 9 Meter durch 20 mal 10 hoch minus 6 Meter Ende des Bruchs. Gleich 0,0365, also Alpha 1 ungefähr 1,8 Ndgr und S1 gleich 2 m mal Tangens 1,8 Ndgr ungefähr 6,33 cm."
+ },
+ {
+  "wo": "phy-licht/109",
+  "q": 0.94,
+  "seed": 168,
+  "soll": "Tangens Alpha 1 gleich 0,290 Meter durch 1,50 Meter ungefähr 0,1933 daraus folgt Alpha 1 ungefähr 10,94°.",
+  "ist": "Tangens Alpha 1 gleich 0,290 m durch 1,50 m ungefähr 0,1933, daraus folgt Alpha 1 ungefähr 10,90 Degri."
+ },
+ {
+  "wo": "phy-licht/111",
+  "q": 0.96,
+  "seed": 84,
+  "soll": "Lambda gleich b mal Sinus Alpha 1 gleich 3,333 mal 10 hoch minus 6 Meter mal Sinus 10,94° ungefähr 6,33 mal 10 hoch minus 7 Meter gleich 633 Nanometer.",
+  "ist": "Lambda gleich b mal Sinus Alpha 1 gleich 3,333 mal 10 hoch minus 6 Meter mal Sinus 10,9 Drittegries ungefähr 6,33 mal 10 hoch minus 7 Meter gleich 633 Nanometer."
+ },
+ {
+  "wo": "phy-licht/129",
+  "q": 0.95,
+  "seed": 21,
+  "soll": "Grenzwinkel: Einfallswinkel, bei dem der Brechungswinkel 90° beträgt.",
+  "ist": "Grenzwinkel. Einfallswinkel, bei dem der Brechungswinkel 90 Degrees beträgt."
+ },
+ {
+  "wo": "phy-licht/139",
+  "q": 0.85,
+  "seed": 7,
+  "soll": "Das Prisma lenkt violettes Licht am stärksten ab (Dispersion), das Gitter rotes Licht (Interferenz).",
+  "ist": "Das Prisma lenkt violettes Licht am stärksten ab, das Gitter rotes Licht."
+ },
+ {
+  "wo": "mat-zinsen/13",
+  "q": 0.91,
+  "seed": 84,
+  "soll": "Ein Zinssatz gilt immer für einen Zeitraum, normalerweise für ein Jahr. Das wird mit p. a. abgekürzt (lateinisch per annum, pro Jahr). Ohne diese Angabe sagt ein Zinssatz nichts aus.",
+  "ist": "Ein Zinssatz gilt immer für einen Zeitraum, normalerweise für ein Jahr. Das wird mit PI abgekürzt, NIDM. Ohne diese Angabe sagt ein Zinssatz nichts aus."
+ },
+ {
+  "wo": "mat-zinsen/19",
+  "q": 0.92,
+  "seed": 7,
+  "soll": "1200 € werden zu 4 % p. a. für 75 Tage angelegt, gerechnet mit 360 Tagen im Jahr.",
+  "ist": "Montrandat Euro werden zu 4% PA für 75 Tage angelegt, gerechnet mit 360 Tagen im Jahr."
+ },
+ {
+  "wo": "mat-zinsen/32",
+  "q": 0.73,
+  "seed": 84,
+  "soll": "K n gleich K 0 mal (1 plus n mal p durch 100).",
+  "ist": "KN gleich K0 mal 1 plus N, wa danga."
+ },
+ {
+  "wo": "mat-zinsen/38",
+  "q": 0.94,
+  "seed": 7,
+  "soll": "Rekursiv geschrieben sieht man den Unterschied sofort: K n plus 1 gleich K n plus K 0 mal p durch 100 ohne Zinseszins (immer derselbe Summand) und K n plus 1 gleich K n mal q mit Zinseszins (immer derselbe Faktor). Das sind eine arithmetische und eine geometrische Zahlenfolge.",
+  "ist": "Rekursiv geschrieben sieht man den Unterschied sofort. K n plus 1 gleich K n plus K 0 mal P durch 100 ohne Zinseszins. Und K n plus 1 gleich K n mal Q mit Zinseszins, derselbe Faktor. Das sind eine arithmetische und eine geometrische Zahlenfolge."
+ },
+ {
+  "wo": "mat-zinsen/48",
+  "q": 0.93,
+  "seed": 7,
+  "soll": "1,03 hoch n gleich 2 daraus folgt n gleich natürlicher Logarithmus 2 durch natürlicher Logarithmus 1,03 ungefähr 23,4.",
+  "ist": "1.3-Au-Eingleich. 2 daraus folgt Eingleich natürlicher Logarithmus 2 durch natürlicher Logarithmus 1,03 ungefähr 23,4."
+ },
+ {
+  "wo": "mat-zinsen/96",
+  "q": 0.92,
+  "seed": 42,
+  "soll": "Ohne Zinseszins kommt jedes Jahr derselbe Betrag dazu (linear). Mit Zinseszins wird jedes Jahr mit demselben Faktor multipliziert (exponentiell).",
+  "ist": "Ohne Zinseszins kommt jedes Jahr derselbe Betrag dazu. Mit Zinseszins wird jedes Jahr mit demselben Faktor multipliziert."
+ },
+ {
+  "wo": "deu-text-erschliessen/37",
+  "q": 0.91,
+  "seed": 7,
+  "soll": "Dann schloss sie doch die Hand darum. (Zeile 20) Dieses doch ist mehrdeutig: Vielleicht fällt ihr die alte Geste ein, vielleicht will sie nur sichergehen. Vergleicht man beide Stellen, erzählt der Text die Geschichte ihres Vertrauens in zwei Handbewegungen.",
+  "ist": "Dann schloss sie doch die Hand darum. Vielleicht fällt ihr die alte Geste ein. Vielleicht will sie nur sicher gehen. Vergleicht man beide Stellen, erzählt der Text die Geschichte ihres Vertrauens in zwei Handbewegungen."
+ },
+ {
+  "wo": "deu-text-erschliessen/47",
+  "q": 0.89,
+  "seed": 168,
+  "soll": "Notizen: Z. 1 sonst!, zwei Gründe, Z. 11 Einbruch, kein Vorwurf.",
+  "ist": "Notizen, sieht von sonst, zwei Gründe. Zieht elf Einbruch, kein Vorwurf."
+ }
+]

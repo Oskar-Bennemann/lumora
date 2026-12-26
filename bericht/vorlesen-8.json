@@ -1,0 +1,247 @@
+[
+ {
+  "wo": "phy-praktikum/23",
+  "q": 0.94,
+  "seed": 7,
+  "soll": "Ergebnis angeben: Man schreibt Wert plus-minus Unsicherheit, beide mit gleich vielen Nachkommastellen: l gleich (100,0 plus minus 0,2) cm. Mehr Ziffern anzugeben täuscht eine Genauigkeit vor, die es nicht gibt.",
+  "ist": "Ergebnis angeben. Man schreibt Wert plus minus Unsicherheit, beide mit gleich vielen Nachkommastellen, lag gleich 100 0 0,12. Mehr Ziffern anzugeben, täuscht eine Genauigkeit vor, die es nicht gibt."
+ },
+ {
+  "wo": "phy-praktikum/46",
+  "q": 1.0,
+  "seed": 168,
+  "soll": "b durch g gleich b durch f minus 1.",
+  "ist": "b durch g gleich b durch f minus 1."
+ },
+ {
+  "wo": "phy-praktikum/52",
+  "q": 0.94,
+  "seed": 42,
+  "soll": "G: Gegenstandsgröße, B: Bildgröße.",
+  "ist": "Gegen Gegenstandsgröße, B Bildgröße,"
+ },
+ {
+  "wo": "phy-praktikum/70",
+  "q": 0.98,
+  "seed": 42,
+  "soll": "T gleich 2 Pi Wurzel aus l durch g.",
+  "ist": "t gleich 2dpi Wurzel aus L durch G."
+ },
+ {
+  "wo": "phy-praktikum/74",
+  "q": 0.94,
+  "seed": 21,
+  "soll": "g gleich 4 Pi Quadrat l durch T Quadrat.",
+  "ist": "k-gleich 4π²L durch t²."
+ },
+ {
+  "wo": "phy-praktikum/77",
+  "q": 0.92,
+  "seed": 21,
+  "soll": "Gilt für kleine Auslenkungen (bis etwa 10°), leichten Faden, kleinen schweren Pendelkörper und schwache Dämpfung.",
+  "ist": "gilt für kleine Auslenkungen, leichten Faden, kleinen schweren Pendelkörper und schwache Dämpfung."
+ },
+ {
+  "wo": "phy-praktikum/91",
+  "q": 0.94,
+  "seed": 42,
+  "soll": "g gleich 4 Pi Quadrat durch m gleich 39,48 durch 4,04 Sekunden Quadrat /m ungefähr 9,77 Meter pro Sekunde Quadrat.",
+  "ist": "Gegengleich 4π² durch m gleich 39,4 ist ich durch 4,04 Sekunden² slash m ungefähr 9,77 Heiter pro Sekunde²."
+ },
+ {
+  "wo": "phy-praktikum/94",
+  "q": 0.95,
+  "seed": 21,
+  "soll": "Unsicherheit für l gleich 1,00 Meter.",
+  "ist": "Unsicherheit für L gleich 1,0 Meter."
+ },
+ {
+  "wo": "phy-praktikum/95",
+  "q": 0.7,
+  "seed": 21,
+  "soll": "Gemessen: l gleich (1,000 plus minus 0,002) m und 10 T gleich (20,1 plus minus 0,2) s, also T gleich (2,01 plus minus 0,02) s.",
+  "ist": "Gemessen l gleich 1000, 1 plus minus 0,2 s. Also t gleich 2,000 Wingsystemt plus minus 0,02 s."
+ },
+ {
+  "wo": "phy-praktikum/96",
+  "q": 0.95,
+  "seed": 42,
+  "soll": "Bester Wert: g gleich Bruch mit dem Zähler 4 Pi Quadrat mal 1,000 Meter durch (2,01 Sekunden) Quadrat Ende des Bruchs ungefähr 9,77 Meter pro Sekunde Quadrat.",
+  "ist": "Besser der Wert. Gleichbruch mit dem Zähler 4 Pi Quadrat mal 1,0 Meter durch 2,0 Sekunden Quadrat. Ende des Bruchs ungefähr 9,77 Meter pro Sekunde Quadrat."
+ },
+ {
+  "wo": "phy-praktikum/97",
+  "q": 0.38,
+  "seed": 21,
+  "soll": "Größter Wert (große Länge, kleine Zeit): Bruch mit dem Zähler 4 Pi Quadrat mal 1,002 Meter durch (1,99 Sekunden) Quadrat Ende des Bruchs ungefähr 9,99 Meter pro Sekunde Quadrat.",
+  "ist": "Quadratende des Bruchs ungefähr 9,99 Meter pro Sekunde Quadrat."
+ },
+ {
+  "wo": "phy-praktikum/98",
+  "q": 0.35,
+  "seed": 42,
+  "soll": "Kleinster Wert (kleine Länge, große Zeit): Bruch mit dem Zähler 4 Pi Quadrat mal 0,998 Meter durch (2,03 Sekunden) Quadrat Ende des Bruchs ungefähr 9,56 Meter pro Sekunde Quadrat.",
+  "ist": "Quadratende des Bruchs ungefähr 9,156 m pro Sekunde Quadrat."
+ },
+ {
+  "wo": "phy-praktikum/99",
+  "q": 0.9,
+  "seed": 42,
+  "soll": "Ergebnis: g gleich (9,8 plus minus 0,2) Meter pro Sekunde Quadrat. Der bekannte Wert 9,81 Meter pro Sekunde Quadrat liegt darin, die Messung ist mit ihm vereinbar.",
+  "ist": "Ergebnis. Gegleich 9,80 m pro Sekunde Quadrat, der bekannte Wert 9,8 m pro Sekunde Quadrat liegt darin, die Messung ist mit ihm vereinbar."
+ },
+ {
+  "wo": "phy-praktikum/113",
+  "q": 1.0,
+  "seed": 21,
+  "soll": "Das Protokoll.",
+  "ist": "Das Protokoll."
+ },
+ {
+  "wo": "lat-konstruktionen/6",
+  "q": 0.96,
+  "seed": 21,
+  "soll": "Participium coniunctum und Ablativus absolutus auseinanderhalten und passend wiedergeben.",
+  "ist": "Participium Konjunctum und Applativus Absolutus auseinanderhalten und passend wiedergeben."
+ },
+ {
+  "wo": "lat-konstruktionen/12",
+  "q": 0.92,
+  "seed": 42,
+  "soll": "Oberfläche prüfen: Eigennamen, wiederkehrende Wörter, Sachfelder (zum Beispiel Krieg, Gericht, Liebe). Die Vermutung wird zur begründeten Hypothese.",
+  "ist": "Oberfläche prüfen. Eigennamen, wiederkehrende Wörter, Sachfelder, Kriegricht, die Vermutung wird zur begründeten Hypothese."
+ },
+ {
+  "wo": "lat-konstruktionen/19",
+  "q": 0.87,
+  "seed": 42,
+  "soll": "Prädikat: ostendit (zeigt, zeigte). Wer zeigt wem was?",
+  "ist": "Prädikat ostendit, Werte. Wer zeigt wem was?"
+ },
+ {
+  "wo": "lat-konstruktionen/21",
+  "q": 0.72,
+  "seed": 42,
+  "soll": "Wem: civibus (Dativ). Was: periculum (Akkusativ).",
+  "ist": "Wem was periculum accusative."
+ },
+ {
+  "wo": "lat-konstruktionen/24",
+  "q": 0.92,
+  "seed": 42,
+  "soll": "Einzelne Sätze werden durch Kohärenzmittel zum Text. Achte auf Konnektoren (nam denn, igitur also, autem aber, tamen dennoch), auf Pronomina (is, hic, ille) und auf Wiederaufnahmen durch andere Wörter für dieselbe Person. Auch die Tempora gliedern: In Erzählungen steht das Perfekt für die Handlungsschritte im Vordergrund, das Imperfekt für Zustände und Hintergrund. Diese Verteilung heißt Tempusrelief.",
+  "ist": "Einzelne Sätze werden durch Kohärenzmittel zum Text. Achte auf Konnektoren, Namden-Eva, auf Pronominern, Int-Aveta-E und auf Wiederaufnahmen durch andere Wörter für dieselbe Person. Auch die Tempora gliedern. In Erzählungen steht das Perfekt für die Handlungsschritte im Vordergrund, das Imperfekt für Zustände und Hintergrund. Diese Verteilung heißt Tempus Relief."
+ },
+ {
+  "wo": "lat-konstruktionen/30",
+  "q": 0.93,
+  "seed": 42,
+  "soll": "Der AcI (accusativus cum infinitivo) steht nach Verben des Sagens, Meinens, Wissens und Wahrnehmens und nach Ausdrücken wie constat (es steht fest). Der Akkusativ ist das Subjekt der eingebauten Aussage, der Infinitiv ihr Prädikat. Im Deutschen wird daraus meist ein dass-Satz.",
+  "ist": "Der Hatsi-ing steht nach Färben des Sagens, Meinens, Wissens und Wahrnehmens und nach Ausdrücken, wie konstat es steht, fest. Der Akkusativ ist das Subjekt der eingebauten Aussage, der Infinitiv ihr Prädikat. Im Deutschen wird daraus meist ein Das-Satz."
+ },
+ {
+  "wo": "lat-konstruktionen/31",
+  "q": 0.94,
+  "seed": 21,
+  "soll": "Marcus amicum venire videt. Marcus sieht, dass der Freund kommt.",
+  "ist": "Markus Amikum, Venire Videt. Markus sieht, dass der Freund kommt."
+ },
+ {
+  "wo": "lat-konstruktionen/34",
+  "q": 0.97,
+  "seed": 168,
+  "soll": "Reflexivpronomen: se im AcI meint das Subjekt des Hauptsatzes. Catilina dicit se innocentem esse: Catilina sagt, dass er (Catilina selbst) unschuldig sei. Stünde eum, ginge es um einen anderen.",
+  "ist": "Reflexiv pronomen. Seem azi meint das Subjekt des Hauptsatzes. Katilina dici tse innocentem esse. Katilina sagt, dass er Atilina selbst unschuldig sei. Stünde eum. Ginge es um einen anderen."
+ },
+ {
+  "wo": "lat-konstruktionen/36",
+  "q": 0.92,
+  "seed": 7,
+  "soll": "Steht das Verb des Sagens im Passiv, wird aus dem Akkusativ ein Nominativ. Das ist der NcI (nominativus cum infinitivo).",
+  "ist": "Steht das Verb des Sagens im Passiv, wird aus dem Akkusativ ein Nominativ. Das ist der NCI-Nominativ."
+ },
+ {
+  "wo": "lat-konstruktionen/38",
+  "q": 0.88,
+  "seed": 168,
+  "soll": "Homerus caecus fuisse dicitur. Homer soll blind gewesen sein. (NcI).",
+  "ist": "Homerus caicus fuistissitur. Homer soll blind gewesen sein."
+ },
+ {
+  "wo": "lat-konstruktionen/46",
+  "q": 0.94,
+  "seed": 21,
+  "soll": "Beim Participium coniunctum (PC) gehört das Partizip zu einem Wort, das im Satz schon eine Aufgabe hat.",
+  "ist": "Beim Partizipium Konjunktum gehört das Partizip zu einem Wort, das im Satz schon eine Aufgabe hat."
+ },
+ {
+  "wo": "lat-konstruktionen/59",
+  "q": 0.95,
+  "seed": 42,
+  "soll": "Mit PPA ist die Handlung gleichzeitig: Cicerone dicente omnes tacebant. Während Cicero sprach, schwiegen alle.",
+  "ist": "Mit PPA ist die Handlung gleichzeitig. Cicerone dissente Omnis Tazeband. Während Cicero sprach, schwiegen alle."
+ },
+ {
+  "wo": "lat-konstruktionen/64",
+  "q": 0.92,
+  "seed": 84,
+  "soll": "Catilina accusato senatus gaudebat. Catilina (Ablativ) hat im Hauptsatz keine Aufgabe. Also Abl. abs.: Als Catilina angeklagt worden war, freute sich der Senat.",
+  "ist": "Katilina accusato senatus gaudebat. Katilina ab im Hauptsatz keine Aufgabe, also Apple apps. Als Katilina angeklagt worden war, freute sich der Senat."
+ },
+ {
+  "wo": "lat-konstruktionen/73",
+  "q": 0.88,
+  "seed": 7,
+  "soll": "Wer etwas tun muss, steht dabei im Dativ (dativus auctoris): Senatui consilium capiendum est. Wörtlich: Vom Senat muss ein Entschluss gefasst werden. Besser: Der Senat muss einen Entschluss fassen.",
+  "ist": "Wo er etwas tun muss, steht dabei im Dativ Senatui-Konzilium. Bicherst. Wörtlich, vom Senat muss ein Entschluss gefassen. Besser, der Senat muss einen Entschluss fassen."
+ },
+ {
+  "wo": "lat-konstruktionen/74",
+  "q": 0.82,
+  "seed": 42,
+  "soll": "nd-Formen.",
+  "ist": "Entformen."
+ },
+ {
+  "wo": "lat-konstruktionen/75",
+  "q": 0.96,
+  "seed": 21,
+  "soll": "Gerundium: Substantiv, das Tun (ars dicendi). Gerundivum mit esse: muss getan werden, verneint darf nicht getan werden, der Handelnde steht im Dativ.",
+  "ist": "Gerundium, Substantiv, das Tun. Gerundivum, mit Esse. Muss getan werden. Verneint darf nicht getan werden. Der Handelnde steht im Dativ."
+ },
+ {
+  "wo": "lat-konstruktionen/76",
+  "q": 0.55,
+  "seed": 7,
+  "soll": "Alles zusammen an einem Text.",
+  "ist": "All together in one text."
+ },
+ {
+  "wo": "lat-konstruktionen/80",
+  "q": 0.96,
+  "seed": 168,
+  "soll": "In Zeile 3 wird aus dem passiven amicis convocatis (nachdem die Freunde zusammengerufen worden waren) im Deutschen ein aktiver Satz. Das ist erlaubt, wenn klar ist, wer gehandelt hat. Gleichwertig heißt nicht wortgleich.",
+  "ist": "In Seile 3 wird aus dem passiven Amicis Convocatis, nach dem Freunde zusammengerufen im Deutschen, ein aktiver Satz. Das ist erlaubt, wenn klar ist, wer gehandelt hat. Gleichwertig heißt nicht wortgleich."
+ },
+ {
+  "wo": "lat-konstruktionen/84",
+  "q": 0.95,
+  "seed": 42,
+  "soll": "AcI: Akkusativ mit Infinitiv nach Verben des Sagens, Meinens, Wahrnehmens; meist dass-Satz.",
+  "ist": "Assi Akkusativ mit Infinitiv nach Färben des Sagens, Meinens, Wahrnehmens, meist das Satz."
+ },
+ {
+  "wo": "lat-konstruktionen/87",
+  "q": 0.91,
+  "seed": 42,
+  "soll": "Ablativus absolutus: losgelöste Aussage aus Substantiv und Partizip (oder zweitem Nomen) im Ablativ.",
+  "ist": "Ablativus absolutus, losgelöste Aussage aus Substantiv und Partizip, du beswaet im Ablativ."
+ },
+ {
+  "wo": "lat-konstruktionen/92",
+  "q": 0.95,
+  "seed": 21,
+  "soll": "Tempusrelief: Verteilung von Vordergrund (Perfekt) und Hintergrund (Imperfekt).",
+  "ist": "Tempus Relief – Verteilung von Vordergrund, Färkt und Hintergrund, Imperfekt."
+ }
+]

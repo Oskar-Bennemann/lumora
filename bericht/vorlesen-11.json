@@ -1,0 +1,247 @@
+[
+ {
+  "wo": "ges-deutschland/0",
+  "q": 1.0,
+  "seed": 21,
+  "soll": "Ein Land, zwei Antworten.",
+  "ist": "Ein Land. Zwei Antworten."
+ },
+ {
+  "wo": "ges-deutschland/54",
+  "q": 0.96,
+  "seed": 42,
+  "soll": "Phase 1, Abgrenzung (bis Mitte der 60er-Jahre). Die Bundesrepublik erhob den Alleinvertretungsanspruch: Nur sie sei frei gewählt und spreche für alle Deutschen. Nach der Hallstein-Doktrin von 1955 drohte sie Staaten, die die DDR anerkannten, mit dem Abbruch der Beziehungen. Die DDR vertrat dagegen die Zwei-Staaten-Theorie: Es gebe zwei gleichberechtigte deutsche Staaten.",
+  "ist": "Phase 1 – Abgrenzung gepistat zersbutiert Die Bundesrepublik erhob den Alleinvertretungsanspruch, nur sie sei frei gewählt und spreche für alle Deutschen. Nach der Haltstein-Doktrin von 1955 drohte sie Staaten, die die DDR anerkannten, mit dem Abbruch der Beziehungen. Die DDR vertrat dagegen die Zwei-Staaten-Theorie, es gebe zwei gleichberechtigte deutsche Staaten."
+ },
+ {
+  "wo": "ges-deutschland/56",
+  "q": 0.96,
+  "seed": 21,
+  "soll": "Phase 2, Neue Ostpolitik (ab 1969). Bundeskanzler Willy Brandt (SPD) ging von einer einfachen Überlegung aus: Die Teilung lässt sich vorerst nicht aufheben, also muss man sie für die Menschen erträglicher machen. Sein Mitarbeiter Egon Bahr hatte dafür 1963 die Formel Wandel durch Annäherung geprägt.",
+  "ist": "Willst du Neue Ostpolitik 1909 ein? Bundeskanzler Willy Brandt, SPD, ging von einer einfachen Überlegung aus. Die Teilung lässt sich vorerst nicht aufheben, also muss man sie für die Menschen erträglicher machen. Sein Mitarbeiter Egon Bahr hatte dafür 1963 die Formel Wandel durch Annäherung geprägt."
+ },
+ {
+  "wo": "ges-deutschland/58",
+  "q": 0.94,
+  "seed": 168,
+  "soll": "1971 Viermächteabkommen: Die Bindungen West-Berlins an den Bund werden gesichert.",
+  "ist": "1907 und ich tig vier Mächte abkommen. Die Bindungen Westberlins an den Bund werden gesichert."
+ },
+ {
+  "wo": "ges-deutschland/60",
+  "q": 0.99,
+  "seed": 84,
+  "soll": "18. September 1973: Beide Staaten werden in die UNO aufgenommen.",
+  "ist": "18 September 1973. Beide Staaten werden in die UNO aufgenommen."
+ },
+ {
+  "wo": "deu-material/12",
+  "q": 1.0,
+  "seed": 21,
+  "soll": "Eine Aufgabe von Anfang bis Ende.",
+  "ist": "Eine Aufgabe von Anfang bis Ende."
+ },
+ {
+  "wo": "deu-material/20",
+  "q": 1.0,
+  "seed": 21,
+  "soll": "Schritt 1: Schreibziel klären.",
+  "ist": "Schritt 1 Schreibziel klären"
+ },
+ {
+  "wo": "deu-material/32",
+  "q": 0.96,
+  "seed": 21,
+  "soll": "46 Personen sind für die vollständige Abschaltung. Ohne Bezug sagt das wenig. Besser: Nicht einmal jeder Vierte ist für die vollständige Abschaltung, nämlich 46 von 200. Rechnung: 46 zu 200 gleich 0,23, also 23 Prozent.",
+  "ist": "1470 Personen sind für die vollständige Abschaltung. Ohne Bezug sagt das wenig. Besser, nicht einmal jeder Vierte ist für die vollständige Abschaltung, nämlich 46 von 200. Rechnung, 46 zu 200 gleich 0,2,3, also 23 Prozent."
+ },
+ {
+  "wo": "deu-material/35",
+  "q": 0.98,
+  "seed": 21,
+  "soll": "These: Altenried soll nachts Licht sparen, aber durch Dimmen und gezieltes Abschalten und nicht durch einen Schalter für alle.",
+  "ist": "Dies alten Ried soll nachts Licht sparen, aber durch Dimmen und gezieltes Abschalten und nicht durch einen Schalter für alle."
+ },
+ {
+  "wo": "deu-material/37",
+  "q": 0.87,
+  "seed": 42,
+  "soll": "Warum sparen: Natur (M2), Energie und Geld (M1).",
+  "ist": "Warum sparen? Natur, Energie und Geld."
+ },
+ {
+  "wo": "deu-material/54",
+  "q": 1.0,
+  "seed": 21,
+  "soll": "Er verknüpft: M2 begründet das Sparen und liefert später noch die Lösung.",
+  "ist": "Er verknüpft, M2 begründet das Sparen und liefert später noch die Lösung."
+ },
+ {
+  "wo": "mat-logarithmus/11",
+  "q": 1.0,
+  "seed": 21,
+  "soll": "Eine Funktion f ordnet jedem x genau ein y zu. Beim Umkehren will man vom y zurück zum x. Das klappt nur, wenn zu jedem y des Wertebereichs auch nur ein x gehört. Solche Funktionen heißen umkehrbar (eineindeutig).",
+  "ist": "Eine Funktion f ordnet jedem x genau ein y zu. Beim Umkehren will man vom y zurück zum x. Das klappt nur, wenn zu jedem y des Wertebereichs auch nur ein x gehört. Solche Funktionen heissen umkehrbar, eineindeutig."
+ },
+ {
+  "wo": "mat-logarithmus/12",
+  "q": 0.98,
+  "seed": 21,
+  "soll": "f(x) gleich 2x minus 4 ist umkehrbar. Jeder Wert kommt genau einmal vor.",
+  "ist": "Gleich 2x minus 4 ist umkehrbar. Jeder Wert kommt genau einmal vor."
+ },
+ {
+  "wo": "mat-logarithmus/16",
+  "q": 0.95,
+  "seed": 21,
+  "soll": "f(x) gleich 2x minus 4.",
+  "ist": "Gleich 2x minus 4."
+ },
+ {
+  "wo": "mat-logarithmus/17",
+  "q": 0.97,
+  "seed": 42,
+  "soll": "Schreibe y gleich 2x minus 4.",
+  "ist": "Schreibe i gleich 2x minus 4."
+ },
+ {
+  "wo": "mat-logarithmus/23",
+  "q": 0.97,
+  "seed": 42,
+  "soll": "f hoch minus 1 (x) bedeutet nicht 1 durch f(x). Der Kehrwert von 2x minus 4 ist Bruch mit dem Zähler 1 durch 2x minus 4 Ende des Bruchs, die Umkehrfunktion ist ein halb x plus 2. Das sind völlig verschiedene Funktionen.",
+  "ist": "Bd hoch minus 1. Ax bedeutet nicht 1 durch f. Der Kehrwert von 2x minus 4 ist Bruch mit dem Zähler 1 durch 2x minus 4 Ende des Bruchs. Die Umkehrfunktion ist ein halb x plus 2. Das sind völlig verschiedene Funktionen."
+ },
+ {
+  "wo": "mat-logarithmus/35",
+  "q": 1.0,
+  "seed": 21,
+  "soll": "Eigenschaften der Logarithmusfunktion.",
+  "ist": "Eigenschaften der Logarithmusfunktion"
+ },
+ {
+  "wo": "mat-logarithmus/37",
+  "q": 0.99,
+  "seed": 42,
+  "soll": "Obwohl natürlicher Logarithmus x immer langsamer wächst, gibt es keine obere Grenze. Der Wert 10 wird erst bei x gleich e hoch 10 ungefähr 22 026 erreicht, der Wert 20 bei rund 485 Millionen.",
+  "ist": "Obwohl natürlicher Logarithmus x immer langsamer wächst, gibt es keine obere Grenze. Der Wert 10 wird erst bei x gleich e hoch 10 ungefähr 22 ugen 26 erreicht, der Wert 20 bei rund 485 Millionen."
+ },
+ {
+  "wo": "mat-logarithmus/44",
+  "q": 0.72,
+  "seed": 7,
+  "soll": "Logarithmus a (u mal v) gleich Logarithmus a u plus Logarithmus a v.",
+  "ist": "Logarithmus a u plus Logarithmus a v"
+ },
+ {
+  "wo": "mat-logarithmus/46",
+  "q": 0.48,
+  "seed": 21,
+  "soll": "Logarithmus a (u hoch r) gleich r mal Logarithmus a u.",
+  "ist": "Logarithmus a. Und kömmig drei."
+ },
+ {
+  "wo": "mat-logarithmus/48",
+  "q": 0.94,
+  "seed": 84,
+  "soll": "Beispiel: Logarithmus 6 4 plus Logarithmus 6 9 gleich Logarithmus 6 36 gleich 2.",
+  "ist": "Beispiel. Logarithmus 6 4 plus Logarithmus 6 9 gleich Logarithmus 6 3 und 3 gleich 2."
+ },
+ {
+  "wo": "mat-logarithmus/50",
+  "q": 0.95,
+  "seed": 21,
+  "soll": "Logarithmus a (u plus v) lässt sich nicht in Logarithmus a u plus Logarithmus a v zerlegen. Gegenbeispiel: Logarithmus (10 plus 10) gleich Logarithmus 20 ungefähr 1,3, aber Logarithmus 10 plus Logarithmus 10 gleich 2. Auch Logarithmus a u durch Logarithmus a v ist nicht Logarithmus a frac uv.",
+  "ist": "lässt sich nicht in Logarithmus a u plus Logarithmus a fad zerlegen. Gegenbeispiel Logarithmus 10 plus 10 gleich Logarithmus 20 ungefähr 1,3, aber Logarithmus 10 plus Logarithmus 10 gleich 2. Auch Logarithmus a u durch Logarithmus a v ist nicht Logarithmus a fra j u."
+ },
+ {
+  "wo": "mat-logarithmus/55",
+  "q": 0.91,
+  "seed": 7,
+  "soll": "a hoch x gleich b Leftrightarrow x gleich Logarithmus a b gleich natürlicher Logarithmus b durch natürlicher Logarithmus a.",
+  "ist": "a hoch x gleich blelang, pike x gleich Logarithmus a, b gleich natürlicher Logarithmus b durch natürlicher Logarithmus a."
+ },
+ {
+  "wo": "mat-logarithmus/61",
+  "q": 0.83,
+  "seed": 42,
+  "soll": "Auf beiden Seiten natürlicher Logarithmus anwenden: 0,5x gleich natürlicher Logarithmus 5, denn natürlicher Logarithmus (e hoch 0,5x) gleich 0,5x.",
+  "ist": "auf beiden Seiten natürlicher Logarithmus anwenden. 0,5x gleich natürlicher Logarithmus 5, denn natürlicher Logarithmus was Quartmüers an Utecf."
+ },
+ {
+  "wo": "mat-logarithmus/71",
+  "q": 0.9,
+  "seed": 42,
+  "soll": "Tangens x gleich Sinus x durch Kosinus x definiert für x ungleich Pi durch 2 plus k mal Pi (k Element von Z).",
+  "ist": "Tangens x gleich Sinus x durch Cosinus x definiert für x ungleich Pi durch 2 plus k mal Pi, Kai-Auntli."
+ },
+ {
+  "wo": "mat-logarithmus/78",
+  "q": 0.93,
+  "seed": 84,
+  "soll": "Symmetrie: Tangens (minus x) gleich minus Sinus x durch Kosinus x gleich minus Tangens x, punktsymmetrisch zum Ursprung.",
+  "ist": "Symmetrie, Tangens, T-Nazi. Gleich minus Sinus x durch Cosinus x gleich minus Tangens x pankt symmetrisch zum Ursprung."
+ },
+ {
+  "wo": "mat-logarithmus/80",
+  "q": 0.94,
+  "seed": 168,
+  "soll": "Prüfe das am Einheitskreis: Lies Tangens Alpha bei 45° ab. Nähere dich dann langsam 90° und achte darauf, wie Zähler und Nenner sich ändern. Was steht bei genau 90°? Vergleiche zum Schluss die Werte bei 30° und bei 210°.",
+  "ist": "Prüfe das am Einheitskreis. Lies Tangens Alpha bei 45 Degrus ab. Nähere dich dann langsam 90 Degrus und achte darauf, wie Zähler und Nenner sich ändern. Was steht bei genau 90 Degrus? Vergleiche zum Schluss die Werte bei 30 Degrus und bei 210 Degrus."
+ },
+ {
+  "wo": "mat-logarithmus/81",
+  "q": 0.93,
+  "seed": 168,
+  "soll": "Bei 45° sind Sinus und Kosinus gleich groß, also ist Tangens 45° gleich 1. Nahe 90° wird durch eine sehr kleine Zahl geteilt, der Wert schießt in die Höhe. Bei 210° steht derselbe Wert wie bei 30°, weil die Periode 180° beträgt.",
+  "ist": "Bei 45 Degrus sind Sinus und Kosinus gleich groß, also ist Tangens 45 Degrus gleich 1. Nahe 90 Degrus wird durch eine sehr kleine Zahl geteilt, der Wert schießt in die Höhe. Bei 210 Degrus steht derselbe Wert wie bei 30 Degrus, weil die Periode 180 Degrus beträgt."
+ },
+ {
+  "wo": "mat-logarithmus/94",
+  "q": 0.9,
+  "seed": 21,
+  "soll": "natürlicher Logarithmus (a hoch x) gleich x mal natürlicher Logarithmus a. Deshalb hat a hoch x gleich b die Lösung x gleich natürlicher Logarithmus b durch natürlicher Logarithmus a.",
+  "ist": "gleich x mal natürlicher Logarithmus a. Deshalb hat a hoch x gleich b die Lösung x gleich natürlicher Logarithmus b durch natürlicher Logarithmus a."
+ },
+ {
+  "wo": "inf-algorithmen/22",
+  "q": 0.9,
+  "seed": 21,
+  "soll": "Typen umwandeln.",
+  "ist": "Tippen umwandeln."
+ },
+ {
+  "wo": "inf-algorithmen/27",
+  "q": 0.95,
+  "seed": 168,
+  "soll": "Computer speichern Kommazahlen im Zweiersystem mit begrenzter Stellenzahl. 0,1 lässt sich so nur gerundet darstellen. Python zeigt für 0.1 plus 0.2 den Wert 0.30000000000000004. Deshalb vergleicht man Kommazahlen nicht mit ist gleich, sondern prüft, ob ihr Abstand klein genug ist.",
+  "ist": "Computer speichern Kommazahlen im Zweiersystem mit begrenzter Stellenzahl. 0,1 lässt sich so nur gerundet darstellen. Python zeigt für 0.1 plus 0.2 den Wert 0.300.000.000. Deshalb vergleicht man Kommazahlen nicht mit istgleich, sondern prüft, ob ihr Abstand klein genug ist."
+ },
+ {
+  "wo": "inf-algorithmen/47",
+  "q": 0.95,
+  "seed": 7,
+  "soll": "if tag ist gleich \"Sa\" or \"So\": ist immer wahr. Python liest das als (tag ist gleich \"Sa\") or (\"So\"), und eine nicht leere Zeichenkette gilt als wahr. Richtig ist.",
+  "ist": "If Tag ist gleich Sa or So ist immer wahr. Python liest das als Sa or So und eine nicht leere Zeichenkette gilt als wahr, richtig ist."
+ },
+ {
+  "wo": "inf-algorithmen/64",
+  "q": 0.91,
+  "seed": 7,
+  "soll": "Bibliotheken (in Python Module) sind Sammlungen fertiger Funktionen. Mit import macht man sie verfügbar.",
+  "ist": "Bibliotheken sind Sammlungen fertiger Funktionen. Mit Import macht man sie verfügbar."
+ },
+ {
+  "wo": "inf-algorithmen/66",
+  "q": 0.95,
+  "seed": 21,
+  "soll": "Man muss nicht wissen, wie math.sqrt rechnet. Es genügt zu wissen, was man übergibt und was man zurückbekommt. Diese Vereinbarung heißt Schnittstelle. Nützlich ist auch das Modul random: random.randint(1, 6) liefert eine zufällige ganze Zahl von 1 bis 6.",
+  "ist": "Man muss nicht wissen, wie MAVT 8.org rechnet. Es genügt zu wissen, was man übergibt und was man zurückbekommt. Diese Vereinbarung heißt Schnittstelle. Nützlich ist auch das Modul RANDOM. RANDOM Stinkarmut 1.6 liefert eine zufällige ganze Zahl von 1 bis 6."
+ },
+ {
+  "wo": "inf-algorithmen/73",
+  "q": 0.99,
+  "seed": 21,
+  "soll": "Zu 3: Für die Startliste 5, 2, 8, 1, 9, 3 brauchen beide Verfahren 15 Vergleiche. Bubblesort tauscht 7-mal, Selectionsort nur 3-mal. Zwei richtige Algorithmen können also verschieden viel Arbeit machen.",
+  "ist": "Zug 3. Für die Startliste 5, 2, 8, 1, 9, 3 brauchen beide Verfahren 15 Vergleiche. Bubble Sort tauscht 7 mal, Selection Sort nur 3 mal. Zwei richtige Algorithmen können also verschieden viel Arbeit machen."
+ }
+]

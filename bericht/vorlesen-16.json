@@ -1,0 +1,142 @@
+[
+ {
+  "wo": "mat-dreiecke/11",
+  "q": 0.93,
+  "seed": 7,
+  "soll": "Neu: Im allgemeinen Dreieck kommen Winkel über 90° vor. Am Einheitskreis (siehe Sinusfunktion) sieht man, wie Sinus und Kosinus dort definiert sind. Spiegelt man den Punkt an der y-Achse, bleibt seine Höhe gleich, und die x-Koordinate wechselt das Vorzeichen.",
+  "ist": "Im allgemeinen Dreieck kommen Winkel über 90 Degrés vor. Am Einheitskreis sieht man, wie Sinus und Cosinus dort definiert sind. Spiegelt man den Punkt an der Y-Achse, bleibt seine Höhe gleich und die X-Koordinat wechselt das Vorzeichen."
+ },
+ {
+  "wo": "mat-dreiecke/12",
+  "q": 0.75,
+  "seed": 7,
+  "soll": "Sinus (180° minus Alpha) gleich Sinus Alpha Kosinus (180° minus Alpha) gleich minus Kosinus Alpha.",
+  "ist": "Gleich Sinus Alpha Cosinus 180 degrees minus Alpha. Gleich Minus Cosinus Alpha."
+ },
+ {
+  "wo": "mat-dreiecke/13",
+  "q": 0.95,
+  "seed": 42,
+  "soll": "Für stumpfe Winkel ist der Sinus also positiv und der Kosinus negativ. Zum Beispiel ist Sinus 120° gleich Sinus 60° gleich Wurzel aus 3 durch 2 und Kosinus 120° gleich minus Kosinus 60° gleich minus ein halb. Diese beiden Beziehungen sorgen dafür, dass die folgenden Sätze ohne Ausnahme gelten.",
+  "ist": "Für stumpfe Winkel ist der Sinus also positiv und der Kosinus negativ. Zum Beispiel ist Sinus 120. Grus gleich Sinus 60. Grus gleich Wurzel aus 3 durch 2 und Kosinus 120. Grus gleich Minus Kosinus 60. Grus gleich Minus 1,5. Diese beiden Beziehungen sorgen dafür, dass die folgenden Sätze ohne Ausnahme gelten."
+ },
+ {
+  "wo": "mat-dreiecke/17",
+  "q": 0.96,
+  "seed": 21,
+  "soll": "Fall 2: Alpha ist stumpf. Jetzt liegt F außerhalb des Dreiecks auf der Verlängerung von BA über A hinaus. Das rechtwinklige Dreieck AFC hat bei A den Nebenwinkel 180° minus Alpha. Also ist h c gleich b mal Sinus (180° minus Alpha), und das ist wieder b mal Sinus Alpha.",
+  "ist": "Walter Alpha. Ist stumpf. Jetzt liegt f außerhalb des Dreiecks auf der Verlängerung von b a über a hinaus. Das rechtwinklige Dreieck AFC hat bei a den Nebenwinkel 180 Degrie minus Alpha. Also ist hc gleich b mal Sinus 180 Degrie minus Alpha und das ist wieder b mal Sinus Alpha."
+ },
+ {
+  "wo": "mat-dreiecke/18",
+  "q": 0.93,
+  "seed": 168,
+  "soll": "Fall 3: Alpha gleich 90°. Dann ist h c gleich b, und wegen Sinus 90° gleich 1 stimmt die Formel ebenfalls.",
+  "ist": "Fall dre Alpha gleich 90 Degrees. Dann ist H c gleich b. Und wegen Sinus 90 Degrees gleich 1, stimmt die Formel ebenfalls."
+ },
+ {
+  "wo": "mat-dreiecke/29",
+  "q": 0.82,
+  "seed": 21,
+  "soll": "Sinussatz.",
+  "ist": "Sanusatz"
+ },
+ {
+  "wo": "mat-dreiecke/33",
+  "q": 0.92,
+  "seed": 7,
+  "soll": "Gegeben: c gleich 12 Zentimeter, Alpha gleich 65°, Beta gleich 48°. Gesucht: a und b.",
+  "ist": "Gegeben c gleich 12 cm, Alpha gleich 65 Degries, Beta gleich 48 Degries. Gesucht a und b."
+ },
+ {
+  "wo": "mat-dreiecke/34",
+  "q": 0.91,
+  "seed": 7,
+  "soll": "Dritter Winkel: Gamma gleich 180° minus 65° minus 48° gleich 67°. Jetzt kennen wir mit c und Gamma ein Paar.",
+  "ist": "Dritter Winkel. Gamma gleich 180 degrees minus 65 degrees minus 48 degrees gleich 67 degrees. Jetzt kennen wir mit C und Gamma ein Paar."
+ },
+ {
+  "wo": "mat-dreiecke/39",
+  "q": 0.96,
+  "seed": 21,
+  "soll": "Fall 1: Alpha ist spitz. Die Strecke AF hat die Länge q gleich b mal Kosinus Alpha. Für die Strecke FB gibt es zwei Möglichkeiten: Liegt F zwischen A und B, ist sie c minus q lang. Ist Beta stumpf, liegt F jenseits von B, dann ist sie q minus c lang. Quadriert ist beides dasselbe, denn (q minus c) Quadrat gleich (c minus q) Quadrat. Liegt F genau auf B, ist die Länge null, und auch das passt.",
+  "ist": "Quadrat Alpha ist spitz. Die Strecke AF hat die Länge Q gleich B mal Cosinus Alpha. Für die Strecke FB gibt es zwei Möglichkeiten. Liegt F zwischen A und B, ist sie C minus Q lang. Ist Beta stumpf, liegt F jenseits von B, dann ist sie Q minus C lang. Quadriert ist beides dasselbe, denn ist sie Q minus C lang. Quadrat gleich C minus Q Quadrat. Liegt F genau auf B, ist die Länge 0 und auch das passt."
+ },
+ {
+  "wo": "mat-dreiecke/42",
+  "q": 0.96,
+  "seed": 168,
+  "soll": "Fall 2: Alpha ist stumpf. Nun liegt F jenseits von A. Die Strecke FA hat die Länge q gleich b mal Kosinus (180° minus Alpha) gleich minus b mal Kosinus Alpha, das ist eine positive Zahl. Die Strecke FB ist c plus q lang.",
+  "ist": "Fallzwang Alpha ist stumpf. Nun liegt f jenseits von a. Die Strecke f a hat die Länge q gleich b mal Cosinus 180 Degris Alpha gleich minus b mal Cosinus Alpha. Das ist eine positive Zahl. Die Strecke f b ist c plus q lang."
+ },
+ {
+  "wo": "mat-dreiecke/43",
+  "q": 0.96,
+  "seed": 21,
+  "soll": "Fall 3: Alpha gleich 90°. Dann ist Kosinus Alpha gleich 0, und es bleibt der Satz des Pythagoras a Quadrat gleich b Quadrat plus c Quadrat.",
+  "ist": "Fall 3, Alpha gleich 90 degrees. Dann ist Cosinus Alpha gleich 0. Und es bleibt der Satz des Pythagoras A² gleich B² plus C²."
+ },
+ {
+  "wo": "mat-dreiecke/47",
+  "q": 0.96,
+  "seed": 84,
+  "soll": "Entsprechend gilt b Quadrat gleich a Quadrat plus c Quadrat minus 2ac mal Kosinus Beta und c Quadrat gleich a Quadrat plus b Quadrat minus 2ab mal Kosinus Gamma. Links steht die Seite, die dem Winkel gegenüberliegt. Umgestellt nach dem Winkel: Kosinus Alpha gleich Bruch mit dem Zähler b Quadrat plus c Quadrat minus a Quadrat durch 2bc Ende des Bruchs. Gilt in jedem Dreieck.",
+  "ist": "Entsprechend gilt b² gleich a² plus c² minus 2 Axa mal cosinus β und c² gleich a² plus b² minus 2 Abma mal cosinus γ. Links steht die Seite, die dem Winkel gegenüberliegt. Umgestellt nach dem Winkel, cosinus α gleich Bruch mit dem Zähler b² plus c² minus a² durch 2bc Ende des Bruchs. Gilt in jedem Dreieck."
+ },
+ {
+  "wo": "mat-dreiecke/52",
+  "q": 0.92,
+  "seed": 84,
+  "soll": "a Quadrat gleich 49 plus 81 minus 2 mal 7 mal 9 mal Kosinus 110° ungefähr 173,09 daraus folgt a ungefähr 13,2 (cm).",
+  "ist": "a² gleich 49 plus 91 minus 2 mal 7 mal 9 mal Cosinus in 110 degrees ungefähr 163,99. Daraus folgt a ungefähr 13,2."
+ },
+ {
+  "wo": "mat-dreiecke/54",
+  "q": 0.91,
+  "seed": 7,
+  "soll": "A gleich ein halb mal 7 mal 9 mal Sinus 110° ungefähr 29,6 (cm Quadrat).",
+  "ist": "Gleich ein halbmal siebenmal neunmal Sinus, 110 Degross, ungefähr 29,6."
+ },
+ {
+  "wo": "mat-dreiecke/78",
+  "q": 0.98,
+  "seed": 21,
+  "soll": "Seitenkante s: Die halbe Diagonale der Grundfläche ist a Wurzel aus 2 durch 2 gleich Wurzel aus 2. Pythagoras: s Quadrat gleich 3 Quadrat plus (Wurzel aus 2) Quadrat gleich 11, also s gleich Wurzel aus 11.",
+  "ist": "Seitenkante ist die halbe Diagonale der Grundfläche ist a Wurzel aus 2 durch 2 gleich Wurzel aus 2 Pythagoras. S Quadrat gleich 3 Quadrat plus Wurzel Aug 2 Quadrat gleich 11. Also es gleich Wurzel aus 11."
+ },
+ {
+  "wo": "mat-dreiecke/90",
+  "q": 0.93,
+  "seed": 42,
+  "soll": "Dreieck ABS: Bei A liegt der Winkel 28°. Bei B liegt im Dreieck der Nebenwinkel von 41°, also 139°. An der Spitze bleiben 180° minus 28° minus 139° gleich 13°.",
+  "ist": "Im Dreieck ABS, bei A liegt der Winkel 28 Degri. Bei B liegt im Dreieck der Nebenwinkel von 41 Degri, also 139 Degri. An der Spitze bleiben 180 Degri minus 28 Degri minus 139 Degri gleich 13 Degri."
+ },
+ {
+  "wo": "mat-dreiecke/92",
+  "q": 0.95,
+  "seed": 42,
+  "soll": "BS quer gleich Bruch mit dem Zähler 40 mal Sinus 28° durch Sinus 13° Ende des Bruchs ungefähr 83,5.",
+  "ist": "BS, Kehrgleichbruch mit dem Zähler 40 mal Sinus 28 Degru durch Sinus 13 Degru Ende des Bruchs ungefähr 83,5."
+ },
+ {
+  "wo": "mat-dreiecke/93",
+  "q": 0.97,
+  "seed": 21,
+  "soll": "Rechtwinkliges Dreieck am Turm: Die Höhe liegt 41° gegenüber, BS quer ist die Hypotenuse.",
+  "ist": "Rechtwinkliges Dreieck am Turm. Die Höhe liegt 41 Degri gegenüber. BS quer ist die Hypotenuse."
+ },
+ {
+  "wo": "mat-dreiecke/94",
+  "q": 0.93,
+  "seed": 42,
+  "soll": "h gleich BS quer mal Sinus 41° ungefähr 54,8.",
+  "ist": "f gleich bs quer mal sin, 41 Degru ungefähr 54,8."
+ },
+ {
+  "wo": "mat-dreiecke/101",
+  "q": 0.95,
+  "seed": 168,
+  "soll": "Stumpfer Winkel: Winkel zwischen 90° und 180°; sein Kosinus ist negativ, sein Sinus positiv.",
+  "ist": "Stampferwinkel, Winkel zwischen 90 und 180. Sein Kosinus ist negativ, sein Sinus positiv."
+ }
+]

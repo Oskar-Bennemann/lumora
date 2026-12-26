@@ -1,0 +1,170 @@
+[
+ {
+  "wo": "phy-wellen/5",
+  "q": 0.85,
+  "seed": 7,
+  "soll": "y(t) - und y(s) -Diagramme unterscheiden und auswerten.",
+  "ist": "Bouquet und Weismes – Diagramme unterscheiden und auswerten."
+ },
+ {
+  "wo": "phy-wellen/6",
+  "q": 0.91,
+  "seed": 84,
+  "soll": "v gleich Lambda mal f herleiten und anwenden.",
+  "ist": "Fahrgleich Lambda. Walf herleiten und anwenden."
+ },
+ {
+  "wo": "phy-wellen/37",
+  "q": 0.95,
+  "seed": 42,
+  "soll": "Lambda gleich v durch f gleich 343 Meter pro Sekunde durch 440 Hertz ungefähr 0,78 Meter.",
+  "ist": "Lambda gleich V durch F gleich 343 m pro Sekunde durch 440 Hz ungefähr 0,78 m."
+ },
+ {
+  "wo": "phy-wellen/52",
+  "q": 0.98,
+  "seed": 84,
+  "soll": "v gleich 2 d durch Delta t gleich 10,0 Meter durch 0,0292 Sekunden ungefähr 342 Meter pro Sekunde.",
+  "ist": "Gleich 2d durch Delta Ta. Gleich 10,0 Meter durch 0,0202 Sekunden ungefähr 342 Meter pro Sekunde."
+ },
+ {
+  "wo": "phy-wellen/62",
+  "q": 0.88,
+  "seed": 21,
+  "soll": "Brechung.",
+  "ist": "Brächung"
+ },
+ {
+  "wo": "phy-wellen/81",
+  "q": 0.95,
+  "seed": 7,
+  "soll": "Gleiche Richtung, beide Wellenlängen 4 Meter, beide Amplituden 1 Zentimeter. Schiebe die Phasenverschiebung von 0° bis 180°. Wann ist die Summe am größten, wann null?",
+  "ist": "Gleiche Richtung, beide Wellenlängen 4 m, beide Amplituden 1 cm. Schiebe die Phasenverschiebung von 0 Degrie bis 180 Degries. Wann ist die Summe am grössten, wann 0?"
+ },
+ {
+  "wo": "phy-wellen/93",
+  "q": 0.76,
+  "seed": 7,
+  "soll": "Verstärkung (Maximum).",
+  "ist": "Verstärkung"
+ },
+ {
+  "wo": "phy-wellen/94",
+  "q": 0.94,
+  "seed": 21,
+  "soll": "Delta s gleich k mal Lambda k gleich 0, 1, 2, und so weiter.",
+  "ist": "Delta S gleich K mal Lambda K gleich 0 was 2 und so weiter."
+ },
+ {
+  "wo": "phy-wellen/95",
+  "q": 0.76,
+  "seed": 7,
+  "soll": "Auslöschung (Minimum).",
+  "ist": "Auslöschung"
+ },
+ {
+  "wo": "phy-wellen/96",
+  "q": 0.91,
+  "seed": 168,
+  "soll": "Delta s gleich (2k plus 1) mal Lambda durch 2 k gleich 0, 1, 2, und so weiter.",
+  "ist": "Delta als gleich Dweig mal Lambda durch 2k, gleich 0, 1, 2 und so weiter."
+ },
+ {
+  "wo": "che-carbonsaeuren/33",
+  "q": 1.0,
+  "seed": 21,
+  "soll": "Schwach heißt nicht verdünnt.",
+  "ist": "Schwach heißt nicht verdünnt."
+ },
+ {
+  "wo": "che-carbonsaeuren/41",
+  "q": 0.91,
+  "seed": 21,
+  "soll": "CH 3 COOH plus NaOH reagiert zu CH 3 COONa plus H 2 O.",
+  "ist": "CH3COI plus NeoH reagiert zu CH3-Siona plus H2O."
+ },
+ {
+  "wo": "che-carbonsaeuren/42",
+  "q": 0.92,
+  "seed": 21,
+  "soll": "Das Salz heißt Natriumethanoat (Natriumacetat). Teilchenmäßig wechselt ein Proton zum Hydroxid-Ion.",
+  "ist": "Das Salz heisst Natriumethanoat. Teilchenmässig wechselt ein Proton zum Hydroxidion."
+ },
+ {
+  "wo": "che-carbonsaeuren/43",
+  "q": 0.9,
+  "seed": 168,
+  "soll": "CH 3 COOH plus OH negativ reagiert zu CH 3 COO negativ plus H 2 O.",
+  "ist": "CH3-COO-OCH plus OH- reagiert zu CH3-COO- negativ plus A2O."
+ },
+ {
+  "wo": "che-carbonsaeuren/47",
+  "q": 0.84,
+  "seed": 7,
+  "soll": "Mg plus 2 CH 3 COOH reagiert zu Mg(CH 3 COO) 2 plus H 2.",
+  "ist": "MG plus 2CH3COOH reagiert zu MG UCH3COO. 2 plus H2."
+ },
+ {
+  "wo": "che-carbonsaeuren/54",
+  "q": 0.96,
+  "seed": 42,
+  "soll": "Formel des Salzes: Zu einem Ca zweifach positiv gehören zwei Ethanoat-Ionen, also Ca(CH 3 COO) 2.",
+  "ist": "Formel des Salzes. Zu einem K2-fach positiv gehören zwei Ethanoat-Ionen, also Kapsch3COO2."
+ },
+ {
+  "wo": "che-carbonsaeuren/56",
+  "q": 0.93,
+  "seed": 168,
+  "soll": "Ca plus 2 CH 3 COOH reagiert zu Ca(CH 3 COO) 2 plus H 2.",
+  "ist": "CA plus 2 CH3COO reagiert zu KAU-CHA3COO. 2 plus Eich 2."
+ },
+ {
+  "wo": "che-carbonsaeuren/59",
+  "q": 0.96,
+  "seed": 168,
+  "soll": "CaCO 3 plus 2 CH 3 COOH reagiert zu Ca(CH 3 COO) 2 plus CO 2 plus H 2 O.",
+  "ist": "COO3 plus 2 CH3 COOH reagiert zu CO, CH3 COO2 plus CO2 plus H2O."
+ },
+ {
+  "wo": "che-carbonsaeuren/68",
+  "q": 0.72,
+  "seed": 168,
+  "soll": "CH 3 Bindung CH(OH) Bindung COOH.",
+  "ist": "Bandung CH3, Bindung CHOH, Bindung COH."
+ },
+ {
+  "wo": "che-carbonsaeuren/71",
+  "q": 0.9,
+  "seed": 7,
+  "soll": "Oxalsäure (Ethandisäure) ist die einfachste Carbonsäure mit zwei Carboxygruppen.",
+  "ist": "Oxalsäure ist die einfachste Carbonsäure mit zwei Carboxy-Gruppen."
+ },
+ {
+  "wo": "che-carbonsaeuren/72",
+  "q": 0.73,
+  "seed": 42,
+  "soll": "HOOC Bindung COOH.",
+  "ist": "Hock, Bindung hier."
+ },
+ {
+  "wo": "che-carbonsaeuren/74",
+  "q": 0.83,
+  "seed": 7,
+  "soll": "HOOC Bindung COOH plus 2 NaOH reagiert zu NaOOC Bindung COONa plus 2 H 2 O.",
+  "ist": "Coq-Bindung Coq. Plus Du Naog reagiert zu Naog-Bindung Kona plus 2 H2O."
+ },
+ {
+  "wo": "che-carbonsaeuren/77",
+  "q": 0.92,
+  "seed": 7,
+  "soll": "Acrylsäure (Propensäure) enthält eine Doppelbindung zwischen zwei Kohlenstoffatomen.",
+  "ist": "Acrylsäure enthält eine Doppelbindung zwischen zwei Kohlenstoffatomen."
+ },
+ {
+  "wo": "che-carbonsaeuren/93",
+  "q": 0.97,
+  "seed": 42,
+  "soll": "Ethanoat-Ion: CH 3 COO negativ, Anion der Ethansäure, auch Acetat-Ion.",
+  "ist": "Ethano-Otion, CH3, COO-negative. Anion der Ethansäure, auch Acetat-Ion."
+ }
+]

@@ -1,0 +1,149 @@
+[
+ {
+  "wo": "mat-wachstum/10",
+  "q": 0.83,
+  "seed": 7,
+  "soll": "Hier sind beide Sparmodelle nebeneinander (gerundet auf Cent).",
+  "ist": "Hier sind beide Sparmodelle nebeneinander."
+ },
+ {
+  "wo": "mat-wachstum/22",
+  "q": 0.91,
+  "seed": 42,
+  "soll": "linear: B(n plus 1) gleich B(n) plus d, im Beispiel B(0) gleich 200 und B(n plus 1) gleich B(n) plus 10.",
+  "ist": "Denken hier bn plus n gleich bn plus d im Beispiel bn gleich 200 und bn plus 1 gleich bn plus 10."
+ },
+ {
+  "wo": "mat-wachstum/23",
+  "q": 1.0,
+  "seed": 168,
+  "soll": "exponentiell: B(n plus 1) gleich a mal B(n), im Beispiel B(0) gleich 200 und B(n plus 1) gleich 1,05 mal B(n).",
+  "ist": "Exponentiell bn plus 1 gleich a mal bn. Im Beispiel b0 gleich 200 und bn plus 1 gleich 1,05 mal bn."
+ },
+ {
+  "wo": "mat-wachstum/25",
+  "q": 0.96,
+  "seed": 168,
+  "soll": "B(1) gleich a mal B(0), B(2) gleich a mal a mal B(0) gleich a Quadrat mal B(0), und so weiter, B(n) gleich B(0) mal a hoch n.",
+  "ist": "bn gleich a mal b0, bn gleich a mal a mal b0, gleich a Quadrat mal b0 und so weiter bn gleich b0 mal a hoch n."
+ },
+ {
+  "wo": "mat-wachstum/27",
+  "q": 0.74,
+  "seed": 168,
+  "soll": "linear: B(n) gleich B(0) plus d mal n exponentiell: B(n) gleich B(0) mal a hoch n.",
+  "ist": "b n gleich b n plus d mal n exponentiell b n gleich b n mal a hoch n"
+ },
+ {
+  "wo": "mat-wachstum/35",
+  "q": 0.95,
+  "seed": 7,
+  "soll": "Alle Graphen gehen durch (0 mid 1), denn a hoch 0 gleich 1, und durch (1 mid a).",
+  "ist": "Alle Graphen gehen durch 0 mit Wein, denn a hoch 0 gleich 1, und durch 1."
+ },
+ {
+  "wo": "mat-wachstum/39",
+  "q": 0.96,
+  "seed": 168,
+  "soll": "Häufige Basen sind ein halb (Halbierung), 2 (Verdopplung), 10 (Stellenwerte) und die eulersche Zahl e ungefähr 2,71828. Sie ist irrational wie Pi. Für die Funktion e hoch x gilt alles, was für andere Basen über 1 gilt. Ihr Graph liegt für x größer als 0 zwischen denen von 2 hoch x und 3 hoch x.",
+  "ist": "Häufige Basen sind ein Halbhalbierung, 2, Verdopplung, 10, Stellenwerte, und die Eulersche Zahl e ungefähr 2,718 ans 18. 18 zweis. Sie ist irrational wie Pi. Für die Funktion e hoch x gilt alles, was für andere Basen überein gilt. Ihr Graph liegt für x größer als 0 zwischen denen von 2 hoch x und 3 hoch x."
+ },
+ {
+  "wo": "mat-wachstum/51",
+  "q": 0.95,
+  "seed": 42,
+  "soll": "2 hoch 3x gleich (2 hoch drei) hoch x gleich 8 hoch x. Eine Stauchung in x-Richtung ist dasselbe wie eine neue Basis.",
+  "ist": "So hoch 3x gleich. 2 hoch 3x gleich. 8 hoch x. Eine Stauchung in x-Richtung ist dasselbe wie eine neue Basis."
+ },
+ {
+  "wo": "mat-wachstum/53",
+  "q": 0.96,
+  "seed": 168,
+  "soll": "Der Graph von f(x) gleich c mal a hoch x geht durch P(0 mid 3) und Q(2 mid 12).",
+  "ist": "Der Graph von fx gleich c mal a hoch x geht durch p0 mit 3 und qi2 mit 12."
+ },
+ {
+  "wo": "mat-wachstum/55",
+  "q": 1.0,
+  "seed": 168,
+  "soll": "Probe: f(2) gleich 3 mal 4 gleich 12.",
+  "ist": "Probe F2 gleich 3 mal 4 gleich 12."
+ },
+ {
+  "wo": "mat-wachstum/62",
+  "q": 0.89,
+  "seed": 7,
+  "soll": "Iod-131 hat eine Halbwertszeit von rund 8 Tagen. Eine Probe hat zu Beginn die Aktivität 200 Megabecquerel (Megabecquerel). Wie groß ist sie nach 20 Tagen?",
+  "ist": "AJ-113 hat eine Halbwertszeit von rund 8 Tagen. Eine Probe hat zu Beginn die Aktivität 200 Megabecquerel. Wie groß ist sie nach 20 Tagen?"
+ },
+ {
+  "wo": "mat-wachstum/63",
+  "q": 0.97,
+  "seed": 21,
+  "soll": "B(20) gleich 200 mal 0,5 hoch 20 durch 8 gleich 200 mal 0,5 hoch 2,5 ungefähr 35,4.",
+  "ist": "gleich 200 mal 0,5 hoch 20 durch 8 gleich 200 mal 0,5 hoch 2,5 ungefähr 35,4."
+ },
+ {
+  "wo": "mat-wachstum/66",
+  "q": 0.9,
+  "seed": 7,
+  "soll": "In Sachsen heißt dieses Hilfsmittel MMS (modulares Mathematiksystem). Den rechnerischen Weg über Logarithmen lernst du in Umkehrfunktion und Logarithmus.",
+  "ist": "In Sachsen heißt dieses Hilfsmittel MMS, den rechnerischen Weg über Logarithmen lernst du in Umkehrfunktion und Logarithmus."
+ },
+ {
+  "wo": "mat-wachstum/74",
+  "q": 0.81,
+  "seed": 7,
+  "soll": "R(n plus 1) gleich S minus B(n plus 1) gleich S minus B(n) minus k mal (S minus B(n)) gleich (1 minus k) mal R(n).",
+  "ist": "rn plus 1 gleich s minus b an plus 1 gleich s minus b an minus k mal s minus b an gleich an minus k mal rn."
+ },
+ {
+  "wo": "mat-wachstum/77",
+  "q": 0.8,
+  "seed": 168,
+  "soll": "B(n plus 1) gleich B(n) plus k mal (S minus B(n)) B(n) gleich S minus (S minus B(0)) mal (1 minus k) hoch n.",
+  "ist": "bn plus 1 gleich bn plus k mal s minus b. bn bn gleich s minus s minus b, s b mal 1 minus k hoch n."
+ },
+ {
+  "wo": "mat-wachstum/81",
+  "q": 0.94,
+  "seed": 7,
+  "soll": "Mit B(0) gleich 20, S gleich 800 und k gleich 0,001 erhält man gerundet 20, 36, 63, 109, 185, 298, 448, 605, 723, 779, … Der Graph hat die Form eines langgestreckten S. Der Lehrplan nennt es als Beispiel für beschränktes Wachstum, ausführlich ist es ein Wahlthema.",
+  "ist": "Mit BPAY 0 gleich 20, S gleich 800 und K gleich 0,001 erhält man gerundet 20, 36, 63, 109, 115, 298, 458, 722, 771. Der Graph hat die Form eines langgestreckten S. Der Lehrplan nennt es als Beispiel für beschränktes Wachstum. Ausführlich ist es ein Wahlthema."
+ },
+ {
+  "wo": "mat-wachstum/85",
+  "q": 0.8,
+  "seed": 21,
+  "soll": "In einem Glas wird die Schaumhöhe eines Malzgetränks gemessen (erfundene, aber typische Werte).",
+  "ist": "In einem Glas wird die Schaumhöhe eines Malzgetränks gemessen."
+ },
+ {
+  "wo": "mat-wachstum/86",
+  "q": 0.99,
+  "seed": 21,
+  "soll": "1. Typ prüfen: Die Quotienten benachbarter Werte sind 0,84; 0,83; 0,85; 0,83; 0,85. Sie sind fast gleich, also passt ein exponentielles Modell.",
+  "ist": "Typ prüfen. Die Quotienten benachbarter Werte sind 0,84, 0,83, 0,85, 0,83, 0,85. Sie sind fast gleich. Also passt ein exponentielles Modell."
+ },
+ {
+  "wo": "mat-wachstum/87",
+  "q": 0.97,
+  "seed": 84,
+  "soll": "2. Regression: Zeiten und Höhen als zwei Listen eingeben, exponentielle Regression wählen. Ergebnis: y ungefähr 12,0 mal 0,839 hoch x.",
+  "ist": "2. Regression. Zeiten und Höhen als zwei Listen eingeben, exponentielle Regression wählen. Ergebnis i ungefähr 12,0 mal 0,833 hoch x."
+ },
+ {
+  "wo": "mat-wachstum/88",
+  "q": 0.96,
+  "seed": 21,
+  "soll": "3. Deuten: Zu Beginn sind es rund 12 Zentimeter. Pro Minute nimmt die Höhe um etwa 16 % ab.",
+  "ist": "Präde deuten. Zu Beginn sind es rund 12 cm. Pro Minute nimmt die Höhe um etwa 16% ab."
+ },
+ {
+  "wo": "mat-wachstum/105",
+  "q": 0.98,
+  "seed": 42,
+  "soll": "f(x) gleich a hoch x hat den Definitionsbereich R, nur positive Werte, keine Nullstelle und die x-Achse als Asymptote. Der Graph geht durch (0 mid 1) und (1 mid a).",
+  "ist": "Gleich a hoch x hat den Definitionsbereich r, nur positive Werte, keine Nullstelle und die x-Achse als Asymptote. Der Graph geht durch 0 mit 1 und 1 mit a."
+ }
+]

@@ -1,0 +1,177 @@
+[
+ {
+  "wo": "phy-newton/2",
+  "q": 0.87,
+  "seed": 42,
+  "soll": "Isaac Newton (1643 bis 1727) hat daraus eine Theorie gemacht. In seinem Hauptwerk von 1687, den Principia, stellte er drei Grundgesetze der Bewegung auf. Zusammen mit seinem Gravitationsgesetz erklärten sie erstmals fallende Äpfel und kreisende Monde mit denselben Regeln.",
+  "ist": "Er hat daraus eine Theorie gemacht. In seinem Hauptwerk von 1687, den Principia, stellte er drei Grundgesetze der Bewegung auf. Zusammen mit seinem Gravitationsgesetz erklärten sie erstmals fallende Äpfel und kreisende Monde mit denselben Regeln."
+ },
+ {
+  "wo": "phy-newton/14",
+  "q": 1.0,
+  "seed": 21,
+  "soll": "s gleich a durch 2 mal v Quadrat durch a Quadrat gleich v Quadrat durch 2a daraus folgt v gleich Wurzel aus 2 a s.",
+  "ist": "S gleich A durch 2 mal V² durch A² gleich V² durch 2A daraus folgt V gleich Wurzel aus 2AS."
+ },
+ {
+  "wo": "phy-newton/17",
+  "q": 0.61,
+  "seed": 21,
+  "soll": "Trägheitsgesetz (1. Newton’sches Gesetz).",
+  "ist": "Trägheitsgesetz 1.0."
+ },
+ {
+  "wo": "phy-newton/29",
+  "q": 0.83,
+  "seed": 42,
+  "soll": "Grundgesetz der Mechanik (2. Newton’sches Gesetz).",
+  "ist": "Grundgesetz der Mechanik 2. Tancig Seitz"
+ },
+ {
+  "wo": "phy-newton/32",
+  "q": 0.94,
+  "seed": 84,
+  "soll": "m: Masse des beschleunigten Körpers in kg.",
+  "ist": "Masse des beschleunigten Körpers in Kigre."
+ },
+ {
+  "wo": "phy-newton/36",
+  "q": 0.95,
+  "seed": 21,
+  "soll": "Ein Schlitten mit Kind (zusammen 40 Kilogramm) wird waagerecht mit 60 Newton gezogen. Die Reibungskraft beträgt 20 Newton.",
+  "ist": "Ein Schlitten mit Kind zusammen 40 kg wird waagerecht mit 60 N gezogen. Die Reibungskraft beträgt 20 N."
+ },
+ {
+  "wo": "phy-newton/38",
+  "q": 0.85,
+  "seed": 7,
+  "soll": "F gleich 60 Newton minus 20 Newton gleich 40 Newton.",
+  "ist": "f gleich 60 N minus 20 N gleich 40 N."
+ },
+ {
+  "wo": "phy-newton/43",
+  "q": 0.88,
+  "seed": 168,
+  "soll": "F G gleich m mal g g gleich 9,81 Meter pro Sekunde Quadrat gleich 9,81 N/kg.",
+  "ist": "Fg gleich m mal g gleich 9,88 m pro Sekunde Quadrat gleich 9,88 n Kilogramm."
+ },
+ {
+  "wo": "phy-newton/45",
+  "q": 1.0,
+  "seed": 21,
+  "soll": "a gleich F G durch m gleich Bruch mit dem Zähler m mal g durch m Ende des Bruchs gleich g.",
+  "ist": "A gleich Fg durch m gleich Bruch mit dem Zähler m mal g durch m Ende des Bruchs gleich g."
+ },
+ {
+  "wo": "phy-newton/51",
+  "q": 0.89,
+  "seed": 7,
+  "soll": "Wechselwirkungsgesetz (3. Newton’sches Gesetz).",
+  "ist": "Wechselwirkungsgesetz Dreinutensches Gesetz"
+ },
+ {
+  "wo": "phy-newton/56",
+  "q": 0.96,
+  "seed": 21,
+  "soll": "Wechselwirkungskräfte wirken immer auf zwei verschiedene Körper und sind von gleicher Art. Zur Gewichtskraft (Erde zieht Buch) gehört die Kraft, mit der das Buch die Erde anzieht. Zur Stützkraft (Tisch drückt Buch nach oben) gehört die Kraft, mit der das Buch den Tisch nach unten drückt.",
+  "ist": "Wechselwirkungskräfte wirken immer auf zwei verschiedene Körper und sind von gleicher Art. Zur Gewichtskraft, Bidets Pumsaf, gehört die Kraft, mit der das Buch die Erde anzieht. Zur Stützkraft, Tisch drückt Buch nach oben, gehört die Kraft, mit der das Buch den Tisch nach unten drückt."
+ },
+ {
+  "wo": "phy-newton/66",
+  "q": 0.88,
+  "seed": 7,
+  "soll": "F gleich Wurzel aus (30 Kilonewton) Quadrat plus (40 Kilonewton) Quadrat Ende der Wurzel gleich 50 Kilonewton.",
+  "ist": "Fortreich Wurzel aus 30 Kilone Tonnen. Kaprad plus 40 Kilone Tonnen. Quadratende der Wurzel gleich 50 Kilone Tonnen."
+ },
+ {
+  "wo": "phy-newton/77",
+  "q": 1.0,
+  "seed": 21,
+  "soll": "Sinus Alpha gleich F H durch F G daraus folgt F H gleich F G mal Sinus Alpha gleich m g Sinus Alpha.",
+  "ist": "Sinus Alpha gleich FH durch FG, daraus folgt FH gleich FG mal Sinus Alpha gleich MG Sinus Alpha."
+ },
+ {
+  "wo": "phy-newton/79",
+  "q": 0.95,
+  "seed": 21,
+  "soll": "Schritt 4: Mit Grenzfällen prüfen. Bei Alpha gleich 0° ist Sinus Alpha gleich 0 und Kosinus Alpha gleich 1: kein Hangabtrieb, die volle Gewichtskraft drückt auf den Boden. Bei Alpha gleich 90° ist es umgekehrt: Der Körper fällt frei. Beides passt.",
+  "ist": "Schritt 4 mit Grenzfällen prüfen. Bei Alpha gleich 0 degrus ist Sinus Alpha gleich 0 und Cosinus Alpha gleich 1. Kein Hangabtrieb, die volle Gewichtskraft drückt auf den Boden. Bei Alpha gleich 90 degrus ist es umgekehrt. Der Körper fällt frei. Beides passt."
+ },
+ {
+  "wo": "phy-newton/81",
+  "q": 0.96,
+  "seed": 21,
+  "soll": "Die Reibungskraft hängt von der Normalkraft und von den Oberflächen ab. Die Oberflächen beschreibt die Reibungszahl My (sprich mü, ohne Einheit): F R gleich My mal F N. Gleitet der Körper abwärts, wirkt die Reibung hangaufwärts. In Bewegungsrichtung bleibt.",
+  "ist": "Die Reibungskraft hängt von der Normalkraft und von den Oberflächen ab. Die Oberflächen beschreibt die Reibungszahl Mui, W, Moi ohne Eiheit. Gleichmal Fn gleitet, der Körper abwärts, wirkt die Reibung hangaufwärts, in Bewegungsrichtung bleibt."
+ },
+ {
+  "wo": "phy-newton/82",
+  "q": 0.76,
+  "seed": 21,
+  "soll": "F gleich F H minus F R gleich m g Sinus Alpha minus My m g Kosinus Alpha.",
+  "ist": "f gleich f8 minus fa gleich mg Sinus Alpha minus Mai mg Cosinus Alpha."
+ },
+ {
+  "wo": "phy-newton/84",
+  "q": 0.22,
+  "seed": 21,
+  "soll": "a gleich g (Sinus Alpha minus My Kosinus Alpha).",
+  "ist": "A gleich G."
+ },
+ {
+  "wo": "phy-newton/86",
+  "q": 0.76,
+  "seed": 168,
+  "soll": "F H gleich m g Sinus Alpha F N gleich m g Kosinus Alpha a gleich g (Sinus Alpha minus My Kosinus Alpha).",
+  "ist": "FH gleich Mg Sinus Alpha. Fn gleich Mg Cosinus Alpha. A gleich G."
+ },
+ {
+  "wo": "phy-newton/88",
+  "q": 0.97,
+  "seed": 42,
+  "soll": "My: Gleitreibungszahl, ohne Reibung ist My gleich 0 und a gleich g Sinus Alpha.",
+  "ist": "my Gleichreibungszahl, ohne Reibung ist my gleich 0 und a gleich Gesinus Alpha."
+ },
+ {
+  "wo": "phy-newton/90",
+  "q": 0.95,
+  "seed": 42,
+  "soll": "Stelle im Modell m gleich 2 Kilogramm, Alpha gleich 25° und My gleich 0,2 ein. Beobachte dann.",
+  "ist": "Stelle im Modell M gleich 2 kg, Alpha gleich 25 degrees und Mai gleich 0,2 ein. Beobachte dann."
+ },
+ {
+  "wo": "phy-newton/96",
+  "q": 0.91,
+  "seed": 21,
+  "soll": "F G gleich 2 Kilogramm mal 9,81 N/kg gleich 19,6 Newton.",
+  "ist": "Fg gleich 2 kg mal 9,88 Nkg gleich 19,6 N."
+ },
+ {
+  "wo": "phy-newton/97",
+  "q": 0.9,
+  "seed": 7,
+  "soll": "F H gleich 19,62 Newton mal Sinus 25° gleich 8,3 Newton und F N gleich 19,62 Newton mal Kosinus 25° gleich 17,8 Newton.",
+  "ist": "F-Esch gleich 19,62 N mal Sinus, 25 Gruss gleich 8,3 N und Fn gleich 19,62 N mal Cosinus, 25 Gruss gleich 17,8 N."
+ },
+ {
+  "wo": "phy-newton/98",
+  "q": 0.95,
+  "seed": 7,
+  "soll": "F R gleich 0,2 mal 17,78 Newton gleich 3,6 Newton.",
+  "ist": "Fr gleich 0,2 mal 17,87 Newton gleich 3,6 Newton."
+ },
+ {
+  "wo": "phy-newton/106",
+  "q": 0.93,
+  "seed": 84,
+  "soll": "(m 1 minus m 2) g gleich (m 1 plus m 2) a daraus folgt a gleich Bruch mit dem Zähler m 1 minus m 2 durch m 1 plus m 2 Ende des Bruchs mal g.",
+  "ist": "C gleich. M1 plus M2. A. Daraus folgt A. Gleichbruch mit dem Zähler M1 minus M2 durch M1 plus M2. Ende des Bruchs mal G."
+ },
+ {
+  "wo": "phy-newton/117",
+  "q": 0.76,
+  "seed": 7,
+  "soll": "F S minus m g gleich m a daraus folgt F S gleich m (g plus a) gleich 60 Kilogramm mal 11,31 Meter pro Sekunde Quadrat ungefähr 679 Newton.",
+  "ist": "gleicht 60 kg mal 11,33 m pro Sekunde Quadrat ungefähr 679 N."
+ }
+]

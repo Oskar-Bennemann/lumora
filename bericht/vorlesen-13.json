@@ -1,0 +1,93 @@
+[
+ {
+  "wo": "che-naehrstoffe/12",
+  "q": 0.95,
+  "seed": 21,
+  "soll": "Löseregel.",
+  "ist": "Lösere Egel"
+ },
+ {
+  "wo": "che-naehrstoffe/15",
+  "q": 0.95,
+  "seed": 168,
+  "soll": "Der Alkohol in allen Fetten ist Glycerin (Propan-1,2,3-triol). Er besitzt drei Hydroxygruppen. An jede kann eine Fettsäure gebunden werden, also eine Carbonsäure mit meist langer Kohlenwasserstoffkette. Ein Fettmolekül ist damit ein dreifacher Ester des Glycerins. Man nennt es auch Triglycerid.",
+  "ist": "Der Alkohol in allen Fetten ist Glycerin 1,2-Tbus-2,3. Er besitzt drei Hydroxygruppen. An jede kann eine Fettsäure gebunden werden, also eine Carbonsäure mit meist langer Kohlenwasserstoffkette. Ein Fettmolekül ist damit ein dreifacher Ester des Glycerins. Man nennt es auch Triglycerid."
+ },
+ {
+  "wo": "che-naehrstoffe/16",
+  "q": 0.99,
+  "seed": 21,
+  "soll": "begin array l CH 2 Bindung O Bindung CO Bindung R; CH Bindung O Bindung CO Bindung R Strich; CH 2 Bindung O Bindung CO Bindung R Strich Strich end array.",
+  "ist": "Begin Array LCH2, Bindung O, Bindung CO, Bindung R, CH, Bindung O, Bindung CO, Bindung R, Strich, CH2, Bindung O, Bindung CO, Bindung R, Strich, Strich and Array."
+ },
+ {
+  "wo": "che-naehrstoffe/36",
+  "q": 0.8,
+  "seed": 21,
+  "soll": "Glucose: CH 2 OH Bindung (CHOH) 4 Bindung CHO.",
+  "ist": "glucose ch2o h bindung 4 bindung ch o"
+ },
+ {
+  "wo": "che-naehrstoffe/44",
+  "q": 0.6,
+  "seed": 21,
+  "soll": "n C 6 H 12 O 6 reagiert zu H Bindung (C 6 H 10 O 5) n Bindung OH plus (n minus 1) H 2 O.",
+  "ist": "Nd3 et6, H12O6, reagiert zu H-Bindung 610610B und Bindung OH plus N minus 1 HCO."
+ },
+ {
+  "wo": "che-naehrstoffe/53",
+  "q": 0.98,
+  "seed": 21,
+  "soll": "Fehling-Probe: Die tiefblaue Lösung enthält Kupfer(II)-Ionen. Beim Erwärmen mit Glucose entsteht ein ziegelroter Niederschlag aus Kupfer(I)-oxid.",
+  "ist": "Fehlingprobe. Die tiefblaue Lösung enthält Kupferiets Aoi-Ionen. Beim Erwärmen mit Glucose entsteht ein ziegelroter Niederschlag aus Kupferi-Oxid."
+ },
+ {
+  "wo": "che-naehrstoffe/55",
+  "q": 0.89,
+  "seed": 21,
+  "soll": "Tollens-Probe (Silberspiegelprobe): Aus einer ammoniakalischen Silbernitratlösung scheidet sich elementares Silber ab, das die Glaswand wie ein Spiegel überzieht.",
+  "ist": "Tollens Probe, pod-aminerkalischen Silbernitratlösung, scheidet sich elementares Silber ab, das die Glaswand wie ein Spiegel überzieht."
+ },
+ {
+  "wo": "che-naehrstoffe/57",
+  "q": 0.95,
+  "seed": 84,
+  "soll": "In beiden Fällen gibt die Aldehydgruppe zwei Elektronen ab: Zwei Cu zweifach positiv werden zu zwei Cu positiv (im Cu 2 O), oder zwei Ag positiv werden zu zwei Silberatomen.",
+  "ist": "In beiden Fällen gibt die Aldehydgruppe zwei Elektronen ab. Zwei XU zweifach positiv werden zu zwei XU positiv oder zwei ARG positiv werden zu zwei Silberatomen."
+ },
+ {
+  "wo": "che-naehrstoffe/66",
+  "q": 0.85,
+  "seed": 168,
+  "soll": "H 2 N Bindung CHR Bindung COOH.",
+  "ist": "H2N-Bindung, CHR-Bindung, COOH."
+ },
+ {
+  "wo": "che-naehrstoffe/67",
+  "q": 0.24,
+  "seed": 84,
+  "soll": "Glycin (Aminoethansäure): H 2 N Bindung CH 2 Bindung COOH, der Rest ist nur ein Wasserstoffatom.",
+  "ist": "Gleissen, Schlein, Wesley. Fein ein Geheimnis mit der Mutzke ein Geheimnis."
+ },
+ {
+  "wo": "che-naehrstoffe/68",
+  "q": 0.52,
+  "seed": 7,
+  "soll": "Alanin (2-Aminopropansäure): H 2 N Bindung CH(CH 3) Bindung COOH, der Rest ist eine Methylgruppe.",
+  "ist": "Bünd im Kopf. Der Rest ist eine Methylgruppe."
+ },
+ {
+  "wo": "che-naehrstoffe/78",
+  "q": 0.81,
+  "seed": 84,
+  "soll": "Gly-Ala: H 2 N Bindung CH 2 Bindung CO Bindung NH Bindung CH(CH 3) Bindung COOH.",
+  "ist": "a.e.ala.ch-2-and-bindung ch2-bindung co-nh-bindung chch3-coos"
+ },
+ {
+  "wo": "che-naehrstoffe/79",
+  "q": 0.81,
+  "seed": 168,
+  "soll": "Ala-Gly: H 2 N Bindung CH(CH 3) Bindung CO Bindung NH Bindung CH 2 Bindung COOH.",
+  "ist": "Alagli H2N bindung CHHCH3Kin bindung CO, bindung NH, bindung CH2, bindung COOH"
+ }
+]

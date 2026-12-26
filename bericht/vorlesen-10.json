@@ -1,0 +1,86 @@
+[
+ {
+  "wo": "phy-sterne/26",
+  "q": 0.98,
+  "seed": 42,
+  "soll": "p: jährliche Parallaxe, die halbe Verschiebung innerhalb eines halben Jahres.",
+  "ist": "Bejährliche Parallaxe. Die halbe Verschiebung innerhalb eines halben Jahres."
+ },
+ {
+  "wo": "phy-sterne/31",
+  "q": 1.0,
+  "seed": 21,
+  "soll": "Der sonnennächste Stern hat die Parallaxe 0,768 Bogensekunden.",
+  "ist": "Der sonnennächste Stern hat die Parallaxe 0,768 Bogensekunden."
+ },
+ {
+  "wo": "phy-sterne/32",
+  "q": 0.89,
+  "seed": 84,
+  "soll": "Umrechnen in Grad: 0,768 zu 3600 gleich 0,0002133, also p gleich 0,0002133°.",
+  "ist": "Umrechnen in Grad 0,768 zu 3600 gleich 0,0022330 auf Kerst, also P gleich 0,002233 pori twist."
+ },
+ {
+  "wo": "phy-sterne/35",
+  "q": 0.53,
+  "seed": 42,
+  "soll": "In Lichtjahre (1 Lichtjahre gleich 9,46 mal 10 hoch 12 Kilometer): r ungefähr 4,25 Lichtjahre.",
+  "ist": "In Lichtjahre. Lichtjahre? Kleinstjahr direkt. Boteis Lichtjahre? Et erkennt bald."
+ },
+ {
+  "wo": "phy-sterne/58",
+  "q": 0.87,
+  "seed": 7,
+  "soll": "S gleich L durch 4 Pi r Quadrat Leftrightarrow L gleich 4 Pi r Quadrat mal S.",
+  "ist": "S gleich L durch 4πr² left dot UL gleich 4πr² mal S."
+ },
+ {
+  "wo": "phy-sterne/62",
+  "q": 0.82,
+  "seed": 21,
+  "soll": "L durch L odot gleich (R durch R odot) Quadrat mal (T durch T odot) hoch 4.",
+  "ist": "Pell durch Lodot gleich, Quadrat, Pall, Atei durch T, Odot, hoch 4."
+ },
+ {
+  "wo": "phy-sterne/65",
+  "q": 0.87,
+  "seed": 168,
+  "soll": "R durch R odot gleich Wurzel aus L durch L odot mal (T odot durch T) Quadrat.",
+  "ist": "Quadrat durch R-O-Dot gleich Wurzel aus L durch L-O-Dot mal Tod durch T."
+ },
+ {
+  "wo": "phy-sterne/67",
+  "q": 0.99,
+  "seed": 84,
+  "soll": "T odot gleich 5770 Kelvin, R odot gleich 696 000 Kilometer.",
+  "ist": "Theodot gleich 5.770 Kelvin. Rodot gleich 696.000 Kilometer."
+ },
+ {
+  "wo": "phy-sterne/71",
+  "q": 0.94,
+  "seed": 42,
+  "soll": "R durch R odot gleich Wurzel aus 100 000 mal (5770 durch 3600) Quadrat ungefähr 316 mal 2,57 ungefähr 810.",
+  "ist": "A durch R oder D gleich Wurzel aus 100.000 mal 5.770 durch 3.600 Quadrat ungefähr 316 mal 2,5 und 6 ungefähr 8 und 10."
+ },
+ {
+  "wo": "phy-sterne/73",
+  "q": 0.96,
+  "seed": 21,
+  "soll": "Das Hertzsprung-Russell-Diagramm.",
+  "ist": "Das Herzsprung-Russel-Diagramm."
+ },
+ {
+  "wo": "deu-sturm-drang/1",
+  "q": 0.99,
+  "seed": 21,
+  "soll": "Um 1770 beginnt eine Gruppe junger Männer, anders zu schreiben als ihre Lehrer. Die meisten sind zwischen zwanzig und dreißig. Goethe ist 24, als er den Briefroman Die Leiden des jungen Werthers schreibt. Schiller ist 21, als Die Räuber gedruckt werden. Ihre Figuren lieben die Falschen, streiten mit Vätern, halten Vorschriften für lächerlich und zerbrechen oft daran.",
+  "ist": "Am 1770 beginnt eine Gruppe junger Männer, anders zu schreiben als ihre Lehrer. Die meisten sind zwischen 20 und 30. Goethe ist 24, als er den Briefroman Die Leiden des jungen Wärters schreibt. Schiller ist 21, als die Räuber gedruckt werden. Ihre Figuren lieben die Falschen, streiten mit Vätern, halten Vorschriften für lächerlich und zerbrechen oft daran."
+ },
+ {
+  "wo": "deu-sturm-drang/55",
+  "q": 0.96,
+  "seed": 42,
+  "soll": "Genitiv: freue mich meines Lebens (Zeile 1). Heute sagen wir: freue mich über mein Leben.",
+  "ist": "Genitiv. Freu mich meines Lebens. Zeile. Heute sagen wir, freu mich über mein Leben."
+ }
+]

@@ -1,0 +1,114 @@
+[
+ {
+  "wo": "mat-g-geometrie/0",
+  "q": 0.95,
+  "seed": 21,
+  "soll": "Geometrie: erst Skizze, dann Formel.",
+  "ist": "Geometry, erst Skizze, dann Formel."
+ },
+ {
+  "wo": "mat-g-geometrie/6",
+  "q": 0.93,
+  "seed": 7,
+  "soll": "mit ähnlichen Figuren und den Faktoren k, k Quadrat und k hoch drei umgehen.",
+  "ist": "mit ähnlichen Figuren und den Faktoren k, k² und k³ umgehen."
+ },
+ {
+  "wo": "mat-g-geometrie/10",
+  "q": 0.96,
+  "seed": 168,
+  "soll": "Schneiden sich zwei Geraden, sind Scheitelwinkel (gegenüber) gleich groß. Nebenwinkel ergänzen sich zu 180°, weil sie zusammen einen gestreckten Winkel bilden.",
+  "ist": "Schneiden sich zwei Geraden, sind Scheitelwinkel gleich groß. Nebenwinkel ergänzen sich zu 180. Gru, weil sie zusammen einen gestreckten Winkel bilden."
+ },
+ {
+  "wo": "mat-g-geometrie/25",
+  "q": 0.94,
+  "seed": 168,
+  "soll": "Satz des Thales: Ist AB quer ein Durchmesser, dann ist angle ACB gleich 90°. Das ist der Sonderfall mit dem Zentriwinkel 180°.",
+  "ist": "Satz des Tales ist AB quer ein Durchmesser, dann ist Angle ACB gleich 90 Degrees. Das ist der Sonderfall mit dem Zentriwinkel 180 Degrees."
+ },
+ {
+  "wo": "mat-g-geometrie/30",
+  "q": 0.84,
+  "seed": 168,
+  "soll": "Winkelsumme im Dreieck ABC: Alpha plus Beta plus (Alpha plus Beta) gleich 180°, also Alpha plus Beta gleich 90°.",
+  "ist": "Lanklesomme im Dreieck ABC, Alpha plus Beta plus, gleich 180 degrees. Also Alpha plus Beta gleich 90 degrees."
+ },
+ {
+  "wo": "mat-g-geometrie/41",
+  "q": 1.0,
+  "seed": 168,
+  "soll": "Längen werden mit k multipliziert, Flächeninhalte mit k Quadrat, Volumen mit k hoch drei.",
+  "ist": "Längen werden mit K multipliziert, Flächeninhalte mit K Quadrat, Volumen mit K hoch 3."
+ },
+ {
+  "wo": "mat-g-geometrie/42",
+  "q": 0.85,
+  "seed": 7,
+  "soll": "a Strich gleich k mal a A Strich gleich k Quadrat mal A V Strich gleich k hoch drei mal V.",
+  "ist": "a' gleich k mal a, a' gleich k Quadrat mal a, v' gleich k hoch 3 mal v."
+ },
+ {
+  "wo": "mat-g-geometrie/53",
+  "q": 0.95,
+  "seed": 84,
+  "soll": "Für ein Dreieck mit Gamma gleich 90°, Hypotenuse c, Katheten a und b, Höhe h auf c und den Hypotenusenabschnitten p (an a) und q (an b) gilt.",
+  "ist": "Für ein Dreieck mit Gamma gleich 90 Degrees, Hypotenusen C, Katheten A und B, Höhe H auf C und den Hypotenusenabschnitten P und Q an B gilt."
+ },
+ {
+  "wo": "mat-g-geometrie/56",
+  "q": 0.97,
+  "seed": 21,
+  "soll": "Addiert man beide, entsteht a Quadrat plus b Quadrat gleich c mal (p plus q) gleich c Quadrat, denn p und q bilden zusammen die Hypotenuse.",
+  "ist": "Addiert man beide, entsteht a² plus b² gleich c mal gleich c², denn p und q bilden zusammen die Hypotenuse."
+ },
+ {
+  "wo": "mat-g-geometrie/60",
+  "q": 0.91,
+  "seed": 21,
+  "soll": "Bei 90° sind beide Werte gleich (kleine Abweichungen kommen vom Runden). Dort ist a die Hypotenuse, weil der rechte Winkel bei A liegt. Ist der Winkel kleiner als 90°, ist a Quadrat kleiner als b Quadrat plus c Quadrat. Den Ausgleich liefert der Kosinussatz.",
+  "ist": "Bei 90. Gruß sind beide Werte gleich Heichterweichungen. Gommser-Glind, dort ist A die Hypotenuse. Weil der rechte Winkel bei A liegt, ist der Winkel kleiner als 90. Gruß, ist A² kleiner als B² plus C². Den Ausgleich liefert der Kosinussatz."
+ },
+ {
+  "wo": "mat-g-geometrie/79",
+  "q": 0.73,
+  "seed": 84,
+  "soll": "Kreis.",
+  "ist": "Kleiss"
+ },
+ {
+  "wo": "mat-g-geometrie/82",
+  "q": 0.91,
+  "seed": 42,
+  "soll": "b gleich Alpha durch 360° mal 2 Pi r A S gleich Alpha durch 360° mal Pi r Quadrat.",
+  "ist": "Begleich Alpha durch 360 die Gruß mal 2 Pa r a, S gleich Alpha durch 360 die Gruß mal Pi r Quadrat."
+ },
+ {
+  "wo": "mat-g-geometrie/88",
+  "q": 0.39,
+  "seed": 42,
+  "soll": "Gerade Körper (Prisma, Zylinder): Jede Schicht ist gleich groß, also Grundfläche mal Höhe. Der Mantel ist abgerollt ein Rechteck mit den Seiten Umfang und Höhe.",
+  "ist": "Gerade Körper ein Rechteck mit den Seitenumfang und Höhe."
+ },
+ {
+  "wo": "mat-g-geometrie/89",
+  "q": 0.49,
+  "seed": 7,
+  "soll": "Spitze Körper (Pyramide, Kegel): genau ein Drittel des geraden Körpers mit gleicher Grundfläche und Höhe.",
+  "ist": "Spitze Körper, Körper, genau ein Drahten-Trattel-Kontourage, wie Kachendst."
+ },
+ {
+  "wo": "mat-g-geometrie/92",
+  "q": 0.95,
+  "seed": 84,
+  "soll": "Der Zylinder hat 37,7 Kubikzentimeter, der Kegel 12,57 Kubikzentimeter, also ein Drittel. Für die Mantellinie gilt s gleich Wurzel aus r Quadrat plus h Quadrat Ende der Wurzel gleich Wurzel aus 13 ungefähr 3,61 Zentimeter, denn Radius, Höhe und Mantellinie bilden ein rechtwinkliges Dreieck.",
+  "ist": "Der Zylinder hat 37,7 cm³, der Kegel 12,75 cm³, also ein Drittel. Für die Mantellinie gilt's gleich Wurzel aus A² plus A², Ende der Wurzel gleich Wurzel aus 13 ungefähr 3,6 cm³, denn Radius, Höhe und Mantellinie bilden ein rechtwinkliges Dreieck."
+ },
+ {
+  "wo": "mat-g-geometrie/97",
+  "q": 0.72,
+  "seed": 84,
+  "soll": "Volumen 48 Kubikzentimeter, Oberflächeninhalt 96 Quadratzentimeter.",
+  "ist": "Volumen vor uns 80 cm³, Oberflächeninhalt 9 zu 70 cm²."
+ }
+]

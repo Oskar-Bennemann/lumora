@@ -1,0 +1,212 @@
+[
+ {
+  "wo": "bio-humangenetik/35",
+  "q": 0.73,
+  "seed": 84,
+  "soll": "andere Chromosomenzahlen, zum Beispiel ein einzelnes X (Turner-Syndrom) oder XXY (Klinefelter-Syndrom).",
+  "ist": "Andere Chromosomenzahlen. Zum Beispiel ein einzelnes X oder XXXY-Clean-Felder-Syndrom."
+ },
+ {
+  "wo": "bio-humangenetik/42",
+  "q": 0.97,
+  "seed": 21,
+  "soll": "Darum treten X-chromosomal-rezessive Merkmale bei Männern viel häufiger auf. Man schreibt das Allel als Hochzahl, zum Beispiel X hoch H (intakt) und X hoch h (verändert).",
+  "ist": "Darum treten X-Chromosomal-Resessive-Merkmale bei Männern viel häufiger auf. Man schreibt das Allel als Hochzahl, zum Beispiel X hoch H, und X hoch H verändert."
+ },
+ {
+  "wo": "bio-humangenetik/44",
+  "q": 0.73,
+  "seed": 7,
+  "soll": "Mutter X hoch H X hoch h, Vater X hoch H Y.",
+  "ist": "Mutter Ex Hoge HX Hoge H, Vater Ex Hoge H OI."
+ },
+ {
+  "wo": "bio-humangenetik/61",
+  "q": 0.99,
+  "seed": 21,
+  "soll": "Aus Aa mal Aa entstehen AA, Aa, Aa und aa. Von II-2 weiß man aber schon, dass er nicht betroffen ist. aa fällt weg. Es bleiben drei gleich wahrscheinliche Möglichkeiten, zwei davon sind Aa. Die Wahrscheinlichkeit beträgt 2 durch 3, nicht ein halb.",
+  "ist": "Aus AA mal AA entstehen AA, AA, AA und AA. Von 2, 2 weiß man aber schon, dass er nicht betroffen ist. AA fällt weg. Es bleiben drei gleichwahrscheinliche Möglichkeiten, zwei davon sind AA. Die Wahrscheinlichkeit beträgt 2 durch 3, nicht ein Halb."
+ },
+ {
+  "wo": "bio-humangenetik/72",
+  "q": 0.71,
+  "seed": 168,
+  "soll": "Trisomie 21 (Down-Syndrom): Genommutation.",
+  "ist": "Trisomy 21 Genomute"
+ },
+ {
+  "wo": "bio-humangenetik/80",
+  "q": 0.23,
+  "seed": 168,
+  "soll": "Phenylketonurie (PKU): Genmutation, autosomal-rezessiv.",
+  "ist": "Fenerke Tonuri"
+ },
+ {
+  "wo": "bio-humangenetik/85",
+  "q": 0.5,
+  "seed": 21,
+  "soll": "Hämophilie (Bluterkrankheit): Genmutation, X-chromosomal-rezessiv.",
+  "ist": "Hemmafiliere bluterkranke Weh. Geht weiter, dann schweig sein, darf?"
+ },
+ {
+  "wo": "bio-humangenetik/86",
+  "q": 0.94,
+  "seed": 7,
+  "soll": "Ursache: Ein Gerinnungsfaktor fehlt oder wirkt zu schwach, bei der häufigeren Hämophilie A der Faktor VIII, bei Hämophilie B der Faktor IX. Beide Gene liegen auf dem X-Chromosom.",
+  "ist": "Ursache. Ein Gerinnungsfaktor fehlt oder wirkt zu schwach. Bei der häufigeren Hämophilie A der Faktor 8, bei Hämophilie B der Faktor 9. Beide Gene liegen auf dem X-Chromosom."
+ },
+ {
+  "wo": "bio-humangenetik/90",
+  "q": 0.9,
+  "seed": 42,
+  "soll": "Genotypen: I-1 ist X hoch h Y. Er gibt X hoch h an jede Tochter weiter, also ist II-2 sicher X hoch H X hoch h, eine Überträgerin. II-3 hat vom Vater das Y und ist X hoch H Y. III-1 hat X hoch h von seiner Mutter und ist X hoch h Y. III-2 hat vom Vater X hoch H und ist zu 50 % X hoch H X hoch H, zu 50 % X hoch H X hoch h.",
+  "ist": "Genotypen Ivan ist Xhoch AX. Er gibt Xhoch A an jede Tochter weiter. Also ist Wei I2 sicher Xhoch AXhoch eine Überträgerin. Oe3 hat vom Vater das Y und ist Xhoch AX. 3.1 hat Xhoch A von seiner Mutter und ist Xhoch AY. 3.2 hat vom Vater Xhoch A und ist zu 50% Xhoch AXhoch A zu 50% Xhoch A."
+ },
+ {
+  "wo": "bio-humangenetik/107",
+  "q": 0.95,
+  "seed": 84,
+  "soll": "Normativ (bewertend): sagt, was sein soll. Sie beruht auf Werten. Beispiel: Jeder sollte vor der Familiengründung einen Gentest machen.",
+  "ist": "Normativ da es sagt, was sein soll. Sie beruht auf Werten. Beispiel. Jeder sollte vor der Familiengründung einen Gentest machen."
+ },
+ {
+  "wo": "che-titration/16",
+  "q": 0.75,
+  "seed": 7,
+  "soll": "2,0 Gramm Natriumhydroxid (M gleich 40 Gramm pro Mol) werden gelöst und mit Wasser auf 250 Milliliter aufgefüllt.",
+  "ist": "5g Natriumhydroxyd, 12-Aon-Gertrodonat, werden gelöst und mit Wasser auf 250 ml aufgefüllt."
+ },
+ {
+  "wo": "che-titration/17",
+  "q": 1.0,
+  "seed": 21,
+  "soll": "n gleich 2,0 Gramm durch 40 Gramm pro Mol gleich 0,050 Mol.",
+  "ist": "N gleich 2,0 Gramm durch 40 Gramm pro Mol gleich 0,050 Mol."
+ },
+ {
+  "wo": "che-titration/20",
+  "q": 0.87,
+  "seed": 42,
+  "soll": "Wie viel Gramm Natriumchlorid (M gleich 58,5 Gramm pro Mol) stecken in 200 Milliliter Lösung mit c gleich 0,15 Mol pro Liter?",
+  "ist": "Wie viel Gramm Natriumchlorid, gleich 58 Quolvuit-Dultranstöt, stecken in 200 Milliliter Lösung mit C, gleich 0,15 Mol pro Liter."
+ },
+ {
+  "wo": "che-titration/21",
+  "q": 1.0,
+  "seed": 21,
+  "soll": "n gleich c mal V gleich 0,15 Mol pro Liter mal 0,200 Liter gleich 0,030 Mol.",
+  "ist": "N gleich C mal V gleich 0,15 Mol pro Liter mal 0,200 Liter gleich 0,030 Mol."
+ },
+ {
+  "wo": "che-titration/22",
+  "q": 1.0,
+  "seed": 21,
+  "soll": "m gleich n mal M gleich 0,030 Mol mal 58,5 Gramm pro Mol ungefähr 1,8 Gramm.",
+  "ist": "m gleich in mal m gleich 0,030 Mol mal 58,5 Gramm pro Mol ungefähr 1,8 Gramm."
+ },
+ {
+  "wo": "che-titration/24",
+  "q": 0.78,
+  "seed": 84,
+  "soll": "Verdünnen.",
+  "ist": "war dünnen."
+ },
+ {
+  "wo": "che-titration/26",
+  "q": 0.9,
+  "seed": 42,
+  "soll": "c 1 mal V 1 gleich c 2 mal V 2.",
+  "ist": "C-on mal V-on gleich C2 mal V-2."
+ },
+ {
+  "wo": "che-titration/34",
+  "q": 1.0,
+  "seed": 21,
+  "soll": "H 3 O positiv plus OH negativ reagiert zu 2 H 2 O.",
+  "ist": "H3O, positiv plus OH negativ, reagiert zu 2H2O."
+ },
+ {
+  "wo": "che-titration/36",
+  "q": 0.81,
+  "seed": 21,
+  "soll": "n(Säure) gleich n(NaOH).",
+  "ist": "LRN-Rassäure gleich NNA."
+ },
+ {
+  "wo": "che-titration/38",
+  "q": 0.88,
+  "seed": 168,
+  "soll": "c(Säure) gleich Bruch mit dem Zähler c(NaOH) mal V(NaOH) durch V(Säure) Ende des Bruchs.",
+  "ist": "Serensäure gleich Bruch mit dem Zähler Zeignau mal Vnau durch V-Säure. Ende des Bruchs."
+ },
+ {
+  "wo": "che-titration/49",
+  "q": 1.0,
+  "seed": 21,
+  "soll": "Den Umschlag mit einem Indikator erkennen.",
+  "ist": "Den Umschlag mit einem Indikator erkennen."
+ },
+ {
+  "wo": "che-titration/76",
+  "q": 0.9,
+  "seed": 21,
+  "soll": "1. Mittelwert: V(NaOH) gleich 16,8 Milliliter.",
+  "ist": "N. Mittelwert. V. Naoet gleich 16,8 ml."
+ },
+ {
+  "wo": "che-titration/80",
+  "q": 0.95,
+  "seed": 168,
+  "soll": "4. Masse der Essigsäure in einem Liter (M gleich 60 Gramm pro Mol).",
+  "ist": "Wertmasse der Essigsäure in einem Liter, gleich 60 Gramm pro Mo."
+ },
+ {
+  "wo": "che-titration/81",
+  "q": 0.94,
+  "seed": 21,
+  "soll": "m gleich 0,84 Mol mal 60 Gramm pro Mol ungefähr 50 Gramm.",
+  "ist": "m gleich 0,84 mol mal 60 g pro mol ungefähr 50 g."
+ },
+ {
+  "wo": "che-alltagsprodukt/32",
+  "q": 0.94,
+  "seed": 42,
+  "soll": "NH 4 positiv plus OH negativ reagiert zu NH 3 plus H 2 O.",
+  "ist": "NH-Porn-Positiv plus OH-Negativ reagiert zu NH3 plus H2O."
+ },
+ {
+  "wo": "che-alltagsprodukt/45",
+  "q": 0.93,
+  "seed": 7,
+  "soll": "5,0 Milliliter Reiniger werden mit etwa 50 Milliliter destilliertem Wasser verdünnt und mit Natronlauge (c gleich 0,20 Mol pro Liter) gegen Phenolphthalein titriert. Der mittlere Verbrauch beträgt 25,0 Milliliter.",
+  "ist": "Wulf-Tausend-Milliliter-Reiniger werden mit etwa 50 Milliliter destilliertem Wasser verdünnt und mit Natronlauge gleich 0,20 Mol pro Liter Begeg-Phenolf-Tallein titriert. Der mittlere Verbrauch beträgt 25,0 Milliliter."
+ },
+ {
+  "wo": "che-alltagsprodukt/46",
+  "q": 0.93,
+  "seed": 168,
+  "soll": "n(NaOH) gleich 0,20 Mol pro Liter mal 25,0 Milliliter gleich 5,0 Millimol.",
+  "ist": "Gleich 0,20 Mol pro Liter mal 25 Tompauk Milliliter gleich 5,0 Millimol."
+ },
+ {
+  "wo": "che-alltagsprodukt/48",
+  "q": 0.93,
+  "seed": 7,
+  "soll": "c(CH 3 COOH) gleich 5,0 Millimol durch 5,0 Milliliter gleich 1,0 Mol pro Liter.",
+  "ist": "Gleich 5,0 Millimol durch 5,0 Milliliter. Gleich 1,0 Mol pro Liter."
+ },
+ {
+  "wo": "che-alltagsprodukt/56",
+  "q": 0.6,
+  "seed": 7,
+  "soll": "Calcium- und Magnesium-Ionen machen das Wasser hart. Ein Wasser enthält 100 Milligramm pro Liter Calcium-Ionen (M gleich 40 Gramm pro Mol) und 12 Milligramm pro Liter Magnesium-Ionen (M gleich 24 Gramm pro Mol).",
+  "ist": "Calcium- und Magnesium-Ionen machen das Wasser hart. Ein Wasser enthält 100 mg pro Liter Calcium-Ionen gleich 24 g pro Mol."
+ },
+ {
+  "wo": "che-alltagsprodukt/69",
+  "q": 1.0,
+  "seed": 42,
+  "soll": "Übertragbarkeit: Eine Wasserprobe gilt für einen Ort und einen Zeitpunkt, nicht für den ganzen Fluss.",
+  "ist": "Übertragbarkeit. Eine Wasserprobe gilt für einen Ort und einen Zeitpunkt, nicht für den ganzen Fluss."
+ }
+]

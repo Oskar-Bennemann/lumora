@@ -1,0 +1,184 @@
+[
+ {
+  "wo": "eng-writing/10",
+  "q": 1.0,
+  "seed": 21,
+  "soll": "Schritt 1: Die Aufgabe zerlegen.",
+  "ist": "Schritt 1 Die Aufgabe zerlegen"
+ },
+ {
+  "wo": "eng-writing/18",
+  "q": 0.85,
+  "seed": 84,
+  "soll": "Plane dafür mindestens zehn Minuten ein. Lies mehrmals mit je einer Frage, statt einmal nach allem zu suchen (Checkliste am Ende dieser Lektion).",
+  "ist": "Plane ja für mindestens zehn Minuten ein. Lies mehrmals mit je einer Frage, statt einmal nach allem zu suchen."
+ },
+ {
+  "wo": "eng-writing/50",
+  "q": 0.82,
+  "seed": 7,
+  "soll": "Das Gegenargument (Admittedly) wird ernst genommen und dann entkräftet: Es trifft nur lange Arbeitszeiten.",
+  "ist": "das Gegenargument und dann entkräftet. Es trifft nur lange Arbeitszeiten."
+ },
+ {
+  "wo": "eng-writing/51",
+  "q": 0.84,
+  "seed": 168,
+  "soll": "Die Sprache wechselt: Relativsatz (who used to be late), if-Sätze, -ing-Formen (before throwing them away, instead of forbidding).",
+  "ist": "Die Sprache wechselt. Relativsatz. If-Sätze. Informen. Perform them away instead of forbidding."
+ },
+ {
+  "wo": "eng-writing/53",
+  "q": 0.94,
+  "seed": 21,
+  "soll": "Textsorte 2: Article und blog post.",
+  "ist": "Textsorte 2 Artikel und Blogpost."
+ },
+ {
+  "wo": "eng-writing/56",
+  "q": 0.81,
+  "seed": 7,
+  "soll": "Lead, opening: Szene oder die wichtigsten Fakten (who, what, where, when, why).",
+  "ist": "Lead, Opening, Szene oder die wichtigsten Fakten."
+ },
+ {
+  "wo": "eng-writing/59",
+  "q": 0.94,
+  "seed": 7,
+  "soll": "Ein blog post ist persönlicher: Ich-Form, direkte Anrede (Have you ever …?), Kurzformen, am Ende oft eine Frage an die Leser.",
+  "ist": "Ein Blogpost ist persönlicher. Ich form. Direkte Anrede, Kurzformen, am Ende oft eine Frage an die Leser."
+ },
+ {
+  "wo": "eng-writing/70",
+  "q": 0.89,
+  "seed": 168,
+  "soll": "Beide Teile der Aufgabe sind erfüllt: Bericht (Absatz 1 bis 3) und Bedeutung (Absatz 4).",
+  "ist": "Beide Teile der Aufgabe sind erfüllt. Bericht, Bugs und Bedeutung Absatz 4."
+ },
+ {
+  "wo": "eng-writing/75",
+  "q": 0.92,
+  "seed": 84,
+  "soll": "Zum Themenbereich Medien gehört auch die Filmrezension. Aufbau: Titel und Genre, kurze Inhaltsangabe im present tense ohne das Ende zu verraten, Bewertung mit Gründen (acting, plot, camera, music), Empfehlung.",
+  "ist": "Zum Themenbereich Medien gehört auch die Filmrezension. Aufbau, Titel und Genre, kurze Inhaltsangabe im Präsentens, ohne das Ende zu verraten, Bewertung mit Gründen, Empfehlung."
+ },
+ {
+  "wo": "eng-writing/80",
+  "q": 0.43,
+  "seed": 21,
+  "soll": "Subject line (E-Mail): Anliegen in wenigen Wörtern.",
+  "ist": "Subject line."
+ },
+ {
+  "wo": "eng-writing/82",
+  "q": 0.81,
+  "seed": 7,
+  "soll": "Opening: Grund des Schreibens (I am writing to …).",
+  "ist": "Opening – Grund des Schreibens"
+ },
+ {
+  "wo": "eng-writing/84",
+  "q": 0.63,
+  "seed": 7,
+  "soll": "Closing: erwartete Reaktion (I look forward to hearing from you.).",
+  "ist": "Closing. Erwartete Reaktion."
+ },
+ {
+  "wo": "eng-writing/88",
+  "q": 0.86,
+  "seed": 21,
+  "soll": "To: Ms Rhian Evans.",
+  "ist": "Tumas Rian Evans"
+ },
+ {
+  "wo": "eng-writing/96",
+  "q": 1.0,
+  "seed": 21,
+  "soll": "Yours sincerely.",
+  "ist": "Yours sincerely."
+ },
+ {
+  "wo": "eng-writing/105",
+  "q": 0.89,
+  "seed": 7,
+  "soll": "Ein englischer Lebenslauf enthält gewöhnlich personal details (Name und Kontakt), einen kurzen personal statement, education, work experience and volunteering, skills (Sprachen, Computer) und interests. Das Neueste steht oben. Ein Foto und das Geburtsdatum sind in Großbritannien und den USA nicht üblich.",
+  "ist": "Ein englischer Lebenslauf enthält gewöhnlich Personal Details. Ein kurzer Personal Statement, Education, Work Experience and Volunt. Entrests, das Neuste steht oben. Ein Foto und das Geburtsdatum sind in Großbritannien und den USA nicht üblich."
+ },
+ {
+  "wo": "eng-writing/117",
+  "q": 0.89,
+  "seed": 42,
+  "soll": "Jule.",
+  "ist": "Joule"
+ },
+ {
+  "wo": "eng-writing/120",
+  "q": 1.0,
+  "seed": 21,
+  "soll": "Der Ton ist mitfühlend und nicht belehrend. Ratschläge klingen freundlich: If I were you, I'd …, You could also.",
+  "ist": "Der Ton ist mitfühlend und nicht belehrend. Ratschläge klingen freundlich. If I were you, I'd... You could also..."
+ },
+ {
+  "wo": "eng-writing/122",
+  "q": 0.93,
+  "seed": 7,
+  "soll": "Die Zeiten stimmen: simple past für das Erlebnis, past perfect für das noch frühere (he'd been glad).",
+  "ist": "Die Zeiten stimmen. Simple Past für das Erlebnis. Past Perfect für das noch Frühere."
+ },
+ {
+  "wo": "eng-writing/139",
+  "q": 0.97,
+  "seed": 84,
+  "soll": "Starke Verben: whisper, mutter, shout statt immer say; rush, creep, stumble statt go.",
+  "ist": "Starke Farben, Whisper, Mutter, Shout statt Immer Say, Rush, Creep, Stumble statt Go?"
+ },
+ {
+  "wo": "eng-writing/155",
+  "q": 0.55,
+  "seed": 84,
+  "soll": "Kurze Sätze an der entscheidenden Stelle (The bus came. I let it go.) zeigen die Entscheidung, ohne sie zu erklären.",
+  "ist": "Kurze Sätze an der entscheidenden Stelle. Autocke heißt. Always langs t. ein Kebab-Pang."
+ },
+ {
+  "wo": "eng-writing/156",
+  "q": 0.86,
+  "seed": 21,
+  "soll": "Die Zeiten sind klar: simple past für die Handlung, past progressive für den Hintergrund (Rain was drumming), past perfect für Früheres (had sent, had landed).",
+  "ist": "Die Zeiten sind klar. Simple Past für die Handlung. Past Progressive für den Hintergrund. Past Perfect für Früheres."
+ },
+ {
+  "wo": "eng-writing/163",
+  "q": 0.92,
+  "seed": 21,
+  "soll": "Inhalt: Es bleibt bei Behauptungen (It gives many advantages). Das Beispiel ist nichtssagend (very good, nice). Am Ende verschwindet die Meinung vom Anfang (So it is good and bad).",
+  "ist": "Inhalt, es bleibt bei Behauptungen. Das Beispiel ist nichtssagend. Very good, nice. Am Ende verschwindet die Meinung vom Anfang. So it is good and bad."
+ },
+ {
+  "wo": "eng-writing/174",
+  "q": 0.89,
+  "seed": 7,
+  "soll": "Vor einem Nomen steht das Adjektiv (his good English), beim Verb das Adverb (he speaks well). Mehr zu den Zeiten und Strukturen findest du in der Lektion Grammar.",
+  "ist": "Vor einem Nomen steht das Adjektiv, beim Verb das Adverb. Mehr zu den Zeiten und Strukturen findest du in der Lektion Grammar."
+ },
+ {
+  "wo": "eng-writing/179",
+  "q": 0.97,
+  "seed": 21,
+  "soll": "Verben: Stimmt die Zeit? Steht bei he, she, it das -s?",
+  "ist": "Verben stimmt die Zeit, steht bei e, she, it, das."
+ },
+ {
+  "wo": "eng-writing/181",
+  "q": 0.93,
+  "seed": 7,
+  "soll": "Wörter: Register einheitlich? Wiederholungen (good, nice, thing)? Rechtschreibung im Wörterbuch geprüft?",
+  "ist": "Wörter, Register einheitlich, Wiederholungen, Weich, Rechtschreibung im Wörterbuch geprüft,"
+ },
+ {
+  "wo": "eng-writing/189",
+  "q": 0.99,
+  "seed": 21,
+  "soll": "Dear Ms Evans … Yours sincerely. Dear Sir or Madam … Yours faithfully. Hi Maya … Take care.",
+  "ist": "Dear Miss Evans, Yours sincerely. Dear Sir or Madam, Yours faithfully. Hi Maya, Take care."
+ }
+]

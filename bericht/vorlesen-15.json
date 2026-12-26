@@ -1,0 +1,79 @@
+[
+ {
+  "wo": "bio-mensch/14",
+  "q": 0.92,
+  "seed": 21,
+  "soll": "300 000 durch 4 600 000 000 mal 525 600 Minuten ungefähr 34 Minuten.",
+  "ist": "200.000 durcht 4.600.000 mal 525 600 Minuten ungefähr 34 Minuten."
+ },
+ {
+  "wo": "deu-erzaehlen/53",
+  "q": 0.99,
+  "seed": 21,
+  "soll": "Vergleichspunkt suchen: Welche Struktur ist das Auffällige? Nicht einzelne Dinge übersetzen, sondern Verhältnisse (Jemand rettet sich in eine Lage, die ihn gefangen nimmt).",
+  "ist": "Werkleichspunkt suchen. Welche Struktur ist das Auffällige? Nicht einzelne Dinge übersetzen, sondern Verhältnisse, jemand rettet sich in eine Lage, die ihn gefangen nimmt."
+ },
+ {
+  "wo": "deu-erzaehlen/66",
+  "q": 0.93,
+  "seed": 21,
+  "soll": "Parabel.",
+  "ist": "Parabell"
+ },
+ {
+  "wo": "bio-zuechtung/16",
+  "q": 0.94,
+  "seed": 84,
+  "soll": "Bei der Kreuzungszüchtung (Kombinationszüchtung) kreuzt man zwei Sorten, die verschiedene Vorteile haben. Weil die Allele in der Meiose neu gemischt werden, treten in der F 2 neue Kombinationen auf. Aus ihnen wählt man die passende aus.",
+  "ist": "Bei der Kreuzungszüchtung, Kombinanz und Kreugutspeteis, kreuzt man zwei Sorten, die verschiedene Vorteile haben. Weil die Allele in der Maiose neu gemischt werden, treten in der F2 neue Kombinationen auf. Aus ihnen wählt man die passende aus."
+ },
+ {
+  "wo": "bio-zuechtung/19",
+  "q": 0.52,
+  "seed": 7,
+  "soll": "P: llww mal LLWW.",
+  "ist": "Pullo Umar, LL, WWWW."
+ },
+ {
+  "wo": "bio-zuechtung/20",
+  "q": 0.94,
+  "seed": 21,
+  "soll": "F 1: alle LlWw, also lang und widerstandsfähig. Das Ziel ist noch nicht erreicht.",
+  "ist": "F N L L W, also lang und widerstandsfähig. Das Ziel ist noch nicht erreicht."
+ },
+ {
+  "wo": "bio-zuechtung/21",
+  "q": 0.95,
+  "seed": 21,
+  "soll": "F 2: Gesucht ist kurz und widerstandsfähig. Kurz (ll) hat die Wahrscheinlichkeit 1 durch 4, widerstandsfähig (WW oder Ww) 3 durch 4.",
+  "ist": "F. Twilk. Gesucht ist kurz und widerstandsfähig. Kurz hat die Wahrscheinlichkeit 1 durch 4. Widerstandsfähig www oder www. 3 durch 4."
+ },
+ {
+  "wo": "bio-zuechtung/44",
+  "q": 0.94,
+  "seed": 42,
+  "soll": "Verbinden: Die Enden lagern sich durch Basenpaarung aneinander, Ligase verknüpft sie. Es entsteht ein neu kombiniertes (rekombinantes) Plasmid.",
+  "ist": "Verbinden. Die Enden lagern sich durch Basenpaarung aneinander. Ligase verknüpft sie. Es entsteht ein neu kombiniertes Plasmid."
+ },
+ {
+  "wo": "bio-zuechtung/57",
+  "q": 0.94,
+  "seed": 168,
+  "soll": "In der EU wurden 2026 neue Regeln für Pflanzen aus solchen Verfahren beschlossen (Verordnung (EU) 2026 1388). Sie sollen nach einer Übergangszeit von zwei Jahren gelten und Pflanzen, die auch durch herkömmliche Züchtung entstehen könnten, weniger streng behandeln als andere gentechnisch veränderte Pflanzen.",
+  "ist": "In der EU wurden 2026 neue Regeln für Pflanzen aus solchen Verfahren beschlossen, beschlossen 2026-1038. Sie sollen nach einer Übergangszeit von zwei Jahren gelten und Pflanzen, die auch durch herkömmliche Züchtung entstehen könnten, weniger streng behandeln als andere gentechnisch veränderte Pflanzen."
+ },
+ {
+  "wo": "bio-zuechtung/69",
+  "q": 1.0,
+  "seed": 21,
+  "soll": "Mutationszüchtung: Mutagene erzeugen zufällig neue Varianten, aus denen ausgewählt wird.",
+  "ist": "Mutationszüchtung. Mutagene erzeugen. Zufällig neue Varianten, aus denen ausgewählt wird."
+ },
+ {
+  "wo": "bio-zuechtung/70",
+  "q": 1.0,
+  "seed": 21,
+  "soll": "Transgen: mit einem artfremden Gen im Erbgut.",
+  "ist": "Transgen. Mit einem Art fremden Gen im Erbgut."
+ }
+]
