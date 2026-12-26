@@ -49,7 +49,7 @@ function Transcript({ m }: { m: LessonMeta }) {
       <div className="listen"><button className="btn primary" onClick={() => (here ? toggle() : explain(m.id))}><Icon n={here?.playing ? 'pause' : 'sound'} size={20} />{here?.playing ? 'Pause' : 'Abspielen'}</button><a className="btn" href={'#/lektion/' + m.id}><Icon n="book" size={20} />Zur Lektion</a></div>
       {parts && <div className="transcript">
         {parts.map((p, i) => <section key={i} className="stack"><h2 className="h2">{shown(p.title)}</h2>{p.paras.map((t) => { const k = ++n; return <button key={k} id={'para-' + k} data-spoken={at === k ? '' : undefined} aria-current={at === k ? 'true' : undefined} onClick={() => explain(m.id, e.at[k])}>{shown(t)}</button> })}</section>)}
-        <p className="small">Tippe auf einen Absatz, um dort weiterzuhören. Text KI-gestützt aus der Lektion geschrieben, gesprochen von einer Computerstimme.</p>
+        <p className="small">Tippe auf einen Absatz, um dort weiterzuhören. Text KI-gestützt aus der Lektion geschrieben, gesprochen von einer KI-Stimme.</p>
       </div>}
     </Page>
   )

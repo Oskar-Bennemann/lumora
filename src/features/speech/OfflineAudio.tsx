@@ -14,7 +14,7 @@ export function OfflineAudio() {
     sw.addEventListener('message', on)
     return () => sw.removeEventListener('message', on)
   }, [])
-  const mb = (ids: string[]) => Math.max(1, Math.round(ids.reduce((n, i) => n + (explained(i)?.sec ?? 0), 0) * 0.006))
+  const mb = (ids: string[]) => Math.max(1, Math.round(ids.reduce((n, i) => n + (explained(i)?.sec ?? 0), 0) * 0.008))
   const has = subjects.map((s) => ({ s, ids: lessonsOf(s.id).map((l) => l.id).filter((i) => explained(i)) })).filter((x) => x.ids.length)
   const load = (p: string) => { const c = navigator.serviceWorker?.controller; setErr(!c); if (c) { setSt((s) => ({ ...s, [p]: { load: p, done: 0, all: 0, end: false } })); c.postMessage({ load: p }) } }
   const text = (p: string, idle: string) => { const m = st[p]; return !m ? idle : !m.end ? `${m.done} von ${m.all || '…'} geladen` : m.done === m.all ? 'Gespeichert' : 'Erneut versuchen' }

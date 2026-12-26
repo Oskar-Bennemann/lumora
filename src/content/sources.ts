@@ -40,7 +40,7 @@ export const SOURCES: Record<string, Source> = {
   'mdn-regex': f('Reguläre Ausdrücke', 'MDN Web Docs', 'https://developer.mozilla.org/de/docs/Web/JavaScript/Guide/Regular_expressions'),
   'python': f('Das Python-Tutorial', 'Python Software Foundation', 'https://docs.python.org/3/tutorial/', 'Englisch'),
   'faust': f('Johann Wolfgang Goethe: Faust. Der Tragödie erster Teil', 'Projekt Gutenberg', 'https://www.gutenberg.org/ebooks/2229', 'Gemeinfrei'),
-  'supertonic': { title: 'Supertonic 3', org: 'Supertone, Modell unter OpenRAIL-M', kind: 'Werke und Software', url: 'https://github.com/supertone-inc/supertonic', note: 'Computerstimme der gesprochenen Erklärungen. Die Texte sind selbst geschrieben' },
+  'voxcpm2': { title: 'VoxCPM2', org: 'OpenBMB, Modell unter Apache 2.0', kind: 'Werke und Software', url: 'https://github.com/OpenBMB/VoxCPM', note: 'KI-Stimme der Erklärungen und zum Vorlesen. Die Stimmvorlage wurde mit Qwen3-TTS (Apache 2.0) künstlich erzeugt und gehört keiner echten Person.' },
   'kokoro': { title: 'Kokoro-82M', org: 'hexgrad, Apache-Lizenz 2.0', kind: 'Werke und Software', url: 'https://github.com/hexgrad/kokoro', note: 'Computerstimmen der englischen Hörtexte. Die Texte sind selbst geschrieben' },
   'three': { title: 'three.js', org: 'MIT-Lizenz', kind: 'Werke und Software', url: 'https://threejs.org', note: '3D-Darstellung' },
   'katex': { title: 'KaTeX', org: 'MIT-Lizenz', kind: 'Werke und Software', url: 'https://katex.org', note: 'Formelsatz' },

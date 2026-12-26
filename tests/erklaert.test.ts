@@ -30,8 +30,8 @@ describe('Gesprochene Erklärungen', () => {
     const id = f.slice(0, -4), info = JSON.parse(readFileSync(`${DIR}/${id}.json`, 'utf8')) as { sec: number; at: number[] }
     expect(info.at.length).toBe(parseErklaert(readFileSync(`${DIR}/${f}`, 'utf8')).flatMap((p) => p.paras).length)
     expect(info.at).toEqual([...info.at].sort((a, b) => a - b))
-    // 48 kbit/s: Die Dateigröße verrät eine abgeschnittene Aufnahme.
-    expect(Math.abs(statSync(`public/media/erklaert/${id}.mp3`).size / 6000 - info.sec)).toBeLessThan(6)
+    // 64 kbit/s: Die Dateigröße verrät eine abgeschnittene Aufnahme.
+    expect(Math.abs(statSync(`public/media/erklaert/${id}.mp3`).size / 8000 - info.sec)).toBeLessThan(6)
   })
   it('zeigt Abkürzungen in üblicher Schreibweise', () => {
     expect(shown('Die D-N-A-Polymerase, C-O-zwei, der p-H-Wert, ein U-Boot, die D-D-R-Bürger und die x-Achse')).toBe('Die DNA-Polymerase, CO₂, der pH-Wert, ein U-Boot, die DDR-Bürger und die x-Achse')
