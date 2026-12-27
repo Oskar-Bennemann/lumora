@@ -1,0 +1,72 @@
+[
+ {
+  "wo": "phy-newton/2",
+  "q": 1.0,
+  "seed": 21,
+  "soll": "Isaac Newton, 1643 bis 1727, hat daraus eine Theorie gemacht. In seinem Hauptwerk von 1687, den Principia, stellte er drei Grundgesetze der Bewegung auf. Zusammen mit seinem Gravitationsgesetz erklärten sie erstmals fallende Äpfel und kreisende Monde mit denselben Regeln.",
+  "ist": "Isaac Newton, 1643 bis 1727, hat daraus eine Theorie gemacht. In seinem Hauptwerk von 1687, den Principia, stellte er drei Grundgesetze der Bewegung auf. Zusammen mit seinem Gravitationsgesetz erklärten sie erstmals fallende Äpfel und kreisende Monde mit denselben Regeln."
+ },
+ {
+  "wo": "phy-newton/38",
+  "q": 1.0,
+  "seed": 777,
+  "soll": "F gleich 60 Newton minus 20 Newton gleich 40 Newton.",
+  "ist": "F gleich 60 Newton minus 20 Newton gleich 40 Newton."
+ },
+ {
+  "wo": "phy-newton/82",
+  "q": 0.77,
+  "seed": 21,
+  "soll": "F gleich F H minus F R gleich m g Sinus Alpha minus Mü m g Kosinus Alpha.",
+  "ist": "f gleich f8 minus fa gleich mg Sinus Alpha minus µmg Cosinus Alpha."
+ },
+ {
+  "wo": "phy-newton/84",
+  "q": 0.9,
+  "seed": 168,
+  "soll": "a gleich g, Sinus Alpha minus Mü Kosinus Alpha.",
+  "ist": "Ergleich g. Sinus Alpha minus Mycosinus Alpha."
+ },
+ {
+  "wo": "phy-newton/86",
+  "q": 0.94,
+  "seed": 42,
+  "soll": "F H gleich m g Sinus Alpha F N gleich m g Kosinus Alpha a gleich g, Sinus Alpha minus Mü Kosinus Alpha.",
+  "ist": "F esch gleich mg Sinus Alpha fn gleich mg Cosinus Alpha a gleich g Sinus Alpha minus µ Cosinus Alpha."
+ },
+ {
+  "wo": "phy-newton/106",
+  "q": 1.0,
+  "seed": 21,
+  "soll": "m 1 minus m 2, g gleich Klammer auf, m 1 plus m 2, Klammer zu a daraus folgt a gleich Bruch mit dem Zähler m 1 minus m 2 durch m 1 plus m 2 Ende des Bruchs mal g.",
+  "ist": "m1 minus m2 g gleich Klammer auf. m1 plus m2 Klammer zu a daraus folgt a gleich Bruch mit dem Zähler. m1 minus m2 durch m1 plus m2. Ende des Bruchs mal g."
+ },
+ {
+  "wo": "phy-newton/117",
+  "q": 0.96,
+  "seed": 21,
+  "soll": "F S minus m g gleich m a daraus folgt F S gleich m Klammer auf, g plus a, Klammer zu gleich 60 Kilogramm mal 11,31 Meter pro Sekunde Quadrat ungefähr 679 Newton.",
+  "ist": "F s, minus m, chi, gleich m, a daraus folgt, F s, gleich m, Klammer auf, g plus a, Klammer zugleich 60 kg mal 11,33 m pro Sekunde Quadrat ungefähr 679 Newton."
+ },
+ {
+  "wo": "bio-proteinsynthese/42",
+  "q": 0.96,
+  "seed": 42,
+  "soll": "Startcodon AUG: Hier beginnt die Übersetzung. AUG steht zugleich für Methionin, Met.",
+  "ist": "Startcode on AOG, hier beginnt die Übersetzung. AOG steht zugleich für Metionin, MET."
+ },
+ {
+  "wo": "grw-verantwortung/60",
+  "q": 0.99,
+  "seed": 21,
+  "soll": "2025 erhielten 28 % der Antragsteller, über deren Antrag entschieden wurde, einen Schutzstatus, Gesamtschutzquote. In den übrigen Fällen wurde abgelehnt oder das Verfahren ohne inhaltliche Prüfung beendet, etwa weil ein anderer Staat zuständig war.",
+  "ist": "2021 erhielten 28% der Antragsteller, über deren Antrag entschieden wurde, einen Schutzstatus, Gesamtschutzquote. In den übrigen Fällen wurde abgelehnt oder das Verfahren ohne inhaltliche Prüfung beendet, etwa weil ein anderer Staat zuständig war."
+ },
+ {
+  "wo": "eng-listening/43",
+  "q": 0.97,
+  "seed": 21,
+  "soll": "Hörtext 4: Should phones be banned?",
+  "ist": "Hörtext 4. Should phones be banned?"
+ }
+]

@@ -1,0 +1,16 @@
+[
+ {
+  "wo": "geo-europa/41",
+  "q": 1.0,
+  "seed": 21,
+  "soll": "Die Kohäsionspolitik, Zusammenhaltspolitik, soll Unterschiede verringern. Von 2021 bis 2027 stehen rund 392 Milliarden Euro bereit. Die wichtigsten Fonds sind.",
+  "ist": "Die Kohäsionspolitik, Zusammenhaltspolitik soll Unterschiede verringern. Von 2021 bis 2027 stehen rund 392 Milliarden Euro bereit. Die wichtigsten Fonds sind..."
+ },
+ {
+  "wo": "geo-europa/43",
+  "q": 1.0,
+  "seed": 21,
+  "soll": "ESF+, Europäischer Sozialfonds Plus: Ausbildung, Beschäftigung, Teilhabe.",
+  "ist": "ESF Plus, Europäischer Sozialfonds Plus. Ausbildung, Beschäftigung, Teilhabe."
+ }
+]

@@ -1,0 +1,23 @@
+[
+ {
+  "wo": "phy-schwingungen/21",
+  "q": 0.98,
+  "seed": 21,
+  "soll": "Das y von t -Diagramm lesen.",
+  "ist": "Das Y von T's Diagramm lesen."
+ },
+ {
+  "wo": "phy-schwingungen/57",
+  "q": 0.94,
+  "seed": 21,
+  "soll": "l gleich g T Quadrat durch 4 Pi Quadrat gleich Bruch mit dem Zähler 9,81 Meter pro Sekunde Quadrat mal Klammer auf, 2,0 Sekunden, Klammer zu Quadrat durch 4 Pi Quadrat Ende des Bruchs ungefähr 0,994 Meter.",
+  "ist": "L gleich gt² durch 4π² gleich Bruch mit dem Zähler 9,88 m pro Sekunde² mal Klammer auf 2,0 Sekunden, Klammer zu Quadrat durch 4π² Ende des Bruchs ungefähr 0,904 m."
+ },
+ {
+  "wo": "eng-reading/33",
+  "q": 0.98,
+  "seed": 42,
+  "soll": "to advertise sth. an advertisement, advert, ad: für etwas werben, die Werbeanzeige.",
+  "ist": "To advertise histhean advertisement, advert, ad für etwas werben, die Werbeanzeige."
+ }
+]

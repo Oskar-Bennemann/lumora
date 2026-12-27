@@ -1,0 +1,16 @@
+[
+ {
+  "wo": "phy-licht/66",
+  "q": 1.0,
+  "seed": 42,
+  "soll": "Lambda: Wellenlänge, bei sichtbarem Licht etwa 380 Nanometer, violett, bis 780 Nanometer, rot.",
+  "ist": "Lambda – Wellenlänge. Bei sichtbarem Licht etwa 380 Nanometer Violett bis 780 Nanometer Rot."
+ },
+ {
+  "wo": "deu-text-erschliessen/47",
+  "q": 0.93,
+  "seed": 21,
+  "soll": "Notizen: Z. 1 sonst! zwei Gründe, Z. 11 Einbruch, kein Vorwurf.",
+  "ist": "Notizne. Z. Wann. Sonst. Zwei Gründe. Z. Elf Einbruch. Kein Vorwurf."
+ }
+]

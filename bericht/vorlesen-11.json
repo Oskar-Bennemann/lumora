@@ -1,0 +1,30 @@
+[
+ {
+  "wo": "deu-material/37",
+  "q": 1.0,
+  "seed": 42,
+  "soll": "Warum sparen: Natur, M2, Energie und Geld, M1.",
+  "ist": "Warum sparen? Natur, M2, Energie und Geld, M1."
+ },
+ {
+  "wo": "mat-logarithmus/44",
+  "q": 0.97,
+  "seed": 21,
+  "soll": "Logarithmus a Klammer auf, u mal v, Klammer zu gleich Logarithmus a u plus Logarithmus a v.",
+  "ist": "logarithmusser Klammer auf u mal v, Klammer zugleich logarithmus a, u plus logarithmus a v."
+ },
+ {
+  "wo": "mat-logarithmus/46",
+  "q": 0.97,
+  "seed": 21,
+  "soll": "Logarithmus a Klammer auf, u hoch r, Klammer zu gleich r mal Logarithmus a u.",
+  "ist": "Logarithmusser Klammer auf u hoch r, Klammer zugleich r mal Logarithmus a u."
+ },
+ {
+  "wo": "inf-algorithmen/66",
+  "q": 0.96,
+  "seed": 42,
+  "soll": "Man muss nicht wissen, wie math.sqrt rechnet. Es genügt zu wissen, was man übergibt und was man zurückbekommt. Diese Vereinbarung heißt Schnittstelle. Nützlich ist auch das Modul random: random.randint 1, 6 liefert eine zufällige ganze Zahl von 1 bis 6.",
+  "ist": "Man muss nicht wissen, wie Master Agathor rechnet. Es genügt zu wissen, was man übergibt und was man zurückbekommt. Diese Vereinbarung heißt Schnittstelle. Nützlich ist auch das Modul Random. Random. Aschen in 1, 6 liefert eine zufällige ganze Zahl von 1 bis 6."
+ }
+]

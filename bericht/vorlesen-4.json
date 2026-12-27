@@ -1,0 +1,65 @@
+[
+ {
+  "wo": "bio-humangenetik/44",
+  "q": 0.85,
+  "seed": 99,
+  "soll": "Mutter X hoch H X hoch h, Vater X hoch H Y.",
+  "ist": "Mutter X hoch H, X hoch H, Vater X hoch H Y."
+ },
+ {
+  "wo": "che-titration/16",
+  "q": 0.94,
+  "seed": 42,
+  "soll": "2,0 Gramm Natriumhydroxid, M gleich 40 Gramm pro Mol, werden gelöst und mit Wasser auf 250 Milliliter aufgefüllt.",
+  "ist": "Zumutaus Gramm Natriumhydroxid. M gleich 40 Gramm pro Mol werden gelöst und mit Wasser auf 250 Milliliter aufgefüllt."
+ },
+ {
+  "wo": "che-titration/24",
+  "q": 0.94,
+  "seed": 99,
+  "soll": "Verdünnen.",
+  "ist": "Verdünen."
+ },
+ {
+  "wo": "che-titration/32",
+  "q": 0.85,
+  "seed": 7,
+  "soll": "HCl plus Na O H reagiert zu NaCl plus H 2 O.",
+  "ist": "HCl plus NaOH reagiert zu NaCl plus H2O."
+ },
+ {
+  "wo": "che-titration/34",
+  "q": 0.92,
+  "seed": 21,
+  "soll": "H 3 O positiv plus O H negativ reagiert zu 2 H 2 O.",
+  "ist": "H3O-positiv plus OH- reagiert zu 2H2O."
+ },
+ {
+  "wo": "che-titration/76",
+  "q": 0.91,
+  "seed": 21,
+  "soll": "1. Mittelwert: V von NaOH gleich 16,8 Milliliter.",
+  "ist": "Enhant Mittelwert. V von NaOA gleich 16,8 Milliliter."
+ },
+ {
+  "wo": "che-titration/80",
+  "q": 0.95,
+  "seed": 21,
+  "soll": "4. Masse der Essigsäure in einem Liter, M gleich 60 Gramm pro Mol.",
+  "ist": "Wirdat Masse der Essigsäure in einem Liter. M gleich 60 Gramm pro Mol."
+ },
+ {
+  "wo": "che-alltagsprodukt/56",
+  "q": 0.93,
+  "seed": 7,
+  "soll": "Calcium- und Magnesium-Ionen machen das Wasser hart. Ein Wasser enthält 100 Milligramm pro Liter Calcium-Ionen, M gleich 40 Gramm pro Mol, und 12 Milligramm pro Liter Magnesium-Ionen, M gleich 24 Gramm pro Mol.",
+  "ist": "Calcium und Magnesium-Ionen machen das Wasser hart. Ein Wasser enthält 100 mg pro Liter Calcium-Ionen, M gleich 40 g pro Mol, und 12 mg pro Liter Magnesium-Ionen, M gleich 24 g pro Mol."
+ },
+ {
+  "wo": "ges-europa/56",
+  "q": 0.99,
+  "seed": 84,
+  "soll": "EGKS, Montanunion: erste supranationale Gemeinschaft, sechs Gründerstaaten, 1951 52.",
+  "ist": "IGKS Montagn Union. Erste supranationale Gemeinschaft. Sechs Gründerstaaten. 1951-52."
+ }
+]

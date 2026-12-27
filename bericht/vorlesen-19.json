@@ -1,0 +1,44 @@
+[
+ {
+  "wo": "phy-bremsen/24",
+  "q": 0.82,
+  "seed": 99,
+  "soll": "t B gleich v durch a.",
+  "ist": "Debi gleich vordurch A."
+ },
+ {
+  "wo": "phy-bremsen/40",
+  "q": 0.97,
+  "seed": 42,
+  "soll": "s B gleich Bruch mit dem Zähler Klammer auf, 13,89 Meter pro Sekunde, Klammer zu Quadrat durch 2 mal 8 Meter pro Sekunde Quadrat Ende des Bruchs ungefähr 12,1 Meter.",
+  "ist": "Es begleich Bruch mit dem Zählerklammer auf. 13,98 Meter pro Sekunde. Klammer zu Quadrat durch 2 mal 8 Meter pro Sekunde Quadrat. Ende des Bruchs ungefähr 12,1 Meter."
+ },
+ {
+  "wo": "phy-bremsen/53",
+  "q": 0.92,
+  "seed": 21,
+  "soll": "m mal a max gleich Mü mal m mal g daraus folgt a max gleich Mü mal g.",
+  "ist": "L mal Amax gleich µ mal M Alge daraus. Folgt Amax gleich µ mal G?"
+ },
+ {
+  "wo": "phy-bremsen/87",
+  "q": 0.93,
+  "seed": 21,
+  "soll": "a gleich Bruch mit dem Zähler Klammer auf, 13,89 Meter pro Sekunde, Klammer zu Quadrat durch 2 mal 0,60 Meter Ende des Bruchs ungefähr 161 Meter pro Sekunde Quadrat F gleich 70 Kilogramm mal 161 Meter pro Sekunde Quadrat ungefähr 11 Kilonewton.",
+  "ist": "Ergleichbruch mit dem Zähler auf 13,98 m pro Sekunde, Klammer zu Quadrat, durch 2 mal 0,60 m Ende des Bruchs ungefähr 161 m pro Sekunde Quadrat f gleich 70 kg mal 161 m pro Sekunde Quadrat ungefähr 11 Kilo Newton."
+ },
+ {
+  "wo": "phy-bremsen/97",
+  "q": 0.94,
+  "seed": 21,
+  "soll": "Ein Körper erreicht beim freien Fall aus der Höhe h gleich v Quadrat durch 2g die Geschwindigkeit v. Für 50 Kilometer pro Stunde sind das Bruch mit dem Zähler Klammer auf, 13,89 Meter pro Sekunde, Klammer zu Quadrat durch 2 mal 9,81 Meter pro Sekunde Quadrat Ende des Bruchs ungefähr 9,8 Meter.",
+  "ist": "Ein Körper erreicht beim freien Fall aus der Höhe A gleich f² durch 2 g die Geschwindigkeit V. Für 50 km pro Stunde sind das Bruch mit dem Zähler auf 13,89 m pro Sekunde, Klammer zu Quadrat durch 2 mal 9,98 m pro Sekunde Quadrat Ende des Bruchs ungefähr 9,8 m."
+ },
+ {
+  "wo": "bio-mendel/15",
+  "q": 0.92,
+  "seed": 21,
+  "soll": "Heterozygot, mischerbig: die Allele sind verschieden, Aa.",
+  "ist": "Heterosigott. Mischerbich. Die Allele sind verschieden. A-A."
+ }
+]

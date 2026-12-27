@@ -1,0 +1,65 @@
+[
+ {
+  "wo": "mat-dreiecke/17",
+  "q": 0.98,
+  "seed": 42,
+  "soll": "Fall 2: Alpha ist stumpf. Jetzt liegt F außerhalb des Dreiecks auf der Verlängerung von BA über A hinaus. Das rechtwinklige Dreieck AFC hat bei A den Nebenwinkel 180° minus Alpha. Also ist h c gleich b mal Sinus Klammer auf, 180° minus Alpha, Klammer zu, und das ist wieder b mal Sinus Alpha.",
+  "ist": "Fall 2-Alpha ist dumpf. Jetzt liegt f außerhalb des Dreiecks auf der Verlängerung von b a über a hinaus. Das rechtwinklige Dreieck AFC hat bei a den Nebenwinkel 180 Degre minus Alpha. Also ist hc gleich b mal Sinus, Klammer auf, 180 Degre minus Alpha, Klammer zu, und das ist wieder b mal Sinus Alpha."
+ },
+ {
+  "wo": "mat-dreiecke/29",
+  "q": 0.8,
+  "seed": 99,
+  "soll": "Sinussatz.",
+  "ist": "Sinn und Satz"
+ },
+ {
+  "wo": "mat-dreiecke/42",
+  "q": 0.98,
+  "seed": 21,
+  "soll": "Fall 2: Alpha ist stumpf. Nun liegt F jenseits von A. Die Strecke FA hat die Länge q gleich b mal Kosinus Klammer auf, 180° minus Alpha, Klammer zu gleich minus b mal Kosinus Alpha, das ist eine positive Zahl. Die Strecke FB ist c plus q lang.",
+  "ist": "Fall 2-Alpha ist stumpf. Nun liegt f jenseits von a. Die Strecke f a hat die Länge q gleich b mal Kosinus Klammer auf. 180-Degri-Alpha, Klammer zugleich minus b mal Kosinus Alpha, das ist eine positive Zahl. Die Strecke f b ist c plus q lang."
+ },
+ {
+  "wo": "mat-dreiecke/52",
+  "q": 0.92,
+  "seed": 168,
+  "soll": "a Quadrat gleich 49 plus 81 minus 2 mal 7 mal 9 mal Kosinus 110° ungefähr 173,09 daraus folgt a ungefähr 13,2, cm.",
+  "ist": "a² gleich 49 plus 81 minus 2 mal 7 mal 9 mal Cosinus 910 degrees ungefähr 131,99. Daraus folgt a ungefähr 13,2 cm."
+ },
+ {
+  "wo": "mat-dreiecke/54",
+  "q": 0.94,
+  "seed": 7,
+  "soll": "A gleich ein halb mal 7 mal 9 mal Sinus 110° ungefähr 29,6, cm Quadrat.",
+  "ist": "Gleich ein halbmal, siebenmal, neunmal, Sinus 110 Degru, ungefähr 29,6, 10 im Quadrat."
+ },
+ {
+  "wo": "mat-zufall/29",
+  "q": 1.0,
+  "seed": 21,
+  "soll": "P von X gleich 2 gleich 3 mal 4 durch 10 mal 3 durch 9 mal 6 durch 8 gleich 216 durch 720 gleich 3 durch 10.",
+  "ist": "p von x gleich 2 gleich 3 mal 4 durch 10 mal 3 durch 9 mal 6 durch 8 gleich 216 durch 720 gleich 3 durch 10."
+ },
+ {
+  "wo": "mat-folgen/25",
+  "q": 0.96,
+  "seed": 21,
+  "soll": "Explizit: a n gleich 3 plus Klammer auf, n minus 1, Klammer zu mal 4 gleich 4n minus 1. Probe: a 7 gleich 28 minus 1 gleich 27.",
+  "ist": "explizit angeht drehplus klammer auf n minus 1 klammer zu mal 4 gleich 4 n minus 1 probe a7 gleich 28 minus 1 gleich 27"
+ },
+ {
+  "wo": "mat-folgen/68",
+  "q": 0.95,
+  "seed": 7,
+  "soll": "Eulersche Zahl: Die Folge Klammer auf, 1 plus 1 durch n, Klammer zu hoch n liefert für n gleich 1 den Wert 2, für n gleich 10 rund 2,5937, für n gleich 1000 rund 2,7169. Ihr Grenzwert ist e ungefähr 2,7183.",
+  "ist": "Juler'sche Zahl. Die Folge Klammer auf 1 plus 1 durch n. Klammer zu hoch n liefert für n gleich 1 den Wert 2, für n gleich 10 rund 2,5137. Für n gleich 1000 rund 2,796. Ihr Grenzwert ist der ungefähr 2,733."
+ },
+ {
+  "wo": "mat-folgen/83",
+  "q": 0.93,
+  "seed": 84,
+  "soll": "Vom ersten bis zum n -ten Glied sind es n minus 1 Schritte: a n gleich a 1 plus Klammer auf, n minus 1, Klammer zu d und a n gleich a 1 mal q hoch n minus 1.",
+  "ist": "Vom ersten bis zum n-intenglied sind es n-1 Schritte. a n gleich a1 plus Klammer auf n-1 Klammer zu d und a n gleich a1 mal q hoch n-1."
+ }
+]

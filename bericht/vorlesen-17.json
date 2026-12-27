@@ -1,0 +1,100 @@
+[
+ {
+  "wo": "mat-wachstum/22",
+  "q": 0.98,
+  "seed": 42,
+  "soll": "linear: B von n plus 1 gleich B von n plus d, im Beispiel B von 0 gleich 200 und B von n plus 1 gleich B von n plus 10.",
+  "ist": "Binär b von n plus 1 gleich b von n plus d im Beispiel b von 0 gleich 200 und b von n plus 1 gleich b von n plus 10."
+ },
+ {
+  "wo": "mat-wachstum/27",
+  "q": 0.98,
+  "seed": 84,
+  "soll": "linear: B von n gleich B von 0 plus d mal n exponentiell: B von n gleich B von 0 mal a hoch n.",
+  "ist": "Linie b von n gleich b von 0 plus d mal n exponentiell b von n gleich b von 0 mal a hoch n."
+ },
+ {
+  "wo": "mat-wachstum/59",
+  "q": 0.99,
+  "seed": 21,
+  "soll": "B von t gleich B von 0 mal Klammer auf, ein halb, Klammer zu hoch t durch T.",
+  "ist": "b von gleich b von 0 mal Klammer auf. 1 halb, Klammer zu hoch t durch t."
+ },
+ {
+  "wo": "mat-wachstum/62",
+  "q": 0.95,
+  "seed": 7,
+  "soll": "Iod-131 hat eine Halbwertszeit von rund 8 Tagen. Eine Probe hat zu Beginn die Aktivität 200 Megabecquerel, Megabecquerel. Wie groß ist sie nach 20 Tagen?",
+  "ist": "Harjot 130 One hat eine Halbertszeit von rund 8 Tagen. Eine Probe hat zu Beginn die Aktivität 200 Megabecquerel. Megabecquerel? Wie groß ist sie nach 20 Tagen?"
+ },
+ {
+  "wo": "mat-wachstum/71",
+  "q": 1.0,
+  "seed": 21,
+  "soll": "B von n plus 1 gleich B von n plus k mal Klammer auf, S minus B von n, Klammer zu.",
+  "ist": "b von n plus 1 gleich b von n plus k mal Klammer auf s minus b von n Klammer zu."
+ },
+ {
+  "wo": "mat-wachstum/81",
+  "q": 0.97,
+  "seed": 21,
+  "soll": "Mit B von 0 gleich 20, S gleich 800 und k gleich 0,001 erhält man gerundet 20, 36, 63, 109, 185, 298, 448, 605, 723, 779, … Der Graph hat die Form eines langgestreckten S. Der Lehrplan nennt es als Beispiel für beschränktes Wachstum, ausführlich ist es ein Wahlthema.",
+  "ist": "Mit b von 0 gleich 20, s gleich 800 und k gleich 0,001 erhält man gerundet 20, 36, 63, 109, 195 und 288, 458, 605, 723, 779. Der Graph hat die Form eines langgestreckten s. Der Lehrplan nennt es als Beispiel für beschränktes Wachstum. Ausführlich ist es ein Wahlthema."
+ },
+ {
+  "wo": "lat-catull/16",
+  "q": 0.93,
+  "seed": 84,
+  "soll": "Nil nimium studeo, Caesar, tibi velle placere, nec scire utrum sis albus an ater homo. c. 93.",
+  "ist": "Nill nimium studio. Caesar. Tibi velle plassere. Nes schire utrum sis albus. An ater homo? Si. 93."
+ },
+ {
+  "wo": "lat-catull/34",
+  "q": 0.88,
+  "seed": 777,
+  "soll": "Vor Liebe sprachlos: c. 51.",
+  "ist": "Vorliebe sprachlos C50s"
+ },
+ {
+  "wo": "lat-catull/35",
+  "q": 0.97,
+  "seed": 21,
+  "soll": "Im 51. Gedicht überträgt Catull ein griechisches Gedicht Sapphos. Es beginnt: Ille mi par esse deo videtur, Jener scheint mir einem Gott gleich zu sein, ein NcI. Gemeint ist ein Mann, der Lesbia gegenübersitzen und ihr Lachen hören kann, während dem Sprecher die Sinne schwinden: lingua sed torpet, die Zunge ist gelähmt.",
+  "ist": "Im 51. Gedicht überträgt Katul ein griechisches Gedicht Sapphos. Es beginnt, Ilemipa esse deo videtur, jener scheint mir einem Gott gleich zu sein, ein Nci. Gemeint ist ein Mann, der Lesbier gegenüber sitzen und ihr Lachen hören kann, während dem Sprecher die Sinne schwinden. Lingua sit torped, die Zunge ist gelähmt."
+ },
+ {
+  "wo": "lat-catull/51",
+  "q": 0.97,
+  "seed": 21,
+  "soll": "Von Natur, wenn ihr Vokal lang ist oder ein Diphthong, ae, au, oe, vorliegt: lūx, aestimēmus, aestimare.",
+  "ist": "Von Natur, wenn ihr Vokal lang ist oder ein Diphthong A-E-Au-O-E vorliegt. Lux, Estimemus, Estimare."
+ },
+ {
+  "wo": "lat-catull/55",
+  "q": 0.94,
+  "seed": 512,
+  "soll": "c. 85 Schritt für Schritt.",
+  "ist": "See? 85 Schritt für Schritt."
+ },
+ {
+  "wo": "lat-catull/58",
+  "q": 0.89,
+  "seed": 7,
+  "soll": "Schritt 1, Elisionen: od i et, quar e id, senti o et.",
+  "ist": "Schritt 1. Elysionen. Odi et qua eid senti oet."
+ },
+ {
+  "wo": "che-nachweise/25",
+  "q": 0.9,
+  "seed": 21,
+  "soll": "Na N H 4 HPO 4 reagiert zu NaPO 3 plus N H 3 plus H 2 O.",
+  "ist": "NaN84 HPO4 reagiert zu NaPo3 plus NH3 plus H2O."
+ },
+ {
+  "wo": "che-nachweise/45",
+  "q": 0.93,
+  "seed": 21,
+  "soll": "Ca O H 2 plus C O 2 reagiert zu CaCO 3 plus H 2 O.",
+  "ist": "KOH2 plus CO2 reagiert zu KCO3 plus H2O."
+ }
+]

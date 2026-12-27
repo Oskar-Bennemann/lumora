@@ -1,0 +1,114 @@
+[
+ {
+  "wo": "phy-praktikum/64",
+  "q": 1.0,
+  "seed": 21,
+  "soll": "Unsicherheit: Am schwersten ist es, die schärfste Stelle zu finden. Schätzt man bei der vierten Messung g gleich Klammer auf, 30,0 plus minus 0,2, Klammer zu cm und b gleich Klammer auf, 14,9 plus minus 0,3, Klammer zu cm, so ergeben die kleinsten Werte 9,80 Zentimeter und die größten 10,11 Zentimeter. Man gibt also f gleich Klammer auf, 10,0 plus minus 0,2, Klammer zu cm an. Die Aufschrift liegt in diesem Bereich.",
+  "ist": "Unsicherheit. Am schwersten ist es, die schärfste Stelle zu finden. Schätzt man bei der vierten Messung G gleich Klammer auf 30,0 plus minus 0,2 Klammer zu CM und B gleich Klammer auf 14,9 plus minus 0,3 Klammer zu CM, so ergeben die kleinsten Werte 9,80 cm und die größten 10,11 cm. Man gibt also F gleich Klammer auf 10,0 plus minus 0,2 Klammer zu CM an. Die Aufschrift liegt in diesem Bereich."
+ },
+ {
+  "wo": "phy-praktikum/96",
+  "q": 0.9,
+  "seed": 21,
+  "soll": "Bester Wert: g gleich Bruch mit dem Zähler 4 Pi Quadrat mal 1,000 Meter durch Klammer auf, 2,01 Sekunden, Klammer zu Quadrat Ende des Bruchs ungefähr 9,77 Meter pro Sekunde Quadrat.",
+  "ist": "Bester Wert, Gleichbruch, mit dem Zähler 4π² mal 1000 m durch Klammer auf. 2,01 Sekunden, Klammer zu Quadrat, Ende des Bruchs ungefähr 9,77 m pro Sekunde Quadrat."
+ },
+ {
+  "wo": "lat-konstruktionen/21",
+  "q": 1.0,
+  "seed": 168,
+  "soll": "Wem: civibus, Dativ. Was: periculum, Akkusativ.",
+  "ist": "Wem, civibus, dativ, was periculum, akkusativ."
+ },
+ {
+  "wo": "lat-konstruktionen/34",
+  "q": 0.96,
+  "seed": 84,
+  "soll": "Reflexivpronomen: se im AcI meint das Subjekt des Hauptsatzes. Catilina dicit se innocentem esse: Catilina sagt, dass er, Catilina selbst, unschuldig sei. Stünde eum, ginge es um einen anderen.",
+  "ist": "Reflexivpronomen. Semazi meint das Subjekt des Hauptsatzes. Katilina dice innocentem esse. Katilina sagt, dass er, Katilina selbst, unschuldig sei. Stünde euem, ginge es um einen anderen."
+ },
+ {
+  "wo": "eng-grammar/29",
+  "q": 0.77,
+  "seed": 42,
+  "soll": "Future progressive: wird zu einem Zeitpunkt gerade ablaufen. This time tomorrow I will be sitting on the plane.",
+  "ist": "Future Progressive will just run to a time. This time tomorrow I will be sitting on the plane."
+ },
+ {
+  "wo": "eng-grammar/30",
+  "q": 0.82,
+  "seed": 21,
+  "soll": "Future perfect: wird bis dahin abgeschlossen sein. By Friday we will have finished the project.",
+  "ist": "Future Perfect will be closed until then. By Friday we will have finished the project."
+ },
+ {
+  "wo": "eng-grammar/38",
+  "q": 1.0,
+  "seed": 84,
+  "soll": "Modalität: sollen, müssen, wollen.",
+  "ist": "Modalität sollen, müssen, wollen."
+ },
+ {
+  "wo": "eng-grammar/46",
+  "q": 0.97,
+  "seed": 21,
+  "soll": "1. Do, does, did vor dem Vollverb bekräftigen eine Aussage oder widersprechen einem Zweifel: I do like your idea. She did phone you, but nobody answered. Das Vollverb steht im Infinitiv: nicht did phoned, sondern did phone.",
+  "ist": "Und. Do. Das. Did vor dem Vollverb bekräftigen eine Aussage oder widersprechen einem Zweifel. I do like your idea. She did phone you, but nobody answered. Das Vollverb steht im Infinitiv. Nicht did phoned, sondern did phone."
+ },
+ {
+  "wo": "eng-grammar/47",
+  "q": 0.97,
+  "seed": 21,
+  "soll": "2. Inversion nach verneinenden oder einschränkenden Adverbien am Satzanfang. Das Hilfsverb rückt vor das Subjekt.",
+  "ist": "Inversion nach verneinenden oder einschränkenden Adverbien am Satzanfang. Das Hilfsverb rückt vor das Subjekt."
+ },
+ {
+  "wo": "eng-grammar/54",
+  "q": 1.0,
+  "seed": 21,
+  "soll": "Lassen hat mehrere Übersetzungen.",
+  "ist": "Lassen hat mehrere Übersetzungen."
+ },
+ {
+  "wo": "eng-grammar/65",
+  "q": 0.96,
+  "seed": 42,
+  "soll": "nach bestimmten Verben: enjoy, avoid, finish, suggest, practise, mind, give up, keep, on.",
+  "ist": "Nach bestimmten Färben. Enjoy, avoid, finish, suggest, practice, mind, give up, keep on."
+ },
+ {
+  "wo": "eng-grammar/72",
+  "q": 0.91,
+  "seed": 84,
+  "soll": "1. Statt eines Relativsatzes.",
+  "ist": "Fast statt eines Relativsatzes."
+ },
+ {
+  "wo": "eng-grammar/78",
+  "q": 0.9,
+  "seed": 7,
+  "soll": "Vorzeitigkeit: Having finished her homework, she went out. gleich After she had finished.",
+  "ist": "Having finished her homework, she went out. Gleich after she had finished."
+ },
+ {
+  "wo": "eng-grammar/79",
+  "q": 0.96,
+  "seed": 21,
+  "soll": "mit Konjunktion: While waiting for the bus, he read a comic. Although exhausted, they went on.",
+  "ist": "Mid-conjunction. While waiting for the bus, he read a comic. Although exhausted, they went on."
+ },
+ {
+  "wo": "eng-grammar/80",
+  "q": 0.96,
+  "seed": 21,
+  "soll": "3. Nach Verben der Wahrnehmung: We heard people shouting. I saw her crossing the street. Mit -ing nimmst du einen Ausschnitt wahr. Mit Infinitiv, I saw her cross the street, hast du die ganze Handlung gesehen.",
+  "ist": "Bäh. Nach färben der Wahrnehmung, we heard people shouting, I saw her crossing the street. Mit Ding nimmst du einen Ausschnitt wahr. Mit Infinitiv, I saw her cross the street, hast du die ganze Handlung gesehen."
+ },
+ {
+  "wo": "eng-grammar/97",
+  "q": 0.84,
+  "seed": 7,
+  "soll": "Auftrag: have sth. done. Erlauben: let sb. do sth. allow sb. to do sth. Veranlassen: make sb. do sth.",
+  "ist": "Auftrag. Have STH. Done. Erlauben. Let's SB. Do STH. Allow SB to do STH. Veranlassen. Make SBH. Do STH."
+ }
+]

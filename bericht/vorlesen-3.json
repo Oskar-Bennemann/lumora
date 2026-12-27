@@ -1,0 +1,44 @@
+[
+ {
+  "wo": "phy-kosmos/27",
+  "q": 0.97,
+  "seed": 21,
+  "soll": "m gleich E durch c Quadrat gleich Bruch mit dem Zähler 3,83 mal 10 hoch 26 Joule durch Klammer auf, 3,00 mal 10 hoch 8 Meter pro Sekunde, Klammer zu Quadrat Ende des Bruchs ungefähr 4,3 mal 10 hoch 9 Kilogramm.",
+  "ist": "m gleich e durch c² gleich Bruch mit dem Zähler 3,8 Framzeich mal 10 hoch 26 Joule durch Klammer auf 3,0 mal 10 hoch 8 m pro Sekunde, Klammer zu Quadratende des Bruchs ungefähr 4,3 mal 10 hoch 9 kg."
+ },
+ {
+  "wo": "phy-kosmos/50",
+  "q": 0.93,
+  "seed": 7,
+  "soll": "Die Höhe eines Gestirns ist der Winkel zwischen Horizont und Gestirn, 0° bis 90°.",
+  "ist": "Die Höhe eines Gestirns ist der Winkel zwischen Horizont und Gestirn. 0 Degru bis 90 Degruys."
+ },
+ {
+  "wo": "mat-g-algebra/50",
+  "q": 0.93,
+  "seed": 42,
+  "soll": "Verdopple, I: 6x plus 4y gleich 32. Addiere, II: 11x gleich 44, also x gleich 4. Einsetzen in, I: 12 plus 2y gleich 16, also y gleich 2.",
+  "ist": "Verdoppel. I 6 x plus 4 y gleich 3 zu 2. Addiere. I 11 x gleich 44, also x gleich 4. Einsetzen in I 12 plus 2 y gleich 16, also y gleich 2."
+ },
+ {
+  "wo": "mat-g-algebra/57",
+  "q": 0.99,
+  "seed": 42,
+  "soll": "a hoch m mal a hoch n gleich a hoch m plus n a hoch m durch a hoch n gleich a hoch m minus n Klammer auf, a hoch m, Klammer zu hoch n gleich a hoch m mal n.",
+  "ist": "a hoch m mal, a hoch m gleich, a hoch m plus n, a hoch m durch a hoch n, gleich a hoch m, minus n Klammer auf, a hoch m, Klammer zu hoch n, gleich a hoch m mal n."
+ },
+ {
+  "wo": "mat-g-algebra/67",
+  "q": 0.93,
+  "seed": 84,
+  "soll": "32 hoch drei durch 5 gleich Klammer auf, 5. Wurzel aus 32, Klammer zu hoch drei gleich 2 hoch drei gleich 8 4 hoch minus ein halb gleich 1 durch Wurzel aus 4 gleich ein halb.",
+  "ist": "3, 20 hoch 3 durch 5. Gleich Klammer auf 5. Wurzel aus 32. Klammer zu hoch 3 gleich. 2 hoch 3 gleich. 8, 4 hoch minus. 1 halb gleich 1. Durch Wurzel aus 4 gleich 1 halb."
+ },
+ {
+  "wo": "mat-g-algebra/77",
+  "q": 0.95,
+  "seed": 21,
+  "soll": "x Quadrat plus px plus q gleich 0 daraus folgt x 1,2 gleich minus p durch 2 plus minus Wurzel aus Klammer auf, p durch 2, Klammer zu Quadrat minus q Ende der Wurzel.",
+  "ist": "x² plus px plus q gleich Nero, daraus folgt x2,2 gleich minus p durch 2 plus minus Wurzel aus Klammer auf, p durch 2 Klammer zu Quadrat, minus q, Ende der Wurzel."
+ }
+]

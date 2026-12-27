@@ -1,0 +1,51 @@
+[
+ {
+  "wo": "bio-evolution/71",
+  "q": 0.98,
+  "seed": 168,
+  "soll": "Radiokarbonmethode, C-14: Halbwertszeit etwa 5730 Jahre. Lebewesen nehmen ständig Kohlenstoff auf, darunter ein wenig C-14. Nach dem Tod endet die Aufnahme, C-14 zerfällt. Geeignet für organische Reste bis etwa 50.000 Jahre.",
+  "ist": "Radiocarbon-Methode, CV10, halber Zeit etwa 5730 Jahre. Lebewesen nehmen ständig Kohlenstoff auf, darunter ein wenig C14. Nach dem Tod endet die Aufnahme, C14 zerfällt. Geeignet für organische Reste bis etwa 50.000 Jahre."
+ },
+ {
+  "wo": "mat-sinus/10",
+  "q": 1.0,
+  "seed": 21,
+  "soll": "Eine Funktion f heißt periodisch mit der Periode p größer als 0, wenn für alle x gilt: f von x plus p gleich f von x. Verschiebt man den Graphen um p in x-Richtung, liegt er wieder genau auf sich selbst.",
+  "ist": "Eine Funktion f heißt periodisch mit der Periode p größer als 0, wenn für alle x gilt. f von x plus p gleich f von x. Verschiebt man den Graphen um p in x-Richtung, liegt er wieder genau auf sich selbst."
+ },
+ {
+  "wo": "mat-sinus/47",
+  "q": 0.99,
+  "seed": 42,
+  "soll": "Warum ist die Periode von Sinus Klammer auf, c mal x, Klammer zu gleich 2 Pi durch lvert c rvert? Eine Welle ist fertig, wenn das Argument um 2 Pi gewachsen ist. Bei Sinus Klammer auf, 2x, Klammer zu geschieht das schon, wenn x um Pi zunimmt. Ein großer Faktor bedeutet also eine kurze Periode.",
+  "ist": "Warum ist die Periode von Sinusklammer auf c mal x Klammer zugleich 2pi durch Lever cr-Wert? Eine Welle ist fertig, wenn das Argument um 2pi gewachsen ist. Bei Sinusklammer auf 2x Klammer zu geschieht das schon, wenn x um pi zunimmt. Ein großer Faktor bedeutet also eine kurze Periode."
+ },
+ {
+  "wo": "mat-sinus/86",
+  "q": 0.95,
+  "seed": 42,
+  "soll": "y gleich Sinus Klammer auf, b mal x, Klammer zu hat die Periode 2 Pi durch lvert b rvert. Je größer lvert b rvert, desto kürzer die Periode.",
+  "ist": "e gleich Sinus, Klammer auf, b mal x. Klammer zu hat die Periode 2π durch L-Wert BR-Wert. Je grösser L-Wert BR-Wert, desto kürzer die Periode."
+ },
+ {
+  "wo": "bio-progression/31",
+  "q": 0.98,
+  "seed": 21,
+  "soll": "Ein Würfel mit 10 Zentimeter Kantenlänge hat die Oberfläche 6 mal Klammer auf, 10 Zentimeter, Klammer zu Quadrat gleich 600 Quadratzentimeter.",
+  "ist": "Ein Würfel mit 10 cm Kantenlänge hat die Oberfläche 6 mal Klammer auf, 10 cm Klammer zu Quadrat gleich, 600 cm²."
+ },
+ {
+  "wo": "inf-regex/35",
+  "q": 0.96,
+  "seed": 42,
+  "soll": "Zu 2: 01 Backslash d oder 2 0 bis 3, erlaubt für die Stunde 00 bis 19 oder 20 bis 23. Das einfache Muster findet drei Treffer und damit auch die ungültige Uhrzeit 24 zu 15.",
+  "ist": "zu 201 backslash d oder 20 bis 3 erlaubt für die Stunde 00 bis 19 oder 20 bis 23. Das einfache Muster findet drei Treffer und damit auch die ungültige Uhrzeit 24 zu 15."
+ },
+ {
+  "wo": "inf-regex/38",
+  "q": 0.79,
+  "seed": 256,
+  "soll": "Beispiele sammeln: 03.10.2026, 24.12.2025. Gegenbeispiele: 3.10.26, 45.10.2026.",
+  "ist": "Beispiele sammeln. 0,3 Pound an Zehraun, 2026. 44 kommt an, 2025. Gegenbeispiele. 3 Tons an Zehraun, 40 Tons an, 2026."
+ }
+]

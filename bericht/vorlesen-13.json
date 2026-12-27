@@ -1,0 +1,44 @@
+[
+ {
+  "wo": "che-naehrstoffe/36",
+  "q": 0.85,
+  "seed": 7,
+  "soll": "Glucose: C H 2 O H Bindung, C H O H, 4 Bindung C H O.",
+  "ist": "Glucose CH2OH-Bindung CHOH4-Bindung CHO"
+ },
+ {
+  "wo": "che-naehrstoffe/37",
+  "q": 1.0,
+  "seed": 168,
+  "soll": "Fructose: C H 2 O H Bindung, C H O H, 3 Bindung C O Bindung C H 2 O H.",
+  "ist": "Fructose, CH2OH bindung, CHOH 3 bindung, CO bindung, CH2OH."
+ },
+ {
+  "wo": "che-naehrstoffe/66",
+  "q": 0.85,
+  "seed": 42,
+  "soll": "H 2 N Bindung CHR Bindung C O O H.",
+  "ist": "H2N-Bindung, CHR-Bindung, COOH."
+ },
+ {
+  "wo": "che-naehrstoffe/68",
+  "q": 0.95,
+  "seed": 84,
+  "soll": "Alanin, 2-Aminopropansäure: H 2 N Bindung C H von C H 3 Bindung C O O H, der Rest ist eine Methylgruppe.",
+  "ist": "Alanin zu Aminopropansäure, H2N, Bindung C, H3, Bindung C, OOH. Der Rest ist eine Methylgruppe."
+ },
+ {
+  "wo": "che-naehrstoffe/78",
+  "q": 0.84,
+  "seed": 42,
+  "soll": "Gly-Ala: H 2 N Bindung C H 2 Bindung C O Bindung N H Bindung C H von C H 3 Bindung C O O H.",
+  "ist": "Glyalla H2N Bindung CH2 Bindung CO Bindung NH Bindung CH von CH3 Bindung COOH."
+ },
+ {
+  "wo": "che-naehrstoffe/79",
+  "q": 0.81,
+  "seed": 7,
+  "soll": "Ala-Gly: H 2 N Bindung C H von C H 3 Bindung C O Bindung N H Bindung C H 2 Bindung C O O H.",
+  "ist": "Anlagli hda n-bindung ch von ch-bindung co-bindung nh-ch-bindung cooh"
+ }
+]

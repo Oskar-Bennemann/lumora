@@ -1,0 +1,107 @@
+[
+ {
+  "wo": "phy-wellen/5",
+  "q": 0.92,
+  "seed": 21,
+  "soll": "y von t - und y von s -Diagramme unterscheiden und auswerten.",
+  "ist": "I von Tau und Fi von Cs Diagramme unterscheiden und auswerten."
+ },
+ {
+  "wo": "che-carbonsaeuren/15",
+  "q": 0.85,
+  "seed": 7,
+  "soll": "C H 3 Bindung C H 2 Bindung O H plus O 2 reagiert zu C H 3 Bindung C O O H plus H 2 O.",
+  "ist": "CH3-Bindung, CH2-Bindung OH plus O2 reagiert zu CH3-Bindung COOH plus H2O."
+ },
+ {
+  "wo": "che-carbonsaeuren/41",
+  "q": 0.85,
+  "seed": 42,
+  "soll": "C H 3 C O O H plus Na O H reagiert zu C H 3 C O O Na plus H 2 O.",
+  "ist": "CH3 COOH plus NAOH reagiert zu CH3 COO NA plus H2O."
+ },
+ {
+  "wo": "che-carbonsaeuren/43",
+  "q": 0.85,
+  "seed": 7,
+  "soll": "C H 3 C O O H plus O H negativ reagiert zu C H 3 C O O negativ plus H 2 O.",
+  "ist": "CH3 COOH plus OH negativ. Reagiert zu CH3 COO negativ plus H2O."
+ },
+ {
+  "wo": "che-carbonsaeuren/47",
+  "q": 1.0,
+  "seed": 21,
+  "soll": "Mg plus 2 C H 3 C O O H reagiert zu Mg C H 3 C O O 2 plus H 2.",
+  "ist": "Mg-Plus-2-CH3-COOH reagiert zu Mg-CH3-COO2-Plus-H2."
+ },
+ {
+  "wo": "che-carbonsaeuren/56",
+  "q": 0.98,
+  "seed": 84,
+  "soll": "Ca plus 2 C H 3 C O O H reagiert zu Ca C H 3 C O O 2 plus H 2.",
+  "ist": "Sa plus 2CH3COOH reagiert zu CaCH3COO2 plus H2."
+ },
+ {
+  "wo": "che-carbonsaeuren/59",
+  "q": 0.83,
+  "seed": 42,
+  "soll": "CaCO 3 plus 2 C H 3 C O O H reagiert zu Ca C H 3 C O O 2 plus C O 2 plus H 2 O.",
+  "ist": "COO3 plus 2CH3 COOH reagiert zu CACH3 COO2 plus CO2 plus H2O."
+ },
+ {
+  "wo": "che-carbonsaeuren/68",
+  "q": 0.85,
+  "seed": 7,
+  "soll": "C H 3 Bindung C H von O H Bindung C O O H.",
+  "ist": "CH3 Bindung CH von OH Bindung COOH"
+ },
+ {
+  "wo": "che-carbonsaeuren/72",
+  "q": 1.0,
+  "seed": 21,
+  "soll": "H O O C Bindung C O O H.",
+  "ist": "HOOC Bindung COOH"
+ },
+ {
+  "wo": "che-carbonsaeuren/74",
+  "q": 0.85,
+  "seed": 21,
+  "soll": "H O O C Bindung C O O H plus 2 Na O H reagiert zu Na O O C Bindung C O O Na plus 2 H 2 O.",
+  "ist": "HOOC-Bindung COOH plus 2 NAOH reagiert zu NaOOC-Bindung COONA plus 2H2O."
+ },
+ {
+  "wo": "che-carbonsaeuren/78",
+  "q": 1.0,
+  "seed": 42,
+  "soll": "C H 2 Doppelbindung C H Bindung C O O H.",
+  "ist": "CH2-Doppelbindung. CH-Bindung COOH."
+ },
+ {
+  "wo": "che-carbonsaeuren/93",
+  "q": 0.91,
+  "seed": 84,
+  "soll": "Ethanoat-Ion: C H 3 C O O negativ, Anion der Ethansäure, auch Acetat-Ion.",
+  "ist": "Ethanod-Ion, CH3COO-, Anion der Ethansäure, auch Acetat-Ion."
+ },
+ {
+  "wo": "eng-literature/55",
+  "q": 0.85,
+  "seed": 11,
+  "soll": "feather: Feder.",
+  "ist": "Feather, Feather"
+ },
+ {
+  "wo": "eng-literature/56",
+  "q": 1.0,
+  "seed": 21,
+  "soll": "to perch: sitzen, bei Vögeln.",
+  "ist": "To perch. Sitzen bei Vögeln."
+ },
+ {
+  "wo": "mat-g-funktionen/24",
+  "q": 0.97,
+  "seed": 21,
+  "soll": "für zwei verschiedene Punkte P 1, x 1; y 1, und P 2, x 2; y 2, mit x 1 ungleich x 2. Der Bruch heißt Differenzenquotient: Änderung in y-Richtung durch Änderung in x-Richtung.",
+  "ist": "Für zwei verschiedene Punkte P1, X1, Y1 und P2, X2, Eugen, Phi mit X1 ungleich X2. Der Bruch heißt Differenzenquotient, Änderung in Y, Richtung durch Änderung in X-Richtung."
+ }
+]

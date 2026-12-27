@@ -1,0 +1,16 @@
+[
+ {
+  "wo": "che-zusatzstoffe/29",
+  "q": 1.0,
+  "seed": 168,
+  "soll": "C 17 H 35 Bindung C O O Bindung C H 2 Bindung C H von O H Bindung C H 2 O H.",
+  "ist": "C17H35 Bindung COO Bindung CH2 Bindung CH von OH Bindung CH2OH"
+ },
+ {
+  "wo": "che-zusatzstoffe/48",
+  "q": 0.95,
+  "seed": 42,
+  "soll": "C 12 H 22 O 11 plus H 2 O reagiert zu 4 C H 3 Bindung C H von O H Bindung C O O H.",
+  "ist": "C12H22O11 plus H2O reagiert zu 4CH3-CH von OH-Bindung COOH."
+ }
+]

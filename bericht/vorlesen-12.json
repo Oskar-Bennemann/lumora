@@ -1,0 +1,16 @@
+[
+ {
+  "wo": "che-kunststoffe/36",
+  "q": 0.99,
+  "seed": 21,
+  "soll": "n C H 2 Doppelbindung C H 2 reagiert zu Bindung C H 2 Bindung C H 2 n Bindung.",
+  "ist": "NrCH2 Doppelbindung CH2 reagiert zu Bindung CH2, Bindung CH2N-Bindung."
+ },
+ {
+  "wo": "che-kunststoffe/76",
+  "q": 0.94,
+  "seed": 168,
+  "soll": "28 Gramm Polyethylen, 1 Mol Bausteine, ergeben 2 Mol Kohlenstoffdioxid, also 88 Gramm. Für 1 Kilogramm gilt.",
+  "ist": "Weil 80 Gramm Polyethylen, 1 Moll Bausteine, ergeben 2 Moll Kohlenstoffdioxid, also 88 Gramm. Für 1 Kilogramm gilt."
+ }
+]

@@ -1,0 +1,58 @@
+[
+ {
+  "wo": "phy-sterne/67",
+  "q": 1.0,
+  "seed": 42,
+  "soll": "T der Sonne gleich 5770 Kelvin, R der Sonne gleich 696 000 Kilometer.",
+  "ist": "T der Sonne gleich 5770 Kelvin, R der Sonne gleich 696.000 Kilometer."
+ },
+ {
+  "wo": "phy-sterne/71",
+  "q": 0.95,
+  "seed": 21,
+  "soll": "R durch R der Sonne gleich Wurzel aus 100 000 mal Klammer auf, 5770 durch 3600, Klammer zu Quadrat ungefähr 316 mal 2,57 ungefähr 810.",
+  "ist": "a durch r der Sonne gleich Wurzel aus 100.000 mal Klammer auf 5070 durch 3600, Klammer zu Quadrat ungefähr 316 mal 2,5 in ungefähr 810."
+ },
+ {
+  "wo": "lat-cicero/39",
+  "q": 0.95,
+  "seed": 42,
+  "soll": "Cicero, In Catilinam I 1 bis 2, Auszug. Quo usque tandem abutere, Catilina, patientia nostra? Quam diu etiam furor iste tuus nos eludet? Quem ad finem sese effrenata iactabit audacia?",
+  "ist": "Cicero, in Catilinam ibuan bis tue, aus zug. Quo usque tandem abutere, Catilina, patientia nostra, quam diu etiam furor istetus nos eludet, cen ad finem sese effrenata iactabita udacia."
+ },
+ {
+  "wo": "lat-cicero/43",
+  "q": 0.97,
+  "seed": 21,
+  "soll": "Beachte auch die Pronomina. nostra, nos, nostrum fassen Cicero und den Senat zusammen, tuus, tua isolieren Catilina, und mit hic, der da, spricht Cicero schließlich über ihn hinweg. Sprachlich ist Catilina schon ausgeschlossen, bevor er geht.",
+  "ist": "Beachte auch die Pronomina. Nostra, Nos, Nostrum fassen Cicero und den Senat zusammen. Tus, Tua isolieren Kathelina. Und mit Hick, der da, spricht Cicero schließlich über ihn hinweg. Sprachlich ist Kathelina schon ausgeschlossen, bevor er geht."
+ },
+ {
+  "wo": "lat-cicero/49",
+  "q": 0.95,
+  "seed": 21,
+  "soll": "Caedebatur virgis in medio foro Messanae civis Romanus, iudices, cum interea nullus gemitus, nulla vox alia illius miseri inter dolorem crepitumque plagarum audiebatur nisi haec: Civis Romanus sum. In Verrem II 5, 162.",
+  "ist": "Ceda batur virgis in medio foro mesanae civis Romanus, iudises cum interea nullus gemitus. Nulla vox alia illius miserii inter dolorem crepitumque plagarum audia batur nisi haec. Civis Romanus sum, in verrem scetis 5.162."
+ },
+ {
+  "wo": "lat-cicero/54",
+  "q": 0.9,
+  "seed": 84,
+  "soll": "… hinc fides, illinc fraudatio; hinc pietas, illinc scelus …, In Catilinam II 25.",
+  "ist": "Hinc Fides, illing Fordatio. Hinc Spidetas, illing Celus. In Catilinamso 25."
+ },
+ {
+  "wo": "bio-dna/15",
+  "q": 0.83,
+  "seed": 7,
+  "soll": "einer von vier Basen: Adenin, A, Thymin, T, Guanin, G, oder Cytosin, C.",
+  "ist": "Einer von vier Basen. Adenin, A, Thymin, T, Guanin, G oder Zytosin, C."
+ },
+ {
+  "wo": "bio-dna/31",
+  "q": 0.93,
+  "seed": 7,
+  "soll": "Jeder Strang hat eine Richtung. Seine Enden heißen 5 Strich, sprich fünf Strich, und 3 Strich. Die beiden Stränge laufen in entgegengesetzte Richtungen: Wo der eine sein 5 Strich-Ende hat, hat der andere sein 3 Strich-Ende. Bei der Replikation wird das wichtig.",
+  "ist": "Jeder Strang hat eine Richtung. Seine Enden heißen 5' sprich 5' und 3'. Die beiden Stränge laufen in entgegengesetzte Richtungen. Wo der eine sein 5' Ende hat, hat der andere sein 3' Ende. Bei der Replikation wird das wichtig."
+ }
+]
