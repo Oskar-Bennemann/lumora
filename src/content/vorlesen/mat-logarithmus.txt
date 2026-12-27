@@ -1,0 +1,96 @@
+h2	Die Frage rückwärts stellen.
+p	Wie viel Geld habe ich nach 10 Jahren? beantwortet eine Exponentialfunktion. Nach wie vielen Jahren hat sich mein Geld verdoppelt? ist dieselbe Situation, aber rückwärts gefragt: Der Funktionswert ist bekannt, die Stelle gesucht. Für solche Fragen gibt es Umkehrfunktionen. Die Umkehrung des Potenzierens mit fester Basis heißt Logarithmus.
+p	Am Ende kannst du.
+li	entscheiden, ob eine Funktion umkehrbar ist, und die Umkehrfunktion bestimmen.
+li	erklären, was ein Logarithmus ist, und einfache Logarithmen im Kopf berechnen.
+li	Eigenschaften der Logarithmusfunktion aus denen der Exponentialfunktion ableiten.
+li	Gleichungen der Form a hoch x gleich b lösen.
+li	die Tangensfunktion als Quotient von Sinus und Kosinus untersuchen.
+p	BLF 2027.
+p	Der Lernbereich 4 Funktionale Zusammenhänge gehört zum verbindlichen Stoff der Klasse 10, ist aber von der BLF Mathematik im Schuljahr 2026 27 ausgenommen. In Klassenarbeiten und in der Oberstufe wird er vorausgesetzt.
+h2	Eine Funktion umkehren.
+p	Eine Funktion f ordnet jedem x genau ein y zu. Beim Umkehren will man vom y zurück zum x. Das klappt nur, wenn zu jedem y des Wertebereichs auch nur ein x gehört. Solche Funktionen heißen umkehrbar (eineindeutig).
+li	f(x) gleich 2x minus 4 ist umkehrbar. Jeder Wert kommt genau einmal vor.
+li	f(x) gleich x Quadrat ist auf ganz R nicht umkehrbar: Zum Wert 9 gehören x gleich 3 und x gleich minus 3. Schränkt man den Definitionsbereich auf x größer gleich 0 ein, ist sie umkehrbar.
+p	Am Graphen erkennt man das so: Schneidet jede waagerechte Gerade den Graphen höchstens einmal, ist die Funktion umkehrbar. Streng monotone Funktionen erfüllen das immer.
+p	Umkehrfunktion rechnerisch bestimmen.
+p	f(x) gleich 2x minus 4.
+li	Schreibe y gleich 2x minus 4.
+li	Löse nach x auf: x gleich Bruch mit dem Zähler y plus 4 durch 2 Ende des Bruchs gleich ein halb y plus 2.
+li	Tausche die Namen x und y, damit die Variable wieder x heißt: f hoch minus 1 (x) gleich ein halb x plus 2.
+p	Probe: f(5) gleich 6 und f hoch minus 1 (6) gleich 3 plus 2 gleich 5. Die Umkehrfunktion macht die Zuordnung rückgängig.
+p	Man schreibt f hoch minus 1, gelesen f oben minus eins.
+p	Umkehrfunktion mit Kehrwert verwechselt.
+p	f hoch minus 1 (x) bedeutet nicht 1 durch f(x). Der Kehrwert von 2x minus 4 ist Bruch mit dem Zähler 1 durch 2x minus 4 Ende des Bruchs, die Umkehrfunktion ist ein halb x plus 2. Das sind völlig verschiedene Funktionen.
+p	Am Graphen: Beim Tauschen von x und y wird aus dem Punkt (5 mid 6) der Punkt (6 mid 5). Geometrisch ist das eine Spiegelung an der Geraden y gleich x. Der Graph von f hoch minus 1 ist also das Spiegelbild des Graphen von f an dieser Geraden (bei gleicher Einteilung beider Achsen).
+p	Funktion und Umkehrfunktion.
+p	Definitionsbereich und Wertebereich tauschen die Rollen. Die Graphen liegen spiegelbildlich zur Geraden y gleich x. Es gilt f hoch minus 1 (f(x)) gleich x.
+p	Für kompliziertere Terme übernimmt ein MMS das Auflösen nach x. Prüfe dann, welcher Teil des Graphen gemeint ist: Beim Auflösen von y gleich x Quadrat erhältst du Wurzel aus y und minus Wurzel aus y. Für x größer gleich 0 ist f hoch minus 1 (x) gleich Wurzel aus x die richtige Umkehrfunktion.
+h2	Was ein Logarithmus ist.
+p	Exponentialfunktionen sind streng monoton, also umkehrbar. Ihre Eigenschaften findest du in Wachstum und Exponentialfunktionen. Umkehren heißt hier: Zu einem gegebenen Wert b den Exponenten suchen.
+p	Logarithmus.
+p	x gleich Logarithmus a b bedeutet a hoch x gleich b.
+p	Logarithmus a b ist der Exponent, mit dem man a potenzieren muss, um b zu erhalten. Bedingungen: a größer als 0, a ungleich 1 und b größer als 0. Schreibweisen: natürlicher Logarithmus steht für die Basis e ungefähr 2,718, Logarithmus für die Basis 10.
+p	Lies Logarithmus 2 8 als Frage: 2 hoch wie viel ist 8? Die Antwort ist 3.
+p	Ein Logarithmus von 0 oder einer negativen Zahl existiert in den reellen Zahlen nicht, weil a hoch x immer positiv ist.
+h2	Eigenschaften der Logarithmusfunktion.
+p	Der Graph von y gleich natürlicher Logarithmus x entsteht, indem man den Graphen von y gleich e hoch x an der Geraden y gleich x spiegelt. Jede Eigenschaft der Exponentialfunktion wird dabei zu einer Eigenschaft des Logarithmus.
+p	Obwohl natürlicher Logarithmus x immer langsamer wächst, gibt es keine obere Grenze. Der Wert 10 wird erst bei x gleich e hoch 10 ungefähr 22 026 erreicht, der Wert 20 bei rund 485 Millionen.
+p	Schau dir im Modell zuerst den Graphen von natürlicher Logarithmus x an. Wo liegt die Nullstelle, und was geschieht nahe bei x gleich 0? Verschiebe ihn dann mit e gleich 2. Welche Stelle ist jetzt die Grenze des Definitionsbereichs?
+p	Mit e gleich 2 entsteht natürlicher Logarithmus (x plus 2). Der Graph rückt um 2 nach links, der Definitionsbereich ist nun x größer als minus 2, die Nullstelle liegt bei x gleich minus 1.
+p	Für eine Basis zwischen 0 und 1 ist die Logarithmusfunktion wie die zugehörige Exponentialfunktion streng monoton fallend.
+h2	Rechnen mit Logarithmen.
+p	Weil Logarithmen Exponenten sind, stammen ihre Rechenregeln aus den Potenzgesetzen. Beim Multiplizieren von Potenzen werden Exponenten addiert. Also wird beim Logarithmus aus einem Produkt eine Summe.
+p	Logarithmengesetze.
+p	Logarithmus a (u mal v) gleich Logarithmus a u plus Logarithmus a v.
+p	Logarithmus a u durch v gleich Logarithmus a u minus Logarithmus a v.
+p	Logarithmus a (u hoch r) gleich r mal Logarithmus a u.
+p	Für u größer als 0, v größer als 0 und beliebiges reelles r. Alle Logarithmen müssen dieselbe Basis haben.
+p	Beispiel: Logarithmus 6 4 plus Logarithmus 6 9 gleich Logarithmus 6 36 gleich 2.
+p	Erfundene Gesetze.
+p	Logarithmus a (u plus v) lässt sich nicht in Logarithmus a u plus Logarithmus a v zerlegen. Gegenbeispiel: Logarithmus (10 plus 10) gleich Logarithmus 20 ungefähr 1,3, aber Logarithmus 10 plus Logarithmus 10 gleich 2. Auch Logarithmus a u durch Logarithmus a v ist nicht Logarithmus a frac uv.
+h2	Gleichungen mit der Unbekannten im Exponenten.
+p	Eine Gleichung wie 3 hoch x gleich 20 heißt Exponentialgleichung. Man wendet auf beide Seiten den Logarithmus an und holt den Exponenten mit dem dritten Gesetz nach vorn.
+p	Das passt zur Schätzung, denn 3 Quadrat gleich 9 und 3 hoch drei gleich 27. Zugleich zeigt die Rechnung, wie man jeden Logarithmus mit natürlicher Logarithmus ausdrückt.
+p	Lösung von a hoch x gleich b.
+p	a hoch x gleich b Leftrightarrow x gleich Logarithmus a b gleich natürlicher Logarithmus b durch natürlicher Logarithmus a.
+p	Für a größer als 0, a ungleich 1 und b größer als 0 gibt es genau eine Lösung. Für b kleiner gleich 0 gibt es keine.
+p	Steht mehr in der Gleichung, isoliert man zuerst die Potenz.
+p	Schrittweise auflösen.
+p	2 mal e hoch 0,5x minus 3 gleich 7.
+p	Plus 3 und durch 2 teilen: e hoch 0,5x gleich 5.
+p	Auf beiden Seiten natürlicher Logarithmus anwenden: 0,5x gleich natürlicher Logarithmus 5, denn natürlicher Logarithmus (e hoch 0,5x) gleich 0,5x.
+p	Also x gleich 2 mal natürlicher Logarithmus 5 ungefähr 3,22. Probe: 2 mal e hoch 1,609 minus 3 ungefähr 2 mal 5 minus 3 gleich 7.
+p	Wie alt ist das Holz?
+p	Lebewesen nehmen ständig Kohlenstoff auf, darunter das radioaktive C-14. Nach dem Tod zerfällt es mit einer Halbwertszeit von rund 5730 Jahren. In einem Stück Holz sind noch 60 % des ursprünglichen C-14 vorhanden.
+p	Das Holz ist nach diesem einfachen Modell rund 4200 Jahre alt. Weniger als eine Halbwertszeit ist vergangen, das passt zu mehr als 50 %. In der Praxis wird das Ergebnis noch korrigiert, weil der C-14-Gehalt der Luft früher nicht immer gleich war.
+p	Skalen für riesige Bereiche.
+p	Logarithmen machen aus Faktoren gleiche Schritte. Der pH-Wert ist minus Logarithmus der Konzentration der Wasserstoff-Ionen in Mol pro Liter: Ein Schritt um 1 bedeutet das Zehnfache. Beim Schallpegel entspricht ein Plus von 10 Dezibel der zehnfachen Schallintensität. So passen Größen, die sich um viele Zehnerpotenzen unterscheiden, in eine handliche Skala.
+h2	Der Tangens: eine Funktion aus zwei anderen.
+p	Aus bekannten Funktionen kann man neue bauen, etwa durch Addieren, Multiplizieren oder Teilen. Das wichtigste Beispiel ist der Quotient aus Sinus und Kosinus.
+p	Tangensfunktion.
+p	Tangens x gleich Sinus x durch Kosinus x definiert für x ungleich Pi durch 2 plus k mal Pi (k Element von Z).
+p	Im rechtwinkligen Dreieck ist das Gegenkathete durch Ankathete, denn die Hypotenuse kürzt sich.
+p	Alle Eigenschaften folgen aus denen von Sinus und Kosinus.
+li	Nullstellen: Ein Bruch ist null, wenn der Zähler null ist (und der Nenner nicht). Also x gleich k mal Pi, wie beim Sinus.
+li	Polstellen: Wo der Nenner Kosinus x null ist, also bei x gleich Pi durch 2 plus k Pi, ist der Tangens nicht definiert. In der Nähe wächst der Betrag über jede Grenze, der Graph hat dort senkrechte Asymptoten.
+li	Periode Pi: Nach einer halben Drehung wechseln Sinus und Kosinus beide das Vorzeichen. Im Quotienten hebt sich das auf: Tangens (x plus Pi) gleich minus Sinus x durch minus Kosinus x gleich Tangens x.
+li	Wertebereich: alle reellen Zahlen.
+li	Symmetrie: Tangens (minus x) gleich minus Sinus x durch Kosinus x gleich minus Tangens x, punktsymmetrisch zum Ursprung.
+li	Monotonie: zwischen zwei benachbarten Polstellen streng wachsend.
+p	Prüfe das am Einheitskreis: Lies Tangens Alpha bei 45° ab. Nähere dich dann langsam 90° und achte darauf, wie Zähler und Nenner sich ändern. Was steht bei genau 90°? Vergleiche zum Schluss die Werte bei 30° und bei 210°.
+p	Bei 45° sind Sinus und Kosinus gleich groß, also ist Tangens 45° gleich 1. Nahe 90° wird durch eine sehr kleine Zahl geteilt, der Wert schießt in die Höhe. Bei 210° steht derselbe Wert wie bei 30°, weil die Periode 180° beträgt.
+p	Allgemeines zum Verknüpfen und Verketten findest du in Systematik reeller Funktionen.
+h2	Das Wichtigste.
+p	Umkehrbar: jeder Wert der Funktion wird an genau einer Stelle angenommen.
+p	Umkehrfunktion: Funktion, die eine Zuordnung rückgängig macht, Schreibweise f negativ ¹.
+p	Logarithmus: Exponent, mit dem man die Basis potenzieren muss, um eine gegebene Zahl zu erhalten.
+p	Natürlicher Logarithmus: Logarithmus zur Basis e, Schreibweise ln.
+p	Exponentialgleichung: Gleichung, in der die Unbekannte im Exponenten steht.
+p	Polstelle: Stelle, in deren Nähe die Beträge der Funktionswerte über jede Grenze wachsen.
+p	Tangensfunktion: Quotient aus Sinus und Kosinus mit der Periode Pi.
+p	Logarithmus als Frage.
+p	Logarithmus a b beantwortet die Frage a hoch wie viel ist b?
+p	Exponent nach vorn holen.
+p	natürlicher Logarithmus (a hoch x) gleich x mal natürlicher Logarithmus a. Deshalb hat a hoch x gleich b die Lösung x gleich natürlicher Logarithmus b durch natürlicher Logarithmus a.
+h2	Aufgaben.

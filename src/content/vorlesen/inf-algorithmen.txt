@@ -1,0 +1,96 @@
+h2	Vom Ablauf zum Programm.
+p	Ein Algorithmus ist eine eindeutige, ausführbare Folge von Anweisungen, die ein Problem in endlich vielen Schritten löst. Aus Klasse 8 kennst du seine drei Grundstrukturen: Sequenz (nacheinander), Verzweigung (entweder oder) und Schleife (wiederholen). Vielleicht hast du sie damals mit Blöcken zusammengesetzt.
+p	Jetzt schreibst du Programme als Text. Dafür gelten strenge Regeln.
+li	Die Syntax legt fest, welche Zeichenfolgen erlaubt sind. Ein fehlender Doppelpunkt ist ein Syntaxfehler, das Programm startet nicht.
+li	Die Semantik ist die Bedeutung. Ein Programm kann syntaktisch richtig sein und trotzdem etwas anderes tun, als du wolltest.
+p	Der Lehrplan schreibt keine bestimmte Sprache vor. Diese Lektion verwendet Python. Die Ideen gelten auch in anderen Sprachen.
+p	Am Ende kannst du.
+li	passende Datentypen wählen und umwandeln.
+li	Zuweisungen Schritt für Schritt nachvollziehen.
+li	Bedingungen mit and, or und not verknüpfen.
+li	Aufgaben mit Funktionen und Bibliotheken gliedern.
+li	Fehlermeldungen lesen und Programme mit Testfällen prüfen.
+h2	Datentypen: was in einer Variablen steckt.
+p	Eine Variable ist ein Name für einen Wert im Speicher. Jeder Wert hat einen Datentyp. Er bestimmt, welche Operationen möglich sind und was sie bedeuten.
+p	Kommazahlen schreibt man mit Punkt, Zeichenketten mit Anführungszeichen. 42 und "42" sehen ähnlich aus, sind aber etwas Verschiedenes.
+p	Ausgabe.
+p	Bei Zahlen addiert +, bei Zeichenketten hängt es aneinander.
+h3	Rechnen.
+p	Der Rest ist nützlicher, als er aussieht. Eine Zahl ist genau dann gerade, wenn beim Teilen durch 2 der Rest 0 bleibt.
+p	Sekunden zerlegen.
+p	Wie viele Minuten und Sekunden sind 200 Sekunden? Die ganzzahlige Division liefert die vollen Minuten, der Rest die übrigen Sekunden.
+p	Ausgabe.
+h3	Typen umwandeln.
+p	input() liefert immer eine Zeichenkette, auch wenn jemand eine Zahl eintippt. Vor dem Rechnen muss man umwandeln.
+p	Ausgabe.
+p	int() macht eine ganze Zahl, float() eine Kommazahl, str() eine Zeichenkette. Der Text hinter ist ein Kommentar, Python ignoriert ihn.
+p	Warum 0.1 plus 0.2 nicht genau 0.3 ist.
+p	Computer speichern Kommazahlen im Zweiersystem mit begrenzter Stellenzahl. 0,1 lässt sich so nur gerundet darstellen. Python zeigt für 0.1 plus 0.2 den Wert 0.30000000000000004. Deshalb vergleicht man Kommazahlen nicht mit ist gleich, sondern prüft, ob ihr Abstand klein genug ist.
+h3	Mit Zeichenketten arbeiten.
+p	Jedes Zeichen hat eine Nummer, den Index. Gezählt wird ab 0.
+p	Ausgabe.
+p	len() gibt die Länge zurück. wort 2 zu 6 liefert die Zeichen mit den Indizes 2 bis 5, die obere Grenze gehört nicht mehr dazu. Deshalb hat das letzte Zeichen den Index len(wort) - 1.
+h2	Zuweisung: das Gleichheitszeichen ist eine Anweisung.
+p	x gleich x plus 1 wäre in der Mathematik eine unlösbare Gleichung. In Python ist es ein Befehl: Berechne zuerst den Ausdruck rechts vom Zeichen und speichere das Ergebnis dann unter dem Namen links. Der alte Wert geht verloren.
+p	Um Programme zu verstehen, führt man eine Tracetabelle. Man schreibt nach jeder Zeile auf, welche Werte die Variablen haben.
+p	Zwei Werte tauschen.
+p	Dieser Versuch geht schief.
+p	Ausgabe.
+p	Nach der dritten Zeile ist die 3 verloren. Man braucht eine Hilfsvariable: h gleich a, dann a gleich b, dann b gleich h. Python erlaubt auch die Kurzform a, b gleich b, a.
+p	Zuweisung und Vergleich.
+p	gleich weist einen Wert zu. ist gleich vergleicht zwei Werte und liefert True oder False.
+h2	Bedingungen verknüpfen.
+p	and verlangt, dass beide zutreffen. or verlangt mindestens eine, beide sind auch erlaubt. not kehrt um. Python wertet not zuerst aus, dann and, dann or. Klammern machen die Absicht deutlich.
+p	Mit if, elif und else verzweigt man.
+p	Ausgabe.
+p	Python prüft von oben nach unten und führt nur den ersten zutreffenden Zweig aus. Welche Zeilen zu einem Zweig gehören, zeigt die Einrückung mit vier Leerzeichen. Sie ist Teil der Syntax und keine Verzierung.
+p	or falsch verkürzt.
+p	if tag ist gleich "Sa" or "So": ist immer wahr. Python liest das als (tag ist gleich "Sa") or ("So"), und eine nicht leere Zeichenkette gilt als wahr. Richtig ist.
+p	Ausgabe.
+h2	Schleifen.
+p	Eine for-Schleife nimmt man, wenn vorher feststeht, wie oft oder worüber wiederholt wird. range(1, 6) liefert die Zahlen 1 bis 5, die obere Grenze ist wieder ausgeschlossen.
+p	Ausgabe.
+p	Eine while-Schleife läuft, solange eine Bedingung gilt. Sie passt, wenn die Zahl der Durchläufe vorher unbekannt ist.
+p	Ausgabe.
+p	In der Schleife muss sich etwas ändern, das die Bedingung irgendwann falsch macht. Fehlt hier die Zeile mit der Verzinsung, entsteht eine Endlosschleife.
+h2	Modularisierung: Funktionen und Bibliotheken.
+p	Ein langes Programm am Stück ist schwer zu lesen und zu prüfen. Man zerlegt die Aufgabe deshalb in Teile, die einzeln funktionieren. Das heißt Modularisierung. In Python schreibt man solche Unterprogramme als Funktionen.
+p	Ausgabe.
+li	jahr ist der Parameter, ein Platzhalter für den Wert, den man beim Aufruf übergibt.
+li	return gibt das Ergebnis zurück und beendet die Funktion.
+li	Variablen, die in der Funktion entstehen, sind lokal. Außerhalb gibt es sie nicht.
+p	Vier Vorteile sprechen für Funktionen: Man schreibt den Code nur einmal, kann ihn einzeln testen, im Team aufteilen und später an einer Stelle verbessern.
+p	print statt return.
+p	print zeigt einen Wert auf dem Bildschirm, return gibt ihn an das Programm zurück. Eine Funktion ohne return liefert None. Damit lässt sich nicht weiterrechnen.
+p	Bibliotheken (in Python Module) sind Sammlungen fertiger Funktionen. Mit import macht man sie verfügbar.
+p	Ausgabe.
+p	Man muss nicht wissen, wie math.sqrt rechnet. Es genügt zu wissen, was man übergibt und was man zurückbekommt. Diese Vereinbarung heißt Schnittstelle. Nützlich ist auch das Modul random: random.randint(1, 6) liefert eine zufällige ganze Zahl von 1 bis 6.
+h2	Ein Verfahren Schritt für Schritt verfolgen.
+p	Beim Sortieren arbeiten Schleifen, Verzweigung, Vergleich und Tausch zusammen. Starte mit Bubblesort und der vorgegebenen Liste.
+li	Gehe schrittweise vor. Welche Codezeile ist beim Vergleichen markiert, welche beim Tauschen?
+li	Welche Zahl steht nach dem ersten Durchgang sicher an der richtigen Stelle?
+li	Springe zum Ende und notiere Vergleiche und Vertauschungen. Wiederhole das mit Selectionsort.
+p	Zu 2: Nach dem ersten Durchgang steht die größte Zahl ganz rechts. Deshalb wird die innere Schleife bei jedem Durchgang um eins kürzer, im Code durch - i.
+p	Zu 3: Für die Startliste 5, 2, 8, 1, 9, 3 brauchen beide Verfahren 15 Vergleiche. Bubblesort tauscht 7-mal, Selectionsort nur 3-mal. Zwei richtige Algorithmen können also verschieden viel Arbeit machen.
+p	Einordnung.
+p	Sortierverfahren nennt der Lehrplan als mögliches Thema der Komplexaufgabe. Hier dienen sie dazu, die Grundstrukturen im Zusammenspiel zu sehen.
+h2	Fehler finden und Programme testen.
+p	Es gibt drei Arten von Fehlern.
+p	Bei Laufzeitfehlern zeigt Python eine Meldung. Man liest sie von unten: Die letzte Zeile nennt die Fehlerart, darüber steht die Zeilennummer.
+p	Logische Fehler meldet niemand. Man findet sie nur mit Testfällen, deren richtiges Ergebnis man vorher kennt. Wichtig sind typische Werte, Grenzwerte und Sonderfälle. Für Eintritt frei unter 6 Jahren testet man also mindestens 5, 6 und 7.
+p	Testen.
+p	Tests können Fehler zeigen, aber nicht beweisen, dass es keine gibt. Prüfe normale Werte, Grenzwerte und Sonderfälle.
+h2	Das Wichtigste.
+p	Datentyp: legt fest, welche Werte möglich sind und welche Operationen mit ihnen erlaubt sind.
+p	Zuweisung: speichert den Wert des rechten Ausdrucks unter dem Namen auf der linken Seite.
+p	Bedingung: Ausdruck, der wahr oder falsch ist.
+p	Logischer Operator: verknüpft oder verneint Wahrheitswerte (and, or, not).
+p	Funktion: benanntes Unterprogramm mit Parametern und Rückgabewert.
+p	Parameter: Platzhalter für einen Wert, der beim Aufruf übergeben wird.
+p	Modularisierung: Zerlegen eines Programms in einzeln nutzbare und prüfbare Teile.
+p	Bibliothek: Sammlung fertiger Funktionen, die man einbinden kann.
+p	Syntax: Regeln, welche Zeichenfolgen in einer Sprache erlaubt sind.
+p	Semantik: Bedeutung der erlaubten Zeichenfolgen.
+p	Welche Schleife?
+p	Steht die Zahl der Durchläufe fest, nimm for. Hängt das Ende von einer Bedingung ab, nimm while.
+h2	Aufgaben.

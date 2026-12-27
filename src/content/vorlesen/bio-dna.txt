@@ -1,0 +1,69 @@
+h2	Eine Bauanleitung in jeder Zelle.
+p	In fast jeder deiner Körperzellen liegt die gleiche Erbinformation. Sie steckt in einem Faden, der ausgestreckt rund zwei Meter lang wäre und trotzdem in einen Zellkern von wenigen Tausendstel Millimetern passt. Dieser Faden ist die DNA, auf Deutsch Desoxyribonukleinsäure.
+p	Bevor sich eine Zelle teilt, muss sie diese Information verdoppeln, und zwar so genau, dass beide Tochterzellen dieselbe Anleitung erhalten. Aus dem Bau des Moleküls folgt fast von selbst, wie das geht. Deshalb schauen wir zuerst auf den Bau und dann auf die Verdopplung.
+p	Am Ende kannst du.
+li	den Aufbau der DNA beschreiben und aus einem Strang den zweiten ableiten.
+li	erklären, warum immer nur zwei bestimmte Basen zusammenpassen.
+li	DNA und RNA unterscheiden.
+li	den Ablauf der Replikation am Modell erklären.
+li	begründen, warum die Verdopplung semikonservativ heißt.
+h2	Vom Chromosom zum Nukleotid.
+p	Unter dem Mikroskop sieht man während der Zellteilung kompakte Chromosomen. Ein Chromosom besteht aus einem sehr langen DNA-Molekül, das um Proteine gewickelt ist. Diese Verpackung verhindert, dass die Fäden sich verheddern oder reißen. Menschliche Körperzellen enthalten 46 Chromosomen.
+p	Ein Gen ist ein Abschnitt der DNA, der die Information für ein Genprodukt trägt, meist für ein Protein.
+p	Vergrößert man weiter, erkennt man lauter gleichartige Bausteine, die Nukleotide. Jedes Nukleotid der DNA besteht aus drei Teilen.
+li	dem Zucker Desoxyribose.
+li	einer Phosphatgruppe.
+li	einer von vier Basen: Adenin (A), Thymin (T), Guanin (G) oder Cytosin (C).
+p	Zucker und Phosphat wechseln sich ab und bilden das Rückgrat des Strangs. Sie sind bei allen Nukleotiden gleich und tragen deshalb keine Information. Unterschiedlich ist allein die Base. Die Information liegt also in der Reihenfolge der Basen, so wie die Bedeutung eines Wortes in der Reihenfolge seiner Buchstaben liegt.
+p	Wo die Information steckt.
+p	Die Erbinformation ist in der Basensequenz der DNA gespeichert, also in der Abfolge von A, T, G und C.
+h2	Warum immer A zu T und G zu C gehört.
+p	Die DNA besteht aus zwei Strängen, die sich wie eine verdrehte Strickleiter umeinander winden. Das ist die Doppelhelix. Die Holme sind die beiden Rückgrate, die Sprossen sind Basenpaare.
+p	Die Basen passen nicht beliebig zusammen. Dafür gibt es zwei Gründe.
+li	Größe: A und G sind groß, T und C sind klein. Nur eine große und eine kleine Base zusammen füllen den Abstand zwischen den Holmen genau aus.
+li	Bindungsstellen: Zwischen den Basen wirken Wasserstoffbrücken. A und T bilden zwei davon, G und C drei. Bei A und C oder G und T liegen die Bindungsstellen nicht passend gegenüber.
+p	Diese feste Zuordnung heißt komplementäre Basenpaarung. Kennt man einen Strang, kennt man damit auch den anderen.
+p	Den zweiten Strang ableiten.
+p	Gegeben ist der Strang A T G C C A. Jede Base wird durch ihren Partner ersetzt.
+p	Aus der Paarung folgt eine Mengenregel: In doppelsträngiger DNA gibt es genauso viel A wie T und genauso viel G wie C. Sind zum Beispiel 30 % der Basen Adenin, dann sind auch 30 % Thymin. Für G und C bleiben zusammen 40 %, also je 20 %.
+p	Drehe das Modell und prüfe zwei Dinge: Wie viele Wasserstoffbrücken haben die beiden Paartypen? Und wo liegen die Basen, innen oder außen?
+p	Die Basen liegen innen. Dort sind sie vor Einflüssen der Umgebung besser geschützt. Weil Wasserstoffbrücken einzeln schwach sind, kann die Zelle die Stränge an einer Stelle trennen, ohne das stabile Rückgrat zu zerstören. In der Summe halten die vielen Brücken den Doppelstrang trotzdem zusammen.
+p	Gegenläufige Stränge.
+p	Jeder Strang hat eine Richtung. Seine Enden heißen 5 Strich (sprich fünf Strich) und 3 Strich. Die beiden Stränge laufen in entgegengesetzte Richtungen: Wo der eine sein 5 Strich-Ende hat, hat der andere sein 3 Strich-Ende. Bei der Replikation wird das wichtig.
+h2	Wer den Bau der DNA aufgeklärt hat.
+p	Um 1950 war bekannt, aus welchen Bausteinen die DNA besteht, aber nicht, wie sie angeordnet sind. Vier Namen gehören zur Aufklärung.
+li	Rosalind Franklin und Maurice Wilkins untersuchten DNA am King’s College London mit Röntgenstrahlen. Das Beugungsmuster auf Franklins Aufnahmen wies auf eine Helix hin und lieferte Maße.
+li	James Watson und Francis Crick bauten in Cambridge Modelle und veröffentlichten 1953 die Doppelhelix mit innen liegenden Basenpaaren.
+p	Watson und Crick nutzten dafür Franklins Messergebnisse, ohne dass sie davon wusste. 1962 erhielten Watson, Crick und Wilkins den Nobelpreis. Franklin war 1958 gestorben, und der Preis wird nicht nachträglich an Verstorbene vergeben. Heute gilt ihr Beitrag als wesentlich.
+h2	DNA und RNA im Vergleich.
+p	Neben der DNA gibt es eine zweite Nukleinsäure, die RNA (Ribonukleinsäure). Sie dient unter anderem als Arbeitskopie eines Gens.
+p	Statt Thymin enthält RNA die Base Uracil (U). Uracil paart wie Thymin mit Adenin. Was die RNA mit der Information macht, zeigt die Lektion Proteinsynthese.
+h2	Wie sich die DNA verdoppelt.
+p	Vor jeder Zellteilung wird die gesamte DNA kopiert. Dieser Vorgang heißt identische Replikation. Weil jeder Strang den anderen festlegt, kann jeder als Vorlage dienen.
+li	Öffnen: Das Enzym Helicase trennt die Wasserstoffbrücken zwischen den Basen. Es entsteht eine Y-förmige Stelle, die Replikationsgabel. Jetzt liegen die Basen beider Stränge frei.
+li	Anlagern: Im Zellkern schwimmen freie Nukleotide. An jede frei liegende Base passt nur ihr komplementärer Partner, also T an A und C an G.
+li	Verknüpfen: Das Enzym DNA-Polymerase verbindet die angelagerten Nukleotide zu einem neuen Strang und prüft dabei, ob die Base passt.
+li	Ergebnis: Es liegen zwei Doppelstränge mit gleicher Basensequenz vor.
+p	An dem Strang, dessen Richtung zur Bewegung der Gabel passt, folgt die Polymerase der Helicase ohne Unterbrechung. Das ist der kontinuierliche Mechanismus.
+p	Schalte im Modell oben die Replikation ein und verfolge, welche Stränge alt und welche neu sind.
+p	Jedes neue Molekül besteht aus einem alten und einem neuen Strang. Die Hälfte bleibt also erhalten. Deshalb nennt man die Replikation semikonservativ (lateinisch semi: halb, conservare: bewahren).
+p	Replikation.
+p	Bei der identischen Replikation dient jeder alte Strang als Vorlage für einen neuen. Jede Tochter-DNA enthält einen alten und einen neuen Strang.
+p	Der andere Strang.
+p	Die Polymerase kann einen Strang nur an seinem 3 Strich-Ende verlängern. Weil die beiden Vorlagen gegenläufig sind, entsteht nur ein neuer Strang durchgehend. Der andere wird in kurzen Stücken gebaut, den Okazaki-Fragmenten, die das Enzym Ligase verbindet. Außerdem braucht jeder Beginn ein kurzes RNA-Startstück, den Primer. Der Lehrplan verlangt nur den kontinuierlichen Mechanismus.
+h3	Warum das so genau gelingt.
+p	Eine falsche Base passt schlechter und wird meist gar nicht eingebaut. Rutscht doch eine hinein, erkennt die Polymerase die Fehlstelle und ersetzt sie. Weitere Reparaturenzyme kontrollieren danach noch einmal. Übrig bleiben sehr wenige Fehler. Solche bleibenden Veränderungen heißen Mutationen. Sie können Krankheiten auslösen, sind aber auch Rohstoff der Evolution.
+p	Spuren und Verwandtschaft.
+p	Bei einem Vaterschaftstest oder einer Spurenanalyse ist oft nur wenig DNA vorhanden. Im Labor wird sie deshalb mit der PCR vervielfältigt. Das Prinzip ist das gleiche wie in der Zelle: Stränge trennen, passende Nukleotide anlagern, verknüpfen. Statt der Helicase trennt dort Hitze die Stränge.
+h2	Das Wichtigste.
+p	Nukleotid: Baustein der Nukleinsäuren aus Zucker, Phosphatgruppe und Base.
+p	Doppelhelix: schraubig gewundener Doppelstrang der DNA.
+p	Komplementäre Basenpaarung: feste Zuordnung von A zu T (in RNA A zu U) und von G zu C.
+p	Wasserstoffbrücken: schwache Anziehungskräfte, die die Basenpaare zusammenhalten.
+p	Gen: DNA-Abschnitt mit der Information für ein Genprodukt, meist ein Protein.
+p	Replikation: identische Verdopplung der DNA vor der Zellteilung.
+p	Replikationsgabel: Stelle, an der der Doppelstrang geöffnet und kopiert wird.
+p	Semikonservativ: jede Tochter-DNA besteht aus einem alten und einem neuen Strang.
+p	Paarung und Reihenfolge verwechselt.
+p	Oft heißt es: Die Information steckt in den Basenpaaren A–T und G–C. Paare allein sagen aber nichts, denn sie kommen in jeder DNA vor. Entscheidend ist ihre Reihenfolge entlang des Strangs.
+h2	Aufgaben.

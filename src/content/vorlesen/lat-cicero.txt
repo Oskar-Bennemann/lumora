@@ -1,0 +1,78 @@
+h2	Ein Mann, der mit Worten Politik machte.
+p	Am 8. November 63 vor Christus betrat Lucius Sergius Catilina den Senat, obwohl fast alle wussten, dass er einen Umsturz plante. Der Konsul Cicero ging ihn mit einer Rede an, die bis heute gelesen wird. Kurz darauf verließ Catilina Rom. Cicero hatte ihn nicht verhaften lassen. Er hatte geredet.
+p	Rom kannte weder Zeitungen noch Bildschirme. Wer im Senat, vor Gericht oder in der Volksversammlung etwas erreichen wollte, musste reden können. Deshalb war Rhetorik, die Kunst der wirkungsvollen Rede, das Kernstück höherer Bildung.
+p	Am Ende kannst du.
+li	Ciceros Leben in die Krise der späten Republik einordnen.
+li	Redegattungen, Aufgaben des Redners, Arbeitsschritte und Redeaufbau nennen.
+li	Stilmittel in lateinischen Texten benennen und ihre Wirkung im Zusammenhang erklären.
+li	Überredung durch Sprache kritisch beurteilen.
+h2	Politik in der späten Republik.
+p	Der Grieche Polybios beschrieb die römische Republik als Mischverfassung. Drei Elemente begrenzen einander.
+p	In der Praxis besetzten wenige reiche Familien, die Nobilität, fast alle hohen Ämter. Unter ihnen standen die Ritter (equites), wohlhabende Bürger ohne Senatssitz. Im 1. Jahrhundert vor Christus geriet das System unter Druck: Heerführer stützten sich auf Soldaten, die ihnen persönlich verpflichtet waren. Viele Menschen waren verschuldet. Politiker kämpften entweder über den Senat (optimates) oder über die Volksversammlung (populares) um Einfluss. So wurden Bürgerkriege möglich.
+h2	Ciceros Weg: Aufstieg und Scheitern.
+p	Marcus Tullius Cicero wurde 106 vor Christus in Arpinum als Sohn eines Ritters geboren. In seiner Familie war noch niemand Senator gewesen. Einen Aufsteiger dieser Art nannte man homo novus. Weil ihm Ahnen und Klienten fehlten, machte er sich als Redner vor Gericht einen Namen.
+p	Die Ämter folgten einer festen Reihenfolge, dem cursus honorum. Cicero erreichte jedes im frühestmöglichen Jahr.
+p	Erfolg und Scheitern hängen zusammen. Am 5. Dezember 63 ließ Cicero nach einer Senatsdebatte gefangene Verschwörer ohne Gerichtsurteil hinrichten. Er sah darin die Rettung des Staates. Seine Gegner warfen ihm vor, das Recht römischer Bürger auf ein Verfahren vor dem Volk verletzt zu haben, und trieben ihn damit in die Verbannung.
+p	Cicero als Übersetzer einer Denkwelt.
+p	Cicero übertrug griechische Philosophie ins Lateinische und musste dafür Wörter schaffen. qualitas und moralis gehen auf ihn zurück. Römische Leitbegriffe tauchen in seinen Reden immer wieder auf: fides (Verlässlichkeit), pietas (Pflichtgefühl gegenüber Göttern, Familie, Staat), virtus (Tüchtigkeit), iustitia (Gerechtigkeit), libertas (Freiheit), humanitas (Menschlichkeit, Bildung), religio (Gottesverehrung).
+h2	Wie antike Lehrer die Rede einteilten.
+h3	Drei Gattungen.
+p	Reale Reden mischen die Gattungen. Die erste Rede gegen Catilina ist eine politische Rede im Senat, klagt aber an wie vor Gericht und tadelt wie eine Schmährede.
+h3	Drei Aufgaben des Redners.
+p	Der Redner soll docere (belehren), delectare (erfreuen) und movere (bewegen). Belehren überzeugt den Verstand, Erfreuen hält die Aufmerksamkeit, Bewegen löst die Entscheidung aus.
+h3	Fünf Arbeitsschritte.
+li	inventio: Gedanken und Beweise finden.
+li	dispositio: den Stoff gliedern.
+li	elocutio: sprachlich gestalten.
+li	memoria: einprägen.
+li	actio (auch pronuntiatio): mit Stimme, Mimik und Gestik vortragen.
+h3	Vier Teile der Rede.
+p	Grundbegriffe der Rhetorik.
+p	Gattungen: Gerichtsrede, politische Rede, Festrede. Aufgaben: docere, delectare, movere. Arbeitsschritte: inventio, dispositio, elocutio, memoria, actio. Aufbau: exordium, narratio, argumentatio, peroratio.
+h2	Darf man alles sagen, was wirkt?
+p	Schon die Griechen stritten darüber. Die Sophisten, allen voran Gorgias, lehrten, wie man wirkt. Wichtig waren ihnen das Wahrscheinliche (griechisch eikós, lateinisch credibile): Zuhörer glauben, was ihnen plausibel vorkommt. Und das Angemessene (prépon, lateinisch aptum): Rede, Anlass, Publikum und Sprecher müssen zusammenpassen.
+p	Sokrates und Platon hielten dagegen: Wer nur auf Wirkung zielt, kann auch das Falsche glaubhaft machen. Eine gute Rede müsse sich an der Wahrheit messen lassen.
+p	Rom suchte einen Mittelweg. Cato der Ältere verlangte als Redner einen vir bonus dicendi peritus, einen anständigen Mann, der reden kann. Cicero forderte den orator sapiens, der auch Philosophie, Recht und Geschichte beherrscht. Sein Vorbild war der Athener Demosthenes, nach dessen Reden gegen König Philipp er seine Philippischen Reden benannte. In der Kaiserzeit entschieden Reden seltener über Politik. Man übte an erfundenen Fällen, wie sie Seneca der Ältere überliefert, und Quintilian schrieb ein umfassendes Lehrbuch.
+p	Zwei Arten von Beweisen.
+p	Untechnische Beweise findet der Redner vor: Zeugen, Urkunden, Geständnisse. Technische Beweise stellt er durch seine Kunst her: Wahrscheinlichkeitsschlüsse (Wem nützte die Tat?), Beispiele aus der Geschichte (exempla), Berufung auf Autoritäten.
+h2	Die erste Rede gegen Catilina lesen.
+p	Situation: Catilina war bei den Konsulwahlen gescheitert. In Etrurien sammelten sich Bewaffnete, Cicero war einem Mordanschlag entgangen. Der Senat tagte in einem bewachten Tempel. Statt mit einer höflichen Anrede zu beginnen, fuhr Cicero Catilina direkt an.
+p	Cicero, In Catilinam I 1 bis 2 (Auszug). Quo usque tandem abutere, Catilina, patientia nostra? Quam diu etiam furor iste tuus nos eludet? Quem ad finem sese effrenata iactabit audacia? Nihilne te nocturnum praesidium Palati, nihil urbis vigiliae, nihil timor populi, nihil concursus bonorum omnium, nihil hic munitissimus habendi senatus locus, nihil horum ora voltusque moverunt? Patere tua consilia non sentis? … O tempora, o mores! Senatus haec intellegit, consul videt; hic tamen vivit. Vivit? Immo vero etiam in senatum venit, fit publici consilii particeps, notat et designat oculis ad caedem unum quemque nostrum.
+p	Hilfen: abutere gleich abuteris (Futur von abuti mit Ablativ, missbrauchen); eludere verspotten; effrenatus zügellos; vigiliae Nachtwachen; voltus gleich vultus; patere offenliegen; immo vero nein, vielmehr; designare bestimmen; caedes Mord.
+p	patere tua consilia non sentis enthält einen AcI: tua consilia ist sein Subjekt. Zur Übersetzung solcher Stellen hilft die Lektion Satzwertige Konstruktionen.
+h3	Vom Stilmittel zur Wirkung.
+p	Beachte auch die Pronomina. nostra, nos, nostrum fassen Cicero und den Senat zusammen, tuus, tua isolieren Catilina, und mit hic (der da) spricht Cicero schließlich über ihn hinweg. Sprachlich ist Catilina schon ausgeschlossen, bevor er geht.
+p	Stilmittel nur aufzählen.
+p	Cicero verwendet eine Anapher, das macht den Text interessant ist keine Analyse. Nötig sind drei Schritte: benennen, lateinisch belegen, Wirkung in dieser Situation erklären. Frage immer: Was sollen die Zuhörer an dieser Stelle fühlen oder denken?
+h2	Eine Gerichtsrede: das Beispiel Verres.
+p	Für Prozesse gegen Amtsträger gab es in Rom ständige Gerichtshöfe unter Vorsitz eines Prätors. Eine Staatsanwaltschaft fehlte, ein Bürger musste klagen. Geschworene stimmten ab, der Angeklagte konnte sich von einem patronus verteidigen lassen.
+p	Cicero klagte Verres wegen Erpressung der Provinz an. Er legte so viele Zeugen und Beweise vor, dass Verres noch vor dem Urteil ins Exil ging. Den Rest der Anklage veröffentlichte Cicero schriftlich. Darin steht die Szene, in der ein römischer Bürger ausgepeitscht wird, obwohl das Recht ihn davor schützt.
+p	Caedebatur virgis in medio foro Messanae civis Romanus, iudices, cum interea nullus gemitus, nulla vox alia illius miseri inter dolorem crepitumque plagarum audiebatur nisi haec: Civis Romanus sum. (In Verrem II 5, 162).
+p	Übersetzung: Mitten auf dem Marktplatz von Messana wurde ein römischer Bürger mit Ruten geschlagen, ihr Richter, während man kein Stöhnen, keinen anderen Laut dieses Unglücklichen unter Schmerz und Klatschen der Schläge hörte als diesen: Ich bin ein römischer Bürger.
+p	Hier arbeitet Cicero anders als gegen Catilina. Er erzählt. Das Verb caedebatur steht betont am Anfang, das Imperfekt dehnt die Szene. Die Zuhörer sehen und hören mit. Der kurze Satz am Ende bringt den Rechtsbruch auf den Punkt, ohne dass Cicero ihn kommentieren muss. movere gelingt hier durch Anschaulichkeit.
+h2	Wenn das Wort zur Waffe wird.
+p	Nach Catilinas Flucht sprach Cicero vor dem Volk. Er stellte beide Lager in Gegensatzpaaren gegenüber.
+p	… hinc fides, illinc fraudatio; hinc pietas, illinc scelus … (In Catilinam II 25).
+p	Hier (bei uns) Treue, dort Betrug; hier Pflichtgefühl, dort Verbrechen. Das ist Schwarz-Weiß-Malerei: Alle Werte liegen auf der eigenen Seite, für Zwischentöne bleibt kein Platz. Dass sich manche Catilina wegen drückender Schulden anschlossen, verschwindet hinter dem Gegensatz.
+p	Dazu kommt ein Problem der Überlieferung. Über Catilina berichten vor allem seine Gegner Cicero und, eine Generation jünger, der Historiker Sallust. Catilinas eigene Sicht kennen wir nur aus fremden Texten. Und Cicero veröffentlichte die Reden erst später, als sein Vorgehen umstritten war. Sie sind also auch Rechtfertigung.
+p	Drei Fragen helfen, jede Rede zu prüfen, auch heutige.
+li	Belege: Welche Behauptungen werden bewiesen, welche nur wiederholt?
+li	Bilder vom Gegner: Wird sein Argument genannt oder nur seine Person angegriffen?
+li	Gefühle: Helfen sie, den Sachverhalt zu verstehen, oder ersetzen sie die Begründung?
+p	Alte Muster, neue Medien.
+p	Dreiergruppen, Wir-gegen-die-Formeln und Fragen ohne Antwort findest du in Wahlkampfreden, Werbung und kurzen Videos. Rhetorik ist dabei nicht von sich aus schlecht. Dieselben Mittel machen auch eine ehrliche Botschaft verständlich und einprägsam.
+h2	Das Wichtigste.
+p	homo novus: Aufsteiger, in dessen Familie noch niemand Senator beziehungsweise Konsul war.
+p	cursus honorum: festgelegte Reihenfolge der Ämter: Quästor, (Ädil), Prätor, Konsul.
+p	captatio benevolentiae: Werben um das Wohlwollen der Zuhörer.
+p	credibile, eikós: das Wahrscheinliche als Grundlage des Überzeugens.
+p	aptum, prépon: das Angemessene: Rede passt zu Anlass, Publikum und Sprecher.
+p	Anapher: gleicher Beginn mehrerer Satzglieder oder Sätze.
+p	Trikolon: dreigliedriger Ausdruck, oft mit Steigerung.
+p	Asyndeton: Reihung ohne Konjunktionen.
+p	Antithese: Gegenüberstellung von Gegensätzen.
+p	Klimax: stufenweise Steigerung.
+p	Personifikation: Unbelebtes oder Abstraktes handelt wie ein Mensch.
+p	Stilmittel deuten.
+p	Benennen, am lateinischen Text belegen, Wirkung in der konkreten Situation erklären.
+h2	Aufgaben.

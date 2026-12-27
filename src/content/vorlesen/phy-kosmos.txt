@@ -1,0 +1,142 @@
+h2	Von der Haustür bis zum Rand der Milchstraße.
+p	Das Licht der Sonne braucht gut 8 Minuten bis zu uns, das des nächsten Nachbarsterns mehr als 4 Jahre. In einem Jahr legt Licht rund 9,46 Billionen Kilometer zurück, das ist ein Lichtjahr (Lj). Es ist also eine Entfernung, keine Zeit. Für das Sonnensystem ist das zu groß. Dort benutzt man die Astronomische Einheit (AE), den mittleren Abstand Erde–Sonne von rund 150 Millionen km.
+p	Trotz dieser Entfernungen wissen wir viel über den Kosmos: woraus die Sonne besteht, warum Planeten auf Ellipsen laufen und dass das Weltall nicht schon immer so aussah wie heute.
+p	Am Ende kannst du.
+li	Aufbau, Strahlungsleistung und Energiequelle der Sonne erklären.
+li	Planeten und Erdmond mit wesentlichen Eigenschaften vergleichen.
+li	dich am Nachthimmel orientieren und die scheinbaren Bahnen der Gestirne begründen.
+li	geozentrisches und heliozentrisches Weltbild vergleichen.
+li	die Kepler’schen Gesetze und das Gravitationsgesetz anwenden.
+h2	Die Sonne.
+p	Die Sonne ist ein Stern: ein heißer Gasball, der selbst leuchtet. Sie enthält über 99,8 % der Masse des Sonnensystems und besteht vor allem aus Wasserstoff und Helium. Ihr Durchmesser beträgt 1,39 Millionen km, das ist das 109-Fache des Erddurchmessers.
+h3	Aufbau von innen nach außen.
+p	Sonnenflecken sind Gebiete der Photosphäre, die durch starke Magnetfelder etwa 1500 bis 2000 Kelvin kühler sind. Sie leuchten durchaus, wirken aber im Vergleich dunkel.
+p	Mit dem Auge in die Sonne.
+p	Schau nie direkt in die Sonne und erst recht nicht durch Fernglas oder Fernrohr. Die Netzhaut verbrennt ohne Schmerz, der Schaden bleibt. Sicher ist die Projektion des Sonnenbilds auf einen Schirm unter Anleitung oder ein geprüfter Sonnenfilter vor dem Objektiv.
+h3	Wie viel die Sonne abstrahlt.
+p	Außerhalb der Atmosphäre trifft auf jeden Quadratmeter, der senkrecht zur Strahlung steht, eine Leistung von rund 1361 Watt. Dieser Wert heißt Solarkonstante S. Daraus lässt sich die gesamte Strahlungsleistung der Sonne berechnen.
+p	Schritt 1: Die Sonne strahlt in alle Richtungen gleich stark. In der Entfernung r gleich 1,496 mal 10 hoch 11 Meter verteilt sich ihre gesamte Strahlung gleichmäßig auf eine gedachte Kugel mit diesem Radius.
+p	Schritt 2: Die Oberfläche dieser Kugel ist A gleich 4 Pi r Quadrat. Auf jeden Quadratmeter kommt die Leistung S.
+p	Schritt 3: Gesamtleistung ist Leistung je Quadratmeter mal Fläche.
+p	L gleich S mal 4 Pi r Quadrat gleich 1361 Watt pro Quadratmeter mal 4 Pi mal (1,496 mal 10 hoch 11 Meter) Quadrat ungefähr 3,83 mal 10 hoch 26 Watt.
+p	Die gesamte Strahlungsleistung eines Sterns nennt man Leuchtkraft L. Der Wert der Sonne dient als Vergleichsmaß und bekommt das Zeichen L odot.
+h3	Woher die Energie kommt: Kernfusion.
+p	Kein Feuer könnte so lange brennen. Im Kern der Sonne verschmelzen stattdessen Atomkerne. In mehreren Schritten wird aus vier Wasserstoffkernen (Protonen) ein Heliumkern. Dabei entstehen außerdem zwei Positronen und zwei Neutrinos.
+p	Der Heliumkern hat etwa 0,7 % weniger Masse als die vier Protonen zusammen. Diese Massendifferenz wird nach Einsteins Beziehung E gleich m mal c Quadrat als Energie frei. Weil c Quadrat riesig ist, genügt wenig Masse für viel Energie.
+p	Die Sonne wird leichter.
+p	In jeder Sekunde gibt die Sonne 3,83 mal 10 hoch 26 Joule ab. Der zugehörige Massenverlust je Sekunde ist.
+p	m gleich E durch c Quadrat gleich Bruch mit dem Zähler 3,83 mal 10 hoch 26 Joule durch (3,00 mal 10 hoch 8 Meter pro Sekunde) Quadrat Ende des Bruchs ungefähr 4,3 mal 10 hoch 9 Kilogramm.
+p	Das sind gut 4 Millionen Tonnen je Sekunde. Bei einer Sonnenmasse von 2 mal 10 hoch 30 Kilogramm fällt das selbst über Milliarden Jahre kaum ins Gewicht.
+p	Warum geschieht das nur im Kern? Protonen sind positiv geladen und stoßen sich ab. Nur bei sehr hoher Temperatur sind sie schnell genug, um sich trotzdem nahe zu kommen. Hoher Druck und hohe Dichte sorgen für viele Zusammenstöße.
+p	Energiequelle der Sonne.
+p	Im Kern der Sonne verschmilzt Wasserstoff zu Helium. Die dabei auftretende Massendifferenz wird als Energie frei und am Ende als Strahlung abgegeben.
+h2	Planeten und Mond.
+p	Um die Sonne laufen acht Planeten. Sie leuchten nicht selbst, sondern reflektieren Sonnenlicht.
+p	Zwei Gruppen fallen auf.
+li	Gesteinsplaneten (Merkur, Venus, Erde, Mars): klein, dicht, feste Oberfläche, höchstens zwei Monde.
+li	Riesenplaneten (Jupiter, Saturn, Uranus, Neptun): groß, geringe Dichte, dicke Gashülle, viele Monde und Ringe. Uranus und Neptun nennt man auch Eisriesen.
+p	Ein Vergleich zeigt, wie wichtig die Atmosphäre ist. Merkur steht der Sonne am nächsten, die heißeste Oberfläche hat aber Venus mit rund 460 Grad Celsius. Ihre dichte Hülle aus Kohlenstoffdioxid hält die Wärmestrahlung durch einen extremen Treibhauseffekt zurück. Merkur hat fast keine Atmosphäre und kühlt nachts auf unter minus 170 Grad Celsius ab.
+p	Dazu kommen Zwergplaneten wie Pluto, Asteroiden (viele davon zwischen Mars und Jupiter), Kometen und Hunderte Monde.
+p	Beginne im Modell mit den inneren Planeten und wechsle dann zu Erde bis Neptun. Tippe die Planeten nacheinander an und beantworte: Wie hängen Abstand und Umlaufzeit zusammen? Welcher Planet hat eine Bahn, bei der die Sonne sichtbar neben der Mitte steht?
+p	Auswertung: Je weiter außen ein Planet kreist, desto länger braucht er. Neptun hat nicht nur den weiteren Weg, er ist auch langsamer. Am deutlichsten steht die Sonne bei Merkur neben der Bahnmitte. Warum das so ist, klären die Kepler’schen Gesetze weiter unten.
+h3	Der Erdmond.
+p	Der Mond ist im Mittel 384 400 Kilometer entfernt, hat rund ein Viertel des Erddurchmessers und 1 durch 81 der Erdmasse. Die Fallbeschleunigung beträgt dort 1,62 Meter pro Sekunde Quadrat, etwa ein Sechstel des irdischen Werts. Er hat praktisch keine Atmosphäre. Deshalb gibt es dort kein Wetter, sehr große Temperaturunterschiede und Krater, die Milliarden Jahre erhalten bleiben. Die dunklen Flächen heißen Mare (Meer), bestehen aber aus erstarrter Lava.
+p	Wir sehen immer dieselbe Seite, weil der Mond sich in derselben Zeit einmal um sich selbst dreht, in der er einmal um die Erde läuft (gebundene Rotation).
+p	Mondphasen und Erdschatten.
+p	Halbmond und Sichel entstehen nicht durch den Schatten der Erde. Die Sonne beleuchtet immer eine Hälfte des Mondes. Je nach Stellung sehen wir von dieser hellen Hälfte mehr oder weniger. Ein voller Durchlauf von Neumond zu Neumond dauert 29,5 Tage. Trifft der Erdschatten den Mond tatsächlich, ist das eine Mondfinsternis. Sie ist nur bei Vollmond möglich.
+h2	Orientierung am Himmel.
+p	Der Himmel wirkt wie eine riesige Halbkugel über dir. Diese scheinbare Himmelshalbkugel gibt es nicht wirklich, denn die Sterne sind verschieden weit entfernt. Als Hilfsmittel ist sie aber praktisch.
+li	Der Horizont ist die Grenzlinie zwischen Himmel und Erde.
+li	Der Zenit ist der Punkt genau über dir.
+li	Die Höhe eines Gestirns ist der Winkel zwischen Horizont und Gestirn (0° bis 90°).
+li	Die zweite Angabe ist die Himmelsrichtung, in der es steht.
+h3	Sternbilder und Polarstern.
+p	Sternbilder sind Figuren, die Menschen aus hellen Sternen gebildet haben. Die Sterne eines Bildes gehören meist nicht zusammen, sie liegen nur zufällig in ähnlicher Richtung.
+p	So findest du den Polarstern: Suche den Großen Wagen. Verlängere die Verbindung seiner beiden hinteren Kastensterne etwa fünfmal über den oberen hinaus. Der Polarstern steht fast genau in Verlängerung der Erdachse. Zwei Dinge folgen daraus.
+li	Senkrecht unter ihm liegt am Horizont Norden.
+li	Seine Höhe über dem Horizont entspricht ungefähr deiner geografischen Breite. In Sachsen sind das rund 51°.
+h3	Warum die Gestirne wandern.
+p	Sonne, Mond und die meisten Sterne gehen im östlichen Teil des Horizonts auf, erreichen im Süden ihren höchsten Stand und gehen im westlichen Teil unter. Diese Bahnen sind nur scheinbar. In Wirklichkeit dreht sich die Erde von West nach Ost. In rund 24 Stunden sind das 360°, also 15° je Stunde.
+p	Alle Bahnen verlaufen um die Himmelsachse, die durch den Polarstern geht. Sterne in seiner Nähe gehen bei uns nie unter. Sie heißen zirkumpolar, zum Beispiel die des Großen Wagens.
+p	Untersuche das am Modell.
+li	Stelle 51° und den 21. Juni ein. Schiebe die Zeit über den ganzen Tag. In welcher Richtung geht die Sonne auf, wie hoch steht sie um 12 Uhr?
+li	Wiederhole das für den 21. März und den 21. Dezember. Vergleiche Höhe und Tageslänge.
+li	Achte auf die Sternbahnen. Welche liegen vollständig über dem Horizont?
+li	Verschiebe die geographische Breite auf 0° und auf 90°. Was macht der Polarstern?
+p	Auswertung: Am 21. Juni geht die Sonne im Nordosten auf und steht mittags 62° hoch, am 21. Dezember geht sie im Südosten auf und erreicht nur 16°. Der Tag dauert im Modell 16,3 Stunden im Juni und 7,7 Stunden im Dezember. Genau im Osten geht sie nur zu Frühlings- und Herbstanfang auf. Vollständig sichtbar bleiben die Sternbahnen nahe am Polarstern. Am Äquator liegt er am Horizont, am Nordpol im Zenit, und dort geht kein Stern auf oder unter.
+p	Ortszeit und Uhrzeit.
+p	Das Modell benutzt die wahre Ortszeit: 12 Uhr ist, wenn die Sonne im Süden steht. Deine Uhr zeigt dann etwas anderes an, in Sachsen je nach Datum ungefähr 12 Uhr und in der Sommerzeit ungefähr 13 Uhr.
+p	Dazu kommt eine langsame Verschiebung durch den Umlauf um die Sonne: Jeder Stern erreicht dieselbe Stellung jeden Tag etwa 4 Minuten früher, nach einem Monat 2 Stunden. Darum sehen wir im Winter andere Sternbilder am Abendhimmel (etwa Orion) als im Sommer (etwa Leier mit Wega).
+p	Planeten erkennst du daran, dass sie ihre Stellung vor den Sternen über Wochen ändern. Daher kommt ihr Name, griechisch für Wanderer.
+p	Orientierungshilfen im Vergleich.
+li	Polarstern: genau und ohne Technik, aber nur nachts bei klarem Himmel und nur auf der Nordhalbkugel.
+li	Kompass: funktioniert auch bei Wolken, zeigt aber zum magnetischen Pol und weicht einige Grad ab. Metall und Magnete stören.
+li	Analoge Uhr: Stundenzeiger auf die Sonne richten. Süden liegt in der Mitte zwischen Stundenzeiger und der 12, in der Sommerzeit der 1. Das ist nur grob richtig.
+li	App: bequem und umfangreich, braucht aber Strom, und ihr Magnetsensor lässt sich ebenfalls stören.
+p	Beobachtungsaufgabe für zwei Abende.
+p	Suche dir einen festen Standort mit Blick nach Süden. Skizziere abends einen hellen Stern über einer markanten Landmarke, mit Datum und Uhrzeit. Wiederhole das nach einer Stunde und noch einmal zwei Wochen später zur ersten Uhrzeit. Schätze Winkel mit der Faust: Bei ausgestrecktem Arm ist sie rund 10° breit. In einer Stunde dreht sich der Himmel um etwa 15°, in zwei Wochen verschiebt er sich zur gleichen Uhrzeit um knapp 14°.
+h2	Wie sich das Weltbild wandelte.
+h3	Die Erde in der Mitte.
+p	Man spürt keine Bewegung der Erde, und alles am Himmel scheint um uns zu kreisen. Der Gelehrte Ptolemäus fasste diese Sicht im 2. Jahrhundert nach Christus zu einem Rechenmodell zusammen, dem geozentrischen Weltbild. Die Erde ruht nahe der Mitte. Planeten bewegen sich auf kleinen Kreisen (Epizykeln), deren Mittelpunkte auf größeren Kreisen laufen.
+p	Damit ließ sich auch erklären, dass Mars manchmal für einige Wochen am Himmel zurückläuft (Schleifenbewegung). Das Modell sagte Planetenorte brauchbar voraus und blieb rund 1400 Jahre maßgeblich.
+h3	Die Sonne in der Mitte.
+p	Nikolaus Kopernikus stellte 1543 die Sonne ins Zentrum: das heliozentrische Weltbild. Die Erde ist darin ein Planet, der sich täglich dreht und jährlich umläuft. Die Schleifen werden damit einfach: Die schnellere Erde überholt Mars auf der Innenbahn, und er scheint kurz zurückzulaufen. Genauso rutscht ein langsameres Auto beim Überholen vor dem Hintergrund scheinbar nach hinten.
+p	Galileo Galilei richtete um 1610 ein Fernrohr auf den Himmel und fand.
+li	Monde um Jupiter: Nicht alles kreist um die Erde.
+li	Volle Phasen der Venus: Eine fast voll beleuchtete Venus ist nur zu sehen, wenn sie von uns aus hinter der Sonne steht. Im Modell des Ptolemäus kommt sie dort nie hin.
+li	Berge und Krater auf dem Mond: Himmelskörper sind keine vollkommenen Kugeln, sondern der Erde ähnlich.
+p	Galilei geriet darüber in Konflikt mit der Kirche und wurde 1633 verurteilt.
+p	Es gab damals auch ernsthafte Einwände. Bewegt sich die Erde, müssten nahe Sterne im Lauf des Jahres ihre Richtung ein wenig ändern. Man sah davon nichts. Erst um 1838 gelang die Messung dieser winzigen Verschiebung. Sie heißt Parallaxe und ist Thema der Lektion Sterne erforschen.
+h3	Kepler: Ellipsen statt Kreise.
+p	Johannes Kepler wertete die sehr genauen Marsbeobachtungen von Tycho Brahe aus. Kein Kreis passte dazu. 1609 und 1619 veröffentlichte er drei Gesetze.
+p	Kepler’sche Gesetze.
+li	Planeten bewegen sich auf Ellipsen. In einem der beiden Brennpunkte steht die Sonne.
+li	Die Verbindungslinie Sonne–Planet überstreicht in gleichen Zeiten gleich große Flächen. Nahe der Sonne ist ein Planet deshalb schneller.
+li	Je größer die mittlere Entfernung eines Planeten von der Sonne, desto länger ist seine Umlaufzeit, und zwar überproportional.
+p	Der sonnennächste Punkt der Bahn heißt Perihel, der sonnenfernste Aphel. Untersuche beide im Modell.
+li	Exzentrizität 0,5: Vergleiche die Geschwindigkeit in Perihel und Aphel.
+li	Die farbigen Flächen werden in gleicher Zeit überstrichen. Welche ist breit und kurz, welche schmal und lang? Was bedeutet das für die Bahnstücke?
+li	Stelle die Exzentrizität auf 0. Was ändert sich?
+li	Verdopple die große Halbachse von 1 Astronomische Einheiten auf 2 Astronomische Einheiten. Verdoppelt sich auch die Umlaufzeit?
+p	Auswertung: Bei der Exzentrizität 0,5 ist der Planet im Perihel mit 51,6 Kilometer, s dreimal so schnell wie im Aphel mit 17,2 Kilometer, s. Dort ist die Verbindungslinie nämlich auch dreimal so kurz, und nur mit einem dreimal so langen Bahnstück wird die Fläche gleich groß. Bei Exzentrizität 0 ist die Bahn ein Kreis und die Geschwindigkeit konstant. Bei doppelter Halbachse wächst die Umlaufzeit auf das 2,83-Fache, also stärker als der Abstand.
+p	Bei den meisten Planeten weicht die Ellipse kaum vom Kreis ab. Die Jahreszeiten kommen übrigens nicht vom wechselnden Abstand der Erde, sondern von der Neigung der Erdachse. Der Sonne am nächsten ist die Erde Anfang Januar.
+p	Das dritte Gesetz als Gleichung.
+p	Für alle Körper, die um die Sonne laufen, ist T Quadrat durch a hoch drei gleich groß. Dabei ist a die große Halbachse der Ellipse. Mit Jahren und AE ergibt sich für die Erde 1. Probe mit Jupiter: T Quadrat gleich 11,86 Quadrat ungefähr 140,7 und a hoch drei gleich 5,204 hoch drei ungefähr 140,9. Das passt. Der Lehrplan verlangt die Kepler’schen Gesetze nur qualitativ.
+h2	Gravitation: ein Gesetz für Apfel und Mond.
+p	Kepler beschrieb, wie sich Planeten bewegen. Warum sie das tun, erklärte Newton 1687. Alle Körper ziehen sich aufgrund ihrer Masse gegenseitig an.
+p	Gravitationsgesetz.
+p	F proportional zu Bruch mit dem Zähler m 1 mal m 2 durch r Quadrat Ende des Bruchs.
+li	F: Betrag der Kraft, mit der sich beide Körper gegenseitig anziehen.
+li	m 1, m 2: Massen der beiden Körper.
+li	r: Abstand ihrer Mittelpunkte.
+p	Gilt für punktförmige und für kugelsymmetrische Körper. Doppelte Masse bedeutet doppelte Kraft, doppelter Abstand ein Viertel der Kraft.
+p	Mit der Gravitationskonstante.
+p	Als Gleichung lautet das Gesetz F gleich G mal m 1 m 2 durch r Quadrat mit G gleich 6,67 mal 10 hoch minus 11 Kubikmeter durch kg mal s Quadrat). Für einen Körper auf der Erdoberfläche folgt daraus g gleich G mal m Erde durch r Erde Quadrat ungefähr 9,8 Meter pro Sekunde Quadrat. Der Ortsfaktor ist also eine Folge des Gravitationsgesetzes.
+p	Warum fällt der Mond nicht auf die Erde? Ohne Gravitation flöge er nach dem Trägheitsgesetz geradeaus davon. Die Anziehung lenkt ihn ständig zur Erde hin ab. Er fällt also dauernd, bewegt sich dabei aber so schnell seitwärts, dass er an der Erde vorbeifällt. Das Ergebnis ist eine fast kreisförmige Bahn. Dasselbe gilt für Planeten um die Sonne und für Satelliten.
+p	Die Gravitation schafft auch Strukturen. Gaswolken ziehen sich unter ihrer eigenen Anziehung zusammen, bis Sterne entstehen. Aus den Resten bilden sich Planeten. Sterne sammeln sich zu Galaxien, Galaxien zu Haufen.
+h2	Die moderne Weltsicht.
+p	Auch die Sonne ist nicht die Mitte des Kosmos. Heute kennen wir diese Rangfolge.
+li	Erde und Mond.
+li	Sonnensystem mit acht Planeten.
+li	Milchstraße, unsere Galaxie, mit mindestens 100 Milliarden Sternen und rund 100 000 Lichtjahre Durchmesser. Die Sonne ist etwa 26 000 Lichtjahre vom Zentrum entfernt.
+li	Galaxienhaufen aus vielen Galaxien.
+li	beobachtbares Weltall mit sehr vielen Milliarden Galaxien.
+p	1929 zeigte Edwin Hubble, dass sich ferne Galaxien von uns entfernen, und zwar umso schneller, je weiter sie weg sind. Der Raum dehnt sich aus. Rechnet man zurück, war das Weltall früher viel dichter und heißer. Dieser Beginn vor rund 13,8 Milliarden Jahren heißt Urknall. Eine wichtige Bestätigung ist die kosmische Hintergrundstrahlung, deren Entdeckung 1965 bekannt wurde. Sie stammt aus der Zeit rund 380 000 Jahre nach dem Urknall.
+p	Offen ist vieles. Galaxien rotieren so, als enthielten sie mehr Masse, als man sieht. Diese Dunkle Materie kennt man bisher nur durch ihre Gravitation. Seit 1995 weiß man außerdem, dass auch andere sonnenähnliche Sterne Planeten haben. Mehrere Tausend solcher Exoplaneten sind nachgewiesen.
+p	Die Geschichte zeigt, wie Wissenschaft arbeitet: Ein Modell gilt, solange es zu den Beobachtungen passt. Genauere Messungen können dazu zwingen, es zu verbessern oder zu ersetzen.
+h2	Das Wichtigste.
+p	Astronomische Einheit: mittlerer Abstand Erde–Sonne, rund 150 Millionen km.
+p	Lichtjahr: Strecke, die Licht in einem Jahr zurücklegt, rund 9,46 Billionen km.
+p	Photosphäre: Schicht der Sonne, aus der das sichtbare Licht kommt, rund 5800 Kelvin heiß.
+p	Leuchtkraft: gesamte Strahlungsleistung eines Sterns.
+p	Kernfusion: Verschmelzung leichter Atomkerne, bei der Energie frei wird.
+p	Zenit: Punkt der Himmelskugel senkrecht über dem Beobachter.
+p	Zirkumpolar: Eigenschaft von Sternen, die am Beobachtungsort nie untergehen.
+p	Geozentrisches Weltbild: Vorstellung, nach der die Erde ruhend im Zentrum steht.
+p	Heliozentrisches Weltbild: Vorstellung, nach der die Sonne im Zentrum steht und die Erde sie umläuft.
+p	Perihel: sonnennächster Punkt einer Planetenbahn, der sonnenfernste heißt Aphel.
+p	Gravitation: gegenseitige Anziehung aller Körper aufgrund ihrer Masse.
+p	Urknall: Beginn der Ausdehnung des Weltalls vor rund 13,8 Milliarden Jahren.
+p	Scheinbare Bewegungen.
+p	Der tägliche Lauf der Gestirne kommt von der Drehung der Erde (15° je Stunde). Dass im Jahr verschiedene Sternbilder zu sehen sind, kommt vom Umlauf der Erde um die Sonne.
+h2	Aufgaben.

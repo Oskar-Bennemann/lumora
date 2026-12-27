@@ -1,0 +1,74 @@
+h2	Ein Krieg weit weg und doch hier.
+p	Im Februar 2022 griff Russland die gesamte Ukraine an. Wenige Wochen später stiegen in Deutschland die Heizkosten, in ostafrikanischen Ländern wurde Getreide knapp, und Schulen in Sachsen nahmen geflüchtete Kinder auf. Ende 2026 dauert der Krieg an.
+p	Kaum ein Konflikt bleibt heute auf einen Ort begrenzt. Wer Nachrichten verstehen will, braucht Begriffe, um Ursachen, Beteiligte und Möglichkeiten der Politik zu unterscheiden.
+p	Am Ende kannst du.
+li	Frieden, Konflikt, Krise und Krieg abgrenzen.
+li	Merkmale und Folgen fragiler Staaten erklären.
+li	Klimawandel, Armut, Terror und Flucht als verknüpfte Herausforderungen darstellen.
+li	UNO, NATO, OSZE und EU unterscheiden.
+li	Einsätze der Bundeswehr und Lösungen eines Konflikts nach Kriterien beurteilen.
+h2	Vier Begriffe, die oft verwechselt werden.
+li	Konflikt: Mindestens zwei Seiten verfolgen Ziele, die sie für unvereinbar halten. Konflikte sind normal und können friedlich gelöst werden.
+li	Krise: Zuspitzung eines Konflikts. Es muss rasch entschieden werden, Gewalt droht oder tritt vereinzelt auf.
+li	Krieg: organisierter, länger andauernder Einsatz bewaffneter Gewalt zwischen Staaten oder innerhalb eines Staates (Bürgerkrieg).
+li	Frieden: Der Friedensforscher Johan Galtung unterschied zwei Stufen. Negativer Frieden ist die Abwesenheit von Krieg. Positiver Frieden verlangt mehr: Gerechtigkeit, Menschenrechte und Verhältnisse, die nicht ständig neue Gewalt hervorbringen.
+p	Der Unterschied ist praktisch wichtig. Ein Waffenstillstand schafft negativen Frieden. Bleiben Unterdrückung, Hunger und Hass bestehen, kann der Krieg wieder ausbrechen.
+p	Viele heutige Kriege sind asymmetrisch: Eine Armee steht nichtstaatlichen Gruppen gegenüber, die Hinterhalte und Anschläge nutzen. Hinzu kommen hybride Mittel: Cyberangriffe, Sabotage, Desinformation und wirtschaftlicher Druck, oft ohne dass sich ein Verursacher bekennt.
+h2	Wenn Staaten versagen.
+p	Ein Staat sollte drei Aufgaben erfüllen: Sicherheit (er allein darf Gewalt ausüben), Versorgung (Schulen, Gesundheit, Straßen) und anerkannte Ordnung (Gerichte, Mitbestimmung).
+li	In einem fragilen Staat sind diese Leistungen brüchig.
+li	In einem gescheiterten Staat (failed state) hat die Regierung die Kontrolle über große Teile des Landes verloren. Milizen, Clans oder Banden treten an ihre Stelle. Als Beispiel gilt Somalia ab 1991.
+p	Ursachen greifen ineinander: Folgen der Kolonialzeit und willkürliche Grenzen, Korruption, Armut, Streit um Rohstoffe, Ausgrenzung von Gruppen, Eingriffe anderer Staaten. Weil der Staat niemanden schützt, schließen sich Menschen bewaffneten Gruppen an. Das schwächt ihn weiter.
+p	Vorsicht mit dem Etikett.
+p	Gescheiterter Staat ist eine Bewertung von außen. Der Begriff kann Eingriffe rechtfertigen und verdeckt, dass es vor Ort funktionierende Gemeinden und Netzwerke gibt. Prüfe deshalb, wer den Begriff verwendet und mit welchen Kriterien.
+h2	Herausforderungen, die zusammenhängen.
+p	Eine Ursache allein genügt selten. Dürre führt nicht automatisch zu Krieg. Sie verschärft aber bestehende Spannungen, wenn der Staat nicht hilft und Gruppen gegeneinander ausgespielt werden. Der Klimawandel wird deshalb als Bedrohungsverstärker bezeichnet.
+p	Terrorismus und Religion.
+p	Terroristen gibt es mit rechtsextremen, linksextremen, nationalistischen und religiösen Begründungen. Sie berufen sich auf eine Ideologie, sprechen aber nicht für alle, die einer Religion oder Gruppe angehören. Opfer islamistischer Anschläge sind weltweit besonders häufig Muslime.
+h2	Wer macht Weltpolitik?
+p	Akteure sind nicht nur Staaten.
+li	Staaten und ihre Regierungen.
+li	internationale Organisationen von Staaten wie UNO oder WTO.
+li	Nichtregierungsorganisationen (NGOs) wie Amnesty International oder das Rote Kreuz mit seiner besonderen völkerrechtlichen Rolle.
+li	multinationale Konzerne, deren Umsatz die Wirtschaftsleistung mancher Staaten übertrifft.
+li	bewaffnete Gruppen, Medien und Einzelpersonen.
+p	Sie begegnen sich auf mehreren Ebenen: lokal, national, regional (EU, Afrikanische Union) und global.
+p	Über den Staaten steht keine Weltregierung. Drei Vorgehensweisen sind möglich.
+li	unilateral: ein Staat handelt allein.
+li	bilateral: zwei Staaten vereinbaren etwas.
+li	multilateral: viele Staaten handeln nach gemeinsamen Regeln.
+p	Interdependenz heißt gegenseitige Abhängigkeit. Sie kann Frieden fördern, weil Krieg den eigenen Handel zerstört. Sie macht aber auch erpressbar, wenn eine Seite viel stärker abhängig ist, wie Deutschland bis 2022 bei russischem Erdgas.
+h2	Vier Organisationen für Sicherheit.
+p	Zwei Prinzipien, die du trennen solltest: Ein System kollektiver Sicherheit wie die UNO wirkt nach innen. Alle Mitglieder verpflichten sich, einander nicht anzugreifen, und wenden sich gemeinsam gegen einen Friedensbrecher aus den eigenen Reihen. Ein Verteidigungsbündnis wie die NATO richtet sich gegen Angriffe von außen. Im Lehrplan und in Urteilen des Bundesverfassungsgerichts wird der erste Begriff weiter gefasst und schließt die NATO ein.
+h3	Die UNO.
+p	In der Generalversammlung hat jeder Staat eine Stimme, ihre Resolutionen sind meist Empfehlungen. Verbindlich entscheiden kann der Sicherheitsrat mit 15 Mitgliedern. Fünf davon sind ständig und haben ein Vetorecht: China, Frankreich, Großbritannien, Russland und die USA.
+p	Die Charta verbietet Gewalt zwischen Staaten. Erlaubt ist sie nur zur Selbstverteidigung (Artikel 51) oder mit Mandat des Sicherheitsrats. Blauhelme sichern Waffenstillstände, in der Regel mit Zustimmung der Beteiligten. Sind Vetomächte selbst Partei oder schützen sie Verbündete, ist der Rat blockiert, wie beim Krieg gegen die Ukraine.
+p	Zur UNO gehören auch Hilfsorganisationen wie UNICEF, UNHCR und das Welternährungsprogramm. Ihre Arbeit bleibt möglich, wenn der Sicherheitsrat zerstritten ist, hängt aber von freiwilligen Beiträgen ab.
+h3	Die NATO.
+p	Nach Artikel 5 des Nordatlantikvertrags gilt ein bewaffneter Angriff auf ein Mitglied als Angriff auf alle. Jeder Staat entscheidet, welche Hilfe er für nötig hält. Ausgerufen wurde dieser Fall bisher einmal, nach dem 11. September 2001. Seit 2022 rückt die Verteidigung des eigenen Gebiets wieder in den Mittelpunkt. Finnland und Schweden traten bei. 2025 vereinbarten die Mitglieder, bis 2035 deutlich mehr für Verteidigung und Sicherheit auszugeben: 3,5 % des BIP für das Militär im engeren Sinn und 1,5 % für weitere Sicherheitsaufgaben.
+p	Vier Kurzformeln.
+p	UNO: weltweites Dach mit Vetoproblem. NATO: Beistand gegen Angriffe. OSZE: Gespräch und Beobachtung. EU: Integration mit begrenzter gemeinsamer Außenpolitik.
+h2	Die Rolle der Bundeswehr.
+p	Nach Artikel 87a des Grundgesetzes stellt der Bund Streitkräfte zur Verteidigung auf. Im Rahmen von Bündnissen dürfen sie auch im Ausland eingesetzt werden. Das Bundesverfassungsgericht entschied 1994, dass der Bundestag bewaffneten Einsätzen vorher zustimmen muss. Man nennt die Bundeswehr deshalb Parlamentsarmee.
+p	Aufgaben sind Landes- und Bündnisverteidigung, internationales Krisenmanagement, Rettung eigener Staatsangehöriger und Hilfe bei Katastrophen im Inland. Der Schwerpunkt hat sich verschoben: Der große Einsatz in Afghanistan endete 2021, heute baut die Bundeswehr eine dauerhafte Brigade in Litauen auf, um die Ostflanke der NATO zu schützen.
+p	Umstritten ist, wie viel Geld in Verteidigung fließen soll, ob ein Wehrdienst verpflichtend sein muss und wann Waffenlieferungen helfen oder einen Krieg verlängern. Begründete Positionen reichen von glaubwürdiger Abschreckung als Friedenssicherung bis zum Vorrang von Abrüstung und Verhandlungen.
+h2	Einen Konflikt untersuchen.
+p	Gehe mit diesen Fragen an Nachrichten heran.
+li	Gegenstand: Worum geht es (Gebiet, Macht, Rohstoffe, Identität)?
+li	Beteiligte: Wer sind die Parteien, wer unterstützt sie, wer leidet?
+li	Interessen: Was fordern sie öffentlich, was wollen sie vermutlich?
+li	Verlauf: Was sind langfristige Ursachen, was ist nur Auslöser?
+li	Recht: Was sagt das Völkerrecht?
+li	Lösungen: Welche Mittel gibt es, wer müsste zustimmen?
+p	Berichte prüfen: Vergleiche mindestens zwei voneinander unabhängige Quellen. Trenne Nachricht und Kommentar. Achte auf Datum, Bildherkunft und Wortwahl. Militäroperation und Angriffskrieg können dasselbe Ereignis bezeichnen, aber das erste verharmlost. Ausgewogen berichten heißt nicht, belegte Tatsachen und Propaganda gleich zu behandeln.
+h2	Das Wichtigste.
+p	Negativer Frieden: Abwesenheit von Krieg.
+p	Positiver Frieden: Abwesenheit von Krieg und dazu gerechte, stabile Verhältnisse.
+p	Fragiler Staat: Staat, der Sicherheit, Versorgung und Ordnung nur lückenhaft leistet.
+p	Asymmetrischer Krieg: Krieg zwischen sehr ungleichen Gegnern, meist Armee und nichtstaatliche Gruppe.
+p	Multilateralismus: Zusammenarbeit vieler Staaten nach gemeinsamen Regeln.
+p	Interdependenz: gegenseitige Abhängigkeit.
+p	Mandat: rechtlicher Auftrag für einen Einsatz.
+p	Vetorecht: Möglichkeit, einen Beschluss allein zu verhindern.
+p	Parlamentsarmee: Streitkräfte, deren bewaffnete Einsätze der Bundestag genehmigen muss.
+h2	Aufgaben.

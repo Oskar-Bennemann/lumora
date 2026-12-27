@@ -1,0 +1,70 @@
+h2	Lesen mit einem Ziel.
+p	In einer Prüfung liest du nicht, um einen Text schön zu finden, sondern um Fragen zu beantworten. Wer jeden Text von vorn bis hinten gleich gründlich liest und jedes unbekannte Wort nachschlägt, verliert Zeit, die später beim Schreiben fehlt. Diese Lektion zeigt dir, wie du je nach Aufgabe anders liest, und übt zugleich das Thema Media and Communication.
+p	Am Ende kannst du.
+li	skimming, scanning und intensives Lesen gezielt einsetzen.
+li	unbekannte Wörter aus Zusammenhang und Wortbildung erschließen.
+li	true, false mit Beleg, matching, gap texts und short answers sicher lösen.
+li	Werbung und Nachrichten kritisch untersuchen.
+li	über den Einfluss sozialer Netzwerke auf Englisch Stellung nehmen.
+h2	Drei Arten zu lesen.
+p	In der Prüfung verwendest du alle drei nacheinander: erst skimmen, dann die Aufgaben lesen, dann die passende Stelle scannen und dort genau lesen.
+p	Erst suchen, dann genau lesen.
+p	Skimming zeigt dir, wo etwas stehen könnte. Scanning bringt dich an die Stelle. Erst dort liest du Wort für Wort.
+h2	Unbekannte Wörter erschließen.
+p	Ein Wörterbuch ist in der BLF erlaubt, aber jedes Nachschlagen kostet Zeit. Prüfe vorher drei Dinge.
+li	Brauche ich das Wort überhaupt? Wenn keine Aufgabe davon abhängt, lies weiter.
+li	Hilft die Wortbildung? un-believ-able: un- verneint, -able heißt -bar, lich. Mis-lead: mis- bedeutet falsch, also in die Irre führen.
+li	Hilft der Zusammenhang? Oft steht daneben ein Beispiel, ein Gegensatz oder eine Erklärung.
+p	Ein Wort aus dem Zusammenhang erschließen.
+p	Most of the comments were supportive, but a few were so spiteful that the school deleted them.
+p	Das but kündigt einen Gegensatz zu supportive (unterstützend) an. Und Kommentare, die gelöscht werden, sind vermutlich verletzend. Spiteful muss also etwas wie gehässig bedeuten. Genau das steht im Wörterbuch.
+p	False friends.
+p	Einige Wörter sehen deutsch aus und bedeuten etwas anderes: actual (tatsächlich, nicht aktuell), eventually (schließlich, nicht eventuell), sensible (vernünftig, nicht sensibel), become (werden, nicht bekommen), critic (Kritiker, nicht Kritik), a gift (Geschenk), brave (mutig), serious (ernst, nicht seriös).
+h2	Text 1: A week without likes.
+p	Überfliege den Text zuerst in höchstens zwei Minuten und formuliere in einem Satz, worum es geht. Lies danach die Aufgaben.
+p	A week without likes. When the student council of Hillside School suggested an experiment last spring, nobody expected it to cause so much trouble. For seven days, forty-two volunteers from Year 10 and Year 11 agreed not to use any social media at all. They were allowed to make phone calls and to send ordinary text messages, but photos, videos, likes and comments were off limits. In the evening everybody wrote a few lines in a paper diary. The first two days were the hardest. "I kept picking up my phone without knowing why," wrote sixteen-year-old Amira. "It was in my hand before I had even thought about it." Several students reported that they felt nervous, and one boy admitted that he had hidden in the bathroom to check his messages. Five volunteers gave up before Wednesday. Then something changed. Those who had stayed in the experiment began to notice how much time they had. Some went to bed earlier, others started drawing again or helped to cook dinner. Amira phoned her grandmother, whom she had not spoken to for weeks, and they talked for more than an hour. However, not everything was positive. Two girls missed a birthday party because the invitation had only been posted online. "That really hurt," one of them said. "Nobody had meant to exclude us. They had simply forgotten that we existed." What did the students learn? Mr Doyle, the teacher who had supervised the project, warns against simple answers. "People like to say that social media is either wonderful or terrible," he says. "The diaries show something else. The students missed their friends, not the apps. What they did not miss was comparing themselves with other people." When the week was over, almost all of the volunteers went back online on the same day. But more than half of them had switched off their notifications, and most of them still have not turned them on again. The student council is already planning the next experiment. This time the teachers are supposed to take part as well. So far, only three of them have signed up.
+p	Zu den Texten.
+p	Alle Texte dieser Lektion sind für die App geschrieben. Schulen, Personen und Umfragen darin sind erfunden.
+h2	Text 2: How adverts work.
+p	Format: matching headings. Lies nur den ersten und letzten Satz jedes Absatzes, stelle eine Vermutung auf und prüfe sie dann.
+p	How adverts work. (1) A car drives along an empty road by the sea. The sun is going down, a child is laughing in the back seat, and gentle music is playing. You learn nothing about the price, the engine or the amount of petrol the car needs. That is no accident. The company is not selling you a machine. It is selling you freedom, family and summer, and it hopes that you will think of these things when you see its logo. (2) "Only today!", "Just three left!", "Offer ends at midnight!" Sentences like these are meant to stop you from thinking. If you believe that you might miss a chance, you decide faster and compare less. In many online shops the clock simply starts again on the following morning. (3) "Up to 80 per cent fewer spots!" sounds impressive. But fewer than what, and after how long? The two little words "up to" mean that the result may just as well be 5 per cent. Good readers ask who carried out the test and how many people took part. If the advert does not say, there is usually a reason. (4) Seventeen-year-old Leo talks to the camera from his untidy bedroom. He tells his followers about his exams, about his dog, and, by the way, about these fantastic headphones he has been using all week. Leo has been paid for this. In many countries he has to say so clearly, but the small word "ad" in the corner is easy to overlook. Because he seems to be a friend and not a salesman, his followers trust him more than any poster.
+p	target group: Zielgruppe.
+p	slogan: kurzer, einprägsamer Werbespruch.
+p	to persuade sb. to do sth.: jemanden überzeugen, etwas zu tun.
+p	to advertise sth., an advertisement, advert, ad: für etwas werben, die Werbeanzeige.
+p	eye-catcher: Blickfang.
+p	to appeal to sb.: jemanden ansprechen.
+p	misleading: irreführend.
+h2	Text 3: Don't share it yet.
+p	Format: gapped text. Vier Sätze fehlen. Achte darauf, worauf sich Wörter wie this, they, instead oder such vor und nach der Lücke beziehen.
+p	Don't share it yet. A photo of a shark swimming along a flooded motorway has been shared thousands of times. It turns up again after almost every big storm, and it is a fake. The people who share it are not stupid. (1) … Strong feelings such as fear, anger or surprise make us click before we think. So what can you do? First, look at the source. Who published the story, and does the website say who is responsible for it? (2) … Second, find out whether other media report the same thing. If a sensational story appears in only one place, be careful. Third, check the date. (3) … They are real, but they have nothing to do with what is happening today. Artificial intelligence has made the problem bigger. Until recently you could often recognise a fake picture by a hand with six fingers. (4) … That is why experts recommend looking less at the picture itself and more at where it comes from.
+p	Lücken im Text.
+p	Bei gapped texts entscheiden die Verweiswörter. Jedes this, they, such, it, there braucht im Satz davor etwas, worauf es sich bezieht.
+h2	Tabellen und Diagramme lesen.
+p	Der Lehrplan nennt auch diskontinuierliche Texte, also Tabellen, Diagramme und Grafiken. Lies hier zuerst Titel, Einheiten und Kleingedrucktes, dann erst die Zahlen.
+p	Where do you get your news? (survey among 200 students at one school, several answers possible).
+p	Eine Tabelle beschreiben.
+p	The table shows where students of different ages get their news. The older the students are, the less they rely on their families: the figure falls from 71 % to 39 %. In contrast, the share of those who use social media more than doubles. Printed newspapers play only a minor role in all age groups.
+p	Nützlich sind außerdem: to rise, increase (by …), to remain stable, twice as many as, about a third, compared with, the majority of.
+h2	Social media: Wortschatz und Argumente.
+p	Das Thema ist ein guter Schreibanlass. Sammle Argumente nach Bereichen, nicht einfach nach gut und schlecht.
+p	Vergleicht man die Medien miteinander, hat jedes Stärken: Newspapers prüfen Informationen durch eine Redaktion, sind aber langsamer. Blogs sind persönlich und direkt, aber niemand kontrolliert sie. Films wirken durch Bild, Ton und Schnitt auf Gefühle und können dadurch besonders überzeugen, auch wenn sie vereinfachen.
+p	to go viral: sich im Netz rasend schnell verbreiten.
+p	cyberbullying: Mobbing im Internet.
+p	to post, to share, to like, to follow: veröffentlichen, teilen, mit Gefällt mir markieren, folgen.
+p	source: Quelle.
+p	reliable: zuverlässig.
+p	biased: voreingenommen, einseitig.
+p	to have an impact on sb./sth.: Einfluss auf jemanden oder etwas haben.
+p	privacy settings: Einstellungen zur Privatsphäre.
+h2	Das Wichtigste.
+p	True, false mit Beleg.
+p	Der Beleg muss kurz und wörtlich sein und genau die Aussage bestätigen oder widerlegen. Vorsicht bei Wörtern wie all, only, never, most: Ein einziges davon kann eine sonst richtige Aussage falsch machen.
+p	Kritisch lesen.
+p	Frage bei jeder Quelle: Wer hat das veröffentlicht, mit welcher Absicht, wann, und berichten andere unabhängig dasselbe?
+p	Für die Prüfung hat sich diese Reihenfolge bewährt.
+li	Text skimmen, Thema in einem Satz.
+li	Alle Aufgaben lesen, Schlüsselwörter markieren.
+li	Stelle scannen, genau lesen, Zeile notieren.
+li	Leichte Aufgaben zuerst. Unsicheres markieren und am Ende noch einmal ansehen.
+li	Prüfen, ob die Antwort das verlangte Format hat: Zitat, Stichwort, ganzer Satz oder own words.

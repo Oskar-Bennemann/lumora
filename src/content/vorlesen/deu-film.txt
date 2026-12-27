@@ -1,0 +1,83 @@
+h2	Warum ein Film nie einfach nur zeigt.
+p	Sie öffnete die Tür. Vier Wörter. Wer das verfilmt, muss hundert Fragen beantworten: Sehen wir ihr Gesicht oder nur die Hand? Von vorn oder über ihre Schulter? Quietscht die Tür? Wie lange dauert es, bis wir erfahren, was dahinter ist? Jede Antwort verändert, was wir fühlen und vermuten.
+p	Diese Entscheidungen bilden die Filmsprache. Man bemerkt sie selten, weil gute Filme uns glauben lassen, wir sähen einfach zu. Die Filmanalyse macht sie sichtbar.
+p	Am Ende kannst du.
+li	Einstellungsgröße, Perspektive und Kamerabewegung bestimmen und deuten.
+li	Bild und Ton in ihrem Verhältnis beschreiben.
+li	den Aufbau einer Szene, ihre Zeit und ihren Raum untersuchen.
+li	eine Literaturverfilmung als Deutung ihrer Vorlage beurteilen.
+li	eine kurze Sequenz selbst planen.
+h2	Die Bausteine eines Films.
+p	Ein Film setzt sich aus immer größeren Einheiten zusammen.
+li	Einstellung: Aufnahme ohne Schnitt, die kleinste Einheit.
+li	Szene: Handlung an einem Ort und in zusammenhängender Zeit.
+li	Sequenz: mehrere Einstellungen oder Szenen, die inhaltlich zusammengehören.
+h3	Wie nah die Kamera ist.
+p	Die Einstellungsgröße gibt an, wie viel von einer Figur oder Umgebung zu sehen ist.
+p	Die Grenzen sind fließend, und in Büchern findest du leicht abweichende Einteilungen. Wichtig ist der Wechsel: Springt der Film von der Totalen zum Detail, sagt er uns: Sieh genau hier hin.
+h3	Von wo die Kamera schaut.
+li	Normalsicht auf Augenhöhe wirkt neutral.
+li	Untersicht (von unten, extrem: Froschperspektive) kann eine Figur mächtig oder bedrohlich erscheinen lassen.
+li	Aufsicht (von oben, extrem: Vogelperspektive) kann sie klein oder hilflos erscheinen lassen.
+p	Das sind Möglichkeiten und keine Gesetze. Von oben gefilmt kann ein Mensch auch friedlich wirken, etwa wenn er schlafend im Gras liegt.
+p	Bei der subjektiven Kamera sehen wir mit den Augen einer Figur. Das ist dem personalen Erzählen ähnlich. Ganz gleich ist es nicht: Der Film zeigt, was jemand sieht, aber nicht ohne Weiteres, was er denkt.
+h3	Ob sich die Kamera bewegt.
+p	Beim Schwenk dreht sie sich auf der Stelle, bei der Fahrt bewegt sie sich durch den Raum. Der Zoom verändert nur die Brennweite. Eine Handkamera wackelt und wirkt unmittelbar oder unruhig. Eine starre Kamera beobachtet und lässt den Figuren Zeit.
+p	Vom Mittel zur Wirkung.
+p	Kein filmisches Mittel hat eine feste Bedeutung. Beschreibe, was du siehst und hörst, und erkläre die Wirkung aus dem Zusammenhang der Szene.
+h2	Was wir hören.
+p	Das Verhältnis von Bild und Ton ist oft wichtiger als beides für sich.
+li	Parallel: Der Ton bestätigt das Bild, traurige Musik zum Abschied.
+li	Ergänzend: Der Ton fügt etwas hinzu, das man nicht sieht. Eine Sirene kommt näher, während am Tisch gelacht wird.
+li	Kontrapunktisch: Der Ton widerspricht dem Bild, fröhlicher Schlager zu einer Prügelei. Das irritiert und zwingt zum Nachdenken.
+p	Auch Stille ist ein Mittel. Fallen plötzlich alle Geräusche weg, achten wir auf jede Regung.
+h2	Wie Bilder verbunden werden: Montage, Zeit, Ort.
+p	Erst der Schnitt macht aus Aufnahmen eine Erzählung. Die gezielte Verbindung heißt Montage. Wenn auf ein ernstes Gesicht das Bild eines leeren Tellers folgt, sehen wir Hunger. Folgt ein Sarg, sehen wir Trauer. Das Gesicht ist dasselbe. Den Zusammenhang stellt der Zuschauer her.
+li	Schuss und Gegenschuss: abwechselnde Blicke auf zwei Gesprächspartner.
+li	Parallelmontage: zwei Handlungen im Wechsel, oft gleichzeitig, erzeugt Spannung.
+li	harter Schnitt: direkter Wechsel, Überblendung: weicher Übergang, oft Zeichen für vergehende Zeit.
+li	Schnitttempo: viele kurze Einstellungen wirken hektisch, lange ruhig oder quälend.
+p	Zeit: Wie in Erzählungen kann der Film raffen, dehnen und springen. Der Schnitt überspringt Jahre in einem Augenblick, die Zeitlupe dehnt eine Sekunde. Rückblenden werden oft durch Farbe oder Licht gekennzeichnet.
+p	Ort: Schauplatz, Licht, Farben und Requisiten bilden zusammen das Szenenbild. Ein enger Flur, kaltes Licht oder ein vollgestellter Tisch erzählen etwas über die Menschen darin.
+h2	Stoff, Dramaturgie und Figuren.
+p	Der Stoff ist das, was erzählt wird, die Dramaturgie bestimmt, in welcher Ordnung. Viele Spielfilme folgen drei Schritten: Eine Ausgangslage wird gestört, der Konflikt verschärft sich über Wendepunkte, am Ende wird er entschieden. Untersuche deshalb: Was will die Hauptfigur, was steht im Weg, und wann kippt die Lage?
+p	Dialoge im Film sind meist knapp. Entscheidend ist oft, was nicht gesagt wird. Vergleiche die Worte mit Gesicht und Körper.
+p	Stereotype sind feste Vorstellungen, die ein Film schnell abrufen kann: der zerstreute Professor mit wirrem Haar, das Gewitter bei der Entscheidung, die Brille für die Kluge. Solche Codes gelten in einer Kultur und zu einer Zeit. Sie sparen Erklärungen und können Vorurteile verfestigen. Frage: Nutzt der Film das Klischee, oder spielt er damit und unterläuft die Erwartung?
+h2	Vom Buch zum Film.
+p	Eine Literaturverfilmung überträgt einen Text in ein anderes Medium. Dabei gehen Dinge verloren, und andere kommen hinzu.
+h3	Werktreue oder freie Schöpfung.
+p	Ein Film kann einer Vorlage eng folgen, sie frei bearbeiten oder nur ein Motiv übernehmen. Werktreue ist dabei kein einfacher Maßstab. Ein Film kann jeden Satz übernehmen und den Sinn verfehlen. Ein anderer kann die Handlung in die Gegenwart verlegen und den Konflikt genau treffen. Beurteile daher nicht zuerst, ob etwas geändert wurde, sondern wozu.
+p	Das Buch war besser.
+p	Im Film fehlt die Szene mit dem Bruder, also ist er schlecht. Dass gekürzt wird, ist unvermeidlich. Zeige lieber, was die Kürzung bewirkt: Verschiebt sich dadurch die Schuld, der Konflikt, das Bild einer Figur?
+h3	Beispiel: Faust im Film.
+p	Zwei bekannte Verfilmungen zeigen, wie verschieden man vorgehen kann.
+li	Friedrich Wilhelm Murnau: Faust (1926) ist ein Stummfilm. Goethes Verse können darin nicht gesprochen werden. Licht, Schatten und Trickaufnahmen übernehmen das Erzählen. Der Film nutzt neben Goethe auch ältere Fassungen der Sage und nennt sich im Untertitel Eine deutsche Volkssage.
+li	Peter Gorski: Faust (1960) geht auf eine Hamburger Theaterinszenierung von Gustaf Gründgens zurück, der selbst den Mephisto spielt. Der Film behält den Verstext und die sichtbar künstliche Bühne bei. Die Kamera fügt Nahaufnahmen hinzu, die man im Theater nie sähe.
+p	Der eine Film ist frei gegenüber dem Wortlaut und sehr filmisch. Der andere ist dem Text treu und bleibt nahe am Theater. Treue und filmische Eigenständigkeit sind also zwei verschiedene Fragen. Zur Handlung hilft die Lektion Goethes Faust I.
+h2	Eine Szene untersuchen und planen.
+h3	Das Sequenzprotokoll.
+p	Um eine Filmszene genau zu untersuchen, siehst du sie mehrmals: erst ganz, dann ohne Ton, dann mit geschlossenen Augen, dann Einstellung für Einstellung. Deine Beobachtungen hältst du in einem Sequenzprotokoll fest. Dieselbe Tabelle eignet sich umgekehrt zum Planen eines eigenen Films. Mit Skizzen heißt sie Storyboard.
+p	Als Beispiel dient der Wendepunkt der Kurzgeschichte Zählerstand aus der Lektion Eine Interpretation schreiben: Ein alleinstehender Mann dreht nach einem Jahr zum ersten Mal wieder den Wasserhahn auf, während eine junge Ableserin unter der Spüle liegt.
+p	Warum so und nicht anders.
+p	Die Sequenz dauert 38 Sekunden und enthält kein einziges Wort. Der Mann ist zunächst von hinten zu sehen, weil auch die Erzählung nicht verrät, was in ihm vorgeht. Dass seine Entscheidung nur an der Hand gezeigt wird, übersetzt die Zurückhaltung des Textes in ein Bild. Der Ton arbeitet mit einem Wechsel: Solange nichts geschieht, brummt der Kühlschrank. Dann folgt Stille, damit das Husten der Leitung erschreckt. Auf Musik wird verzichtet, denn sie würde uns vorschreiben, gerührt zu sein. Erst in der letzten Einstellung sehen wir das Gesicht. Der Film gibt hier mehr preis als der Text. Das ist eine Entscheidung, über die man streiten kann.
+h3	Eine eigene Szene drehen.
+li	Kern bestimmen: Welcher Augenblick trägt die Bedeutung?
+li	Kürzen: Welche Informationen sind unverzichtbar, welche kann ein Bild ersetzen?
+li	Storyboard zeichnen, höchstens zehn Einstellungen.
+li	Drehen: Telefon quer halten, stabil abstützen, jede Einstellung länger laufen lassen als nötig. Auf Licht und Nebengeräusche achten.
+li	Schneiden: Zuerst grob ordnen, dann kürzen, zuletzt den Ton bearbeiten.
+li	Rechte beachten: Personen müssen mit der Aufnahme einverstanden sein. Musik brauchst du mit passender Lizenz oder machst sie selbst.
+h2	Das Wichtigste.
+p	Einstellung: Filmaufnahme ohne Schnitt.
+p	Einstellungsgröße: Ausschnitt, in dem eine Figur oder ein Ort gezeigt wird, von der Totalen bis zum Detail.
+p	Untersicht: Blick der Kamera von unten nach oben.
+p	Aufsicht: Blick der Kamera von oben nach unten.
+p	Off-Ton: Ton, dessen Quelle im Bild nicht zu sehen ist.
+p	Montage: sinnstiftende Verbindung von Einstellungen durch Schnitt.
+p	Parallelmontage: Wechsel zwischen zwei Handlungssträngen.
+p	Dramaturgie: Aufbau und Spannungsverlauf der Handlung.
+p	Stereotyp: feste, vereinfachte Vorstellung, die ein Film schnell abrufen kann.
+p	Storyboard: gezeichneter Plan der Einstellungen.
+p	Verfilmung beurteilen.
+p	Frage nicht zuerst, was fehlt, sondern welche Deutung der Vorlage der Film durch Auswahl, Kamera, Ton und Schnitt zeigt.
+h2	Aufgaben.

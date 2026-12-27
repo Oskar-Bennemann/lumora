@@ -1,0 +1,82 @@
+h2	Warum singt die Amsel?
+p	Am frühen Morgen singt ein Amselmännchen auf dem Dachfirst. Warum? Eine Antwort lautet: weil im Frühjahr die Tage länger werden und dadurch mehr Testosteron in seinem Blut ist. Eine andere: weil singende Männchen ihr Revier behaupten, Weibchen anlocken und deshalb mehr Nachkommen haben. Beide Antworten stimmen, aber sie beantworten verschiedene Fragen.
+p	Körperbau und Verhalten sind beide Ergebnis der Evolution. In dieser Lektion betrachtest du zuerst den Bau, dann das Verhalten und schließlich, warum Lernen selbst ein evolutionärer Vorteil sein kann.
+p	Am Ende kannst du.
+li	an Schnäbeln und Blüten erklären, wie Bau und Aufgabe zusammenhängen.
+li	die gegenseitige Anpassung von Insekten und Blüten beschreiben.
+li	proximate und ultimate Ursachen eines Verhaltens trennen.
+li	Strategien der Fortpflanzung und Brutpflege vergleichen.
+li	Prägung, Nachahmung, Tradition und Einsicht unterscheiden.
+h2	Schnäbel als Werkzeuge.
+p	Der Bau eines Organs passt zu seiner Aufgabe. Diese Struktur-Funktions-Beziehung sieht man bei Vogelschnäbeln besonders deutlich.
+p	Solche Spezialisierungen entstehen nicht, weil ein Vogel sich anstrengt. In einer Population unterscheiden sich die Schnäbel erblich ein wenig. Wer mit seiner Form mehr Nahrung gewinnt, zieht im Mittel mehr Junge auf. Die entsprechenden Allele werden häufiger.
+p	Angepasstheit und Anpassung.
+p	Angepasstheit ist der Zustand: Bau oder Verhalten passen zur Umwelt. Anpassung ist der Vorgang, der über viele Generationen durch Selektion dazu führt.
+p	Darwinfinken in der Dürre.
+p	Auf der Galápagosinsel Daphne Major wurden Darwinfinken über Jahrzehnte vermessen. In der Dürre von 1977 wurden kleine, weiche Samen knapp. Übrig blieben vor allem große, harte. Finken mit kräftigerem Schnabel konnten sie öffnen und überlebten häufiger. Ihre Jungen hatten im Durchschnitt ebenfalls größere Schnäbel, weil das Merkmal erblich ist.
+p	Nach einem sehr regenreichen Jahr mit vielen kleinen Samen waren später kleinere Schnäbel im Vorteil. Die Richtung der Selektion hängt also von der Umwelt ab.
+p	Spezialisierung hat einen Preis. Ein Spezialist nutzt seine Nahrung besser und hat weniger Konkurrenz. Verschwindet die Nahrung aber, kann er schlecht ausweichen. Ein Generalist wie die Krähe frisst fast alles und kommt mit Veränderungen besser zurecht.
+h2	Insekten und Blüten: gegenseitige Anpassung.
+p	Viele Blütenpflanzen brauchen Insekten, die Pollen von Blüte zu Blüte tragen. Das ist die Bestäubung. Die Insekten erhalten dafür Nektar oder Pollen als Nahrung. Beide haben einen Vorteil.
+p	Weil jeder Partner für den anderen ein Selektionsfaktor ist, verändern sich beide in Wechselwirkung. Das heißt Koevolution.
+p	Beim Wiesensalbei sieht man das Zusammenspiel im Einzelnen: Drückt eine Hummel mit dem Kopf gegen eine Platte im Blüteneingang, kippen die Staubblätter wie ein Hebel herunter und streifen Pollen auf ihren Rücken. In älteren Blüten ragt an genau dieser Stelle die Narbe herab und nimmt den Pollen auf.
+p	Darwins Vorhersage.
+p	Darwin untersuchte eine Orchidee aus Madagaskar, deren Nektar am Ende eines fast 30 Zentimeter langen Sporns liegt. Er sagte voraus, dass es einen Nachtfalter mit einem entsprechend langen Rüssel geben müsse. Ein solcher Schwärmer wurde 1903 beschrieben, etwa zwanzig Jahre nach Darwins Tod.
+p	Je besser eine Blüte zu wenigen Bestäubern passt, desto wahrscheinlicher gelangt der Pollen auf eine Blüte derselben Art. Zugleich entsteht Abhängigkeit: Sterben die Bestäuber aus, ist auch die Pflanze gefährdet.
+h2	Zwei Ebenen von Warum?
+p	Verhalten umfasst alle beobachtbaren Aktivitäten eines Tieres, zum Beispiel Bewegungen, Lautäußerungen und Körperhaltungen. Bei der Frage nach den Ursachen unterscheidet man.
+li	Proximate Ursachen (unmittelbar): Was löst das Verhalten jetzt aus, und welche Vorgänge im Körper steuern es? Dazu gehören Reize, Hormone, Nervensystem, Gene und Lernerfahrungen.
+li	Ultimate Ursachen (evolutionär): Welchen Vorteil brachte das Verhalten für Überleben und vor allem für die Fortpflanzung? Maßstab ist der Reproduktionserfolg.
+p	Tiere verhalten sich so, um ihre Art zu erhalten.
+p	Selektion wirkt vor allem darüber, wie viele Kopien der eigenen Allele ein Lebewesen in die nächste Generation bringt. Ein Verhalten breitet sich aus, wenn es den Fortpflanzungserfolg der Tiere erhöht, die es zeigen, oder den ihrer nahen Verwandten. Auch wissen Tiere nichts von diesem Vorteil. Damit und um zu sind hier leicht missverständlich.
+h2	Fortpflanzung bei Wirbeltieren: viele oder gut versorgte Junge.
+p	Energie und Zeit sind begrenzt. Wirbeltiere lösen das unterschiedlich, die Zahlen sind ungefähre Werte.
+p	Zwei Entwicklungen fallen auf.
+li	Unabhängigkeit vom Wasser: Kabeljau und Frosch laichen im Wasser. Kriechtiere und Vögel legen Eier mit Schale, in denen der Embryo in einer eigenen Flüssigkeit liegt. Bei den meisten Säugetieren entwickelt er sich geschützt im Mutterleib, mit gleichbleibender Temperatur und Versorgung. Voraussetzung ist die innere Befruchtung.
+li	Weniger Nachkommen, mehr Fürsorge: Bei Brutpflege überleben anteilig mehr Junge, dafür können nur wenige versorgt werden. Außerdem haben die Jungen Zeit, von ihren Eltern zu lernen.
+p	Keine Strategie ist grundsätzlich besser. Viele Nachkommen ohne Fürsorge sind günstig, wenn Verluste vor allem vom Zufall abhängen. Wenige gut versorgte sind günstig, wenn Schutz und Erfahrung das Überleben stark verbessern.
+p	Wie viele Froschkinder überleben?
+p	Ein Froschweibchen legt in seinem Leben insgesamt 6000 Eier. Bleibt die Population gleich groß, ersetzen im Mittel zwei Nachkommen, die sich selbst fortpflanzen, das Elternpaar.
+p	2 durch 6000 ungefähr 0,00033 gleich 0,033 %.
+p	Von 3000 Eiern erreicht also durchschnittlich nur eines dieses Ziel. Ein so hoher Verlust bedeutet starke Selektion.
+h2	Angeborenes und erlerntes Verhalten.
+p	Manche Verhaltensweisen gelingen ohne Übung. Ein menschliches Neugeborenes saugt, wenn etwas seine Lippen berührt. Solches genetisch bedingte Verhalten ist sofort verfügbar und verlässlich, aber wenig veränderbar. Das ist günstig, wenn die Situation immer gleich ist oder der erste Fehler tödlich wäre.
+p	Lernen verändert Verhalten durch Erfahrung. So kann ein Tier auf Neues reagieren. Dafür braucht es Zeit, Energie und ein leistungsfähiges Gehirn, und es macht zunächst Fehler. Die Fähigkeit zu lernen beruht auf Genen, der Inhalt auf Erfahrung. Fast jedes Verhalten enthält beides: Der Buchfink hat eine angeborene Neigung, artgemäß zu singen. Den vollständigen Gesang entwickelt er nur, wenn er ihn als Jungvogel hört.
+p	Entweder angeboren oder gelernt.
+p	Meist wirken Gene und Erfahrung zusammen. Die Frage lautet besser: Welcher Teil ist genetisch vorgegeben, und was wird durch Erfahrung geformt?
+h3	Vier Formen des Lernens.
+p	Prägung: Lernen in einer festgelegten, meist frühen sensiblen Phase. Das Ergebnis ist sehr dauerhaft. Junge Graugänse folgen nach dem Schlüpfen dem ersten sich bewegenden Gegenstand, der Laute gibt, normalerweise der Mutter. Konrad Lorenz zeigte, dass sie ebenso einem Menschen nachlaufen können.
+li	Proximat: Kurz nach dem Schlüpfen ist das Gehirn für diesen Lernvorgang besonders aufnahmebereit.
+li	Ultimat: Küken, die schnell und sicher der Mutter folgen, werden seltener gefressen.
+p	Nachahmung: Ein Tier übernimmt eine Handlung, die es bei einem anderen beobachtet. Das spart eigenes, möglicherweise gefährliches Ausprobieren.
+p	Tradition: Gelerntes Verhalten wird durch Nachahmung über Generationen in einer Gruppe weitergegeben. Auf der japanischen Insel Kōjima begann 1953 ein junges Makakenweibchen, sandige Süßkartoffeln im Wasser zu waschen. Andere übernahmen das, später auch ihre Jungen. Andere Gruppen derselben Art kannten das Verhalten nicht. Tradition ist nicht genetisch vererbt.
+p	Einsicht: Ein Tier löst ein neues Problem, indem es Zusammenhänge erfasst, ohne lange zu probieren. Wolfgang Köhler beobachtete um 1914, wie Schimpansen Kisten stapelten oder Stöcke zusammensteckten, um an Bananen zu gelangen. Typisch sind eine Pause und dann eine zielgerichtete Handlung.
+p	Vier Lernformen.
+p	Prägung: in einer sensiblen Phase, sehr dauerhaft. Nachahmung: Übernehmen einer beobachteten Handlung. Tradition: Weitergabe von Gelerntem über Generationen. Einsicht: Lösen eines neuen Problems durch Erfassen von Zusammenhängen.
+h3	Lernfähigkeit und Umweltunabhängigkeit.
+p	Genetische Anpassung braucht viele Generationen. Durch Lernen kann ein Tier sein Verhalten noch im selben Leben ändern, durch Tradition eine ganze Gruppe in wenigen Jahren. Lernfähige Tiere sind deshalb weniger an eine bestimmte Umwelt gebunden. Besonders weit geht das beim Menschen, dessen kulturelle Entwicklung viel schneller verläuft als die biologische.
+h2	Eine Verhaltensbeobachtung auswerten.
+li	Beschreiben: Was tut das Tier? Ohne Deutung und ohne menschliche Gefühle zu unterstellen.
+li	Proximat erklären: Welche Reize, inneren Zustände oder Lernerfahrungen lösen es aus?
+li	Ultimat erklären: Wie könnte es den Reproduktionserfolg erhöht haben?
+li	Prüfen: Mit welchem Versuch ließe sich die Erklärung testen?
+p	Möwen entfernen Eierschalen.
+p	Beschreibung: Lachmöwen tragen kurz nach dem Schlüpfen der Küken die leeren Eierschalen vom Nest weg.
+p	Proximat: Der Anblick der hellen, gezackten Schale im Nest löst das Wegtragen aus.
+p	Ultimat: Die weiße Innenseite fällt auf. Nester ohne Schalen werden von Krähen seltener entdeckt, mehr Küken überleben.
+p	Prüfung: Der Verhaltensforscher Nikolaas Tinbergen legte getarnte Eier mit und ohne Schalen daneben aus. Eier neben Schalen wurden häufiger gefressen. Das stützt die ultimate Erklärung.
+h2	Das Wichtigste.
+p	Struktur-Funktions-Beziehung: Zusammenhang zwischen dem Bau eines Organs und seiner Aufgabe.
+p	Spezialisierung: enge Ausrichtung auf eine bestimmte Nahrung oder Lebensweise.
+p	Koevolution: wechselseitige Anpassung zweier Arten.
+p	Proximate Ursache: unmittelbarer Auslöser und Mechanismus eines Verhaltens.
+p	Ultimate Ursache: Vorteil eines Verhaltens für den Reproduktionserfolg in der Evolution.
+p	Reproduktionserfolg: Zahl der Nachkommen, die selbst zur Fortpflanzung kommen.
+p	Brutpflege: Verhalten der Eltern, das Junge schützt und versorgt.
+p	Prägung: sehr dauerhaftes Lernen in einer sensiblen Phase.
+p	Nachahmung: Übernehmen einer bei anderen beobachteten Handlung.
+p	Tradition: nicht genetische Weitergabe von erlerntem Verhalten über Generationen.
+p	Einsicht: Lösung eines neuen Problems durch Erfassen von Zusammenhängen.
+p	Zwei Warum-Fragen.
+p	Proximat: Wie kommt das Verhalten zustande? Ultimat: Warum hat es sich in der Evolution durchgesetzt? Eine vollständige Erklärung nennt beides.
+h2	Aufgaben.

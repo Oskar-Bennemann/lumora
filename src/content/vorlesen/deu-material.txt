@@ -1,0 +1,80 @@
+h2	Schreiben, wie man es außerhalb der Schule tut.
+p	Wer einen Artikel, eine Rede oder einen Bericht verfasst, beginnt selten mit einem leeren Blatt. Auf dem Tisch liegen eine Statistik, ein Interview, zwei Zeitungsartikel. Daraus soll ein Text werden, der einem bestimmten Zweck dient. Genau das übt das materialgestützte Schreiben.
+p	Anders als bei der Erörterung steht kein einzelner Text im Mittelpunkt. Du brauchst die Materialien nicht der Reihe nach zu besprechen. Sie sind dein Vorrat, der Text gehört dir.
+p	Am Ende kannst du.
+li	Schreibziel, Adressat und Situation bestimmen.
+li	Material auswerten und kritisch prüfen.
+li	einen Schreibplan nach eigenen Gesichtspunkten aufstellen.
+li	informierend und argumentierend schreiben und Quellen richtig angeben.
+li	deinen Text nach Kriterien überarbeiten.
+h2	Informieren oder argumentieren.
+p	Der Kern.
+p	Beim materialgestützten Schreiben entsteht ein eigenständiger Text mit eigener Gliederung. Die Materialien liefern Informationen und Argumente, sie geben nicht den Aufbau vor.
+h2	Eine Aufgabe von Anfang bis Ende.
+p	Die fiktive Kleinstadt Altenried diskutiert, ob sie ihre Straßenbeleuchtung nachts teilweise abschalten soll. Das Thema betrifft Energie, Natur, Geld und Sicherheit.
+p	Aufgabe: Eure Schülerzeitung bringt ein Heft zum Thema Licht. Verfasse dafür einen Kommentar zu der Frage, ob Altenried die Straßenlaternen nachts abschalten soll. Nutze die Materialien M1 bis M4 und eigenes Wissen. Umfang: etwa 400 Wörter.
+p	Alle Materialien, Zahlen und Personen sind für diese Übung erfunden.
+p	M1: Aus der Mitteilung der Stadtverwaltung. Die Stadt betreibt 1200 Straßenleuchten. Jede hat im Durchschnitt eine Leistung von 40 Watt. Geprüft wird, alle Leuchten in Wohnstraßen und auf Hauptstraßen von 0 Uhr 30 bis 5 Uhr abzuschalten. Dadurch würden im Jahr rund 78 800 Kilowattstunden Strom eingespart. Bei einem Preis von 30 Cent je Kilowattstunde entspricht das knapp 24 000 Euro. Die nötigen Schaltgeräte kosten einmalig 36 000 Euro.
+p	M2: Interview mit einer Biologin im Stadtanzeiger. Künstliches Licht verändert die Nacht für viele Lebewesen. Nachtfalter kreisen um Lampen, statt Nahrung zu suchen oder Blüten zu bestäuben. Manche Fledermausarten meiden helle Bereiche und verlieren dadurch Wege zu ihren Jagdgebieten. Es kommt aber nicht nur auf die Dauer an. Wer Licht nach unten richtet, dimmt und warme Farbtöne verwendet, erreicht schon viel. Ganz ohne Beleuchtung kommen wir in der Stadt nicht aus.
+p	M3: Leserbrief einer Pflegekraft. Mein Dienst beginnt um 5 Uhr 30. Um 4 Uhr 45 gehe ich zur Haltestelle, zwölf Minuten zu Fuß, die Hälfte davon an der Kleingartenanlage entlang. Wer im Rathaus über Licht entscheidet, geht um diese Zeit nicht zu Fuß. Ich bin für das Sparen. Aber bitte nicht zuerst bei denen, die früh raus müssen, damit in dieser Stadt um sieben das Frühstück auf dem Nachttisch steht.
+p	M4: Umfrage der Klasse 10a unter 200 Einwohnern. Frage: Wie stehen Sie zur Abschaltung der Straßenleuchten zwischen 0 Uhr 30 und 5 Uhr? Vollständige Abschaltung: 46 Personen Abschaltung nur in reinen Wohnstraßen: 58 Personen Dimmen statt Abschalten: 64 Personen Alles lassen, wie es ist: 32 Personen Befragt wurden Passanten am Samstagvormittag auf dem Marktplatz.
+h2	Schritt 1: Schreibziel klären.
+p	Bevor du liest, beantwortest du vier Fragen. Sie entscheiden, was du später brauchst.
+p	Adressat und Situation bestimmen auch den Stil. Derselbe Inhalt klingt in einer Rede vor dem Stadtrat förmlicher und beginnt mit einer Anrede.
+h2	Schritt 2: Material auswerten und prüfen.
+p	Lege eine Tabelle nach Gesichtspunkten an, nicht nach Materialien. So merkst du sofort, was sich ergänzt und was sich widerspricht.
+h3	Kritisch lesen.
+p	Material ist nicht automatisch richtig oder vollständig. Prüfe vier Dinge.
+li	Wer spricht, und mit welchem Interesse? Die Pflegekraft ist selbst betroffen. Das macht ihre Erfahrung wertvoll, aber nicht zu einer Aussage über alle.
+li	Stimmt die Rechnung? 1200 Leuchten mal 40 Watt sind 48 Kilowatt. Mal 4,5 Stunden mal 365 Tage ergibt das 78 840 Kilowattstunden. Mal 0,30 Euro sind es 23 652 Euro. Die Angabe passt.
+li	Wie wurde gefragt? Am Samstagvormittag auf dem Markt trifft man kaum Menschen, die gerade von der Nachtschicht schlafen. Die Umfrage ist nicht repräsentativ.
+li	Was fehlt? Kein Material sagt etwas über Unfälle oder Straftaten. Darüber darfst du nichts behaupten, als wüsstest du es. Du kannst die Lücke aber benennen.
+p	Zahlen ohne Deutung.
+p	46 Personen sind für die vollständige Abschaltung. Ohne Bezug sagt das wenig. Besser: Nicht einmal jeder Vierte ist für die vollständige Abschaltung, nämlich 46 von 200. Rechnung: 46 zu 200 gleich 0,23, also 23 Prozent.
+h2	Schritt 3: Schreibplan.
+p	Ein Schreibplan hält fest, was in welchem Absatz steht und wozu der Absatz dient. Erst kommt die Position, dann die Auswahl.
+p	These: Altenried soll nachts Licht sparen, aber durch Dimmen und gezieltes Abschalten und nicht durch einen Schalter für alle.
+li	Einstieg: nächtliche Szene, führt zur Frage.
+li	Warum sparen: Natur (M2), Energie und Geld (M1).
+li	Warum nicht alles aus: Weg zur Frühschicht (M3).
+li	Lösung: Wohnstraßen dunkel, Wege zu Haltestellen gedimmt, bezogen auf die Umfrage (M4).
+li	Einwand: Das bringe weniger Geld. Antwort darauf.
+li	Schluss: Zuspitzung, Rückbezug auf den Anfang.
+p	M4 kommt spät, weil die Mehrheit kein Beweis dafür ist, dass etwas richtig ist. Die Umfrage zeigt nur, dass ein Kompromiss Zustimmung finden könnte.
+h2	Schritt 4: Schreiben und Quellen nennen.
+p	In einem Zeitungstext stören Klammern wie (M2). Quellen werden dort in den Satz eingebaut: Wie eine Biologin im Stadtanzeiger erklärt, … oder Nach Angaben der Stadtverwaltung … In einer Übung oder Klassenarbeit kann die Lehrkraft zusätzlich die Materialnummer verlangen. Lies die Aufgabe.
+p	Kommentar: Kein Schalter für alle.
+p	Viertel vor fünf. Eine Frau geht an den Kleingärten entlang zur Haltestelle. Sie arbeitet in der Pflege, und wenn wir aufstehen, hat sie bereits das erste Frühstück verteilt. Geht es nach einem Plan der Stadt, könnte sie diesen Weg bald im Dunkeln gehen. Zwischen halb eins und fünf sollen in Altenried die Straßenlaternen ausgehen.
+p	Die Idee dahinter ist nicht dumm. Licht, das niemand braucht, ist verschwendet, und es richtet Schaden an. Nachtfalter kreisen um die Lampen, statt Blüten zu bestäuben, erklärt eine Biologin im Stadtanzeiger, und manche Fledermäuse verlieren ihre Wege zu den Jagdgebieten. Dazu kommt der Strom. Rund 78 800 Kilowattstunden ließen sich nach Angaben der Stadt im Jahr sparen, das sind knapp 24 000 Euro. Schon im zweiten Jahr hätte sich die neue Schalttechnik bezahlt gemacht.
+p	Trotzdem halte ich den Plan in dieser Form für falsch. Er behandelt eine Sackgasse, in der nachts drei Autos parken, genauso wie den einzigen Fußweg zum Bus. Getroffen werden dabei ausgerechnet diejenigen, die arbeiten, während die anderen schlafen. Ich bin für das Sparen, schreibt die Pflegekraft in einem Leserbrief. Nur eben nicht zuerst auf ihre Kosten. Ich finde, da hat sie recht.
+p	Dabei muss man sich gar nicht zwischen Festbeleuchtung und Finsternis entscheiden. In reinen Wohnstraßen kann das Licht nach Mitternacht ausgehen. An Haltestellen und auf den Wegen dorthin genügt es, die Lampen zu dimmen und so auszurichten, dass sie den Boden beleuchten und nicht den Himmel. Auch die Biologin sagt, dass man damit schon viel erreiche. Und mehrheitsfähig wäre es wohl ebenfalls: In einer Umfrage der 10a wollten von 200 Befragten nur 32, dass alles bleibt, wie es ist. Die meisten wünschten sich entweder das Dimmen oder die Abschaltung in Wohnstraßen. Repräsentativ ist das nicht, denn gefragt wurde am Samstagvormittag auf dem Markt. Wer von der Nachtschicht kam, lag da vermutlich im Bett.
+p	Natürlich spart die Stadt auf diese Weise weniger. Das kann man ihr vorrechnen, und man sollte es sogar tun, damit niemand nachher enttäuscht ist. Aber eine Einsparung, die einige wenige mit Angst bezahlen, ist keine. Sie steht nur nicht auf der Stromrechnung.
+p	Altenried soll also dunkler werden, und zwar mit Verstand. Die Falter brauchen die Nacht. Die Frau an der Haltestelle braucht einen Weg, auf dem sie sieht, wohin sie tritt. Eine Stadt, die beides hinbekommt, hat mehr verstanden als eine, die nur den Schalter findet.
+p	Achte darauf, wie der Text mit dem Material umgeht.
+li	Er beginnt mit M3 und nicht mit M1, weil eine Person mehr Aufmerksamkeit weckt als eine Zahl.
+li	Er verknüpft: M2 begründet das Sparen und liefert später noch die Lösung.
+li	Er rechnet weiter: 36 000 Euro geteilt durch 23 652 Euro im Jahr sind gut 1,5 Jahre. Daher schon im zweiten Jahr. Das steht in keinem Material.
+li	Er nennt die Schwäche der Umfrage, statt sie zu verschweigen.
+p	Zum Vergleich: Absatz aus einem informierenden Text.
+p	Die Stadt Altenried prüft, ihre 1200 Straßenleuchten zwischen 0 Uhr 30 und 5 Uhr abzuschalten. Nach eigenen Angaben würde sie dadurch jährlich rund 78 800 Kilowattstunden Strom und knapp 24 000 Euro einsparen. Dem stehen einmalige Kosten von 36 000 Euro für Schaltgeräte gegenüber. Aus Sicht einer Biologin käme die Abschaltung vor allem nachtaktiven Tieren zugute, ähnliche Wirkungen ließen sich teilweise auch durch Dimmen erreichen. Kritik kommt von Beschäftigten im Frühdienst, die auf beleuchtete Wege angewiesen sind.
+p	Hier fehlt jede Wertung. Auch die Kritik wird berichtet und nicht geteilt.
+h2	Fremdes Eigentum: Urheberrecht und Quellen.
+p	Texte, Bilder und Grafiken gehören denen, die sie geschaffen haben. Das regelt das Urheberrecht. Es schützt das Werk, also etwa die Formulierung. Reine Fakten kann jeder verwenden. Für deine Texte heißt das.
+li	Wörtliches steht in Anführungszeichen und bekommt eine Quelle.
+li	Übernommene Gedanken gibst du in eigenen Worten wieder und nennst trotzdem, von wem sie stammen.
+li	Ein paar Wörter austauschen genügt nicht. Wer Satzbau und Gedankengang übernimmt und die Quelle verschweigt, gibt fremde Leistung als eigene aus. Das ist ein Plagiat.
+li	Bilder aus dem Netz darfst du nicht einfach veröffentlichen, auch nicht in der Schülerzeitung. Du brauchst eine Erlaubnis oder eine passende freie Lizenz, deren Bedingungen du einhältst.
+p	Recherchierst du selbst, notiere sofort Verfasser, Titel, Ort der Veröffentlichung, Datum und bei Internetquellen Adresse und Abrufdatum. Frage dich bei jeder Quelle: Wer steht dahinter? Wie aktuell ist sie? Bestätigt eine unabhängige zweite Quelle die Angabe?
+h2	Schritt 5: Nach Kriterien überarbeiten.
+p	Lies den Entwurf in drei Runden oder tausche ihn mit jemandem.
+p	Eine gute Gegenprobe zur Geschlossenheit: Wer die Materialien nie gesehen hat, darf nirgends stolpern. Ein Satz wie Die Frau aus M3 hat recht fällt dabei sofort auf.
+h2	Das Wichtigste.
+p	Materialgestütztes Schreiben: Verfassen eines eigenständigen Textes auf der Grundlage mehrerer Materialien.
+p	Adressat: Person oder Gruppe, für die ein Text geschrieben ist.
+p	Schreibplan: geordnete Übersicht der Absätze mit ihrer Funktion.
+p	Repräsentativ: so ausgewählt, dass die Befragten die Gesamtheit angemessen abbilden.
+p	Urheberrecht: Recht der Schöpfer an ihren Werken.
+p	Plagiat: Übernahme fremder Leistung ohne Kennzeichnung.
+p	Arbeitsweg.
+p	Schreibziel klären, Material nach Gesichtspunkten auswerten und prüfen, Position und Schreibplan festlegen, schreiben, nach Inhalt, Funktion und Stil überarbeiten.
+h2	Aufgaben.

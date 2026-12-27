@@ -1,0 +1,75 @@
+h2	Wenn ein Satz keine Tatsache nennt.
+p	Gaudeamus igitur singen Studierende seit Jahrhunderten: Lasst uns also fröhlich sein. Der Satz stellt nicht fest, dass alle fröhlich sind. Er fordert dazu auf. Den Unterschied macht ein einziger Buchstabe: gaudemus heißt wir freuen uns, gaudeamus freuen wir uns!
+p	Der Indikativ stellt etwas als Tatsache hin. Der Konjunktiv im Hauptsatz zeigt, dass der Sprecher etwas will, wünscht, für möglich hält oder als unwirklich ansieht. In Reden und Gedichten, also bei Cicero und Catull, kommt das ständig vor.
+p	Am Ende kannst du.
+li	die Konjunktivformen aller Tempora sicher bilden.
+li	sieben Funktionen des Konjunktivs im Hauptsatz erkennen und übersetzen.
+li	an Verneinung und Tempus ablesen, welche Funktion vorliegt.
+li	weitere Bedeutungen von Genitiv, Akkusativ und Ablativ benennen und wiedergeben.
+h2	Die Formen auf einen Blick.
+p	Drei der vier Konjunktive lassen sich mit einer einfachen Regel bilden.
+p	Unregelmäßig im Präsens sind sim, sis, sit, possim, velim, nolim und malim.
+p	Futur mit Konjunktiv verwechselt.
+p	leget ist Futur (er wird lesen), legat Konjunktiv Präsens. Bei laudet ist es umgekehrt: Das e gehört dort zum Konjunktiv, das Futur heißt laudabit. Du musst also die Konjugation kennen, bevor du die Form deutest.
+h2	Der Sprecher will etwas: Wunsch und Aufforderung.
+p	In dieser Gruppe wird mit ne verneint, denn der Sprecher will, dass etwas nicht geschieht.
+h3	Optativ: der Wunsch.
+p	Oft steht utinam (hoffentlich, wenn doch). Das Tempus zeigt, ob der Wunsch erfüllbar ist.
+p	Warum gerade diese Zeiten? Imperfekt und Plusquamperfekt rücken etwas von der Wirklichkeit weg. Das Deutsche macht es genauso: wäre kommt von war.
+h3	Hortativ, Iussiv, Prohibitiv: die Aufforderung.
+p	Die Namen unterscheiden sich nach der Person, an die sich die Aufforderung richtet.
+li	Hortativ (hortari, auffordern): 1. Person Plural, Konjunktiv Präsens. Eamus! Lasst uns gehen! Ne desperemus! Lasst uns nicht verzweifeln!
+li	Iussiv (iubere, befehlen): meist 3. Person, Konjunktiv Präsens. Taceat! Er soll schweigen! Bekannt ist der Rechtsgrundsatz Audiatur et altera pars: Auch die andere Seite soll gehört werden.
+li	Prohibitiv (prohibere, verhindern): verneinter Befehl an die 2. Person, ne mit Konjunktiv Perfekt. Ne hoc feceris! Tu das nicht!
+p	Der Prohibitiv sieht nach Vergangenheit aus, meint aber die Zukunft. Gleichbedeutend ist noli mit Infinitiv: Noli hoc facere!
+p	Der Konjunktiv des Wollens.
+p	Optativ (Wunsch), Hortativ (wir), Iussiv (er, sie) und Prohibitiv (verneinter Befehl an dich oder euch) drücken aus, was der Sprecher will. Verneint wird mit ne.
+h2	Der Sprecher denkt nach: Möglichkeit, Unwirklichkeit, Überlegung.
+p	In dieser Gruppe wird mit non verneint, denn es geht um eine Aussage oder Frage, nicht um einen Willen.
+p	Potentialis: Der Sprecher hält etwas für möglich. Für die Gegenwart stehen Konjunktiv Präsens oder Perfekt, und zwar ohne Bedeutungsunterschied. Dicat aliquis oder dixerit aliquis: Es könnte jemand sagen. Gut passen könnte, dürfte, wohl. Für die Vergangenheit steht der Konjunktiv Imperfekt, vor allem in festen Wendungen: crederes, man hätte glauben können.
+p	Irrealis: Der Sprecher weiß, dass etwas nicht zutrifft.
+li	Gegenwart, Konjunktiv Imperfekt: Sine amicis vita tristis esset. Ohne Freunde wäre das Leben traurig.
+li	Vergangenheit, Konjunktiv Plusquamperfekt: Sine te hoc non fecissem. Ohne dich hätte ich das nicht getan.
+p	Deliberativ (deliberare, überlegen): eine zweifelnde Frage, meist an sich selbst. Quid faciam? Was soll ich tun? Quid facerem? Was hätte ich tun sollen? Hier steht die 1. Person, und der Satz ist eine Frage.
+p	Der Konjunktiv des Denkens.
+p	Potentialis (möglich: könnte), Irrealis (unwirklich: wäre, hätte) und Deliberativ (überlegende Frage: soll ich?) werden mit non verneint. Imperfekt steht für Irreales der Gegenwart, Plusquamperfekt für Irreales der Vergangenheit.
+h2	In vier Schritten zur richtigen Funktion.
+p	Manche Formen erlauben mehrere Deutungen. veniat kann er soll kommen oder er möge kommen oder er könnte kommen heißen. Geh deshalb so vor.
+li	Ist es eine Frage in der 1. Person? Dann wahrscheinlich Deliberativ.
+li	Gibt es ein Signalwort? utinam zeigt den Optativ, ne die Gruppe des Wollens, aliquis oder forsitan (vielleicht) den Potentialis.
+li	Welches Tempus? Imperfekt oder Plusquamperfekt ohne utinam deuten auf den Irrealis. ne mit Perfekt in der 2. Person ist der Prohibitiv.
+li	Welche Person? Konjunktiv Präsens mit wir ist meist Hortativ, mit er, sie meist Iussiv.
+p	Zum Schluss entscheidet immer der Zusammenhang.
+p	Catull redet sich und Lesbia zu.
+p	Catull beginnt sein fünftes Gedicht mit Vivamus, mea Lesbia, atque amemus. Beide Verben stehen im Konjunktiv Präsens, 1. Person Plural, es gibt keine Frage. Also Hortativ: Lass uns leben, meine Lesbia, und lieben!
+p	Weiter unten steht im selben Gedicht ne sciamus. Dort leitet ne allerdings einen Nebensatz ein (Finalsatz: damit wir es nicht wissen). Prüfe also immer zuerst, ob du im Hauptsatz bist. Das ganze Gedicht findest du in der Lektion Catull.
+h2	Was Genitiv und Akkusativ noch können.
+h3	Genitiv.
+li	Genitivus explicativus (Genitiv der Erklärung): Er sagt, worin der allgemeine Begriff besteht. virtus iustitiae: die Tugend der Gerechtigkeit, also die Tugend, die in Gerechtigkeit besteht.
+li	Genitivus pretii (Genitiv des Wertes): bei Verben des Schätzens. Amicitiam magni aestimo. Ich schätze die Freundschaft hoch. Üblich sind magni, pluris, plurimi, parvi, minoris, minimi, nihili. Catull sagt über das Gerede alter Männer, man solle es unius assis schätzen: nicht mehr als einen Pfennig wert (as: kleine Münze).
+h3	Akkusativ.
+li	Akkusativ des Ausrufs: O me miserum! Ich Unglücklicher! Auch O tempora, o mores! aus Ciceros erster Rede gegen Catilina gehört hierher: Was für Zeiten, was für Sitten!
+li	Accusativus Graecus (Akkusativ der Beziehung): Er nennt den Körperteil oder Bereich, für den eine Aussage gilt. Dichter haben ihn aus dem Griechischen übernommen. Vergil beschreibt Aeneas als os umerosque deo similis: an Gesicht und Schultern einem Gott ähnlich.
+p	Genitiv statt Akkusativ gesucht.
+p	Bei os umerosque deo similis suchen viele ein Verb, von dem der Akkusativ abhängt. Es gibt keines. Der Akkusativ der Beziehung beantwortet die Frage in welcher Hinsicht? und hängt am Adjektiv oder Partizip.
+h2	Vier weitere Ablative.
+p	Der Ablativ hat viele Aufgaben, weil in ihm mehrere ältere Kasus zusammengefallen sind. Die passende Bedeutung erkennst du an der Frage, die er beantwortet.
+p	Der Ablativ des Maßes steht beim Komparativ und bei Zeitangaben mit ante und post: paulo post kurz danach (um weniges später), tribus annis ante drei Jahre vorher.
+p	Genitiv und Ablativ teilen sich das Feld Wert: Beim Schätzen steht der Genitiv (magni aestimare), beim Kaufen und Verkaufen nennt der Ablativ den Preis (magno emere, teuer kaufen).
+p	Kasus und Frage.
+p	Genitivus pretii: Wie hoch schätzt man etwas? Ablativus pretii: Für wie viel kauft man etwas? Ablativus mensurae: Um wie viel mehr oder später? Ablativus respectus und Accusativus Graecus: In welcher Hinsicht?
+p	Pronominaladjektive.
+p	unus, solus, totus, ullus, uter, alter, neuter, nullus und alius bilden Genitiv und Dativ Singular wie Pronomina: Genitiv -ius, Dativ -i. Also unius assis (eines einzigen Asses) und toti urbi (der ganzen Stadt). toti ist hier Dativ Singular und nicht Nominativ Plural.
+h2	Das Wichtigste.
+p	Optativ: Wunsch; oft mit utinam; Präsens erfüllbar, Imperfekt und Plusquamperfekt unerfüllbar.
+p	Hortativ: Aufforderung an uns: Eamus! Lasst uns gehen!
+p	Iussiv: Aufforderung an Dritte: Taceat! Er soll schweigen!
+p	Prohibitiv: verneinter Befehl, ne mit Konjunktiv Perfekt: Ne feceris! Tu es nicht!
+p	Potentialis: Möglichkeit: Dixerit aliquis. Es könnte jemand sagen.
+p	Irrealis: Nichtwirklichkeit: Imperfekt für die Gegenwart, Plusquamperfekt für die Vergangenheit.
+p	Deliberativ: überlegende Frage: Quid faciam? Was soll ich tun?
+p	Genitivus explicativus: Genitiv, der einen allgemeinen Begriff inhaltlich erklärt.
+p	Genitivus pretii: Genitiv des Wertes bei Verben des Schätzens.
+p	Accusativus Graecus: Akkusativ der Beziehung: in welcher Hinsicht?
+p	Ablativus mensurae: Ablativ des Maßes: um wie viel?
+h2	Aufgaben.

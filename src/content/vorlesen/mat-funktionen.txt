@@ -1,0 +1,71 @@
+h2	Sieben Bekannte statt hundert Einzelfälle.
+p	Fast jede Funktion der Schulmathematik lässt sich auf wenige Grundfunktionen zurückführen. Wer deren Graphen und Eigenschaften im Kopf hat, erkennt Verschiebungen und Streckungen sofort, findet Rechenfehler am Bildschirm und wählt zu einer Sachsituation das richtige Modell.
+p	Am Ende kannst du.
+li	die Graphen von x, x Quadrat, Wurzel aus x, 1 durch x, natürlicher Logarithmus x, e hoch x und Sinus x ohne Hilfsmittel skizzieren und ihre Eigenschaften nennen.
+li	Funktionen in Klassen einordnen.
+li	Definitionsbereiche von verknüpften und verketteten Funktionen bestimmen.
+li	einen Kreis mit einer Parameterdarstellung beschreiben.
+p	BLF 2027.
+p	Der Lernbereich 4 Funktionale Zusammenhänge ist von der BLF Mathematik im Schuljahr 2026 27 ausgenommen. Die meisten der sieben Funktionen kennst du aber schon aus Klasse 8 und 9 oder aus Lernbereich 1. Dieser Stoff kann vorkommen, siehe Grundwissen Funktionen.
+h2	Welche Fragen man an eine Funktion stellt.
+p	Eine Funktion ordnet jedem x aus dem Definitionsbereich genau ein y zu. Um sie zu beschreiben, geht man immer dieselbe Liste durch.
+p	Definitionsbereich: alle Zahlen, die man für x einsetzen darf.
+p	Wertebereich: alle Zahlen, die als Funktionswert vorkommen.
+p	Nullstelle: Stelle x mit f(x) gleich 0.
+p	Symmetrie zur y-Achse: f(minus x) gleich f(x) für alle x aus dem Definitionsbereich.
+p	Symmetrie zum Ursprung: f(minus x) gleich minus f(x) für alle x aus dem Definitionsbereich.
+p	Streng monoton wachsend: aus größerem x folgt immer ein größerer Funktionswert.
+p	Lokales Extremum: Wert, der in einer Umgebung der Stelle der größte oder kleinste ist.
+p	Asymptote: Gerade, der sich der Graph beliebig nähert.
+p	Drei Regeln begrenzen den Definitionsbereich in fast allen Schulaufgaben: Man darf nicht durch null teilen, unter einer Quadratwurzel darf nichts Negatives stehen, und das Argument eines Logarithmus muss positiv sein.
+h2	Steckbriefe der Grundfunktionen.
+p	Auswendiglernen allein trägt nicht weit. Diese Beziehungen helfen beim Merken.
+li	Wurzel aus x ist die Umkehrung von x Quadrat für x größer gleich 0, natürlicher Logarithmus x die Umkehrung von e hoch x. Die Graphen sind jeweils an der Geraden y gleich x gespiegelt. Definitionsbereich und Wertebereich tauschen die Rollen. Mehr dazu in Umkehrfunktion und Logarithmus.
+li	Bei 1 durch x gehört zu einem großen x ein kleiner Wert und umgekehrt, weil das Produkt x mal y immer 1 ist.
+li	e hoch x ist eine Potenz mit positiver Basis und deshalb nie null oder negativ.
+p	1 durch x fällt überall?
+p	1 durch x ist auf jedem Ast fallend, aber nicht auf dem ganzen Definitionsbereich. Von x gleich minus 1 zu x gleich 1 steigt der Wert von minus 1 auf 1. Über die Polstelle hinweg darf man keine Monotonie behaupten.
+p	Übe jetzt mit dem Modell: Skizziere eine Grundfunktion auf Papier, wähle sie dann aus und vergleiche. Verändere danach c und g und sage den neuen Wertebereich voraus, bevor du hinschaust. Das Modell verwendet bei Exponential die Basis 2 statt e. Der Verlauf ist ähnlich, nur flacher. Zusätzlich ist x hoch drei dabei.
+p	Zur Erinnerung: In c mal f(x) und f(x) plus c wirkt der Parameter auf die y-Werte, in f(x plus c) und f(c mal x) auf die x-Werte. Deshalb verändern die ersten beiden den Wertebereich und die letzten beiden den Definitionsbereich, sofern er eingeschränkt ist. Bei Wurzel aus x minus 3 Ende der Wurzel beginnt der Graph zum Beispiel erst bei x gleich 3.
+h2	Ordnung in die Funktionen bringen.
+p	Man sortiert Funktionen danach, welche Rechenoperationen in ihrem Term mit x ausgeführt werden.
+p	Die ersten beiden Klassen fasst man als rationale Funktionen zusammen, die übrigen vier als nichtrationale. Lineare Funktionen und quadratische Funktionen sind die einfachsten ganzrationalen.
+p	Die Klasse verrät viel über das Verhalten für große x. Dort wächst natürlicher Logarithmus x am langsamsten, dann kommen Wurzel aus x, x, x Quadrat, und e hoch x überholt am Ende alle.
+h2	Funktionen verknüpfen und verketten.
+p	Verknüpfen heißt, zwei Funktionswerte an derselben Stelle zu addieren, subtrahieren, multiplizieren oder dividieren. Beispiele sind x plus Sinus x, x mal e hoch x und Sinus x durch Kosinus x gleich Tangens x. Definiert ist das Ergebnis dort, wo beide Funktionen definiert sind. Bei einem Quotienten darf der Nenner außerdem nicht null sein.
+p	Verketten heißt, zwei Funktionen hintereinander auszuführen: Das Ergebnis der inneren Funktion v wird in die äußere Funktion u eingesetzt. Man schreibt u(v(x)).
+p	Die Reihenfolge zählt.
+p	u(x) gleich Wurzel aus x und v(x) gleich x minus 4.
+p	u(v(x)) gleich Wurzel aus x minus 4 Ende der Wurzel: erst 4 abziehen, dann die Wurzel ziehen. Definiert für x größer gleich 4.
+p	v(u(x)) gleich Wurzel aus x minus 4: erst die Wurzel ziehen, dann 4 abziehen. Definiert für x größer gleich 0.
+p	An der Stelle 9 ergibt das erste Wurzel aus 5 ungefähr 2,24, das zweite 3 minus 4 gleich minus 1.
+p	Eigenschaften einer Verkettung erschließen.
+p	f(x) gleich e hoch minus x Quadrat hat die innere Funktion v(x) gleich minus x Quadrat und die äußere u(z) gleich e hoch z.
+li	Definitionsbereich: R, denn beide sind überall definiert.
+li	Symmetrie: f(minus x) gleich e hoch minus (minus x) Quadrat gleich e hoch minus x Quadrat gleich f(x), also symmetrisch zur y-Achse.
+li	Wertebereich: minus x Quadrat nimmt alle Werte kleiner gleich 0 an. e hoch z macht daraus alle Werte zwischen 0 und 1, wobei 1 angenommen wird und 0 nicht. Also 0 kleiner als y kleiner gleich 1.
+li	Der Hochpunkt ist (0 mid 1), die x-Achse ist Asymptote.
+p	Der Graph sieht aus wie eine Glocke.
+p	Zu Tangens x als Quotient zweier Funktionen gibt es einen eigenen Abschnitt in Umkehrfunktion, Logarithmus und Tangens.
+h2	Ein Kreis ist kein Funktionsgraph.
+p	Ein Kreis mit dem Mittelpunkt im Ursprung und dem Radius r hat die Gleichung x Quadrat plus y Quadrat gleich r Quadrat (Satz des Pythagoras). Zu x gleich 0 gehören aber zwei y-Werte, r und minus r. Damit ist der Kreis kein Graph einer Funktion von x.
+p	Ein Ausweg: Man beschreibt nicht y in Abhängigkeit von x, sondern beide Koordinaten in Abhängigkeit von einer dritten Größe, dem Parameter t. Du kannst ihn dir als Zeit denken: Zu jedem Zeitpunkt ist der Punkt an genau einem Ort.
+p	Beobachte den Punkt auf dem Einheitskreis. Seine x-Koordinate ist Kosinus t, seine y-Koordinate Sinus t. Lies beide Werte bei 0°, 90° und 180° ab.
+p	Parameterdarstellung eines Kreises.
+p	x(t) gleich x M plus r mal Kosinus t y(t) gleich y M plus r mal Sinus t 0 kleiner gleich t kleiner als 2 Pi.
+p	(x M mid y M) ist der Mittelpunkt, r größer als 0 der Radius, t der Drehwinkel im Bogenmaß.
+p	Warum das ein Kreis ist: Für den Mittelpunkt im Ursprung gilt x Quadrat plus y Quadrat gleich r Quadrat Kosinus Quadrat t plus r Quadrat Sinus Quadrat t gleich r Quadrat (Kosinus Quadrat t plus Sinus Quadrat t) gleich r Quadrat. Der Term in der Klammer ist 1, denn auf dem Einheitskreis sind Kosinus t und Sinus t die Katheten eines rechtwinkligen Dreiecks mit der Hypotenuse 1.
+p	Schränkt man t ein, entsteht ein Bogen: Für 0 kleiner gleich t kleiner gleich Pi ist es bei Mittelpunkt im Ursprung der obere Halbkreis.
+p	Bewegungen am Bildschirm.
+p	Soll ein Objekt in einem Spiel auf einer Kreisbahn laufen, berechnet das Programm in jedem Bild x und y aus der Zeit. Genauso beschreibt man Riesenräder, Planetenbahnen in einfacher Näherung und Werkzeugwege von Fräsmaschinen.
+h2	Das Wichtigste.
+p	Drei Grenzen des Definitionsbereichs.
+p	Nenner ungleich null, Zahl unter der Quadratwurzel mindestens null, Argument des Logarithmus größer als null.
+p	Umkehrpaare.
+p	x Quadrat (für x größer gleich 0) und Wurzel aus x sowie e hoch x und natürlicher Logarithmus x sind Paare aus Funktion und Umkehrfunktion.
+p	Verketten ist nicht vertauschbar.
+p	u(v(x)) und v(u(x)) sind im Allgemeinen verschiedene Funktionen. Zuerst wird immer die innere ausgeführt.
+p	Kreis als Kurve.
+p	x(t) gleich r Kosinus t, y(t) gleich r Sinus t beschreibt für 0 kleiner gleich t kleiner als 2 Pi einen Kreis um den Ursprung mit dem Radius r.
+h2	Aufgaben.
+p	Der Lehrplan verlangt die sieben Grundfunktionen ausdrücklich ohne Hilfsmittel. Lege deshalb das MMS beiseite, wo es dabeisteht.

@@ -1,0 +1,79 @@
+h2	Eine Bremsung ohne Fahrer.
+p	Ein Kind läuft auf die Straße. Ein automatisch fahrendes Auto muss in Sekundenbruchteilen entscheiden, ob es bremst. Es sieht kein Kind, sondern Messwerte. Aus ihnen berechnet ein Programm eine Entscheidung.
+p	Hinter solchen Systemen stehen dieselben Grundstrukturen, die du aus der Lektion Algorithmen kennst: Werte vergleichen, verzweigen, wiederholen. Neu ist, dass die Eingaben unsicher sind und Fehler Menschen treffen.
+p	Am Ende kannst du.
+li	maschinelle Entscheidungen in Eingabe, Verarbeitung und Ausgabe zerlegen.
+li	regelbasierte und gelernte Verfahren unterscheiden.
+li	die Wirkung eines Schwellenwerts erklären und Fehlerarten zählen.
+li	begründen, warum auch ein sehr genaues System viele Fehlalarme liefern kann.
+li	autonomes Fahren, Gesichtserkennung und Wahlcomputer kriteriengeleitet bewerten.
+h2	Wie eine Maschine zu einer Entscheidung kommt.
+p	Automatische Entscheidungen folgen einem gemeinsamen Muster.
+li	Erfassen: Sensoren oder Eingaben liefern Daten.
+li	Deuten: Das Programm bestimmt, was die Daten bedeuten, etwa Hindernis, 18 Meter entfernt.
+li	Entscheiden: Eine Regel oder ein Modell wählt eine Handlung.
+li	Ausführen: Aktoren wie Bremse oder Tür setzen sie um. Danach beginnt der Kreislauf von vorn.
+p	Es gibt zwei Wege, wie der Zusammenhang zwischen Daten und Entscheidung ins Programm kommt.
+p	Viele Systeme kombinieren beides. Ein gelerntes Modell erkennt den Fußgänger im Bild, eine feste Regel legt fest, wann gebremst wird.
+p	Zwei Arten zu entscheiden.
+p	Regelbasierte Systeme wenden Regeln an, die Menschen formuliert haben. Lernende Systeme leiten ihr Verhalten aus Beispieldaten ab.
+h2	Beispiel 1: Automatisch fahren.
+p	Autonome Fahrzeuge verwenden mehrere Arten von Sensoren, weil jede ihre Schwächen hat.
+p	Eine einfache Bremsregel lässt sich direkt programmieren. Entscheidend ist die Zeit bis zum Aufprall: Abstand geteilt durch die Geschwindigkeit, mit der man sich nähert.
+p	Ausgabe.
+p	Der Wert sicher zwischen 0 und 1 gibt an, wie stark das Erkennungsmodell davon ausgeht, dass wirklich ein Hindernis da ist. Ist er niedrig, wird nur gewarnt. Die Zahlen 1.5, 3 und 0.6 sind Schwellenwerte. Sie ergeben sich nicht aus der Informatik, sondern sind Entscheidungen von Menschen: Verlangt man statt 0.6 nur 0.3, bremst das Auto häufiger ohne Grund. Verlangt man 0.95, reagiert es auf manche echte Gefahr nicht. (Das Beispiel ist stark vereinfacht, die Werte sind erfunden.).
+h3	Wer fährt?
+p	Man unterscheidet sechs Stufen.
+p	In Deutschland erlaubt das Straßenverkehrsgesetz unter bestimmten Bedingungen Fahrzeuge der Stufe 3 und seit 2021 auch der Stufe 4 in genehmigten Betriebsbereichen. Eine technische Aufsicht muss dort eingreifen können.
+p	Zwischen Stufe 2 und 3 liegt der entscheidende Unterschied: Ab Stufe 3 trägt nicht mehr durchgehend der Mensch die Fahraufgabe. Gerade die Übergabe ist heikel, denn wer längere Zeit nicht fährt, braucht einige Sekunden, um die Lage zu erfassen.
+p	Das Auto entscheidet moralisch.
+p	In Diskussionen geht es oft um die Frage, wen ein Auto in einer ausweglosen Lage verschonen soll. Das Programm hat jedoch keine eigene Moral. Es befolgt Vorgaben und Muster, die Menschen festgelegt oder ausgewählt haben. Verantwortung lässt sich deshalb nicht an die Maschine abgeben.
+h2	Beispiel 2: Gesichter erkennen.
+p	Eine Gesichtserkennung speichert für den Vergleich nicht das Bild selbst, sondern eine Reihe von Zahlen, den Merkmalsvektor. Ein gelerntes Modell berechnet ihn so, dass Bilder derselben Person ähnliche Zahlen ergeben. Zwei Aufnahmen vergleicht man über den Abstand ihrer Vektoren. Ist er kleiner als ein Schwellenwert, meldet das System gleiche Person.
+p	Ausgabe.
+p	Echte Systeme verwenden meist mehr als hundert Zahlen je Gesicht. Zu unterscheiden sind zwei Anwendungen.
+li	Verifikation (1 zu 1): Ist das die Person, die sie zu sein behauptet? Beispiel: Handy entsperren.
+li	Identifikation (1: n): Wer von vielen ist das? Beispiel: Suche nach Personen auf Kamerabildern.
+h3	Vier mögliche Ergebnisse.
+p	Bei jeder Ja-Nein-Entscheidung gibt es zwei Arten, richtig zu liegen, und zwei Arten, sich zu irren.
+p	Der Schwellenwert verschiebt das Verhältnis der Fehler. Erlaubt man größere Abstände, übersieht man weniger Gesuchte, bekommt aber mehr Fehlalarme. Bei strengerer Einstellung ist es umgekehrt. Beide Fehler lassen sich mit demselben Modell nicht gleichzeitig beliebig klein machen. Welcher schlimmer ist, hängt von der Anwendung ab.
+p	Warum 99,9 % genau täuschen kann.
+p	Durch einen Bahnhof gehen täglich 100 000 Menschen, 10 davon werden gesucht. Das System erkennt 90 % der Gesuchten. Von den anderen löst nur eine von 1000 Personen einen Fehlalarm aus (0,1 %).
+li	Richtig erkannt: 0,90 mal 10 gleich 9.
+li	Fehlalarme: 0,001 mal 99 990 ungefähr 100.
+p	Von rund 109 Meldungen sind nur 9 richtig, also etwa 8 %. Obwohl das System selten irrt, treffen mehr als neun von zehn Meldungen Unbeteiligte. Der Grund: Es gibt viel mehr Unbeteiligte als Gesuchte. Selbst eine kleine Fehlerquote ergibt dann viele Fälle.
+p	Seltene Ereignisse.
+p	Sucht man etwas Seltenes in einer großen Menge, sind auch bei kleiner Fehlerquote viele Treffer falsch. Deshalb muss man nicht nur nach der Genauigkeit fragen, sondern auch, wie viele der Meldungen stimmen.
+h3	Wenn die Daten einseitig sind.
+p	Ein lernendes System kann nur erkennen, was in den Trainingsdaten vorkommt. Sind darin manche Gruppen selten, arbeitet es für sie schlechter. Eine viel beachtete Untersuchung von 2018 prüfte Programme, die das Geschlecht aus Gesichtsbildern bestimmen sollten. Bei Männern mit heller Haut lag der Fehler unter 1 %, bei Frauen mit dunkler Haut bei einzelnen Programmen über 30 %. Eine solche systematische Verzerrung heißt Bias.
+p	Eine hohe Gesamtgenauigkeit kann das verdecken. Man muss die Fehlerquoten daher getrennt nach Gruppen untersuchen.
+h3	Was das Recht verlangt.
+p	Biometrische Daten, mit denen man Menschen eindeutig identifizieren kann, sind durch die Datenschutz-Grundverordnung besonders geschützt. Ein Gesicht kann man nicht wie ein Passwort ändern. Die KI-Verordnung der Europäischen Union stuft Anwendungen nach ihrem Risiko ein. Die Identifikation in Echtzeit an öffentlich zugänglichen Orten durch Strafverfolgungsbehörden ist danach grundsätzlich verboten und nur in eng begrenzten Ausnahmen erlaubt.
+h2	Beispiel 3: Wahlcomputer.
+p	Ein Wahlcomputer zählt Stimmen elektronisch. Das Problem ist hier keine unsichere Erkennung, denn Zählen ist ein einfacher Algorithmus. Es geht um Nachprüfbarkeit. Bei Papierstimmzetteln kann jede Person beim Auszählen zusehen. In einem Computer sieht niemand, ob das Programm wirklich zählt, was gewählt wurde.
+p	Ausgabe.
+p	Eine einzige geänderte Zeile könnte jede zehnte Stimme umbuchen, ohne dass es am Bildschirm auffiele. Erschwerend kommt das Wahlgeheimnis hinzu: Man darf nicht speichern, wer was gewählt hat. Damit fehlt eine naheliegende Kontrollmöglichkeit.
+p	2009 entschied das Bundesverfassungsgericht, dass der Einsatz bestimmter Wahlcomputer bei der Bundestagswahl 2005 verfassungswidrig war. Die wesentlichen Schritte der Wahl müssen Bürgerinnen und Bürger zuverlässig und ohne besondere Sachkenntnis überprüfen können. Verboten sind Wahlcomputer damit nicht grundsätzlich, die Hürde ist aber hoch.
+h2	Maschinelle Entscheidungen bewerten.
+p	Mit diesen Fragen kannst du jedes System untersuchen.
+p	Maschinen haben auch Stärken: Sie werden nicht müde, reagieren schnell und wenden dieselbe Regel immer gleich an. Faire Vergleiche stellen deshalb nicht das perfekte System neben die fehlerhafte Maschine, sondern fragen, wie gut Menschen dieselbe Aufgabe lösen.
+p	Eine Stellungnahme aufbauen.
+p	These: Gesichtserkennung am Schuleingang sollte nicht eingeführt werden.
+p	Argument mit Beleg: Das System erfasst täglich biometrische Daten von Minderjährigen. Diese Daten sind besonders geschützt und lassen sich bei einem Datenleck nicht ändern.
+p	Gegenargument: Unbefugte kämen schwerer ins Gebäude.
+p	Abwägung: Dieses Ziel erreicht auch ein Schulausweis oder eine Aufsicht, ohne Gesichter zu speichern. Der Eingriff ist daher unverhältnismäßig.
+p	Urteil mit Bedingung: Ablehnen, solange es ein milderes Mittel gibt.
+p	Entscheidungen, die man leicht übersieht.
+p	Welche Videos dir vorgeschlagen werden, welche Nachricht im Spamordner landet und welche Strecke das Navi empfiehlt, sind ebenfalls maschinelle Entscheidungen. Die Folgen eines Fehlers sind meist gering. Bei Krediten, Bewerbungen oder medizinischen Diagnosen sind sie dagegen schwerwiegend, deshalb gelten dort strengere Anforderungen.
+h2	Das Wichtigste.
+p	Schwellenwert: Grenze, ab der ein Messwert oder Ähnlichkeitswert eine Entscheidung auslöst.
+p	Trainingsdaten: Beispiele, an die ein lernendes System angepasst wird.
+p	Merkmalsvektor: Reihe von Zahlen, die zum Beispiel ein Gesicht beschreibt.
+p	Verifikation: Vergleich mit einer bestimmten Person (1 zu 1).
+p	Identifikation: Suche nach einer Person unter vielen (1: n).
+p	Fehlalarm: System meldet einen Treffer, obwohl keiner vorliegt.
+p	Bias: systematische Verzerrung, durch die ein System bestimmte Gruppen schlechter behandelt.
+p	Transparenz: Nachvollziehbarkeit, wie eine Entscheidung zustande kommt.
+p	Verantwortung.
+p	Schwellenwerte, Trainingsdaten und Einsatzgebiet wählen Menschen aus. Deshalb bleiben Menschen für die Folgen maschineller Entscheidungen verantwortlich.
+h2	Aufgaben.

@@ -1,0 +1,128 @@
+h2	Was Gene über Menschen sagen und was nicht.
+p	Bei jedem Neugeborenen in Deutschland können Eltern wenige Tropfen Blut untersuchen lassen. Wird dabei eine bestimmte Stoffwechselkrankheit entdeckt, kann eine Diät schwere Schäden verhindern. Das zeigt den Wert genetischen Wissens. Zugleich wirft es Fragen auf: Was will ich über meine Gene wissen? Wer darf es erfahren? Und was folgt daraus?
+p	In dieser Lektion geht es zuerst um die biologischen Grundlagen, dann um Vererbung in Familien und zuletzt um diese Fragen.
+p	Am Ende kannst du.
+li	Ursachen und Typen von Mutationen unterscheiden.
+li	die Vererbung von Blutgruppen und Geschlecht mit Kreuzungsschemata erklären.
+li	einen Stammbaum schrittweise auswerten.
+li	Ursachen, Symptome und Behandlung von vier genetisch bedingten Besonderheiten beschreiben.
+li	beschreibende und bewertende Aussagen in der genetischen Beratung trennen und eine eigene Position begründen.
+h2	Mutationen: Ursachen und Typen.
+p	Eine Mutation ist eine Veränderung der Erbinformation. Manche entstehen spontan, zum Beispiel als Kopierfehler bei der Replikation. Andere werden durch Mutagene ausgelöst. Das sind Einflüsse, die das Risiko für Mutationen erhöhen.
+li	Strahlung: UV-Licht, Röntgenstrahlung, radioaktive Strahlung.
+li	Chemikalien: zum Beispiel Stoffe im Tabakrauch oder Schimmelgifte wie Aflatoxin.
+li	bestimmte Viren, die ihre Erbinformation in die DNA der Zelle einbauen.
+p	Entscheidend ist, wo eine Mutation auftritt. In einer Körperzelle betrifft sie nur deren Tochterzellen und kann zum Beispiel zu Krebs beitragen. Nur Mutationen in Keimzellen oder ihren Vorläufern können an Kinder weitergegeben werden.
+p	Nach dem Umfang unterscheidet man drei Typen.
+p	Im Karyogramm sind Genommutationen und größere Chromosomenmutationen sichtbar. Eine Genmutation erkennt man dort nicht. Sie lässt sich nur mit einer DNA-Analyse oder indirekt über ihre Folgen nachweisen.
+p	Mutationen.
+p	Mutationen sind zufällig und ungerichtet. Sie können schädlich, vorteilhaft oder folgenlos sein. Vererbt werden sie nur über Keimzellen.
+h2	Blutgruppen: drei Allele und ein Faktor.
+h3	Das AB0-System.
+p	Auf roten Blutzellen sitzen Oberflächenstrukturen, die Antigene. Im AB0-System sind es A und B. Zuständig ist ein Gen mit drei Allelen: A, B und 0. Jeder Mensch besitzt davon zwei.
+li	A und B sind jeweils dominant über 0.
+li	A und B sind untereinander kodominant: Beide Merkmale werden vollständig nebeneinander ausgeprägt. Das ist keine Mischform wie im intermediären Erbgang.
+p	Die Antikörper sind bei Bluttransfusionen wichtig. Bekommt jemand mit Blutgruppe A rote Blutzellen der Gruppe B, verklumpen diese durch Anti-B. Das ist lebensgefährlich. Rote Blutzellen der Gruppe 0 tragen weder A noch B und lösen diese Reaktion deshalb nicht aus.
+p	Können Eltern mit A und B ein Kind mit 0 haben?
+p	Ja, wenn beide heterozygot sind: A0 mal B0.
+p	Jede der vier Blutgruppen AB, A, B und 0 tritt mit einer Wahrscheinlichkeit von 25 % auf.
+h3	Das Rhesus-System.
+p	Ein weiteres Merkmal ist der Rhesusfaktor D. Das Allel D (Rhesus-positiv) ist dominant über d (Rhesus-negativ). Rhesus-negativ sind nur Menschen mit dem Genotyp dd, in Deutschland etwa 15 %. Das Gen liegt auf einem anderen Chromosom als das AB0-Gen. Beide Merkmale werden also unabhängig voneinander vererbt.
+p	Antikörper gegen D entstehen erst nach einem Kontakt mit Rhesus-positivem Blut. Das ist in der Schwangerschaft von Bedeutung: Ist die Mutter dd und das Kind Dd, kann bei der Geburt kindliches Blut in ihren Kreislauf gelangen. Sie bildet dann Antikörper. Beim nächsten Rhesus-positiven Kind können diese durch die Plazenta gelangen und dessen rote Blutzellen zerstören. Heute verhindert eine vorbeugende Spritze mit Anti-D-Antikörpern das meist, weil die kindlichen Zellen abgefangen werden, bevor die Mutter eigene Antikörper bildet.
+h2	Vererbung des Geschlechts und geschlechtliche Vielfalt.
+p	Das 23. Chromosomenpaar ist bei den meisten Frauen XX, bei den meisten Männern XY. Eizellen enthalten immer ein X. Spermien enthalten ein X oder ein Y.
+p	Das Spermium entscheidet also über die Chromosomen, und XX und XY sind etwa gleich wahrscheinlich. Auf dem Y-Chromosom liegt das Gen SRY. Ist es aktiv, entwickeln sich beim Embryo Hoden, sonst meist Eierstöcke. Die Hormone der Keimdrüsen steuern dann die weitere körperliche Entwicklung.
+p	An diesem Vorgang sind viele Gene und Hormone beteiligt. Deshalb gibt es natürliche Varianten.
+li	andere Chromosomenzahlen, zum Beispiel ein einzelnes X (Turner-Syndrom) oder XXY (Klinefelter-Syndrom).
+li	andere Wirkung von Genen oder Hormonen, zum Beispiel XY-Chromosomen und ein weiblich entwickelter Körper, weil die Zellen nicht auf Testosteron reagieren.
+p	Entwickelt sich ein Körper nicht eindeutig in die männliche oder weibliche Richtung, spricht man von Intergeschlechtlichkeit oder Varianten der Geschlechtsentwicklung. Davon zu unterscheiden sind die Geschlechtsidentität, also als welches Geschlecht sich ein Mensch versteht, und die sexuelle Orientierung. Beide lassen sich nicht an den Chromosomen ablesen. In Deutschland gibt es im Personenstandsrecht seit 2018 neben männlich und weiblich auch den Eintrag divers.
+h2	X-chromosomale Vererbung.
+p	Das X-Chromosom trägt viele Gene, die auf dem viel kleineren Y-Chromosom fehlen. Das hat Folgen für rezessive Merkmale.
+li	XX: Ein verändertes Allel wird meist durch das intakte auf dem zweiten X ausgeglichen. Die Person ist Überträgerin (Konduktorin), hat selbst aber oft keine oder nur leichte Anzeichen.
+li	XY: Es gibt kein zweites X. Das eine Allel bestimmt das Merkmal allein.
+p	Darum treten X-chromosomal-rezessive Merkmale bei Männern viel häufiger auf. Man schreibt das Allel als Hochzahl, zum Beispiel X hoch H (intakt) und X hoch h (verändert).
+p	Überträgerin und Mann ohne das Merkmal.
+p	Mutter X hoch H X hoch h, Vater X hoch H Y.
+p	Töchter zeigen das Merkmal nicht, sind aber zu 50 % Überträgerinnen. Von den Söhnen ist im Mittel die Hälfte betroffen, von allen Kindern ein Viertel. Lies die Frage genau: ein Sohn und ein Kind führen zu verschiedenen Zahlen.
+p	Vom Vater auf den Sohn?
+p	Ein Vater gibt sein X-Chromosom nie an einen Sohn weiter, immer aber an jede Tochter.
+h2	Stammbäume auswerten.
+p	In einem Stammbaum steht ein Quadrat für einen Mann, ein Kreis für eine Frau. Ausgefüllte Symbole zeigen das untersuchte Merkmal. Generationen erhalten römische Zahlen, Personen arabische. II-3 ist also die dritte Person der zweiten Generation. Im Text stehen die Stammbäume als Tabelle, im Modell weiter unten als Zeichnung.
+p	Gehe in dieser Reihenfolge vor.
+li	Dominant oder rezessiv? Suche ein Paar, bei dem beide Eltern im Merkmal gleich sind, ein Kind aber anders. Haben zwei nicht betroffene Eltern ein betroffenes Kind, ist das Merkmal rezessiv. Haben zwei betroffene Eltern ein nicht betroffenes Kind, ist es dominant.
+li	Autosomal oder X-chromosomal? Bei einem rezessiven Merkmal suche eine betroffene Frau. Ist ihr Vater oder einer ihrer Söhne nicht betroffen, scheidet X-chromosomal-rezessiv aus. Dann ist der Erbgang autosomal.
+li	Genotypen eintragen: Beginne bei den homozygot Rezessiven. Schließe von Kindern auf Eltern und umgekehrt.
+li	Prüfen: Passt der Erbgang zu jeder Person?
+p	Nicht jeder Stammbaum erlaubt einen eindeutigen Beweis. Sind zum Beispiel nur Männer betroffen, macht das einen X-chromosomalen Erbgang wahrscheinlich, beweist ihn aber nicht.
+p	Stammbaum 1.
+p	Schritt 1: Beide Eltern sind nicht betroffen, die Tochter ist es. Das Merkmal ist rezessiv.
+p	Schritt 2: Wäre es X-chromosomal-rezessiv, müsste II-1 von beiden Eltern ein verändertes X haben. Ihr Vater I-1 besitzt nur ein X und wäre dann selbst betroffen. Das ist er nicht. Also ist der Erbgang autosomal-rezessiv.
+p	Schritt 3: II-1 ist aa. Beide Eltern sind Aa. II-2 ist AA oder Aa.
+p	Wie wahrscheinlich ist der Bruder Überträger?
+p	Aus Aa mal Aa entstehen AA, Aa, Aa und aa. Von II-2 weiß man aber schon, dass er nicht betroffen ist. aa fällt weg. Es bleiben drei gleich wahrscheinliche Möglichkeiten, zwei davon sind Aa. Die Wahrscheinlichkeit beträgt 2 durch 3, nicht ein halb.
+h3	Selbst prüfen: drei Familien im Modell.
+p	Im Modell sind die Personen wie in echten Stammbäumen gezeichnet. Gefüllte Symbole bedeuten, dass das Merkmal ausgeprägt ist. Lass Genotypen eintragen zunächst ausgeschaltet und gehe für jede Familie so vor.
+li	Suche mit Schritt 1 und 2 die entscheidende Person und lege dich auf einen Erbgang fest.
+li	Stelle danach alle drei Erbgänge nacheinander ein. Bei welchem meldet das Modell einen Widerspruch, und bei welcher Person?
+li	Tippe bei einem passenden Erbgang Personen an. Wer hat sicher einen bestimmten Genotyp, bei wem bleiben zwei möglich?
+li	Familie A: Nur autosomal-rezessiv passt. Entscheidend ist II-2: eine betroffene Tochter von zwei nicht betroffenen Eltern. Der nicht betroffene Vater schließt einen X-chromosomalen Erbgang aus.
+li	Familie B: Nur autosomal-dominant passt. Beide Großeltern sind betroffen, ihre Kinder II-2 und II-3 aber nicht.
+li	Familie C: Autosomal-dominant scheidet aus, denn III-1 und III-3 sind betroffen, ihre Eltern nicht. Autosomal-rezessiv und X-chromosomal-rezessiv sind möglich. Dass nur männliche Personen betroffen sind, macht den X-chromosomalen Erbgang wahrscheinlicher. Bei einem autosomalen müsste zufällig auch der eingeheiratete Partner II-3 Überträger sein. Bewiesen ist damit nichts.
+h2	Vier Beispiele genetisch bedingter Besonderheiten.
+p	Menschen sind mehr als ihre Diagnose. Man spricht deshalb besser von Menschen mit Down-Syndrom und fragt, welche Unterstützung hilft. Wie stark sich eine genetische Veränderung auswirkt, ist auch bei gleicher Diagnose sehr verschieden.
+h3	Trisomie 21 (Down-Syndrom): Genommutation.
+p	Ursache: Das Chromosom 21 liegt dreifach vor. Meist hat sich in der Meiose ein Chromosomenpaar nicht getrennt. Die Wahrscheinlichkeit steigt mit dem Alter der Mutter. In den meisten Fällen tritt die Trisomie neu auf und ist nicht von den Eltern geerbt. Eine seltene Form, bei der ein Stück oder ein ganzes Chromosom 21 an ein anderes angeheftet ist, kann familiär gehäuft vorkommen.
+p	Merkmale: typische Gesichtszüge, geringere Muskelspannung, langsamere geistige Entwicklung in sehr unterschiedlichem Ausmaß, bei etwa der Hälfte ein angeborener Herzfehler.
+p	Behandlung: Die Ursache lässt sich nicht beheben. Herzfehler können operiert werden. Frühförderung, Logopädie und Bildung verbessern die Möglichkeiten erheblich. Die durchschnittliche Lebenserwartung liegt heute bei etwa 60 Jahren, um 1950 waren es wenig mehr als zehn. Viele Menschen mit Down-Syndrom gehen zur Schule, arbeiten und leben mit Unterstützung selbstbestimmt.
+h3	Katzenschreisyndrom: Chromosomenmutation.
+p	Ursache: Am kurzen Arm eines Chromosoms 5 fehlt ein Stück (Deletion). Meist entsteht die Veränderung neu in einer Keimzelle.
+p	Merkmale: Der namensgebende hohe, katzenähnliche Schrei im Säuglingsalter beruht auf Besonderheiten des Kehlkopfs. Dazu kommen ein geringes Geburtsgewicht, ein kleiner Kopf und eine deutlich verlangsamte Entwicklung. Das Syndrom ist selten, etwa eines von 15.000 bis 50.000 Neugeborenen ist betroffen.
+p	Behandlung: keine Heilung, aber Förderung von Bewegung und Sprache sowie Behandlung begleitender Beschwerden. Der Nachweis gelingt über Karyogramm oder genauere DNA-Untersuchungen.
+h3	Phenylketonurie (PKU): Genmutation, autosomal-rezessiv.
+p	Ursache: Ein Enzym, das die Aminosäure Phenylalanin in Tyrosin umwandelt, funktioniert nicht oder kaum. Phenylalanin reichert sich im Blut an und schädigt das sich entwickelnde Gehirn.
+p	Symptome ohne Behandlung: schwere geistige Beeinträchtigung, Krampfanfälle, oft helle Haut und Haare, weil aus Tyrosin auch der Farbstoff Melanin entsteht.
+p	Diagnostik und Therapie: Das Neugeborenenscreening weist PKU mit wenigen Blutstropfen in den ersten Lebenstagen nach. Betroffene halten eine eiweißarme Diät ein, ergänzt durch eine Aminosäuremischung ohne Phenylalanin. Einigen helfen auch Medikamente. Früh begonnen, ermöglicht die Behandlung eine normale Entwicklung. In Deutschland ist etwa eines von 10.000 Neugeborenen betroffen.
+p	PKU zeigt besonders klar, dass Gene kein Schicksal sind: Der Genotyp bleibt, aber die Umwelt, hier die Ernährung, verändert den Phänotyp.
+h3	Hämophilie (Bluterkrankheit): Genmutation, X-chromosomal-rezessiv.
+p	Ursache: Ein Gerinnungsfaktor fehlt oder wirkt zu schwach, bei der häufigeren Hämophilie A der Faktor VIII, bei Hämophilie B der Faktor IX. Beide Gene liegen auf dem X-Chromosom.
+p	Symptome: Blutungen dauern länger. Gefährlich sind vor allem innere Blutungen in Gelenken, Muskeln oder im Gehirn.
+p	Therapie und Prophylaxe: Der fehlende Faktor wird regelmäßig gespritzt. Für Hämophilie A gibt es außerdem einen Antikörper, der die Aufgabe des Faktors übernimmt. Seit 2022 sind in der EU auch erste Gentherapien für Erwachsene zugelassen. Mit guter Behandlung ist ein weitgehend normales Leben möglich.
+p	Stammbaum 2: Hämophilie in einer Familie.
+p	Genotypen: I-1 ist X hoch h Y. Er gibt X hoch h an jede Tochter weiter, also ist II-2 sicher X hoch H X hoch h, eine Überträgerin. II-3 hat vom Vater das Y und ist X hoch H Y. III-1 hat X hoch h von seiner Mutter und ist X hoch h Y. III-2 hat vom Vater X hoch H und ist zu 50 % X hoch H X hoch H, zu 50 % X hoch H X hoch h.
+p	Die Großmutter I-2 ist nicht betroffen und hat dem Sohn II-3 ein X hoch H gegeben. Ob sie X hoch H X hoch H oder X hoch H X hoch h ist, lässt sich aus dem Stammbaum nicht entscheiden.
+p	Das Merkmal überspringt hier scheinbar eine Generation, weil es bei der Überträgerin verdeckt ist.
+h2	Das Humangenomprojekt.
+p	Von 1990 bis 2003 bestimmten Forschende aus vielen Ländern im Humangenomprojekt die Basenfolge des menschlichen Erbguts, einige schwierige Lücken wurden erst 2022 geschlossen. Das einfache Genom umfasst rund 3 Milliarden Basenpaare, enthält aber nur etwa 20.000 Gene für Proteine. Zwei Menschen stimmen in ihrer DNA-Folge zu ungefähr 99,9 % überein.
+p	Das Wissen hilft, Krankheitsursachen zu finden und Medikamente genauer auszuwählen. Gleichzeitig macht es Datenschutz nötig, denn ein Genom verrät auch etwas über Verwandte, die nie gefragt wurden. Und es zeigt Grenzen: Bei den meisten häufigen Krankheiten wirken viele Gene und die Lebensweise zusammen. Ein Test liefert dann keine Gewissheit, sondern veränderte Wahrscheinlichkeiten.
+h2	Genetische Beratung: beschreiben und bewerten trennen.
+p	Ratsuchende sind zum Beispiel Paare, in deren Familie eine Erbkrankheit vorkommt, oder Schwangere nach einem auffälligen Befund. Eine Fachärztin oder ein Facharzt klärt über Erbgang, Risiko, Untersuchungen und Hilfen auf. Die Entscheidung treffen die Ratsuchenden selbst. Die Beratung soll nicht lenken.
+h3	Pränatale Diagnostik.
+h3	Rechtlicher Rahmen in Deutschland.
+li	Gendiagnostikgesetz: Genetische Untersuchungen brauchen Aufklärung und Einwilligung. Es gibt ein Recht auf Wissen und ein Recht auf Nichtwissen. Vor der Geburt sind sie nur zu medizinischen Zwecken erlaubt, nicht auf Krankheiten, die erst nach dem 18. Lebensjahr ausbrechen. Arbeitgeber dürfen keine Gentests verlangen.
+li	Grundgesetz, Artikel 3: Niemand darf wegen seiner Behinderung benachteiligt werden.
+li	UN-Behindertenrechtskonvention, in Deutschland seit 2009 in Kraft: Sie verpflichtet zu Inklusion. Nicht der einzelne Mensch muss sich anpassen, sondern die Gesellschaft soll so gestaltet sein, dass alle von Anfang an teilhaben. Integration meint dagegen, Einzelne nachträglich in ein bestehendes System aufzunehmen.
+p	Warum Beratung heute nicht lenken darf.
+p	Im Nationalsozialismus wurden aufgrund des Gesetzes zur Verhütung erbkranken Nachwuchses von 1933 etwa 400.000 Menschen gegen ihren Willen unfruchtbar gemacht. Etwa 200.000 bis 300.000 Kranke und Menschen mit Behinderungen wurden ermordet. Ärztinnen und Ärzte wirkten daran mit. Freiwilligkeit, Selbstbestimmung und Menschenwürde sind auch deshalb Grundsätze der heutigen Humangenetik.
+h3	Zwei Arten von Aussagen.
+li	Deskriptiv (beschreibend): sagt, was ist. Sie kann überprüft werden. Beispiel: Bei zwei Überträgern einer autosomal-rezessiven Krankheit beträgt die Wahrscheinlichkeit für ein betroffenes Kind 25 %.
+li	Normativ (bewertend): sagt, was sein soll. Sie beruht auf Werten. Beispiel: Jeder sollte vor der Familiengründung einen Gentest machen.
+p	Aus einer Tatsache allein folgt noch keine Forderung. Es gibt einen Test ist deskriptiv. Also soll man ihn machen ist normativ und braucht eine zusätzliche Begründung.
+p	Eine gute eigene Stellungnahme geht so vor: Sachlage klären, beteiligte Personen und ihre Interessen nennen, Werte gegeneinander abwägen (etwa Selbstbestimmung, Schutz des Lebens, Vermeidung von Leid, Gerechtigkeit), dann ein begründetes Urteil fällen und dessen Grenzen nennen.
+p	Deskriptiv und normativ.
+p	Deskriptive Aussagen beschreiben Tatsachen und sind überprüfbar. Normative Aussagen bewerten und müssen mit Werten begründet werden.
+h2	Das Wichtigste.
+p	Mutagen: Einfluss, der Mutationen auslösen kann, etwa UV-Strahlung.
+p	Genmutation: Veränderung der Basenfolge eines Gens.
+p	Chromosomenmutation: Veränderung im Bau eines Chromosoms.
+p	Genommutation: Veränderung der Chromosomenzahl.
+p	Kodominant: zwei Allele werden beide vollständig nebeneinander ausgeprägt.
+p	Autosomal: auf einem der 22 Chromosomenpaare gelegen, die keine Geschlechtschromosomen sind.
+p	X-chromosomal: auf dem X-Chromosom gelegen.
+p	Konduktorin: Überträgerin eines X-chromosomal-rezessiven Allels.
+p	Pränatale Diagnostik: Untersuchungen des Kindes vor der Geburt.
+p	Inklusion: gleichberechtigte Teilhabe aller von Anfang an.
+p	Stammbaum-Regeln.
+p	Zwei nicht betroffene Eltern mit betroffenem Kind: rezessiv. Eine betroffene Tochter mit nicht betroffenem Vater: bei rezessivem Merkmal nicht X-chromosomal, also autosomal.
+p	Rezessiv, also überspringt es immer eine Generation.
+p	Rezessive Merkmale können Generationen überspringen, müssen es aber nicht. Hat ein Betroffener (aa) Kinder mit einer Überträgerin (Aa), ist jedes Kind mit 50 % Wahrscheinlichkeit betroffen. Beweisen lässt sich rezessiv nur mit nicht betroffenen Eltern und betroffenem Kind.
+h2	Aufgaben.

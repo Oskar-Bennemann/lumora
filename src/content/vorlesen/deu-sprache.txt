@@ -1,0 +1,73 @@
+h2	Was wir tun, wenn wir sprechen.
+p	Es zieht. Zwei Wörter über die Luft. Vielleicht steht jemand auf und schließt das Fenster. Vielleicht antwortet jemand: Du frierst auch immer. Offenbar war mehr gemeint als eine Auskunft über den Wind.
+p	Sprache bildet die Welt nicht nur ab. Mit ihr erreichen wir etwas bei anderen, zeigen uns selbst, denken nach und bewahren Wissen auf. Wer das durchschaut, kann genauer sprechen und wird seltener überrumpelt.
+p	Am Ende kannst du.
+li	die Stufen des kindlichen Spracherwerbs beschreiben.
+li	erklären, warum geringe Lese- und Schreibfähigkeit ein gesellschaftliches Problem ist.
+li	Sprachfunktionen in Texten bestimmen.
+li	Ziele und Grenzen der Sprachpflege beurteilen.
+li	begründet entscheiden, ob ein Sprachgebrauch angemessen ist.
+h2	Wie Sprache entstanden ist und wie Kinder sie lernen.
+h3	Die Menschheit.
+p	Wann und wie Menschen zu sprechen begannen, weiß niemand genau. Laute hinterlassen keine Spuren im Boden, Schrift gibt es erst seit gut 5000 Jahren. Forscher arbeiten deshalb mit indirekten Hinweisen: mit dem Bau von Schädel und Stimmapparat, mit Werkzeugen und Schmuck, mit Genen und mit dem Vergleich zu Tieren. Einig ist man sich, dass mehreres zusammenkommen musste: ein leistungsfähiges Gehirn, ein geeigneter Stimmapparat und das Leben in Gruppen, in denen Verständigung nützte. Strittig ist, ob Gesten oder Laute am Anfang standen und ob Sprache schnell oder sehr allmählich entstand.
+p	Wenn du dazu recherchierst, misstraue Seiten, die ein genaues Datum nennen. Gute Quellen sagen, worauf sich eine Vermutung stützt.
+h3	Der einzelne Mensch.
+p	Kinder lernen ihre Muttersprache ohne Unterricht. Die Stufen verlaufen meist in gleicher Reihenfolge, das Alter schwankt stark.
+p	Fehler wie gegeht sind besonders aufschlussreich. Kein Erwachsener sagt das vor. Das Kind hat eine Regel erkannt (Partizip mit ge- und -t) und wendet sie zu weit an. Es ahmt also nicht nur nach.
+p	Wie viel angeboren ist, wird diskutiert. Der Sprachforscher Noam Chomsky nahm eine angeborene Sprachfähigkeit an. Andere, etwa Michael Tomasello, betonen, dass Kinder Sprache aus dem Umgang mit Menschen ableiten, die etwas mit ihnen gemeinsam tun. Unstrittig ist: Ohne Zuwendung und sprachliche Umgebung gelingt es nicht.
+p	Spracherwerb.
+p	Kinder ahmen Sprache nicht nur nach, sie leiten Regeln aus ihr ab. Übertragungsfehler wie gegeht zeigen das.
+h2	Wenn Lesen und Schreiben fehlen.
+p	Sprechen lernt man nebenbei, Lesen und Schreiben nicht. Primärer Analphabetismus bedeutet, dass jemand nie lesen und schreiben gelernt hat. Von funktionalem Analphabetismus oder geringer Literalität spricht man, wenn jemand zwar einzelne Wörter oder Sätze lesen kann, aber an zusammenhängenden Texten scheitert, etwa an einem Brief der Behörde.
+p	In Deutschland betrifft das viele: Nach der LEO-Studie der Universität Hamburg von 2018 waren es rund 6,2 Millionen Erwachsene zwischen 18 und 64 Jahren, etwa jeder achte. Mehr als die Hälfte von ihnen war berufstätig, und mehr als die Hälfte hatte Deutsch als Herkunftssprache. Mit fehlender Intelligenz hat das nichts zu tun. Zu den Ursachen gehören schwierige Lernbedingungen in der Kindheit, unerkannte Lernstörungen, Krankheit oder das Verlernen mangels Übung.
+p	Die Folgen reichen weit: Beipackzettel, Fahrpläne, Verträge, Wahlunterlagen, Nachrichten im Gruppenchat. Viele Betroffene verbergen es (Ich habe meine Brille vergessen). Das kostet Kraft und verhindert Hilfe. Es gibt Kurse, zum Beispiel an Volkshochschulen, und Texte in Einfacher Sprache. Eine Gesellschaft, die fast alles schriftlich regelt, schließt sonst Menschen aus, ohne es zu merken.
+h2	Welche Funktionen Sprache hat.
+h3	Drei Funktionen jeder Äußerung nach Bühler.
+p	Der Psychologe Karl Bühler beschrieb Sprache 1934 als Werkzeug (griechisch organon). Ein Zeichen steht in drei Beziehungen: zu den Dingen, zum Sprecher und zum Hörer.
+p	Fast jede Äußerung hat alle drei, aber eine dominiert. Sie erkennst du an der Frage: Welche Reaktion wäre die passendste, Wissen, Verständnis oder Handeln?
+h3	Drei weitere Funktionen.
+li	Kommunikative Funktion: Sprache dient der Verständigung und schafft Beziehungen. Selbst Na, alles klar? hat eine Aufgabe, obwohl kaum jemand eine Auskunft erwartet.
+li	Kognitive Funktion: Sprache hilft beim Denken. Begriffe ordnen, was wir wahrnehmen. Wer einen Rechenweg vor sich hin spricht oder ein Problem aufschreibt, klärt es für sich selbst.
+li	Speicherfunktion: Sprache bewahrt Wissen und Erfahrung über den Augenblick hinaus, mündlich in Sprichwörtern und Liedern, schriftlich in Büchern, Gesetzen und Dateien.
+p	Sprachfunktionen.
+p	Darstellung (Sache), Ausdruck (Sprecher), Appell (Hörer). Dazu dient Sprache der Verständigung, dem Denken und dem Speichern von Wissen.
+h3	Wenn die Funktion versteckt wird.
+p	Manipulierende Texte wollen beeinflussen, ohne dass man es merkt. Typisch ist ein Appell, der als Darstellung auftritt. Achte auf.
+li	wertende Wörter im Gewand der Sachlichkeit: Flüchtlingswelle beschreibt Menschen wie eine Naturgewalt.
+li	Euphemismen: Preisanpassung für Erhöhung.
+li	Schein-Selbstverständlichkeiten: Jeder weiß doch.
+li	unpersönliche Formen: Es wurde entschieden … Von wem?
+li	falschen Zeitdruck: Nur noch heute!
+p	Besonders folgenreich war das im Nationalsozialismus. Das Wort Sonderbehandlung verschleierte in Akten die Ermordung von Menschen. Es zeigt, warum Sprachkritik mehr sein kann als Geschmackssache.
+p	Anzeige (erfunden). Dein Morgen hat mehr verdient. Studien zeigen: Wer gut frühstückt, startet besser. Deshalb gibt es jetzt KornKraft, das ehrliche Müsli. Ohne Kompromisse. Ohne schlechtes Gewissen. Bist du bereit für dein bestes Ich?
+p	Analyse der Anzeige.
+p	Der Appell dominiert: Man soll das Müsli kaufen. Er wird aber nirgends ausgesprochen. In Zeile 2 tritt der Text als Darstellung auf. Studien zeigen (Zeile 2) klingt nach Beweis, doch es fehlt jede Angabe, welche Studien gemeint sind. Außerdem ginge es darin um das Frühstücken und nicht um KornKraft. Das Deshalb (Zeile 3) täuscht eine Folgerung vor, die es nicht gibt. Das Wort ehrliche (Zeile 3) schreibt einem Lebensmittel eine menschliche Tugend zu und lässt andere Sorten verdächtig wirken. Die Schlussfrage verbindet das Produkt mit dem Selbstbild des Lesers. Wer Nein sagt, lehnt scheinbar nicht ein Müsli ab, sondern sich selbst.
+h2	Sprachpflege: Ziele, Erfolge, Grenzen.
+p	Sprachpflege umfasst Bemühungen, eine Sprache bewusst zu erhalten, zu ordnen oder zu verbessern.
+p	Ziele können sein: Verständlichkeit, Einheitlichkeit, Ausdrucksreichtum, ein achtsamer Umgang mit Menschen. Manche Strömungen verfolgten auch fremdenfeindliche Ziele und wollten die Sprache reinigen. Deshalb lohnt immer die Frage, wem eine Sprachkritik nützt.
+p	Möglichkeiten: Regeln für Schule und Behörden festlegen, Vorschläge machen, auf Missbrauch aufmerksam machen, Dialekte dokumentieren.
+p	Grenzen: Sprache gehört allen, die sie sprechen. Kein Verein kann ein Wort verbieten oder einführen. Durch Gebrauch setzt sich durch, was nützlich ist oder gefällt. Zudem beruht mancher Alarm auf einem Irrtum: Wandel ist nicht dasselbe wie Verfall. Fast alles, was wir heute für richtiges Deutsch halten, war einmal eine Neuerung.
+p	Früher war die Sprache besser.
+p	Klagen über die verdorbene Sprache der Jugend sind sehr alt. Hätten sie gestimmt, könnten wir uns längst nicht mehr verständigen. Kritik ist trotzdem erlaubt, sie braucht nur einen genauen Gegenstand: Nicht die Sprache verfällt, sondern dieser Satz ist für diese Leser unverständlich, weil.
+h2	Angemessen oder nicht?
+p	Ein Ausdruck ist selten an sich gut oder schlecht. Entscheidend ist die Angemessenheit. Prüfe vier Fragen.
+li	Situation: Ist sie privat oder öffentlich, mündlich oder schriftlich?
+li	Adressat: Versteht er es? Fühlt er sich ernst genommen?
+li	Zweck: Hilft die Wortwahl, das Ziel zu erreichen?
+li	Sache: Trifft das Wort genau, was gemeint ist?
+p	In digitalen Medien verschwimmt die Grenze zwischen Mündlichem und Schriftlichem. Man schreibt, wie man spricht. Das ist kein Mangel, sondern eine eigene Form. Schwierig wird es, wenn man nicht mehr zwischen den Formen wechseln kann. Eine Nachricht an Freunde und eine Mail an den Praktikumsbetrieb verlangen Verschiedenes.
+p	Weil jeder Gebrauch die Sprache ein wenig mitformt, trägt auch jeder ein wenig Verantwortung, besonders, wer viele erreicht. Wer Menschen herabsetzende Wörter alltäglich macht, verschiebt, was als sagbar gilt.
+p	Ein begründetes Urteil.
+p	Ein Verkehrsbetrieb schrieb an einen Aufzug: Out of order. Please use the staircase. (erfundenes Beispiel).
+p	Unangemessen ist daran nicht, dass Englisch verwendet wird. Für Reisende aus anderen Ländern ist es hilfreich. Der Zweck eines solchen Schildes ist aber, alle Fahrgäste zu informieren, auch ältere Menschen ohne Englischkenntnisse, die auf den Aufzug besonders angewiesen sind. Eine zweisprachige Fassung wäre angemessen. Der Hinweis auf die Treppe hilft zudem gerade denen nicht, die den Aufzug brauchen. Das Problem ist also nicht nur sprachlich.
+h2	Das Wichtigste.
+p	Zweiwortsatz: Stufe des Spracherwerbs, in der Kinder zwei Wörter zu einer Aussage verbinden.
+p	Funktionaler Analphabetismus: Lese- und Schreibfähigkeiten reichen für zusammenhängende Texte im Alltag nicht aus.
+p	Darstellungsfunktion: Sprache bezieht sich auf Dinge und Sachverhalte.
+p	Ausdrucksfunktion: Sprache zeigt etwas über den Sprecher.
+p	Appellfunktion: Sprache will beim Hörer etwas bewirken.
+p	Kognitive Funktion: Sprache unterstützt das Denken und Ordnen.
+p	Speicherfunktion: Sprache bewahrt Wissen und Erfahrung auf.
+p	Sprachpflege: bewusste Bemühung um Erhalt, Ordnung oder Verbesserung einer Sprache.
+p	Angemessenheit: Übereinstimmung der Wortwahl mit Situation, Adressat, Zweck und Sache.
+h2	Aufgaben.

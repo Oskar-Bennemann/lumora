@@ -27,7 +27,8 @@ Vite, React und TypeScript, dazu three.js (3D) und KaTeX (Formeln). Kein UI-Fram
 - **Neues Modell:** Rechenfunktion in `simulations` mit Test, Komponente in `visualizations`, Eintrag in `VISUALS`. Der Browsertest bedient es dann automatisch.
 - **Hörtexte:** `scripts/audio.py` erzeugt die Dateien mit dem freien Modell Kokoro-82M.
 
-- **Gesprochene Erklärungen:** Text in `src/content/erklaert/<lektion>.txt` nach den Regeln in [ERKLAERTEXTE](ERKLAERTEXTE.md) ändern, dann `scripts/erklaert.py` ausführen. Es erneuert nur geänderte Aufnahmen.
+- **Gesprochene Erklärungen:** Text in `src/content/erklaert/<lektion>.txt` nach den Regeln in [ERKLAERTEXTE](ERKLAERTEXTE.md) ändern, dann den Workflow „Aufnahmen“ starten (Art `erklaert`). Er erneuert nur geänderte Aufnahmen und legt sie auf den Zweig `aufnahmen`.
+- **Lektionstext geändert:** `npm run build`, dann `node scripts/vorlesetext.mjs` und den Workflow „Aufnahmen“ mit Art `vorlesen` starten. Der Browsertest meldet veraltete Texte.
 
 ## Grenzen
 
@@ -49,6 +50,8 @@ Die Ideen (verteiltes Wiederholen, gemischtes Üben, Aktivitätskalender) sind a
 `src/features/speech/player.ts` steuert zwei Arten von Ton über eine gemeinsame Leiste:
 
 - **Erklärung:** fertige MP3-Datei je Lektion. Startzeiten der Absätze stehen in der JSON-Datei neben dem Text und kommen über das virtuelle Modul `virtual:erklaert` in die App. Die Adresse enthält eine Prüfsumme, geänderte Aufnahmen ersetzen so die gespeicherten. Die Stelle wird unter `hoer:<lektion>` gemerkt.
-- **Seite vorlesen:** Sprachausgabe des Geräts (Web Speech API). Gelesen wird der sichtbare Text der Lektion ohne Aufgaben und Modelle, Formeln in Worten (`listenTex`). Jeder Satz ist eine eigene Äußerung. Pause bricht ab und setzt am selben Satz fort, weil das eingebaute Pausieren in Safari unzuverlässig ist. Englische Sätze bekommen eine englische Stimme.
+- **Stimme:** Alle Tonspuren entstehen vorab mit dem offenen Modell VoxCPM2 (`scripts/sprache.py`), damit nichts erzeugt werden muss, während man zuhört, und kein Zugangsschlüssel in der App liegt. Die Vorlage `scripts/stimmen/stimme-6.flac` ist künstlich erzeugt. Whisper hört jeden Absatz gegen, undeutliche werden mit anderem Startwert wiederholt.
+- **Seite vorlesen:** `scripts/vorlesetext.mjs` schreibt den sichtbaren Text jeder Lektion ohne Aufgaben und Modelle nach `src/content/vorlesen/`, Formeln in Worten (`listenTex`). Die App ordnet Absätze über eine Prüfsumme ihrer Stelle in der Aufnahme zu und hebt sie hervor. VoxCPM2 hält Klammern für Regieanweisungen, deshalb wandelt `aussprache()` in `scripts/sprache.py` sie vor dem Sprechen um. `bessere_nach()` ersetzt einzelne Absätze, ohne den Rest neu aufzunehmen.
+- **Abspielen:** Noch nicht gespeicherter Ton startet sofort aus dem Netz, der Service Worker speichert die Datei nebenbei.
 
 Die Lektionen vorab als Audio zu speichern wäre möglich, würde aber etwa 30 Stunden Ton bedeuten.

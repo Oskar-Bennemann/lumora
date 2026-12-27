@@ -1,0 +1,89 @@
+h2	Rechnen ohne Taschenrechner.
+p	In Teil A der BLF hast du weder Taschenrechner noch Formelsammlung. Die Aufgaben sind kurz, aber ein vergessenes Minus oder ein falsch gekürzter Bruch macht das Ergebnis falsch. Auch in Teil B hilft dir dieses Grundwissen: Wer das Ergebnis vorher überschlägt, merkt sofort, wenn er sich vertippt hat.
+p	Diese Lektion wiederholt den Stoff der Klassen 5 bis 7. Du musst sie nicht von vorn nach hinten lesen. Löse zuerst die Aufgaben am Ende eines Abschnitts. Klappt es, geh weiter. Klappt es nicht, lies die Erklärung.
+p	Am Ende kannst du.
+li	Terme mit Klammern, Vorzeichen und Potenzen in der richtigen Reihenfolge berechnen.
+li	mit Brüchen und Dezimalzahlen ohne Hilfsmittel rechnen.
+li	entscheiden, ob zwei Größen proportional oder umgekehrt proportional sind.
+li	Prozentwert, Prozentsatz und Grundwert bestimmen, auch bei Erhöhung und Rabatt.
+li	Längen, Flächen, Volumen und Geschwindigkeiten umrechnen.
+h2	Vorrang, Klammern und Vorzeichen.
+p	Damit ein Term für alle denselben Wert hat, gibt es eine feste Reihenfolge.
+li	Klammern, von innen nach außen.
+li	Potenzen und Wurzeln.
+li	Multiplikation und Division, von links nach rechts.
+li	Addition und Subtraktion, von links nach rechts.
+p	Bei negativen Zahlen brauchst du zwei Regeln.
+p	Addieren und Subtrahieren: Eine negative Zahl zu subtrahieren ist dasselbe, wie ihre Gegenzahl zu addieren. 5 minus (minus 3) gleich 5 plus 3 gleich 8. Wer 3 € Schulden erlassen bekommt, hat 3 € mehr.
+p	Multiplizieren und Dividieren: Gleiche Vorzeichen ergeben plus, verschiedene ergeben minus. Dass minus mal minus plus ist, folgt aus den Rechengesetzen: (minus 2) mal (3 plus (minus 3)) muss 0 sein. Ausmultipliziert steht dort minus 6 plus (minus 2) mal (minus 3). Das ist nur dann 0, wenn (minus 2) mal (minus 3) gleich 6 gilt.
+p	Schritt für Schritt.
+p	4 minus 3 mal (2 minus 5) Quadrat gleich 4 minus 3 mal (minus 3) Quadrat gleich 4 minus 3 mal 9 gleich 4 minus 27 gleich minus 23.
+p	Erst die Klammer, dann das Quadrat, dann das Produkt, zuletzt die Differenz.
+p	Das Minus vor dem Quadrat.
+p	minus 3 Quadrat ist minus 9, denn das Quadrat gehört nur zur 3. Erst mit Klammer wird das Minus mitquadriert: (minus 3) Quadrat gleich 9. Beim Einsetzen negativer Zahlen in einen Term gehört deshalb immer eine Klammer um die Zahl.
+h2	Brüche: kürzen, addieren, multiplizieren.
+p	Der Nenner eines Bruchs sagt, in wie viele gleiche Teile das Ganze zerlegt ist. Der Zähler sagt, wie viele davon gemeint sind.
+p	Erweitern und Kürzen ändert den Wert nicht: 3 durch 4 gleich 6 durch 8. Die Teile werden halb so groß, dafür nimmt man doppelt so viele. Du darfst nur Faktoren kürzen, keine Summanden.
+p	Addieren und Subtrahieren geht nur mit gleich großen Teilen. Deshalb brauchst du einen gemeinsamen Nenner. Am kleinsten ist das kleinste gemeinsame Vielfache der Nenner.
+p	Multiplizieren: Zähler mal Zähler, Nenner mal Nenner. Zwei Drittel von … bedeutet mal zwei Drittel.
+p	Dividieren: mit dem Kehrwert multiplizieren. 6: ein halb fragt, wie oft ein halbes Ganzes in 6 passt, nämlich 12-mal. Das ist dasselbe wie 6 mal 2.
+p	Alle Regeln zusammen.
+p	Zuerst die Division, dann die Subtraktion. Vor dem Ausmultiplizieren kürzen spart Arbeit: Bruch mit dem Zähler 2 mal 3 durch 9 mal 4 Ende des Bruchs gleich Bruch mit dem Zähler 1 mal 1 durch 3 mal 2 Ende des Bruchs gleich 1 durch 6.
+p	Zum Vergleichen bringst du Brüche auf denselben Nenner oder wandelst sie in Dezimalzahlen um. Diese Werte solltest du auswendig können.
+p	Aus einer Summe kürzen.
+p	Bruch mit dem Zähler 6 plus 5 durch 6 Ende des Bruchs ist nicht 5. Der Wert ist 11 durch 6. Kürzen heißt, Zähler und Nenner durch dieselbe Zahl zu teilen. Dabei müsste auch die 5 durch 6 geteilt werden.
+h2	Dezimalzahlen und Überschlag.
+p	Addieren und Subtrahieren: Komma unter Komma schreiben.
+p	Multiplizieren: ohne Komma rechnen, danach die Nachkommastellen beider Faktoren zusammenzählen. 0,4 mal 0,03 zu 4 mal 3 gleich 12, insgesamt drei Nachkommastellen, also 0,012. Der Grund: 4 durch 10 mal 3 durch 100 gleich 12 durch 1000.
+p	Dividieren: Bei beiden Zahlen das Komma um gleich viele Stellen nach rechts verschieben, bis der Teiler eine ganze Zahl ist. 1,2 zu 0,04 gleich 120 zu 4 gleich 30. Das entspricht dem Erweitern eines Bruchs und ändert den Wert nicht.
+p	Beim Überschlag ersetzt du jede Zahl durch eine einfache in der Nähe. So kontrollierst du die Größenordnung: 6,1 mal 19,7 ungefähr 6 mal 20 gleich 120. Zeigt der Rechner 1201,7, stimmt das Komma nicht.
+p	Runden: Entscheidend ist nur die erste Stelle, die wegfällt. Bei 0 bis 4 wird abgerundet, bei 5 bis 9 aufgerundet. In Teil B rundest du erst am Schluss und gibst nur so viele Stellen an, wie zu den gegebenen Größen passen.
+p	Welche Zahlen es gibt.
+p	Natürliche Zahlen N (0, 1, 2, …) sind in den ganzen Zahlen Z enthalten, diese in den rationalen Zahlen Q, also allen Brüchen. Jede rationale Zahl hat eine Dezimaldarstellung, die abbricht oder periodisch ist. Zahlen wie Wurzel aus 2 und Pi sind irrational: Ihre Dezimaldarstellung bricht nie ab und wird nie periodisch. Alle zusammen bilden die reellen Zahlen R.
+p	Multiplizieren macht nicht immer größer.
+p	8 mal 0,5 gleich 4 und 8 zu 0,5 gleich 16. Mal einer positiven Zahl kleiner als 1 verkleinert, geteilt durch eine solche Zahl vergrößert. Wer das weiß, erkennt viele Kommafehler.
+h2	Dreisatz: je mehr, desto mehr oder desto weniger.
+p	Zwei Größen sind direkt proportional, wenn zum Doppelten der einen das Doppelte der anderen gehört. Dann ist der Quotient immer gleich. Beispiel: Menge und Preis bei festem Kilopreis. Der Graph ist eine Gerade durch den Ursprung.
+p	Zwei Größen sind indirekt (umgekehrt) proportional, wenn zum Doppelten der einen die Hälfte der anderen gehört. Dann ist das Produkt immer gleich. Beispiel: Anzahl gleicher Maschinen und Arbeitszeit. Der Graph ist eine Hyperbel.
+p	Der Dreisatz rechnet über die Einheit: vom Gegebenen auf 1, dann auf das Gesuchte.
+p	Beide Fälle im Vergleich.
+p	Direkt: 4 Hefte kosten 3,20 €. Ein Heft kostet 3,20 zu 4 gleich 0,80 €, 7 Hefte kosten 7 mal 0,80 gleich 5,60 €.
+p	Indirekt: 4 Bagger brauchen 9 Tage. Ein Bagger bräuchte 4 mal 9 gleich 36 Tage, 6 Bagger brauchen 36 zu 6 gleich 6 Tage.
+p	Je mehr, desto mehr reicht nicht.
+p	Ein Taxi kostet 4 € Grundpreis und 2 € je Kilometer. Mehr Kilometer kosten mehr, aber 10 Kilometer kosten 24 € und 20 Kilometer kosten 44 €, nicht das Doppelte. Der Zusammenhang ist linear, aber nicht proportional. Prüfe immer, ob Verdoppeln zu Verdoppeln führt.
+h2	Prozente: Anteil, Grundwert, Veränderung.
+p	Prozent heißt von hundert: p % gleich p durch 100. Der Grundwert G ist das Ganze (100 %), der Prozentwert W ist der Teil.
+p	Grundgleichung der Prozentrechnung.
+p	W gleich G mal p durch 100 G gleich Bruch mit dem Zähler W mal 100 durch p Ende des Bruchs p gleich W durch G mal 100.
+p	G ist der Grundwert, W der Prozentwert, p die Prozentzahl. W und G brauchen dieselbe Einheit.
+p	Im Kopf rechnest du über 10 % und 1 %. 35 % von 60 €: 10 % sind 6 €, 30 % sind 18 €, 5 % sind 3 €, zusammen 21 €.
+p	Bei Erhöhungen und Senkungen ist der Wachstumsfaktor am schnellsten. Nach einer Erhöhung um 20 % hat man 120 % des alten Werts, also das 1,2-Fache. Nach einer Senkung um 20 % hat man 80 %, also das 0,8-Fache. Mehrere Änderungen nacheinander multiplizierst du.
+p	Rückwärts rechnen.
+p	Ein Rucksack kostet nach 30 % Rabatt noch 56 €. Der neue Preis entspricht 70 % des alten.
+p	G gleich 56 durch 0,7 gleich 560 durch 7 gleich 80.
+p	Vorher kostete er 80 €. Probe: 30 % von 80 € sind 24 €, und 80 minus 24 gleich 56.
+p	Achte auf die Wörter: Steigerung um 20 % bedeutet Faktor 1,2. Steigerung auf 120 % bedeutet dasselbe. Steigerung um 120 % bedeutet Faktor 2,2.
+p	Prozentpunkte beschreiben die Differenz zweier Prozentsätze. Steigt ein Anteil von 4 % auf 5 %, sind das 1 Prozentpunkt, aber eine Steigerung um 25 %, denn 1 zu 4 gleich 0,25.
+p	Rabatt zurückrechnen.
+p	30 % auf den neuen Preis aufzuschlagen führt nicht zum alten Preis: 56 mal 1,3 gleich 72,80, nicht 80. Der Rabatt bezog sich auf den alten Preis. Frage immer zuerst: Wovon werden die Prozente genommen?
+h2	Einheiten: warum Flächen den Faktor 100 haben.
+p	Bei Längen ist die Umrechnungszahl zwischen benachbarten Einheiten (mm, cm, dm, m) 10. Ein Quadrat mit 1 dm Seitenlänge ist 10 Zentimeter lang und 10 Zentimeter breit. Es enthält 10 mal 10 gleich 100 Quadrate von 1 Quadratzentimeter. Bei einem Würfel kommt die dritte Richtung dazu: 10 mal 10 mal 10 gleich 1000.
+p	Die Zahl 3,6 folgt aus den Definitionen: In einer Stunde sind 3600 Sekunden. Wer 1 Meter in jeder Sekunde schafft, schafft 3600 Meter gleich 3,6 Kilometer in der Stunde.
+p	Maßstab 1 zu 25 000 heißt: 1 Zentimeter auf der Karte entspricht 25 000 Zentimeter gleich 250 Meter in Wirklichkeit.
+p	Zeit ist nicht dezimal.
+p	2,5 Stunden sind 2 h 30 Minuten, nicht 2 h 50 Minuten. Der Dezimalteil bezieht sich auf 60 Minuten: 0,5 mal 60 gleich 30. Umgekehrt sind 1 h 12 Minuten gleich 1 plus 12 durch 60 gleich 1,2 Stunden.
+h2	Das Wichtigste.
+p	Reihenfolge beim Rechnen.
+p	Klammern, dann Potenzen, dann Punktrechnung, dann Strichrechnung.
+p	Brüche.
+p	Addieren und Subtrahieren nur mit gleichem Nenner. Dividieren heißt, mit dem Kehrwert zu multiplizieren. Gekürzt werden nur Faktoren.
+p	Proportional oder umgekehrt proportional.
+p	Direkt proportional: Der Quotient bleibt gleich. Indirekt proportional: Das Produkt bleibt gleich.
+p	Prozentuale Veränderung.
+p	Eine Zunahme um p % ist der Faktor 1 plus p durch 100, eine Abnahme der Faktor 1 minus p durch 100. Der Grundwert ist der alte Wert.
+p	Kehrwert: Bruch mit vertauschtem Zähler und Nenner, das Produkt mit dem Bruch ist 1.
+p	Grundwert: das Ganze, also 100 %.
+p	Prozentpunkt: Einheit für die Differenz zweier Prozentsätze.
+p	Rationale Zahl: jede Zahl, die sich als Bruch zweier ganzer Zahlen schreiben lässt.
+p	Maßstab: Verhältnis von Bildlänge zu wirklicher Länge.
+h2	Gemischte Aufgaben auf Prüfungsniveau.

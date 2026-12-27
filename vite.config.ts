@@ -4,6 +4,7 @@ import { createHash } from 'node:crypto'
 import { readFileSync, readdirSync, statSync } from 'node:fs'
 import { join, relative } from 'node:path'
 import { parseMeta } from './src/content/parse.ts'
+import { mark } from './src/features/speech/text.ts'
 
 function walk(dir: string): string[] {
   return readdirSync(dir).flatMap((n) => {
@@ -21,8 +22,8 @@ function serviceWorker(): Plugin {
     generateBundle(_, bundle) {
       const built = Object.keys(bundle).filter((f) => !/\.(ttf|woff)$/.test(f))
       const pub = walk('public').map((p) => relative('public', p).replaceAll('\\', '/'))
-      const info = erklaertInfo()
-      const media = pub.filter((f) => f.startsWith('media/')).map((f) => { const m = /^media\/erklaert\/(.+)\.mp3$/.exec(f); return m ? `${f}?v=${info[m[1]]?.v}` : f })
+      const info: Record<string, ReturnType<typeof aufnahmen>> = { erklaert: aufnahmen('erklaert'), vorlesen: aufnahmen('vorlesen') }
+      const media = pub.filter((f) => f.startsWith('media/')).map((f) => { const m = /^media\/(erklaert|vorlesen)\/(.+)\.mp3$/.exec(f); return m ? `${f}?v=${info[m[1]][m[2]]?.v}` : f })
       const shell = [...new Set(['./', 'index.html', ...built, ...pub.filter((f) => !f.startsWith('media/'))])]
       const h = createHash('sha256')
       for (const [name, chunk] of Object.entries(bundle)) h.update(name).update(chunk.type === 'chunk' ? chunk.code : chunk.source)
@@ -54,16 +55,26 @@ function lessonMeta(): Plugin {
   }
 }
 
-/** Prüfsumme, Länge und Absatzzeiten der gesprochenen Erklärungen (von scripts/erklaert.py geschrieben). */
-const erklaertInfo = () => Object.fromEntries(readdirSync('src/content/erklaert').filter((f) => f.endsWith('.json')).map((f) => [f.slice(0, -5), JSON.parse(readFileSync('src/content/erklaert/' + f, 'utf8')) as { v: string }]))
-function erklaert(): Plugin {
-  const id = '\0virtual:erklaert'
-  return { name: 'lumora-erklaert', resolveId: (s) => (s === 'virtual:erklaert' ? id : undefined), load: (s) => (s === id ? `export default ${JSON.stringify(erklaertInfo())}` : undefined) }
+/** Prüfsumme, Länge und Absatzzeiten der Aufnahmen (von scripts/sprache.py geschrieben). */
+const aufnahmen = (art: string) => Object.fromEntries(readdirSync('src/content/' + art).filter((f) => f.endsWith('.json')).map((f) => [f.slice(0, -5), JSON.parse(readFileSync(`src/content/${art}/${f}`, 'utf8')) as { v: string; sec: number; at: number[] }]))
+function ton(): Plugin {
+  return {
+    name: 'lumora-ton',
+    resolveId: (s) => (/^virtual:(erklaert|vorlesen)/.test(s) ? '\0' + s : undefined),
+    load(s) {
+      if (s === '\0virtual:erklaert') return `export default ${JSON.stringify(aufnahmen('erklaert'))}`
+      if (s === '\0virtual:vorlesen') return `export default {${Object.entries(aufnahmen('vorlesen')).map(([id, { v, sec }]) => `${JSON.stringify(id)}:{v:${JSON.stringify(v)},sec:${sec},load:()=>import(${JSON.stringify('virtual:vorlesen/' + id)})}`).join(',')}}`
+      const id = /^\0virtual:vorlesen\/(.+)$/.exec(s)?.[1]
+      if (!id) return
+      const h = readFileSync(`src/content/vorlesen/${id}.txt`, 'utf8').split('\n').filter(Boolean).map((x) => mark(x.slice(x.indexOf('\t') + 1)))
+      return `export const at=${JSON.stringify(aufnahmen('vorlesen')[id].at)},h=${JSON.stringify(h)}`
+    },
+  }
 }
 
 export default defineConfig({
   base: './',
-  plugins: [react(), lessonMeta(), erklaert(), serviceWorker()],
+  plugins: [react(), lessonMeta(), ton(), serviceWorker()],
   build: { target: 'safari16', chunkSizeWarningLimit: 900 },
   test: { environment: 'node', include: ['tests/**/*.test.ts'] },
 } as Parameters<typeof defineConfig>[0])

@@ -1,0 +1,79 @@
+h2	Vom Wildkohl zum Brokkoli.
+p	Weißkohl, Kohlrabi, Rosenkohl, Blumenkohl und Brokkoli sehen völlig verschieden aus. Trotzdem gehören sie zu einer Art, dem Gemüsekohl. Menschen haben über viele Generationen immer die Pflanzen weitervermehrt, die ihnen am besten gefielen: hier die mit dicken Stängeln, dort die mit vielen Blütenknospen.
+p	Züchtung heißt, Lebewesen gezielt genetisch zu verändern, damit sie für den Menschen nützlicher werden. Sie wirkte lange, ohne dass jemand die Regeln der Vererbung kannte. Seit den 1970er-Jahren kommt die Gentechnik hinzu, mit der einzelne Gene direkt übertragen werden.
+p	Am Ende kannst du.
+li	Auslese-, Kreuzungs- und Mutationszüchtung erklären und an Beispielen unterscheiden.
+li	Zuchtergebnisse mit den Mendelschen Regeln vorhersagen.
+li	die Schritte beschreiben, mit denen ein Gen in ein Bakterium übertragen wird.
+li	klassische Züchtung und Gentechnik vergleichen.
+li	Nutzen und Risiken eines Beispiels begründet abwägen.
+h2	Auslesezüchtung: die Besten vermehren.
+p	Bei der Auslesezüchtung wählt man aus einer vielfältigen Gruppe die Lebewesen mit den gewünschten Merkmalen und vermehrt nur sie. Über viele Generationen werden die Allele häufiger, die diese Merkmale fördern.
+p	Voraussetzung ist genetische Vielfalt. Sind alle Pflanzen genetisch gleich, bringt Auslese nichts: Unterschiede in der Größe sind dann nur Modifikationen und werden nicht vererbt.
+p	Das Prinzip gleicht der natürlichen Selektion. Nur entscheidet hier der Mensch und nicht die Umwelt, wer sich fortpflanzt. Man spricht deshalb von künstlicher Selektion. So wurde aus dem Wolf der Hund, vermutlich vor mindestens 15.000 Jahren.
+p	Auslese schafft keine neuen Allele.
+p	Auslese verändert nur, wie häufig vorhandene Allele sind. Neue Allele entstehen durch Mutation, neue Kombinationen durch Kreuzung.
+h2	Kreuzungszüchtung: Vorteile verbinden.
+p	Bei der Kreuzungszüchtung (Kombinationszüchtung) kreuzt man zwei Sorten, die verschiedene Vorteile haben. Weil die Allele in der Meiose neu gemischt werden, treten in der F 2 neue Kombinationen auf. Aus ihnen wählt man die passende aus.
+p	Kurzer und widerstandsfähiger Weizen.
+p	Sorte 1 hat kurze Halme, die bei Sturm nicht umknicken, ist aber anfällig für Pilze. Sorte 2 ist widerstandsfähig, hat aber lange Halme. Vereinfacht gelte: lang (L) ist dominant über kurz (l), widerstandsfähig (W) dominant über anfällig (w). Beide Gene werden unabhängig vererbt.
+p	P: llww mal LLWW.
+p	F 1: alle LlWw, also lang und widerstandsfähig. Das Ziel ist noch nicht erreicht.
+p	F 2: Gesucht ist kurz und widerstandsfähig. Kurz (ll) hat die Wahrscheinlichkeit 1 durch 4, widerstandsfähig (WW oder Ww) 3 durch 4.
+p	1 durch 4 mal 3 durch 4 gleich 3 durch 16.
+p	Von 1600 Pflanzen sind also etwa 300 brauchbar. Davon ist aber nur ein Drittel reinerbig (llWW), nämlich etwa 100. Nur ihre Nachkommen behalten die Kombination bei Selbstbestäubung sicher. Die übrigen (llWw) spalten wieder auf. Deshalb folgen auf eine Kreuzung mehrere Jahre mit Auslese.
+p	Hybridzüchtung.
+p	Kreuzt man zwei durch Inzucht weitgehend reinerbige Linien, sind die F 1 -Pflanzen einheitlich (Uniformitätsregel) und oft besonders ertragreich. Dieser Effekt heißt Heterosis. Viele Mais- und Gemüsesorten sind solche F 1 -Hybriden. Sät man ihre Samen aus, spaltet die nächste Generation auf und der Vorteil lässt nach. Betriebe kaufen deshalb meist jedes Jahr neues Saatgut.
+h2	Mutationszüchtung: neue Varianten erzeugen.
+p	Fehlt ein gewünschtes Allel in allen Sorten, helfen Auslese und Kreuzung nicht weiter. Bei der Mutationszüchtung behandelt man Samen oder Pflanzenteile mit Mutagenen, etwa Röntgenstrahlen, Gammastrahlen oder Chemikalien. Dadurch steigt die Zahl der Mutationen stark an.
+p	Welche Gene sich verändern, ist Zufall. Die meisten Mutationen sind nutzlos oder schädlich. Darum muss man sehr viele Pflanzen aufziehen und die wenigen mit einer vorteilhaften Veränderung suchen. Auf diesem Weg entstanden zum Beispiel Gerstensorten mit kürzeren, standfesten Halmen und kräftig rotfleischige Grapefruits.
+p	Auch Chromosomensätze lassen sich vervielfachen, das heißt Polyploidie. Der Stoff Colchicin verhindert, dass sich der Spindelapparat bildet. Die verdoppelten Chromosomen werden dann nicht auf zwei Zellen verteilt. Polyploide Pflanzen haben oft größere Zellen, Blüten oder Früchte.
+p	Drei klassische Methoden.
+p	Auslesezüchtung wählt aus vorhandener Vielfalt aus. Kreuzungszüchtung kombiniert vorhandene Allele neu. Mutationszüchtung erzeugt zufällig neue Allele.
+p	In der Praxis greifen sie ineinander: Mutation und Kreuzung schaffen Vielfalt, Auslese nutzt sie.
+h2	Das Prinzip der Gentechnik.
+p	Klassische Züchtung hat Grenzen. Sie dauert lange, bringt neben erwünschten auch unerwünschte Allele mit und funktioniert fast nur zwischen Lebewesen, die sich miteinander kreuzen lassen.
+p	Gentechnik verändert das Erbgut gezielt mit Laborverfahren. Ein Lebewesen, das ein artfremdes Gen enthält, heißt transgen. Dass ein menschliches Gen in einem Bakterium überhaupt funktioniert, liegt am nahezu universellen genetischen Code: Bakterien übersetzen dieselben Codons in dieselben Aminosäuren wie wir. Mehr dazu in Proteinsynthese.
+h3	Die Werkzeuge.
+li	Restriktionsenzyme schneiden DNA an ganz bestimmten Basenfolgen, wie eine Schere, die nur an einem Muster schneidet. Viele hinterlassen kurze einzelsträngige Enden, die klebrigen Enden.
+li	Ligase verbindet DNA-Stücke dauerhaft, wie ein Kleber.
+li	Ein Vektor bringt das Gen in die Zielzelle. Oft dient dazu ein Plasmid, ein kleiner DNA-Ring aus Bakterien.
+h3	Beispiel: Menschliches Insulin aus Bakterien.
+p	Menschen mit Typ-1-Diabetes brauchen das Hormon Insulin, ein Protein. Früher gewann man es aus Bauchspeicheldrüsen von Schweinen und Rindern. Seit 1982 ist gentechnisch hergestelltes menschliches Insulin zugelassen. Der Weg im Prinzip.
+li	Gen gewinnen: Die DNA mit der Information für menschliches Insulin wird isoliert oder im Labor hergestellt.
+li	Schneiden: Plasmid und Insulin-Gen werden mit demselben Restriktionsenzym geschnitten. Dadurch haben beide zueinander passende, komplementäre Enden.
+li	Verbinden: Die Enden lagern sich durch Basenpaarung aneinander, Ligase verknüpft sie. Es entsteht ein neu kombiniertes (rekombinantes) Plasmid.
+li	Einschleusen: Bakterien nehmen das Plasmid auf. Das gelingt nur bei einem kleinen Teil.
+li	Auswählen: Das Plasmid trägt zusätzlich ein Markergen, zum Beispiel für Widerstandsfähigkeit gegen ein Antibiotikum. Auf einem Nährboden mit diesem Antibiotikum überleben nur Bakterien mit Plasmid.
+li	Vermehren und gewinnen: Die Bakterien teilen sich in großen Behältern, bilden das Protein, und man reinigt es.
+p	Prinzip der Gentechnik.
+p	Gen isolieren, in einen Vektor einbauen, in die Zielzelle übertragen, veränderte Zellen auswählen, vermehren.
+p	Das Bakterium wird nicht menschlich.
+p	Übertragen wird ein Gen. Das Bakterium bleibt ein Bakterium und stellt nur ein zusätzliches Protein her.
+h3	Gene in Pflanzen übertragen.
+p	Bei Pflanzen nutzt man häufig das Bodenbakterium Agrobacterium tumefaciens. Es schleust auch in der Natur ein Stück DNA in Pflanzenzellen ein. Im Labor ersetzt man dieses Stück durch das gewünschte Gen. Aus der veränderten Zelle zieht man eine ganze Pflanze. Weil diese durch Mitosen aus einer Zelle entsteht, enthalten alle Zellen das Gen.
+p	Ein bekanntes Beispiel ist Bt-Mais. Er enthält ein Gen des Bakteriums Bacillus thuringiensis und bildet ein Protein, das bestimmte Schädlinge wie die Raupen des Maiszünslers tötet.
+p	Genomeditierung mit CRISPR, Cas9.
+p	Mit CRISPR, Cas9 lässt sich DNA an einer vorher gewählten Stelle schneiden. Ein kurzes RNA-Stück führt das Enzym Cas9 zur passenden Basenfolge. Beim Reparieren des Schnitts kann die Zelle ein Gen ausschalten oder eine Vorlage einbauen. Dabei muss kein artfremdes Gen zurückbleiben. Emmanuelle Charpentier und Jennifer Doudna erhielten dafür 2020 den Nobelpreis für Chemie.
+p	In der EU wurden 2026 neue Regeln für Pflanzen aus solchen Verfahren beschlossen (Verordnung (EU) 2026 1388). Sie sollen nach einer Übergangszeit von zwei Jahren gelten und Pflanzen, die auch durch herkömmliche Züchtung entstehen könnten, weniger streng behandeln als andere gentechnisch veränderte Pflanzen.
+h2	Klassische Züchtung und Gentechnik im Vergleich.
+h3	Nutzen und Risiken abwägen.
+p	Ob Gentechnik sinnvoll ist, lässt sich nicht pauschal beantworten. Es kommt auf den Einsatz an. Medikamente aus geschlossenen Behältern werden anders bewertet als Pflanzen auf dem freien Feld.
+p	In der EU müssen transgene Pflanzen zugelassen und Lebensmittel daraus gekennzeichnet werden. In Deutschland werden zurzeit keine gentechnisch veränderten Pflanzen für den Handel angebaut.
+p	Rollenspiel vorbereiten.
+p	Thema: Soll eine pilzresistente, gentechnisch veränderte Kartoffel angebaut werden? Mögliche Rollen: eine Landwirtin, ein Biobauer, eine Forscherin, ein Umweltverband, ein Verbraucher.
+p	Für jede Rolle helfen vier Fragen: Welches Interesse habe ich? Welche Tatsachen stützen meine Position? Welchen Wert stelle ich in den Vordergrund, zum Beispiel Sicherheit, Umwelt, Ernährung oder Freiheit? Welches Argument der Gegenseite muss ich ernst nehmen?
+p	Die Landwirtin kann auf weniger Spritzmittel verweisen, der Biobauer auf die Gefahr, dass seine Ware verunreinigt wird. Beide können dieselben Tatsachen anerkennen und trotzdem verschieden urteilen.
+h2	Das Wichtigste.
+p	Auslesezüchtung: nur Lebewesen mit gewünschten Merkmalen werden vermehrt.
+p	Kreuzungszüchtung: Sorten mit verschiedenen Vorteilen werden gekreuzt, dann wird ausgewählt.
+p	Mutationszüchtung: Mutagene erzeugen zufällig neue Varianten, aus denen ausgewählt wird.
+p	Transgen: mit einem artfremden Gen im Erbgut.
+p	Restriktionsenzym: Enzym, das DNA an bestimmten Basenfolgen schneidet.
+p	Ligase: Enzym, das DNA-Stücke verknüpft.
+p	Plasmid: kleiner DNA-Ring in Bakterien, der zusätzlich zum Chromosom vorkommt.
+p	Vektor: Überträger, der ein Gen in eine Zielzelle bringt.
+p	Markergen: Gen, an dem man Zellen mit aufgenommenem Vektor erkennt.
+p	Warum Gentransfer funktioniert.
+p	Fast alle Lebewesen benutzen denselben genetischen Code. Darum kann ein Bakterium nach einem menschlichen Gen ein menschliches Protein bilden.
+h2	Aufgaben.

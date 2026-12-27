@@ -1,0 +1,71 @@
+h2	Eine Schule schließt, eine andere platzt.
+p	In Leipzig werden Schulen gebaut, weil Klassenräume fehlen. Im ländlichen Vogtland kämpfen Gemeinden darum, dass ihre Grundschule genug Kinder für eine erste Klasse hat. Beide Orte liegen im selben Bundesland, wenig mehr als eine Autostunde voneinander entfernt.
+p	Hinter solchen Gegensätzen stehen Geburten, Todesfälle und Umzüge. Weil Menschen, die heute 15 sind, in 50 Jahren 65 sein werden, lässt sich manches lange vorhersehen.
+p	Am Ende kannst du.
+li	natürliche und räumliche Bevölkerungsbewegung berechnen.
+li	Bevölkerungsdiagramme lesen und deuten.
+li	Alterung, Schrumpfung und Zuwanderung erklären.
+li	Sachsen mit Deutschland vergleichen.
+li	Folgen an einer Region darstellen und Maßnahmen beurteilen.
+h2	Wie sich eine Bevölkerung verändert.
+p	Es gibt nur vier Vorgänge: Menschen werden geboren, sterben, ziehen zu oder ziehen weg.
+p	Bevölkerungsbilanz.
+p	Delta B gleich (G minus S) plus (Z minus F).
+p	G Geburten, S Sterbefälle, Z Zuzüge, F Fortzüge.
+p	G minus S heißt natürlicher Saldo, Z minus F Wanderungssaldo.
+p	Damit sich Räume verschiedener Größe vergleichen lassen, rechnet man in Raten auf 1000 Einwohner um.
+p	Geburtenrate gleich Geburten in einem Jahr durch Einwohner mal 1000.
+p	Deutschland 2025 (Statistisches Bundesamt, gerundet).
+p	Die Summanden ergeben gerundet nicht genau die Veränderung, weil Statistiker nachträglich korrigieren und genauere Zahlen verwenden.
+p	Seit 1972 sterben in Deutschland jedes Jahr mehr Menschen, als geboren werden. Dass die Bevölkerung trotzdem lange wuchs, liegt an der Zuwanderung.
+p	Geburtenrate und Kinderzahl je Frau.
+p	Die Geburtenrate bezieht Geburten auf alle Einwohner. Sie sinkt auch dann, wenn es viele ältere Menschen gibt. Die zusammengefasste Geburtenziffer gibt an, wie viele Kinder eine Frau unter den Bedingungen des Jahres im Laufe ihres Lebens bekäme. 2025 lag sie in Deutschland bei 1,32. Für eine ohne Wanderung stabile Bevölkerung wären etwa 2,1 nötig.
+h2	Bevölkerungsdiagramme lesen.
+p	Ein Altersaufbau-Diagramm (Bevölkerungspyramide) zeigt links meist die Männer, rechts die Frauen, von unten nach oben das Alter. Drei Grundformen helfen beim Einordnen.
+p	Der deutsche Altersaufbau ähnelt einer zerzausten Urne. Seine Einschnitte und Ausbuchtungen erzählen Geschichte.
+li	Der Babyboom (etwa Mitte der fünfziger bis Ende der sechziger Jahre) bildet die stärksten Jahrgänge. Sie erreichen jetzt das Rentenalter.
+li	Um 1970 sanken die Geburten rasch. Die Pille, längere Ausbildung, Berufstätigkeit der Frauen und veränderte Lebensentwürfe wirkten zusammen. Man spricht vom Pillenknick, doch die Pille allein erklärt ihn nicht.
+li	In Ostdeutschland folgt nach 1990 ein tiefer Einschnitt. Die Geburtenzahl halbierte sich in wenigen Jahren, weil die Zukunft unsicher war und viele junge Menschen wegzogen.
+li	Oben gibt es mehr Frauen, weil sie im Durchschnitt länger leben.
+p	So wertest du ein Diagramm aus.
+li	Raum, Jahr und Quelle nennen.
+li	Achsen prüfen: absolute Zahlen oder Prozent? Einzelne Jahre oder Gruppen?
+li	Grundform beschreiben.
+li	Auffällige Einschnitte und Ausbuchtungen einem Geburtsjahr zuordnen: Kalenderjahr minus Alter.
+li	Ursachen nennen und Folgen ableiten.
+p	Einen Einschnitt datieren.
+p	In einem Diagramm von 2025 fehlen auffällig viele Menschen im Alter von etwa 31 Jahren. 2025 minus 31 gleich 1994. In Sachsen ist das der Geburteneinbruch nach der Wiedervereinigung. Diese schwachen Jahrgänge sind heute im Alter der Familiengründung. Selbst bei gleicher Kinderzahl je Frau werden deshalb weniger Kinder geboren. Das nennt man demografisches Echo.
+h2	Altern, schrumpfen, zuwandern.
+p	Der demografische Wandel verbindet drei Entwicklungen: Wir werden weniger, älter und vielfältiger.
+p	Alterung hat zwei Ursachen: wenige Geburten und steigende Lebenserwartung. Gemessen wird sie am Durchschnittsalter oder am Altenquotienten.
+p	Altenquotient gleich Menschen im Rentenalter durch Menschen im Erwerbsalter mal 100.
+p	Ein Altenquotient von 40 bedeutet: Auf 100 Menschen im Erwerbsalter kommen 40 im Rentenalter. Die gewählten Altersgrenzen müssen angegeben sein, sonst sind Werte nicht vergleichbar.
+p	Zuwanderung kann Schrumpfung bremsen und Alterung verlangsamen, weil Zugewanderte im Durchschnitt jünger sind. Umkehren lässt sich die Alterung allein dadurch kaum, denn auch Zugewanderte werden älter. Ob Arbeitsplätze besetzt werden, hängt von Sprache, Anerkennung von Abschlüssen und Aufnahmebereitschaft ab. Außerdem ziehen auch viele Menschen aus Deutschland fort.
+p	Demografischer Wandel.
+p	Seit 1972 übersteigen die Sterbefälle in Deutschland die Geburten. Zuwanderung hat das lange ausgeglichen. Die Bevölkerung altert, weil wenige Kinder geboren werden und Menschen länger leben.
+h2	Sachsen im Vergleich.
+p	Sachsen verlor nach 1990 Bevölkerung durch Abwanderung und durch den Geburteneinbruch. Weggezogen sind vor allem junge Menschen, darunter viele Frauen. Dadurch fehlten später auch ihre Kinder.
+p	Innerhalb Sachsens laufen zwei Entwicklungen gleichzeitig.
+li	Wachstum in Zentren: Leipzig und zeitweise Dresden gewannen seit etwa 2000 durch Studierende, Berufsanfänger und Zuwanderung aus dem Ausland. 2025 nahmen allein Leipzig und Chemnitz zu, jeweils um 0,7 %.
+li	Schrumpfung in der Fläche: Im Vogtlandkreis sank die Zahl 2025 um 1,2 %.
+p	Die amtliche Vorausberechnung des Statistischen Landesamts (Basis 2024) erwartet für Sachsen bis 2045 einen Rückgang um 8 bis 15 Prozent, je nach Annahme. Im Erzgebirgskreis könnten es über 20 Prozent sein, in Leipzig reicht die Spanne von einem leichten Plus bis zu einem leichten Minus.
+p	Vorausberechnung ist keine Vorhersage.
+p	Sie rechnet aus, was geschieht, wenn bestimmte Annahmen zu Geburten, Lebenserwartung und Wanderung eintreten. Deshalb gibt es mehrere Varianten. Das Altern der heute Lebenden ist gut berechenbar, Wanderungen sind es nicht. Kriege, Krisen oder neue Fabriken kann keine Statistik vorhersehen.
+h2	Regionales Beispiel: das Vogtland.
+p	Das Vogtland im Südwesten Sachsens war ein Zentrum der Textil- und Spitzenindustrie. Nach 1990 gingen viele Arbeitsplätze verloren, junge Menschen zogen nach Bayern oder in Großstädte. Seither verstärkt sich ein Kreislauf.
+p	Weniger junge Menschen, dann weniger Kinder, dann Schule und Buslinie werden unwirtschaftlich, dann Wege werden länger, dann Familien ziehen eher weg.
+p	Auswirkungen nach Bereichen.
+p	Mögliche Antworten.
+li	Anpassen: Rufbusse, Landarztprogramme, Telemedizin, mobile Läden, Bündelung in zentralen Orten, Abriss oder Umbau leerer Häuser.
+li	Gegensteuern: Rückkehrer anwerben, schnelles Internet für Arbeit zu Hause, Kinderbetreuung, Zuwanderung und Integration, Ausbildung vor Ort.
+p	Beides kostet Geld und konkurriert um Mittel. Außerdem verschwinden wachsende Städte nicht aus der Rechnung: Sie brauchen Wohnungen, Schulen und Verkehrswege, während auf dem Land vorhandene leer stehen.
+h2	Das Wichtigste.
+p	Natürlicher Saldo: Geburten minus Sterbefälle.
+p	Wanderungssaldo: Zuzüge minus Fortzüge.
+p	Geburtenrate: Geburten je 1000 Einwohner und Jahr.
+p	Zusammengefasste Geburtenziffer: durchschnittliche Kinderzahl je Frau unter den Verhältnissen eines Jahres.
+p	Altersaufbau-Diagramm: Darstellung der Bevölkerung nach Alter und Geschlecht.
+p	Altenquotient: Menschen im Rentenalter je 100 im Erwerbsalter.
+p	Demografisches Echo: schwache Jahrgänge haben später selbst wenige Kinder.
+p	Vorausberechnung: Rechnung unter offengelegten Annahmen, meist in Varianten.
+h2	Aufgaben.

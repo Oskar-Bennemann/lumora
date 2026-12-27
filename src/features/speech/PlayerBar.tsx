@@ -16,7 +16,7 @@ export function PlayerBar() {
   return (
     <section className="player no-print" aria-label="Player" style={cvar(m?.subject)}>
       {s.err && <p className="notice bad" role="alert">{s.err}</p>}
-      {ex && <div className="seek"><span className="num">{clock(s.t)}</span><input type="range" aria-label="Stelle in der Erklärung" aria-valuetext={`${clock(s.t)} von ${clock(s.dur)}`} min={0} max={s.dur} step={1} value={Math.min(s.t, s.dur)} onChange={(e) => seekTo(+e.target.value)} /><span className="num">{clock(s.dur)}</span></div>}
+      <div className="seek"><span className="num">{clock(s.t)}</span><input type="range" aria-label="Stelle in der Aufnahme" aria-valuetext={`${clock(s.t)} von ${clock(s.dur)}`} min={0} max={s.dur} step={1} value={Math.min(s.t, s.dur)} onChange={(e) => seekTo(+e.target.value)} /><span className="num">{clock(s.dur)}</span></div>
       <div className="row" style={{ gap: 4 }}>
         <a className="grow" href={ex ? '#/hoeren/' + s.lesson : '#/lektion/' + s.lesson} onClick={(e) => { if (!ex) e.preventDefault() }}><b>{m?.title}</b><span>{ex ? 'Erklärung, Text mitlesen' : `Vorlesen: ${s.label}`}</span></a>
         <button className="iconbtn" aria-label={ex ? '15 Sekunden zurück' : 'Vorheriger Absatz'} onClick={() => skip(-1)}><Icon n="back" /></button>

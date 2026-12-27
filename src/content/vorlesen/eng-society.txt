@@ -1,0 +1,77 @@
+h2	Three questions about power.
+p	Wer entscheidet in den USA? Wie können Menschen ohne Macht Gesetze verändern? Und warum verständigen sich eine Brasilianerin und ein Koreaner auf Englisch? Diese drei Fragen verbinden den Stoff dieser Lektion: the role of Washington D.C., political and social involvement, race relations und English as a world language.
+p	Am Ende kannst du.
+li	die Aufgaben von Congress, President und Supreme Court auf Englisch erklären.
+li	die wichtigsten Stationen des civil rights movement einordnen.
+li	untersuchen, wie eine politische Rede überzeugt.
+li	zu einer Streitfrage wie der Todesstrafe begründet Stellung nehmen.
+li	beschreiben, wie Englisch zur Weltsprache wurde und was das bedeutet.
+h2	Washington, D.C.: the centre of power.
+p	Washington, D.C. is the capital of the United States. D.C. stands for District of Columbia. The city does not belong to any of the fifty states. The founders wanted a capital that no single state could control.
+p	Political power is divided between three branches of government. Each branch can limit the others. This system is called checks and balances.
+p	Every state sends two senators to the Senate, no matter how many people live there. The number of seats in the House depends on the population. A presidential veto is not the end of a law: Congress can overrule it with a two-thirds majority in both houses.
+p	The people of Washington have a special problem. Since 1961 they have been allowed to vote for the President, but they have no senators, and their delegate in the House cannot vote on the final version of laws. That is why many car number plates in the city carry the words Taxation Without Representation. The phrase goes back to the eighteenth century, when American colonists protested against taxes from London.
+p	branch of government: Staatsgewalt.
+p	to pass a law: ein Gesetz verabschieden.
+p	to veto a law: gegen ein Gesetz Einspruch einlegen.
+p	unconstitutional: verfassungswidrig.
+p	impeachment: Anklage gegen einen hohen Amtsträger durch das Repräsentantenhaus.
+p	citizen: Staatsbürgerin, Staatsbürger.
+p	to run for office: für ein Amt kandidieren.
+h2	From slavery to segregation.
+p	To understand the civil rights movement, you need to know what came before it.
+p	For more than two hundred years, people from Africa were enslaved in North America. After the Civil War (1861 bis 1865), three amendments to the Constitution promised a new beginning: they ended slavery (13th), made everyone born in the country a citizen (14th) and said that nobody could be denied the vote because of their race (15th).
+p	In reality, the Southern states soon found ways around these promises. The so-called Jim Crow laws separated Black and white people in schools, buses, restaurants and hospitals. This system is known as segregation. In 1896 the Supreme Court allowed it as long as the facilities were "separate but equal". They were separate, but hardly ever equal. Many Black citizens were kept from voting by special taxes, unfair tests and violence. In the North there were fewer laws of this kind, but discrimination at work and in housing was common there, too.
+p	Wörter mit Bedacht wählen.
+p	Heute sagt man Black people oder African Americans. In alten Quellen findest du die Wörter colored und Negro. Sie gelten heute als abwertend. Zitiere sie nur, wenn es für die Untersuchung einer Quelle nötig ist. Race bezeichnet im amerikanischen Englisch eine gesellschaftliche Kategorie. Das deutsche Wort Rasse hat eine andere Geschichte und ist keine passende Übersetzung.
+h2	The civil rights movement.
+p	From the middle of the 1950s, a mass movement fought against segregation. Its most important weapon was nonviolent resistance: breaking unjust laws openly, staying peaceful and accepting the punishment.
+p	The girl who stayed seated. Nine months before Rosa Parks made headlines, a fifteen-year-old schoolgirl did the same thing in the same city. On 2 March 1955, Claudette Colvin was on her way home from school in Montgomery, Alabama. When the driver told her to give up her seat for a white passenger, she refused. She had been learning about the Constitution in class, and she felt that it was her right to stay where she was. Two police officers pulled her off the bus and arrested her. Why do so few people know her name? Local leaders had been looking for a case with which they could fight the bus laws in public. They feared that a teenager would be put under too much pressure and would not be taken seriously. Rosa Parks was a respected adult who had worked for civil rights for years. She was chosen as the face of the boycott. Colvin was not forgotten by the lawyers, however. She was one of four women whose case went to court in 1956. The judges decided that segregation on the buses was against the Constitution, and the Supreme Court agreed. The famous boycott had put the city under pressure, but it was this decision that changed the law.
+p	What made the movement successful.
+p	Mehrere Mittel wirkten zusammen: friedlicher Protest, wirtschaftlicher Druck durch Boykotte, Klagen vor Gericht und die Öffentlichkeit durch das Fernsehen.
+p	Not everybody agreed with King's approach. Malcolm X argued that Black people had the right to defend themselves and should build up their own strength instead of waiting for white society to change.
+h3	And today?
+p	Laws can end segregation, but not inequality. On average, Black Americans still have lower incomes and less wealth than white Americans and are more likely to be sent to prison. The movement Black Lives Matter, which began in 2013, protests against racism and police violence. After a police officer killed George Floyd in Minneapolis in May 2020, millions of people joined demonstrations in the USA and in many other countries. In 2008, on the other hand, Americans elected Barack Obama as their first Black president. Both facts belong to the picture.
+h2	How a speech persuades.
+p	Politische Reden sind für das Ohr geschrieben. Sie arbeiten mit wenigen, gut erkennbaren Mitteln (rhetorical devices).
+p	A famous example comes from Abraham Lincoln. In his Gettysburg Address (1863) he spoke of.
+p	government of the people, by the people, for the people.
+p	The threefold repetition of the people puts all the weight on the citizens, and the three prepositions name three different ideas: power comes from them, is used by them and serves them.
+p	The following speech was written for this lesson. A student is speaking to the town council.
+p	Give us the night bus. Members of the council, ladies and gentlemen, when did you last walk seven kilometres home in the dark? My friends and I did it last Saturday. The last bus had left at 8.15. The film ended at ten. We are told that there is no money. There was money for a new fountain. There was money for a new car park. There was money for the flags in front of this building. But there is no money for one bus. We are not asking for a gift. We are asking for a way home. A bus is more than a machine on four wheels. For a girl who is afraid of the dark road, it is safety. For a boy without rich parents, it is freedom. And for this town, it is a bridge between the old and the young. You often say that young people are the future. We are not only the future. We are here tonight. So give us the night bus, and give us a reason to stay.
+p	Eine Rede untersuchen.
+p	The speaker opens with a rhetorical question (lines 1 bis 2). It makes the council members imagine the situation themselves, because most of them probably travel by car. In the second paragraph she uses anaphora: "There was money for …" is repeated three times. The contrast in the last sentence, "But there is no money for one bus", then shows that the council has made a choice and that the lack of money is only an excuse.
+p	Muster: Mittel nennen, zitieren, Wirkung erklären, auf die Absicht beziehen. Ein Mittel ohne Wirkung ist nur eine halbe Antwort.
+h2	Getting involved: a controversial issue.
+p	Der Lehrplan nennt als mögliche Themen globalization, current political and environmental issues und death penalty. An der Todesstrafe lässt sich gut üben, wie man eine Streitfrage sachlich behandelt.
+p	In the United States, each state decides whether it has the death penalty. About half of the states still have it in their laws, but not all of these carry out executions. In the European Union it is abolished.
+p	Nützliche Wendungen: Supporters claim that …, Opponents point out that …, There is no evidence that …, This raises the question whether …, What weighs most heavily for me is.
+p	Meinung und Tatsache vermischt.
+p	It is a fact that the death penalty is wrong ist kein Tatsachensatz, sondern ein moralisches Urteil. Schreibe I believe it is wrong because … Tatsachen sind überprüfbar, zum Beispiel: People who had been sentenced to death have later been found innocent.
+p	Involvement beginnt aber nicht erst bei nationalen Gesetzen: to sign a petition, to take part in a demonstration, to volunteer, to write to your representative, to boycott a product, to vote.
+h2	English as a world language.
+p	More than a billion people speak English, and only a minority of them learned it as their first language. How did a language from an island in the North Sea travel so far?
+li	The British Empire. From the seventeenth century on, settlers, traders and soldiers took English to North America, the Caribbean, Australia, large parts of Africa and South Asia. In many places it was forced on people, and local languages were pushed aside.
+li	The power of the USA. In the twentieth century, American business, science, films and music became dominant.
+li	Technology and globalization. Air traffic, research and much of the internet use English, so learning it pays off, and the more people learn it, the more useful it becomes.
+p	A language that people with different first languages use to understand each other is called a lingua franca. A Polish engineer and a Vietnamese customer do not speak English because they admire Shakespeare. They speak it because it works.
+h3	One language, many Englishes.
+p	There is no single correct English. Varieties differ in pronunciation, vocabulary and sometimes grammar.
+p	In Australian English, words are often shortened and end in -ie or -o. The vowel in day sounds closer to the one in die than in British English.
+p	Travelling and working abroad.
+p	Wer reist, begegnet Lingua-franca-Englisch öfter als Oxford-Englisch. Dabei helfen drei Gewohnheiten: langsam und in kurzen Sätzen sprechen, Redewendungen vermeiden, die andere nicht kennen können, und nachfragen: Sorry, could you say that again? Auch Höflichkeit ist kulturell verschieden. Britische Sprecher schwächen Kritik oft ab: That's not bad kann ein echtes Lob sein.
+p	Kulturen kennenlernen.
+p	Zu den Wahlbereichen des Lehrplans gehören einzelne Regionen der englischsprachigen Welt, zum Beispiel Südafrika und Kanada. In Südafrika ist Englisch eine von mehreren Amtssprachen und für die meisten Menschen nicht die Muttersprache. In Kanada sind Englisch und Französisch auf Bundesebene gleichberechtigt.
+h2	Das Wichtigste.
+p	segregation: gesetzlich erzwungene Trennung nach Hautfarbe.
+p	discrimination: ungerechte Behandlung einer Gruppe.
+p	civil rights: Bürgerrechte, also gleiche Rechte vor dem Gesetz und bei Wahlen.
+p	nonviolent resistance: gewaltloser Widerstand.
+p	sit-in: Sitzblockade als Protest an einem Ort, der Menschen ausschließt.
+p	boycott: Verzicht auf Waren oder Dienste, um Druck auszuüben.
+p	lingua franca: gemeinsame Verkehrssprache von Menschen mit verschiedenen Erstsprachen.
+p	variety: Sprachvarietät, zum Beispiel das australische Englisch.
+p	Civil Rights Act and Voting Rights Act.
+p	Der Civil Rights Act (1964) verbot die Trennung in öffentlichen Einrichtungen und Diskriminierung am Arbeitsplatz. Der Voting Rights Act (1965) sicherte das Wahlrecht.
+p	Three branches.
+p	Congress makes laws, the President carries them out, the Supreme Court interprets them. Each branch can limit the others.

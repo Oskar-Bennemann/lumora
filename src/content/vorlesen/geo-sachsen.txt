@@ -1,0 +1,85 @@
+h2	Von den Heideteichen zum Gipfel.
+p	Fährst du von Hoyerswerda nach Südwesten bis auf den Fichtelberg, durchquerst du halb Mitteleuropa im Kleinformat: sandige Kiefernwälder und Teiche, dann sanfte Hügel mit riesigen Weizenfeldern, schließlich Fichtenwälder und raues Bergland. Auf rund 150 Kilometern steigt das Gelände um mehr als tausend Meter.
+p	Dass Weizen gerade in der Mitte wächst und nicht im Norden, liegt an einem feinen gelblichen Staub, den der Wind vor Zehntausenden Jahren abgelagert hat. Der Naturraum erklärt also, wie Menschen das Land nutzen.
+p	Am Ende kannst du.
+li	Sachsen in drei Naturräume gliedern und in Deutschland einordnen.
+li	physikalische und chemische Verwitterung unterscheiden.
+li	Oberflächenformen auf Wasser, Wind oder Eis zurückführen.
+li	die Entstehung eines Bodens aus fünf Faktoren erklären.
+li	Bodenprofile von Braunerde, Podsol und Parabraunerde deuten.
+h2	Lage und Gliederung.
+p	Sachsen liegt im Osten Deutschlands, grenzt an Polen und Tschechien und ist rund 18.450 Quadratkilometer groß. Die höchste Erhebung ist der Fichtelberg mit 1215 Meter. Die tiefsten Gebiete liegen im Norden an der Elbe bei etwa 70 bis 80 Meter. Weil das Gelände von Süden nach Norden abfällt, fließen Elbe, Mulde, Weiße Elster und Neiße in diese Richtung.
+p	Sachsen hat Anteil an drei Großlandschaften Deutschlands.
+p	Das Tiefland gehört zum Norddeutschen Tiefland, der Süden zur Mittelgebirgsschwelle. Das Lösshügelland bildet den Übergang.
+h2	Endogen hebt, exogen formt.
+p	Endogene Kräfte wirken aus dem Erdinneren. Sie heben, senken und brechen Gestein. Das Erzgebirge ist eine Pultscholle: Im Süden wurde die Erdkruste angehoben, wie eine schräg gestellte Tischplatte. Deshalb steigt es von Norden sanft an und fällt nach Tschechien steil ab.
+p	Exogene Kräfte wirken von außen: Sonne, Wasser, Wind und Eis. Sie arbeiten immer in derselben Reihenfolge.
+p	Verwitterung (Lockern), dann Erosion (Abtragen), dann Transport, dann Sedimentation (Ablagern).
+p	Transport braucht Energie. Je schneller Wasser, Wind oder je mächtiger Eis, desto größeres Material wird bewegt. Lässt die Kraft nach, bleibt zuerst das Grobe liegen, das Feine zuletzt. Gletschereis ist die Ausnahme: Es sortiert nicht, sondern schleppt Blöcke und Ton zusammen.
+p	Exogene Formung.
+p	Verwitterung lockert Gestein, Erosion trägt es ab, Wasser, Wind oder Eis transportieren es, und wo ihre Kraft nachlässt, wird es abgelagert.
+h2	Verwitterung: Gestein zerfällt an Ort und Stelle.
+p	Physikalische Verwitterung zerkleinert Gestein, ohne seine chemische Zusammensetzung zu ändern.
+li	Frostsprengung: Wasser dringt in Risse und gefriert. Eis nimmt rund 9 % mehr Raum ein und drückt den Spalt auseinander. Häufiger Wechsel um 0 Grad Celsius wirkt am stärksten.
+li	Temperaturverwitterung: Gestein dehnt sich beim Erwärmen aus und zieht sich beim Abkühlen zusammen. Auf Dauer entstehen Risse.
+li	Wurzelsprengung: Wurzeln wachsen in Klüfte und weiten sie. Weil Lebewesen beteiligt sind, zählt man sie auch zur biologischen Verwitterung.
+p	Chemische Verwitterung verändert die Minerale selbst. Sie braucht Wasser und läuft bei Wärme schneller ab.
+li	Lösung: Salz oder Gips lösen sich in Wasser.
+li	Kohlensäureverwitterung: Regenwasser nimmt Kohlenstoffdioxid auf. Die entstehende schwache Säure löst Kalk.
+p	CaCO 3 plus H 2 O plus CO 2 reagiert zu Ca zweifach positiv plus 2 HCO 3 negativ.
+li	Hydrolyse: Wasser zersetzt Feldspäte, zum Beispiel im Granit. Es entstehen Tonminerale, und der Granit zerfällt zu Grus.
+li	Oxidation: Eisenhaltige Minerale rosten. Daher die braunen und rötlichen Farben vieler Böden.
+p	Beide Arten unterstützen einander. Physikalische Verwitterung vergrößert die Oberfläche, an der chemische angreifen kann.
+p	Verwitterung ist nicht Erosion.
+p	Verwitterung geschieht am Ort, das Material bleibt liegen. Erst wenn es weggetragen wird, spricht man von Erosion. Ein Schutthaufen unter einer Felswand beweist also Verwitterung und Sturz, aber noch keine Abtragung durch einen Fluss.
+h2	Drei Landschaften, drei Formungsgeschichten.
+h3	Das Tiefland: Werk des Eises.
+p	In zwei Kaltzeiten erreichte das skandinavische Inlandeis Sachsen. In der Elstereiszeit stieß es am weitesten vor, bis an den Rand der Mittelgebirge. In der Saaleeiszeit bedeckte es vor allem den Norden. In der letzten, der Weichseleiszeit, blieb es weiter nördlich in Brandenburg stehen.
+p	Das Eis hinterließ eine typische Abfolge, die glaziale Serie.
+li	Grundmoräne: unter dem Eis abgelagertes, unsortiertes Material aus Ton, Sand und Steinen.
+li	Endmoräne: Wall am Eisrand, wo Schutt zusammengeschoben wurde.
+li	Sander: Sandflächen, die das Schmelzwasser vor dem Eis ausbreitete.
+li	Urstromtal: breites Tal, in dem sich das Schmelzwasser sammelte und abfloss.
+p	In Sachsen sind diese Formen älter als in Brandenburg und dadurch stärker eingeebnet. Findlinge aus skandinavischem Granit beweisen den Eistransport. Der Muskauer Faltenbogen an der Grenze zu Polen ist eine vom Eis gestauchte Endmoräne und heute UNESCO-Geopark.
+h3	Das Lösshügelland: Werk des Windes.
+p	Während der letzten Kaltzeit lag Sachsen eisfrei vor dem Inlandeis. Es wuchs nur kümmerliche Tundra. Trockene, kräftige Winde bliesen feinen Staub aus Moränen, Sandern und Flusstälern aus. Schwerer Sand blieb in der Nähe liegen, teils als Dünen. Der leichte Staub flog weiter und setzte sich vor den Mittelgebirgen ab, wo der Wind nachließ und Pflanzen ihn festhielten: So entstand Löss, örtlich mehrere Meter dick.
+p	Löss ist kalkhaltig, locker und speichert viel Wasser. Darauf beruhen die ertragreichen Felder der Lommatzscher Pflege. Zugleich wird er bei Starkregen leicht abgeschwemmt.
+h3	Das Elbsandsteingebirge: Werk des Wassers.
+p	Vor rund 100 bis 90 Millionen Jahren, in der Kreidezeit, bedeckte ein flaches Meer das Gebiet. Flüsse lieferten Sand, der sich in dicken Schichten ablagerte und unter Druck zu Sandstein verfestigte.
+p	Später wurde das Gebiet gehoben und zerbrach in Quader mit senkrechten Klüften. Die Elbe schnitt sich ein, während das Land sich hob. Nebenbäche folgten den Klüften. Wasser und Frost vergrößerten sie, weichere Schichten wurden unterhöhlt, Wände stürzten nach. So entstanden Tafelberge wie der Lilienstein, enge Schluchten, Felsnadeln und Felstore. Je weiter der Abtrag fortschreitet, desto stärker löst sich eine Tafel in einzelne Türme auf, wie an der Bastei.
+p	Eine Form lesen: der Lilienstein.
+p	Beobachtung: flache Oberseite, senkrechte Wände, sanfter Hangfuß.
+p	Erklärung: Die flache Oberseite entspricht den waagerecht liegenden Sandsteinschichten. Die Wände folgen senkrechten Klüften. Der Hangfuß besteht aus herabgestürztem und verwittertem Material.
+p	Schluss: Der Berg wurde nicht aufgetürmt. Er ist ein Rest, um den herum das Gestein abgetragen wurde. Ein solcher Berg heißt Zeugenberg.
+h3	Das Erzgebirge: alt, gehoben, zertalt.
+p	Gneis, Glimmerschiefer und Granit sind Hunderte Millionen Jahre alt. Das frühere Gebirge war längst eingeebnet, bevor es erneut gehoben und schräg gestellt wurde. Auf den alten Hochflächen siehst du deshalb weite, flachwellige Rücken. Die Flüsse aber mussten nach der Hebung mehr Höhenunterschied überwinden. Sie schnitten tiefe Kerbtäler (V-Täler) ein. An Fichtelberg und Bärenstein erkennt man verschiedene Ursachen: Der Bärenstein ist ein Rest eines Lavastroms aus Basalt, der härter war als seine Umgebung.
+h2	Wie aus Gestein Boden wird.
+p	Boden ist die belebte oberste Verwitterungsschicht der Erdkruste. Er besteht aus Mineralen, Humus, Wasser, Luft und Lebewesen. Fünf Faktoren und die Zeit bestimmen, was entsteht.
+p	Wichtige Bodenbildungsprozesse sind.
+li	Humusbildung: Abgestorbenes wird zersetzt und umgebaut, der Oberboden wird dunkel.
+li	Verbraunung: Eisenhaltige Minerale verwittern, Eisenoxide färben den Boden braun.
+li	Tonverlagerung (Lessivierung): Sickerwasser wäscht feine Tonteilchen nach unten.
+li	Podsolierung: In sauren, sandigen Böden werden Humusstoffe, Eisen und Aluminium ausgewaschen und tiefer wieder abgesetzt.
+li	Vernässung: Stauendes Wasser verdrängt Luft, es entstehen graue und rostfleckige Zonen.
+h3	Das Bodenprofil lesen.
+p	Ein senkrechter Schnitt zeigt Schichten, die Horizonte.
+p	Kleinbuchstaben verfeinern das: Ah humos, Ae gebleicht, Al an Ton verarmt, Bv verbraunt, Bt mit Ton angereichert, Bh, Bs mit Humus beziehungsweise Eisen und Aluminium angereichert.
+h3	Regional wichtige Bodentypen.
+p	Bei Pseudogley bezeichnet Sw die zeitweise wasserführende und Sd die stauende Schicht, bei Auenböden M das vom Fluss herantransportierte Material.
+p	Drei Leitböden.
+p	Tiefland mit Sand: Podsol und sandige Braunerde. Lösshügelland: Parabraunerde und verwandte Lössböden. Bergland: überwiegend Braunerde.
+p	Bodeneigenschaften selbst prüfen.
+p	Fingerprobe: Feuchte eine Bodenprobe an und rolle sie. Sand lässt sich nicht formen und kratzt. Schluff fühlt sich mehlig an. Ton klebt, glänzt und lässt sich dünn ausrollen.
+p	Durchlässigkeit: Fülle gleiche Mengen trockenen Sand und Lehm in Trichter mit Filter und gieße je 100 Milliliter Wasser hinein. Durch Sand läuft es schneller und vollständiger. Er speichert also weniger Wasser für Pflanzen.
+p	Löss und Boden sind schnell verloren. In einem Jahrhundert bildet sich grob nur etwa ein Zentimeter neuer Boden. Was ein Starkregen in einer Stunde wegspült, ersetzt die Natur in Menschenzeiten nicht. Wie Landwirte ihn schützen, zeigt die Lektion Landwirtschaft.
+h2	Das Wichtigste.
+p	Exogene Vorgänge: Formung der Erdoberfläche von außen durch Verwitterung, Wasser, Wind und Eis.
+p	Physikalische Verwitterung: mechanischer Zerfall ohne Änderung der Minerale.
+p	Chemische Verwitterung: Umwandlung oder Lösung der Minerale, meist durch Wasser.
+p	Erosion: Abtragung von gelockertem Material.
+p	Glaziale Serie: Grundmoräne, Endmoräne, Sander, Urstromtal.
+p	Löss: vom Wind abgelagerter, kalkhaltiger Feinstaub, Grundlage fruchtbarer Böden.
+p	Pultscholle: einseitig gehobener Krustenblock mit sanfter und steiler Seite.
+p	Horizont: Bodenschicht mit einheitlichen Merkmalen.
+p	Bodentyp: Boden mit charakteristischer Abfolge von Horizonten.
+h2	Aufgaben.

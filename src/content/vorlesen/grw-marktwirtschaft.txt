@@ -1,0 +1,104 @@
+h2	Wer entscheidet, wie viele Brötchen gebacken werden?
+p	Jeden Morgen gibt es in deiner Stadt ungefähr so viele Brötchen, wie die Leute kaufen wollen. Niemand hat das angeordnet. Trotzdem klappt es. Zugleich legt der Staat fest, dass die Bäckerei Hygieneregeln einhält, Steuern zahlt und ihren Angestellten einen Mindestlohn gibt.
+p	Beides zusammen beschreibt die Wirtschaftsordnung der Bundesrepublik: freie Entscheidungen auf Märkten, eingerahmt von Regeln und sozialem Ausgleich.
+p	Am Ende kannst du.
+li	freie Marktwirtschaft, Zentralverwaltungswirtschaft und Soziale Marktwirtschaft vergleichen.
+li	Preisänderungen mit Angebot und Nachfrage erklären.
+li	den erweiterten Wirtschaftskreislauf darstellen und mit ihm rechnen.
+li	Konjunkturphasen an Indikatoren erkennen.
+li	die Ziele des Stabilitätsgesetzes nennen und Zielkonflikte beurteilen.
+h2	Drei Antworten auf die Knappheit.
+p	Unsere Wünsche sind größer als die Mittel, sie zu erfüllen. Das heißt Knappheit. Jede Gesellschaft muss deshalb klären, was für wen und wie produziert wird. Die einfachste Form ist die Tauschwirtschaft: Ware gegen Ware. Sie stößt schnell an Grenzen, weil beide genau das haben müssen, was der andere will. Geld löst dieses Problem.
+p	Zwei Idealtypen zeigen die Extreme. Idealtypen sind gedankliche Modelle, die es so rein nirgends gibt.
+p	Schon Adam Smith, der im 18. Jahrhundert das Marktprinzip beschrieb, wollte keinen Staat ohne Aufgaben. Er nannte drei: Schutz nach außen, Rechtspflege im Inneren und öffentliche Einrichtungen, die sich für Private nicht lohnen, etwa Straßen.
+p	Sharing Economy.
+p	Beim Teilen statt Besitzen nutzen viele dasselbe Gut: Carsharing, Leihwerkzeug, Wohnungen über Plattformen. Das kann Ressourcen sparen. Umstritten ist es, wo daraus gewerbliche Angebote werden, für die weniger strenge Regeln gelten als für Hotels oder Taxis.
+h2	Die Soziale Marktwirtschaft.
+p	Nach 1948 setzte Ludwig Erhard, der spätere Wirtschaftsminister, eine dritte Lösung durch. Der Begriff stammt von Alfred Müller-Armack. Der Leitgedanke: so viel Freiheit auf dem Markt wie möglich, so viel sozialer Ausgleich wie nötig.
+p	Das Grundgesetz schreibt keine bestimmte Wirtschaftsordnung vor, setzt aber Grenzen in beide Richtungen.
+li	Freiheit: Berufsfreiheit (Artikel 12), Eigentum und Erbrecht (Artikel 14), Recht, Gewerkschaften und Arbeitgeberverbände zu bilden (Artikel 9).
+li	Bindung: Eigentum verpflichtet. Sein Gebrauch soll zugleich dem Wohle der Allgemeinheit dienen. (Artikel 14 Absatz 2). Deutschland ist ein sozialer Bundesstaat (Artikel 20). Der Staat schützt die natürlichen Lebensgrundlagen (Artikel 20a).
+p	Eine reine Marktwirtschaft ohne soziale Absicherung und eine reine Planwirtschaft wären damit beide unvereinbar.
+p	Der Staat hat vier Aufgabenfelder.
+li	Wettbewerb sichern: Das Bundeskartellamt verbietet Preisabsprachen und prüft Zusammenschlüsse. Ohne Wettbewerb könnten Anbieter Preise diktieren.
+li	Sozial absichern: Fünf Sozialversicherungen (Kranken-, Pflege-, Renten-, Arbeitslosen-, Unfallversicherung) und die Grundsicherung fangen Risiken auf.
+li	Sozial ausgleichen: Wer mehr verdient, zahlt einen höheren Prozentsatz Einkommensteuer (Steuerprogression). Kindergeld und Wohngeld entlasten.
+li	Ökologisch ordnen: Grenzwerte, Verbote und ein Preis für CO 2 sorgen dafür, dass Umweltschäden nicht kostenlos bleiben.
+p	Soziale Marktwirtschaft.
+p	Sie verbindet Freiheit und Wettbewerb auf dem Markt mit sozialer Sicherung, sozialem Ausgleich und ökologischen Regeln durch den Staat.
+h3	Tarifautonomie: Löhne ohne Regierung.
+p	Gewerkschaften und Arbeitgeberverbände oder einzelne Arbeitgeber handeln Löhne, Arbeitszeit und Urlaub selbst aus. Der Staat darf sich nicht einmischen. Diese Tarifautonomie folgt aus Artikel 9 Absatz 3 des Grundgesetzes. Scheitern die Verhandlungen, kann eine Schlichtung vermitteln. Druckmittel sind der Streik und auf der anderen Seite die Aussperrung. Solange ein Tarifvertrag gilt, besteht zu den darin geregelten Punkten Friedenspflicht.
+p	Seit 2015 gibt es zusätzlich einen gesetzlichen Mindestlohn. 2026 beträgt er 13,90 Euro pro Stunde, ab 1. Januar 2027 sind es 14,60 Euro. Den Vorschlag macht eine Kommission aus Vertretern beider Seiten. Befürworter verweisen auf Schutz vor Lohndumping, besonders in Branchen ohne Tarifvertrag. Kritiker fürchten, dass einfache Arbeitsplätze wegfallen oder der Staat die Tarifautonomie aushöhlt.
+h2	Wie am Markt ein Preis entsteht.
+p	Ein Markt ist jeder Ort, an dem Angebot und Nachfrage zusammentreffen, auch online. Zwei Regeln gelten meist.
+li	Nachfrage: Steigt der Preis, wird weniger gekauft. Die Kurve fällt.
+li	Angebot: Steigt der Preis, lohnt sich mehr Produktion. Die Kurve steigt.
+p	Im Schnittpunkt liegt der Gleichgewichtspreis. Dort ist die angebotene Menge gleich der nachgefragten.
+p	Untersuche das Modell in drei Schritten.
+li	Lies bei Freie Preisbildung Preis und Menge im Ausgangszustand ab.
+li	Verschiebe die Nachfrage auf +2. Was geschieht mit Preis und Menge? Setze zurück und verschiebe das Angebot auf +2.
+li	Wähle Fester Preis und stelle 3 € ein. Wie viele Stück fehlen?
+p	Ergebnisse: Im Ausgangszustand liegt das Gleichgewicht bei 5 € und 5000 Stück. Mehr Nachfrage hebt Preis und Menge auf 6 € und 6000 Stück. Mehr Angebot senkt den Preis auf 4 €, die Menge steigt ebenfalls auf 6000. Bei einem festen Preis von 3 € wollen die Käufer 7000 Stück, angeboten werden nur 3000. Es entsteht ein Nachfrageüberhang von 4000 Stück.
+p	Preise haben also Aufgaben. Sie zeigen Knappheit an (Signalfunktion), lenken Kapital und Arbeit dorthin, wo etwas gebraucht wird (Lenkungsfunktion), gleichen Angebot und Nachfrage aus (Ausgleichsfunktion) und verdrängen Anbieter mit zu hohen Kosten (Auslesefunktion).
+p	Kurve verschoben oder auf der Kurve gewandert?
+p	Ändert sich nur der Preis des Gutes selbst, bewegst du dich auf der Kurve. Ändert sich etwas anderes, etwa Einkommen, Mode, Rohstoffkosten oder Technik, verschiebt sich die ganze Kurve. Der Preis steigt, also sinkt die Nachfragekurve ist falsch: Es sinkt die nachgefragte Menge.
+p	Höchstpreis oder Mindestpreis.
+p	Legt der Staat einen Höchstpreis unter dem Gleichgewicht fest, zum Beispiel eine Mietobergrenze, schützt er Käufer oder Mieter vor hohen Preisen. Im Modell wird das Gut dadurch knapp. Ein Mindestpreis darüber, etwa früher in der Landwirtschaft, stützt Anbieter und führt im Modell zu Überschüssen.
+p	Das Modell setzt viele Anbieter und vollständige Information voraus. In der Wirklichkeit hat ein einzelner Vermieter oder Arbeitgeber oft Marktmacht. Dann kann ein Eingriff anders wirken als im einfachen Schaubild.
+h2	Der erweiterte Wirtschaftskreislauf.
+p	Wer Geld ausgibt, verschafft einem anderen Einkommen. Das Modell des Wirtschaftskreislaufs zeigt diese Verbindungen. Fünf Gruppen, die Wirtschaftssubjekte oder Sektoren, sind beteiligt.
+p	Zwei Ströme laufen gegeneinander. Beim Güterstrom fließen Arbeit zu den Unternehmen und Waren zu den Haushalten. Beim Geldstrom fließen Löhne zu den Haushalten und Kaufpreise zu den Unternehmen.
+p	Alle Geldzuflüsse eines Sektors sind im Modell genauso groß wie seine Abflüsse. So lassen sich fehlende Werte berechnen.
+p	Einen fehlenden Strom berechnen.
+p	Haushalte erhalten von Unternehmen 2500 und vom Staat 500 Geldeinheiten (GE). Sie zahlen 600 Geldeinheiten Steuern und geben 2000 Geldeinheiten für Konsum aus. Wie viel sparen sie?
+p	2500 plus 500 gleich 2000 plus 600 plus S daraus folgt S gleich 400.
+p	Die Haushalte sparen 400 Geldeinheiten. Über die Banken können daraus Kredite für Investitionen werden.
+p	Die Rollen haben Folgen für das Ganze. Sparen Haushalte aus Angst vor Arbeitslosigkeit mehr, sinkt der Konsum. Unternehmen verkaufen weniger und stellen weniger ein. Damit kann gerade das eintreten, wovor die Menschen Angst hatten. Die Konsumneigung (Anteil des Einkommens für Konsum) ist deshalb wichtig für die Konjunktur.
+p	Unternehmen versorgen uns mit Gütern und bieten Arbeitsplätze. Die meisten arbeiten gewinnorientiert, andere wie kommunale Verkehrsbetriebe oder Genossenschaften stärker gemeinwohlorientiert. Unternehmensethik fragt, welche Verantwortung sie über den Gewinn hinaus tragen, etwa für Lieferketten und Umwelt.
+p	Banken bewahren Geld auf und vergeben Kredite. Weil ihr Zusammenbruch viele mitreißen kann, werden sie besonders kontrolliert, in Deutschland durch die Finanzaufsicht BaFin und die Bundesbank, bei den großen Banken des Euroraums durch die Europäische Zentralbank (EZB).
+p	Steuern finanzieren Schulen, Straßen, Polizei und Sozialleistungen. Wer Einkommen hat, kann in der Einkommensteuererklärung berufliche Ausgaben geltend machen und erhält oft Geld zurück.
+h2	Auf und Ab: Konjunktur und BIP.
+p	Das Bruttoinlandsprodukt (BIP) ist der Wert aller Waren und Dienstleistungen, die in einem Jahr innerhalb eines Landes für den Endverbrauch hergestellt werden. Vorleistungen zählen nicht doppelt: Das Mehl steckt schon im Preis des Brotes.
+p	Das nominale BIP rechnet mit aktuellen Preisen. Steigen nur die Preise, wächst es, obwohl niemand mehr hat. Das reale BIP rechnet die Preissteigerung heraus. Wirtschaftswachstum meint die Änderung des realen BIP. In Deutschland betrug sie 2025 nach Angaben des Statistischen Bundesamtes 0,2 Prozent.
+p	Reales Wachstum.
+p	1 plus g real gleich Bruch mit dem Zähler 1 plus g nominal durch 1 plus p Ende des Bruchs.
+p	g ist die Wachstumsrate, p die Preissteigerungsrate, jeweils als Dezimalzahl. Für kleine Raten gilt als Näherung: g real ungefähr g nominal minus p.
+p	Die Wirtschaft schwankt um ihren langfristigen Trend. Diese Schwankungen heißen Konjunktur, ihr Muster Konjunkturzyklus.
+p	Ursachen können Ereignisse von außen sein (Ölpreis, Krieg, Pandemie), wechselnde Erwartungen, Zinsänderungen oder schwankende Nachfrage aus dem Ausland. In der Realität laufen die Phasen unterschiedlich lang und nicht nach Fahrplan ab. 2022 stiegen zum Beispiel die Preise stark, obwohl die Wirtschaft schwächelte, weil Energie nach dem russischen Angriff auf die Ukraine teuer wurde.
+p	Konjunkturindikatoren helfen bei der Einordnung.
+li	Frühindikatoren laufen voraus: Auftragseingänge, Geschäftserwartungen, Baugenehmigungen.
+li	Präsensindikatoren zeigen die Lage jetzt: Produktion, Auslastung, BIP.
+li	Spätindikatoren reagieren verzögert: Arbeitslosigkeit, Preise. Firmen entlassen meist erst, wenn die Krise anhält.
+p	Regelmäßige Prognosen liefern die großen Wirtschaftsforschungsinstitute (Frühjahrs- und Herbstgutachten) und der Sachverständigenrat, dessen Mitglieder oft Wirtschaftsweise genannt werden, mit seinem Jahresgutachten.
+p	Was das BIP nicht misst.
+p	Hausarbeit, Pflege in der Familie und Ehrenamt fehlen. Ein Verkehrsunfall erhöht das BIP durch Reparaturen. Wie der Wohlstand verteilt ist und ob Natur zerstört wird, zeigt es nicht. Es misst Produktion, nicht Lebensqualität.
+h2	Das Stabilitätsgesetz und das Magische Viereck.
+p	Nach der ersten Rezession der Bundesrepublik beschloss der Bundestag 1967 das Stabilitäts- und Wachstumsgesetz. Bund und Länder sollen vier Ziele gleichzeitig beachten.
+li	Stabilität des Preisniveaus. Die EZB strebt mittelfristig zwei Prozent Inflation an.
+li	Hoher Beschäftigungsstand. Gemessen wird er meist an der Arbeitslosenquote.
+li	Außenwirtschaftliches Gleichgewicht. Exporte und Importe sollen langfristig nicht zu weit auseinanderlaufen.
+li	Stetiges und angemessenes Wirtschaftswachstum. Gemessen am realen BIP.
+p	Magisch heißt das Viereck, weil man zaubern müsste, um alle Ziele zugleich voll zu erreichen. Zwei weitere Ziele werden oft ergänzt: gerechte Einkommensverteilung und Schutz der Umwelt. Dann spricht man vom Magischen Vieleck oder Sechseck.
+p	Lage in Deutschland 2025, gerundet.
+p	Was der Staat tun kann: In der Rezession erhöht er Ausgaben oder senkt Steuern, um Nachfrage zu schaffen. Im Boom bremst er und legt Rücklagen an. Dieses Gegensteuern heißt antizyklische Fiskalpolitik. Kritiker setzen eher auf gute Bedingungen für Unternehmen (weniger Bürokratie, niedrigere Abgaben) und verweisen auf Schulden und verspätete Wirkung. Befürworter antworten, dass ohne Nachfrage auch das beste Angebot keine Käufer findet.
+p	Zielkonflikte und Zielharmonien.
+li	Mehr Wachstum schafft oft Arbeitsplätze (Harmonie).
+li	Starke Nachfrage im Boom kann die Preise treiben (Konflikt mit der Preisstabilität).
+li	Höhere Zinsen bremsen die Inflation, verteuern aber Kredite für Unternehmen (Konflikt mit Wachstum und Beschäftigung).
+li	Wachstum mit hohem Energie- und Flächenverbrauch belastet die Umwelt, Investitionen in saubere Technik können beides verbinden.
+h3	Langfristige Herausforderungen.
+p	Neben der Konjunktur wirken Veränderungen, die Jahrzehnte dauern. Der demografische Wandel führt dazu, dass mehr Menschen in Rente gehen als nachrücken. Beiträge für die Rentenversicherung verteilen sich auf weniger Schultern, und in Pflege, Handwerk und Technik herrscht Fachkräftemangel. Die Digitalisierung kann Lücken füllen, verlangt aber neue Qualifikationen. Konjunkturprogramme helfen hier wenig, nötig sind Bildung, Zuwanderung, längere oder andere Arbeitszeiten und Investitionen. Mehr dazu in der Lektion Zukunft der Sozialen Marktwirtschaft.
+p	Magisches Viereck.
+p	Preisniveaustabilität, hoher Beschäftigungsstand, außenwirtschaftliches Gleichgewicht, stetiges und angemessenes Wachstum. Die Ziele stützen sich teils und stehen teils im Konflikt.
+h2	Das Wichtigste.
+p	Idealtyp: gedankliches Modell, das wesentliche Merkmale zuspitzt.
+p	Tarifautonomie: Recht von Gewerkschaften und Arbeitgebern, Arbeitsbedingungen ohne staatliche Eingriffe auszuhandeln.
+p	Gleichgewichtspreis: Preis, bei dem angebotene und nachgefragte Menge gleich sind.
+p	Nachfrageüberhang: Nachgefragte Menge ist größer als die angebotene, Folge eines zu niedrigen Preises.
+p	Wirtschaftskreislauf: Modell der Geld- und Güterströme zwischen den Wirtschaftssubjekten.
+p	Transferleistung: Zahlung des Staates ohne direkte Gegenleistung, zum Beispiel Kindergeld.
+p	Bruttoinlandsprodukt: Wert aller Endprodukte und Dienstleistungen, die in einem Jahr im Inland entstehen.
+p	Konjunkturzyklus: wiederkehrende Schwankung der Wirtschaft um ihren Trend.
+p	Antizyklische Fiskalpolitik: Staat stützt im Abschwung und bremst im Boom.
+p	Zielkonflikt: Annäherung an ein Ziel erschwert ein anderes.
+h2	Aufgaben.

@@ -1,0 +1,80 @@
+h2	Ein Ladekabel und seine Vorgeschichte.
+p	Seit Ende 2024 müssen neue Smartphones in der EU einen USB-C-Anschluss haben. Kein deutsches Ministerium hat das erfunden. Die Kommission schlug es vor, das Europäische Parlament und die Regierungen der Mitgliedstaaten stimmten zu, dann galt es für rund 450 Millionen Menschen.
+p	Manche finden solche Regeln praktisch, andere fragen, warum Brüssel sich darum kümmert. Um das zu beurteilen, musst du wissen, wer in der EU was entscheiden darf.
+p	Am Ende kannst du.
+li	das Selbstverständnis der EU an vier Gemeinschaftsbegriffen erklären.
+li	die wichtigsten Organe und ihre Aufgaben unterscheiden.
+li	den Weg eines EU-Gesetzes darstellen.
+li	erklären, warum die Außenpolitik oft blockiert ist.
+li	Argumente zum Demokratiedefizit und zur Erweiterung abwägen.
+h2	Als was sich die EU versteht.
+p	Die EU ist weder Staat noch bloßes Bündnis. Sie versteht sich als.
+li	Friedensgemeinschaft: Zwischen ihren Mitgliedern gab es nie Krieg. 2012 erhielt sie den Friedensnobelpreis.
+li	Wirtschaftsgemeinschaft: Im Binnenmarkt bewegen sich Waren, Personen, Dienstleistungen und Kapital frei. Das sind die vier Freiheiten. 21 Staaten nutzen den Euro (Stand 2026).
+li	Wertegemeinschaft: Artikel 2 des EU-Vertrags nennt Menschenwürde, Freiheit, Demokratie, Gleichheit, Rechtsstaatlichkeit und Menschenrechte. Die Grundrechtecharta ist seit 2009 verbindlich.
+li	Solidargemeinschaft: Wohlhabende Regionen unterstützen schwächere. Bei Krisen hilft man einander, streitet aber über Umfang und Bedingungen.
+p	Anspruch und Wirklichkeit fallen dabei nicht immer zusammen. Bei Verstößen gegen den Rechtsstaat kann die EU Gelder zurückhalten, im äußersten Fall Stimmrechte aussetzen. Dafür müssen vorher aber alle anderen Mitglieder den Verstoß feststellen. Wie es zur heutigen EU kam, zeigt die Lektion Europäische Einigung.
+h2	Die Organe und ihre Aufgaben.
+p	Wer macht was?
+p	Der Europäische Rat gibt die Richtung vor, die Kommission schlägt Gesetze vor, Parlament und Rat der EU beschließen sie gemeinsam, der Gerichtshof entscheidet Streitfälle.
+p	Zwei Räte, ein Durcheinander.
+p	Der Europäische Rat (Chefs) ist nicht der Rat der EU (Minister). Und der Europarat in Straßburg gehört gar nicht zur EU. Merkhilfe: Der Rat der EU arbeitet am Gesetz, der Europäische Rat gibt den Kurs vor.
+h2	Vom Vorschlag zum Gesetz.
+p	Das übliche Verfahren heißt ordentliches Gesetzgebungsverfahren. Der Vertrag von Lissabon hat es zur Regel gemacht.
+li	Die Kommission legt einen Vorschlag vor. Nur sie hat in der Regel das Initiativrecht. Parlament, Rat oder eine Million Unionsbürger (Europäische Bürgerinitiative) können sie auffordern, tätig zu werden.
+li	Das Parlament berät und ändert den Text.
+li	Der Rat der EU stimmt zu oder schlägt eigene Änderungen vor.
+li	Bei Uneinigkeit folgt eine zweite Lesung, notfalls ein Vermittlungsausschuss. Oft einigen sich Vertreter der drei Organe schon vorher in informellen Gesprächen, dem Trilog.
+li	Nur wenn beide, Parlament und Rat, demselben Text zustimmen, wird er Gesetz.
+p	Zwei Formen musst du unterscheiden. Eine Verordnung gilt unmittelbar in allen Staaten, zum Beispiel die Datenschutz-Grundverordnung. Eine Richtlinie gibt ein Ziel vor, das jeder Staat in eigenes Recht umsetzt.
+h3	Wie im Rat abgestimmt wird.
+p	Meist genügt die qualifizierte Mehrheit, auch doppelte Mehrheit genannt.
+p	Qualifizierte Mehrheit im Rat.
+p	Ein Vorschlag der Kommission ist angenommen, wenn zwei Bedingungen zugleich erfüllt sind.
+li	mindestens 55 % der Staaten stimmen zu (bei 27 Mitgliedern also 15).
+li	diese Staaten vertreten mindestens 65 % der EU-Bevölkerung.
+p	Eine Sperrminorität braucht mindestens vier Staaten, die zusammen mehr als 35 % der Bevölkerung vertreten.
+p	Die doppelte Bedingung schützt beide Seiten: Die kleinen Staaten können nicht von wenigen großen überstimmt werden, die großen nicht von vielen kleinen.
+p	Einstimmigkeit gilt bei besonders empfindlichen Themen, etwa Außenpolitik, Steuern, Aufnahme neuer Mitglieder und Änderung der Verträge.
+h3	Supranational oder zwischenstaatlich?
+p	Beide Prinzipien stehen in einem dauernden Spannungsverhältnis.
+li	supranational: Kommission, Parlament und Gerichtshof handeln über den Staaten. EU-Recht geht nationalem Recht grundsätzlich vor. Das macht die EU handlungsfähig, kostet die Staaten aber Eigenständigkeit.
+li	intergouvernemental: Im Europäischen Rat und in der Außenpolitik verhandeln Regierungen. Das schont die Souveränität, macht Entscheidungen aber langsam.
+p	Als Grenze für die EU gilt das Subsidiaritätsprinzip: Sie soll in Bereichen, für die sie nicht allein zuständig ist, nur handeln, wenn Staaten, Länder oder Gemeinden das Ziel nicht selbst ausreichend erreichen können.
+h2	Außenpolitik mit 27 Stimmen.
+p	Die Gemeinsame Außen- und Sicherheitspolitik (GASP) soll der EU eine Stimme geben. Vertreten wird sie durch die Hohe Vertreterin, seit Dezember 2024 Kaja Kallas aus Estland. Sie leitet die Treffen der Außenminister, ist zugleich Vizepräsidentin der Kommission und stützt sich auf den Europäischen Auswärtigen Dienst (EAD) mit Vertretungen in aller Welt.
+p	Mittel der GASP sind gemeinsame Erklärungen, Verhandlungen, Sanktionen, Beobachtermissionen und Militäreinsätze. Seit 2022 hat die EU zahlreiche Sanktionspakete gegen Russland beschlossen und der Ukraine auch militärisch geholfen.
+p	Das Problem: In der Regel müssen alle zustimmen. Einzelne Regierungen konnten Sanktionen und Hilfen dadurch verzögern oder abschwächen, wiederholt etwa die ungarische unter Viktor Orbán, der im April 2026 abgewählt wurde. Im September 2026 forderten elf Staaten, darunter Deutschland und Frankreich, die Einstimmigkeit nicht länger als Druckmittel für andere Interessen zu nutzen.
+p	Bereits möglich ist die konstruktive Enthaltung: Ein Staat macht nicht mit, lässt die anderen aber handeln. Für einen allgemeinen Wechsel zur Mehrheit müssten ausgerechnet wieder alle zustimmen.
+h2	Hat die EU ein Demokratiedefizit?
+p	Kritiker bemängeln.
+li	Das Parlament hat kein eigenes Initiativrecht wie der Bundestag.
+li	Die Spitze der Kommission wird vom Europäischen Rat vorgeschlagen. Das Parlament kann nur zustimmen oder ablehnen.
+li	Eine Stimme zählt je nach Land verschieden. Kleine Staaten haben im Verhältnis zur Bevölkerung mehr Abgeordnete (degressive Proportionalität).
+li	Verhandlungen im Rat und im Trilog sind schwer zu durchschauen. Eine gemeinsame europäische Öffentlichkeit fehlt weitgehend.
+p	Dem halten andere entgegen.
+li	Das Parlament wird direkt gewählt und entscheidet seit Lissabon bei den meisten Gesetzen gleichberechtigt mit. Es kann die Kommission durch ein Misstrauensvotum stürzen.
+li	Im Rat sitzen Regierungen, die aus nationalen Wahlen hervorgegangen sind. Die EU hat also zwei Quellen der Legitimation.
+li	Kleine Staaten brauchen Schutz, sonst wären sie bedeutungslos. Auch im Bundesrat sind Stimmen nicht streng nach Einwohnern verteilt.
+p	Der Befund hängt vom Maßstab ab: Misst man die EU an einem Nationalstaat, fallen die Lücken auf. Misst man sie an anderen internationalen Organisationen, ist sie ungewöhnlich demokratisch.
+h2	Skepsis, Austritt, Erweiterung.
+p	EU-Skepsis hat mehrere Wurzeln: das Gefühl, fremdbestimmt zu werden, Unzufriedenheit mit Migrations-, Klima- oder Finanzpolitik, wirtschaftliche Unsicherheit und Nationalismus, der dem eigenen Staat grundsätzlich Vorrang gibt. Kritik an einzelnen Entscheidungen ist normaler Teil der Demokratie. Davon zu unterscheiden ist die Ablehnung der EU insgesamt.
+p	2016 stimmten knapp 52 Prozent der Abstimmenden im Vereinigten Königreich für den Brexit, 2020 trat das Land aus. Der Austritt nach Artikel 50 zeigte, wie eng Wirtschaft, Recht und Grenzen verflochten sind. Besonders schwierig war die Grenze zwischen Irland und Nordirland.
+h3	Wer kann beitreten?
+p	Die Kopenhagener Kriterien von 1993 verlangen.
+li	politisch: stabile Demokratie, Rechtsstaat, Schutz von Menschen- und Minderheitenrechten.
+li	wirtschaftlich: funktionierende Marktwirtschaft, die dem Wettbewerb standhält.
+li	rechtlich: Übernahme des gesamten EU-Rechts.
+p	Außerdem muss die EU selbst in der Lage sein, neue Mitglieder aufzunehmen. Jeder Schritt braucht die Zustimmung aller. Verhandelt wird unter anderem mit Montenegro, Albanien, der Ukraine und Moldau. Montenegro war im Dezember 2026 am weitesten. Die Verhandlungen mit der Türkei ruhen seit Jahren faktisch.
+p	Drei Zukunftsmodelle werden diskutiert: Vertiefung zum Bundesstaat, Rückbau zum Wirtschaftsbund oder ein Europa verschiedener Geschwindigkeiten, in dem Willige vorangehen, wie es beim Euro und im Schengen-Raum schon geschieht.
+h2	Das Wichtigste.
+p	Binnenmarkt: gemeinsamer Markt mit freiem Verkehr von Waren, Personen, Dienstleistungen und Kapital.
+p	Initiativrecht: Recht, Gesetze vorzuschlagen; in der EU grundsätzlich bei der Kommission.
+p	Verordnung: EU-Gesetz, das unmittelbar in allen Staaten gilt.
+p	Richtlinie: EU-Gesetz, das Ziele vorgibt und national umgesetzt wird.
+p	Qualifizierte Mehrheit: 55 % der Staaten und 65 % der Bevölkerung.
+p	Subsidiarität: Entscheidung möglichst auf der untersten geeigneten Ebene.
+p	GASP: Gemeinsame Außen- und Sicherheitspolitik, meist einstimmig.
+p	Degressive Proportionalität: kleinere Staaten haben je Einwohner mehr Abgeordnete als große.
+p	Kopenhagener Kriterien: politische, wirtschaftliche und rechtliche Beitrittsbedingungen.
+h2	Aufgaben.

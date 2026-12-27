@@ -1,0 +1,97 @@
+h2	Wie aus einer Basenfolge ein Merkmal wird.
+p	In der DNA steht eine lange Folge aus vier Basen. Braune Augen, rotes Blut oder die Fähigkeit, Milchzucker zu verdauen, sind darin aber nicht direkt zu erkennen. Dazwischen liegt ein entscheidender Schritt: Die Zelle baut nach der Anleitung der Gene Proteine, und diese Proteine bewirken die Merkmale.
+p	Proteine sind die Werkzeuge und Baustoffe der Zelle. Sie arbeiten als Enzyme, transportieren Sauerstoff, bilden Muskelfasern oder erkennen Krankheitserreger. Wer die Proteinsynthese versteht, kann deshalb auch erklären, wie eine einzige veränderte Base eine Krankheit auslösen kann.
+p	Am Ende kannst du.
+li	den Weg vom Gen zum Protein in zwei Schritten beschreiben.
+li	mit einer Codetabelle aus einer DNA-Folge die Aminosäurekette ableiten.
+li	die Eigenschaften des genetischen Codes erklären.
+li	Folgen einer veränderten Base vorhersagen.
+li	begründen, wie Gene über Proteine Merkmale bestimmen.
+h2	Proteine: Ketten aus zwanzig Bausteinen.
+p	Ein Protein ist eine Kette aus Aminosäuren. Meist werden zwanzig verschiedene verwendet. Die Kette faltet sich zu einer bestimmten räumlichen Form, und diese Form entscheidet über die Funktion. Ein Enzym zum Beispiel hat eine Vertiefung, in die nur bestimmte Stoffe passen.
+p	Welche Form entsteht, hängt von der Reihenfolge der Aminosäuren ab. Damit ist die Aufgabe eines Gens klar: Es muss die Reihenfolge der Aminosäuren festlegen.
+p	Informationsfluss.
+p	Die Basensequenz eines Gens bestimmt die Aminosäuresequenz eines Proteins. Diese bestimmt die Form und damit die Funktion des Proteins.
+h2	Der Umweg über die mRNA.
+p	Die DNA liegt im Zellkern. Proteine entstehen dagegen an den Ribosomen im Zellplasma. Die DNA verlässt den Kern nicht. Stattdessen wird eine Arbeitskopie des benötigten Gens hergestellt: die mRNA (Boten-RNA, vom englischen messenger).
+p	Dieser Umweg hat Vorteile. Das Original bleibt geschützt im Kern. Von einem Gen können viele Kopien entstehen, sodass schnell viel Protein gebildet wird. Und weil mRNA nach einiger Zeit abgebaut wird, endet die Produktion, wenn sie nicht mehr gebraucht wird.
+p	Die Proteinsynthese hat deshalb zwei Schritte.
+li	Transkription (Umschreiben): DNA wird in mRNA umgeschrieben. Ort: Zellkern.
+li	Translation (Übersetzen): Die mRNA wird in eine Aminosäurekette übersetzt. Ort: Ribosom.
+h2	Transkription: das Gen abschreiben.
+li	Das Enzym RNA-Polymerase bindet am Anfang des Gens und öffnet dort den DNA-Doppelstrang.
+li	Nur einer der beiden Stränge dient als Vorlage. Er heißt codogener Strang.
+li	An die freien Basen lagern sich komplementäre RNA-Nukleotide an. Dabei gilt: zu A gehört U, zu T gehört A, zu G gehört C, zu C gehört G.
+li	Die RNA-Polymerase verknüpft die Nukleotide zur mRNA.
+li	Am Ende des Gens löst sich die mRNA ab. Die DNA schließt sich wieder, die mRNA verlässt den Kern durch die Kernporen.
+p	Einen Abschnitt transkribieren.
+p	Die mRNA wird gegenläufig zum codogenen Strang gebaut. Steht der codogene Strang in der Richtung 3 Strich, dann 5 Strich da, kannst du die mRNA einfach von links nach rechts darunterschreiben.
+p	T in der RNA.
+p	RNA enthält kein Thymin. Gegenüber von Adenin steht in der mRNA Uracil. Ein Thymin in der DNA wird dagegen ganz normal zu A.
+p	Was der Lehrplan nicht verlangt.
+p	Bei Tieren und Pflanzen wird die mRNA vor dem Verlassen des Kerns noch bearbeitet: Bestimmte Abschnitte (Introns) werden herausgeschnitten, die übrigen (Exons) verbunden. Bakterien haben keinen Zellkern. Dort beginnt die Translation oft schon, während die mRNA noch entsteht.
+h2	Der genetische Code: drei Basen für eine Aminosäure.
+p	Die mRNA hat vier verschiedene Basen, Proteine haben zwanzig verschiedene Aminosäuren. Wie viele Basen braucht man für eine Aminosäure?
+li	Eine Base: 4 hoch 1 gleich 4 Möglichkeiten, zu wenig.
+li	Zwei Basen: 4 Quadrat gleich 16 Möglichkeiten, zu wenig.
+li	Drei Basen: 4 hoch drei gleich 64 Möglichkeiten, das reicht.
+p	Tatsächlich bilden drei aufeinanderfolgende Basen eine Einheit, ein Triplett. Ein Triplett der mRNA heißt Codon. Die Zuordnung der Codons zu den Aminosäuren ist der genetische Code.
+p	So liest du ab: Für das Codon GAG suchst du die Zeile G, dann die Spalte A. Dort steht bei GAG die Aminosäure Glu (Glutaminsäure). In vielen Büchern ist dieselbe Information als Codesonne gezeichnet. Diese liest man von innen (1. Base, 5 Strich) nach außen (3. Base, 3 Strich).
+p	Mit der DNA in die Tabelle gegangen.
+p	Codesonne und Codetabelle gelten für die mRNA. Wer mit den Tripletts des codogenen Strangs abliest, erhält falsche Aminosäuren. Immer zuerst transkribieren.
+h3	Eigenschaften des Codes.
+li	Startcodon AUG: Hier beginnt die Übersetzung. AUG steht zugleich für Methionin (Met).
+li	Stoppcodons UAA, UAG, UGA: Sie stehen für keine Aminosäure und beenden die Kette.
+li	Eindeutig: Ein Codon steht immer für dieselbe Aminosäure.
+li	Redundant (degeneriert): Für die meisten Aminosäuren gibt es mehrere Codons. 61 Codons verteilen sich auf 20 Aminosäuren.
+li	Kommafrei und nicht überlappend: Die Codons folgen lückenlos aufeinander, jede Base gehört nur zu einem Codon.
+li	Nahezu universell: Fast alle Lebewesen benutzen denselben Code. Das spricht für eine gemeinsame Abstammung und macht Gentechnik über Artgrenzen hinweg möglich.
+p	Eindeutig, aber redundant.
+p	Vom Codon zur Aminosäure ist der Weg eindeutig. Umgekehrt nicht: Zu einer Aminosäure können mehrere Codons gehören.
+h2	Translation: die mRNA übersetzen.
+p	Ein Codon und eine Aminosäure passen nicht von selbst zusammen. Als Vermittler dient die tRNA (Transport-RNA). Sie trägt an einem Ende eine bestimmte Aminosäure, am anderen drei Basen, das Anticodon. Dieses ist komplementär zum Codon.
+li	Start: Ein Ribosom lagert sich an die mRNA an und findet das Startcodon AUG. Die passende tRNA (Anticodon UAC) bringt Methionin.
+li	Verlängerung: Zum nächsten Codon kommt die nächste passende tRNA. Das Ribosom verknüpft die beiden Aminosäuren durch eine Peptidbindung und rückt um ein Codon weiter. Die leere tRNA löst sich ab und wird neu beladen.
+li	Ende: Bei einem Stoppcodon gibt es keine passende tRNA. Die fertige Kette wird freigesetzt und faltet sich zum Protein.
+p	Oft sind mehrere Ribosomen gleichzeitig auf derselben mRNA unterwegs. So entstehen viele Kopien eines Proteins in kurzer Zeit.
+p	Führe die Proteinsynthese im Modell Triplett für Triplett durch. Sage vor jedem Schritt mit der Tabelle oben voraus, welche Aminosäure erscheint.
+p	Aus dem codogenen Strang TAC CAC GTG AAC TGA GGA CTC ATT entsteht die mRNA AUG GUG CAC UUG ACU CCU GAG UAA. Die Kette lautet Met – Val – His – Leu – Thr – Pro – Glu. Sie hat nur sieben Aminosäuren, obwohl es acht Codons gibt, denn das Stoppcodon UAA liefert keine.
+p	Echte Proteine sind viel länger, meist mehrere Hundert Aminosäuren. Die Folge im Modell entspricht dem Anfang eines Teils des menschlichen Blutfarbstoffs Hämoglobin (der Beta-Kette) und bricht danach vorzeitig ab.
+h2	Was eine veränderte Base bewirkt.
+p	Setze das Modell zurück und probiere nacheinander drei Mutationen aus. Beim Antippen wechselt eine Base in der Reihenfolge A, dann T, dann G, dann C, dann A. Setze nach jedem Versuch wieder zurück und lies die Meldung unter dem Modell.
+li	Sechstes Triplett: Ändere GGA in GGT (dritte Base einmal antippen).
+li	Viertes Triplett: Ändere AAC in ATC (zweite Base einmal antippen).
+li	Siebtes Triplett: Ändere CTC in CAC (zweite Base dreimal antippen).
+p	Versuch 1 bleibt folgenlos, weil der Code redundant ist. Oft kommt es auf die dritte Base nicht an. Versuch 2 hat meist schwere Folgen, denn ein stark verkürztes Protein funktioniert in der Regel nicht.
+p	Ein Buchstabe und seine Folgen: Sichelzellkrankheit.
+p	Versuch 3 zeigt eine Mutation, die es wirklich gibt. An dieser Stelle der Beta-Kette steht Valin statt Glutaminsäure. Das hat eine ganze Kette von Folgen.
+li	Gen: eine Base ist ausgetauscht.
+li	Protein: eine von 146 Aminosäuren des fertigen Kettenteils ist anders. Die Hämoglobinmoleküle lagern sich bei Sauerstoffmangel zu Fasern zusammen.
+li	Zelle: rote Blutzellen werden starr und sichelförmig.
+li	Körper: Sie verstopfen kleine Blutgefäße und zerfallen schneller. Schmerzen, Blutarmut und Organschäden können folgen.
+p	Das Merkmal tritt voll ausgeprägt auf, wenn beide Allele verändert sind.
+p	Einfügen und Entfernen einer Base.
+p	Wird eine Base eingefügt oder entfernt, verschiebt sich das Leseraster: Alle folgenden Tripletts werden anders gelesen. Aus AUG GUG CAC UUG wird beim Verlust des vierten Buchstabens AUG UGC ACU UG…, also Met – Cys – Thr statt Met – Val – His. Solche Mutationen wirken sich meist stärker aus als der Austausch einer Base. Das Modell zeigt nur den Austausch.
+h2	Wie Proteine Merkmale ausbilden.
+p	Viele Merkmale entstehen, weil Enzyme bestimmte Stoffe herstellen. Ein Beispiel ist die Farbe von Haut, Haaren und Augen. Sie beruht auf dem Farbstoff Melanin. Ein nötiges Enzym ist die Tyrosinase.
+li	Gen für Tyrosinase intakt, dann Enzym vorhanden, dann Melanin wird gebildet, dann Merkmal: Haut und Haare enthalten Farbstoff.
+li	Beide Allele defekt, dann kein funktionsfähiges Enzym, dann kein Melanin, dann Merkmal: eine Form des Albinismus.
+p	Damit lässt sich auch erklären, was dominant und rezessiv auf molekularer Ebene oft bedeutet: Wer ein intaktes und ein defektes Allel hat, bildet noch genug Enzym. Das intakte Allel setzt sich durch. Nur bei zwei defekten Allelen fehlt das Enzym ganz.
+p	Fast alle Zellen deines Körpers enthalten die gleichen Gene. Trotzdem unterscheiden sich Muskel- und Nervenzellen, weil in jeder Zellart nur ein Teil der Gene abgelesen wird. Unterschiedliche Proteine ergeben unterschiedliche Zellen.
+p	Ein Gen, ein Merkmal.
+p	Die Gleichung ist zu einfach. An vielen Merkmalen, etwa der Körpergröße, sind sehr viele Gene und die Umwelt beteiligt. Umgekehrt kann ein Gen mehrere Merkmale beeinflussen. Genauer ist: Ein Gen enthält die Information für ein Genprodukt, meist ein Protein.
+h2	Das Wichtigste.
+p	Transkription: Umschreiben eines Gens in mRNA.
+p	Translation: Übersetzen der mRNA in eine Aminosäurekette am Ribosom.
+p	Codogener Strang: DNA-Strang, der bei der Transkription als Vorlage dient.
+p	mRNA: Boten-RNA, bringt die Information eines Gens zum Ribosom.
+p	tRNA: Transport-RNA, bringt die zum Codon passende Aminosäure.
+p	Codon: Basentriplett der mRNA, das für eine Aminosäure oder Stopp steht.
+p	Anticodon: Basentriplett der tRNA, komplementär zum Codon.
+p	Genetischer Code: Zuordnung der Codons zu den Aminosäuren.
+p	Peptidbindung: Bindung zwischen zwei Aminosäuren in einem Protein.
+p	Stumme Mutation: Veränderung einer Base, die die Aminosäurekette nicht ändert.
+p	Proteinsynthese.
+p	DNA, dann Transkription, dann mRNA, dann Translation, dann Protein, dann Merkmal.
+h2	Aufgaben.
+p	Die Codetabelle aus dem Abschnitt Der genetische Code darfst du bei allen Aufgaben benutzen.

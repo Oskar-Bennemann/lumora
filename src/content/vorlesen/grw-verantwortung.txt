@@ -1,0 +1,76 @@
+h2	Drei Menschen, drei Gründe.
+li	Eine Pflegerin aus den Philippinen zieht nach Dresden, weil eine Klinik ihr eine Stelle anbietet.
+li	Ein Journalist flieht aus seinem Land, weil ihm für seine Artikel Haft droht.
+li	Eine Familie verlässt eine Stadt, die täglich beschossen wird.
+p	Alle drei wandern, doch ihre Gründe und Rechte unterscheiden sich. In Debatten werden sie oft vermischt. Dabei hängt an der Unterscheidung, wer bleiben darf und wozu Europa verpflichtet ist.
+p	Am Ende kannst du.
+li	Ziele und Formen der Entwicklungszusammenarbeit erklären.
+li	Freihandel und Hilfe kritisch bewerten.
+li	Migration, Flucht und Asyl unterscheiden.
+li	die Schutzformen und den Ablauf eines Asylverfahrens darstellen.
+li	eine eigene Position mit Kriterien begründen.
+h2	Entwicklungszusammenarbeit.
+p	Früher sprach man von Entwicklungshilfe. Heute heißt es Entwicklungszusammenarbeit (EZ), weil beide Seiten als Partner planen sollen.
+h3	Ziele und Gründe.
+p	2015 beschlossen die Vereinten Nationen 17 Ziele für nachhaltige Entwicklung (SDGs), die bis 2030 erreicht werden sollen, darunter das Ende von Armut und Hunger, gute Bildung, sauberes Wasser und Klimaschutz. Sie gelten auch für reiche Staaten.
+p	Warum sich die EU engagiert, wird verschieden begründet.
+li	moralisch: Menschen in Not zu helfen ist geboten, historische Verantwortung aus der Kolonialzeit kommt hinzu.
+li	politisch: stabile Staaten bedeuten weniger Kriege und Fluchtursachen.
+li	wirtschaftlich: neue Handelspartner, Zugang zu Rohstoffen.
+li	global: Klima, Seuchen und Artenschutz lassen sich nur gemeinsam bewältigen.
+p	Moral und Eigeninteresse können sich ergänzen. Sie geraten in Konflikt, wenn Geld vor allem dorthin fließt, wo es dem Geber nützt.
+h3	Formen.
+p	Als Leitbild gilt Hilfe zur Selbsthilfe: Ein Brunnen nützt langfristig nur, wenn jemand vor Ort ihn reparieren kann.
+p	Gemessen wird öffentliche EZ als ODA. Das vereinbarte UN-Ziel lautet 0,7 % des Bruttonationaleinkommens (BNE). Deutschland erreichte 2025 nach vorläufigen Zahlen 0,56 % (2024 zu 0,68 %) und war mit rund 29 Milliarden Dollar in absoluten Zahlen größter Geber. Norwegen kam auf 1,03 %. Ein Teil der ODA sind Kosten für die Unterbringung Geflüchteter im eigenen Land.
+h3	Wirkt das?
+p	Kinder sterben heute weltweit seltener, und mehr Mädchen und Jungen besuchen eine Schule als vor einigen Jahrzehnten. Wie viel davon auf EZ zurückgeht, ist schwer zu trennen, denn Wirtschaftswachstum, eigene Politik und Technik wirken mit.
+p	Kritikpunkte.
+li	Geld kann korrupte Regierungen stützen oder versickern.
+li	Dauerhafte Hilfe schafft Abhängigkeit, verschenkte Waren können örtliche Betriebe verdrängen.
+li	Geber bestimmen Projekte, ohne die Betroffenen zu fragen.
+li	Handels-, Agrar- oder Klimapolitik der reichen Länder kann mehr schaden, als die Hilfe nützt.
+p	Erwiderungen: Kürzungen treffen zuerst die Ärmsten. Gute Projekte beteiligen die Menschen, werden überprüft und enden planmäßig. Aus schlechten Projekten folgt also nicht, dass jede Zusammenarbeit scheitert, sondern dass sie besser werden muss.
+h2	Handel statt Hilfe?
+p	Freihandel bedeutet Handel ohne Zölle und andere Schranken. Nach der Theorie gewinnen beide Seiten, wenn jedes Land anbietet, was es vergleichsweise günstig kann. Länder wie Südkorea wurden vor allem durch Exporte wohlhabend. Sie schützten ihre jungen Industrien anfangs allerdings mit Zöllen.
+p	Viele Länder Afrikas verkaufen Rohstoffe wie Kakao oder Erz und kaufen teure Fertigwaren. Der größte Teil der Wertschöpfung entsteht dadurch anderswo, und schwankende Weltmarktpreise treffen sie hart.
+p	Die EU gewährt den am wenigsten entwickelten Ländern weitgehend zollfreien Zugang. Kritiker verweisen auf verbleibende Hürden wie strenge Produktnormen und auf Billigimporte aus Europa, die örtliche Bauern verdrängen.
+p	Fairer Handel zahlt Mindestpreise und Prämien. Er verbessert die Lage beteiligter Bauern, erreicht aber nur einen kleinen Teil des Marktes. Lieferkettengesetze verpflichten große Unternehmen, auf Menschenrechte bei Zulieferern zu achten. Streitpunkte sind Aufwand, Haftung und Wirkung.
+h2	Migration verstehen.
+p	Migration ist jede auf Dauer angelegte Verlegung des Wohnorts. Geht sie über Staatsgrenzen, heißt sie international.
+li	Push-Faktoren drängen fort: Krieg, Verfolgung, Armut, Umweltzerstörung.
+li	Pull-Faktoren ziehen an: Arbeit, Sicherheit, Familie, Bildung.
+p	Wer tatsächlich geht, hängt auch von Geld, Netzwerken und Grenzen ab. Die Ärmsten können oft gar nicht weit wandern.
+p	Deutschland ist Ein- und Auswanderungsland. 2025 zogen rund 1,48 Millionen Menschen zu und 1,25 Millionen fort. Unter den Fortziehenden waren viele Deutsche, häufige Ziele sind die Schweiz und Österreich.
+p	Innerhalb der EU gilt Freizügigkeit: Unionsbürger dürfen in anderen Staaten leben und arbeiten. Fachkräfte aus Drittstaaten können ein Visum erhalten. Asyl ist davon getrennt geregelt.
+p	Folgen von Migration.
+p	Alle Zugewanderten sind Geflüchtete?
+p	Die meisten Zuzüge nach Deutschland entfallen nicht auf Asylsuchende. 2025 gab es rund 113.000 Asylerstanträge bei etwa 1,48 Millionen Zuzügen. Auch darf man Migrant und Flüchtling nicht gleichsetzen, denn nur bei Schutzgründen greifen Asylrecht und Flüchtlingskonvention.
+h2	Asyl und Schutz.
+p	Politisch Verfolgte genießen Asylrecht. (Artikel 16a Absatz 1 Grundgesetz).
+p	Der Satz ist eine Antwort auf die NS-Zeit, in der viele Verfolgte vor geschlossenen Grenzen standen. Seit 1993 ist er eingeschränkt: Wer über einen sicheren Drittstaat einreist, kann sich nicht darauf berufen. Die meisten Anerkennungen beruhen deshalb auf anderem Recht.
+p	Subsidiär heißt hier: ergänzend, wenn der volle Flüchtlingsschutz nicht greift.
+p	Armut allein ist nach geltendem Recht kein Schutzgrund. Über allem steht das Verbot der Zurückweisung in Verfolgung (Non-Refoulement): Niemand darf in ein Land geschickt werden, in dem ihm Folter oder Verfolgung drohen.
+p	Für Menschen aus der Ukraine gilt seit 2022 eine Sonderregel der EU: Sie erhalten vorübergehenden Schutz ohne einzelnes Asylverfahren.
+h3	Ablauf in Deutschland.
+li	Antrag und Registrierung: Personalien, Fingerabdrücke, Unterbringung in einer Aufnahmeeinrichtung.
+li	Zuständigkeit: Geprüft wird, ob ein anderer EU-Staat zuständig ist, häufig der der ersten Einreise.
+li	Anhörung: Das Bundesamt für Migration und Flüchtlinge (BAMF) befragt die Person zu ihren Gründen. Das ist der wichtigste Schritt.
+li	Entscheidung: Schutz oder Ablehnung mit Begründung.
+li	Klage: Ein unabhängiges Verwaltungsgericht kann die Entscheidung überprüfen.
+li	Folge: Aufenthaltserlaubnis und Integration oder Pflicht zur Ausreise. Ist eine Abschiebung vorerst unmöglich, wird eine Duldung erteilt.
+p	2025 erhielten 28 % der Antragsteller, über deren Antrag entschieden wurde, einen Schutzstatus (Gesamtschutzquote). In den übrigen Fällen wurde abgelehnt oder das Verfahren ohne inhaltliche Prüfung beendet, etwa weil ein anderer Staat zuständig war.
+h3	Ein gemeinsames europäisches System.
+p	Seit Juni 2026 gilt das reformierte Gemeinsame Europäische Asylsystem (GEAS). Es sieht einheitliche Kontrollen an den Außengrenzen vor, schnellere Grenzverfahren für Menschen mit geringer Aussicht auf Schutz und einen Solidaritätsmechanismus: Staaten nehmen Schutzsuchende auf oder helfen den besonders belasteten Ländern mit Geld oder Personal.
+p	Schutz unterscheiden.
+p	Asyl und Flüchtlingsschutz setzen Verfolgung voraus. Subsidiärer Schutz gilt, wenn ein ernsthafter Schaden droht, zum Beispiel durch Krieg. Jeder Antrag muss einzeln geprüft werden.
+h2	Das Wichtigste.
+p	ODA: Maß für öffentliche Entwicklungszusammenarbeit, Zielwert 0,7 % des BNE.
+p	SDGs: 17 Ziele für nachhaltige Entwicklung der Vereinten Nationen bis 2030.
+p	Hilfe zur Selbsthilfe: Unterstützung, die eigene Fähigkeiten stärkt und sich überflüssig machen soll.
+p	Freihandel: Handel ohne Zölle und andere Beschränkungen.
+p	Push- und Pull-Faktoren: abstoßende Gründe am Herkunftsort und anziehende am Zielort.
+p	Braindrain: Abwanderung gut ausgebildeter Menschen.
+p	Subsidiärer Schutz: Schutz bei drohendem ernsthaftem Schaden ohne persönliche Verfolgung.
+p	Duldung: vorübergehende Aussetzung der Abschiebung, kein Aufenthaltsrecht.
+p	Non-Refoulement: Verbot, Menschen in Verfolgung oder Folter zurückzuschicken.
+h2	Aufgaben.

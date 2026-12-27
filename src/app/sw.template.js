@@ -51,19 +51,21 @@ async function ranged(req, res) {
     },
   })
 }
-async function media(req) {
-  const c = await caches.open(MEDIA_CACHE)
-  let res = await c.match(req.url)
-  if (!res) {
-    res = await fetch(req.url)
-    if (res.ok && res.status === 200) await c.put(req.url, res.clone())
+const holt = new Set()
+/* Noch nicht gespeichert: sofort aus dem Netz abspielen und die ganze Datei nebenbei speichern. */
+async function media(e) {
+  const req = e.request, c = await caches.open(MEDIA_CACHE), res = await c.match(req.url)
+  if (res) return ranged(req, res)
+  if (!holt.has(req.url)) {
+    holt.add(req.url)
+    e.waitUntil(c.add(req.url).catch(() => {}).then(() => holt.delete(req.url)))
   }
-  return ranged(req, res)
+  return fetch(req)
 }
 self.addEventListener('fetch', (e) => {
   const url = new URL(e.request.url)
   if (e.request.method !== 'GET' || url.origin !== location.origin) return
-  if (url.pathname.includes('/media/')) return e.respondWith(media(e.request))
+  if (url.pathname.includes('/media/')) return e.respondWith(media(e))
   if (e.request.mode === 'navigate') {
     return e.respondWith(caches.match('index.html', { cacheName: CACHE }).then((r) => r || fetch(e.request)))
   }

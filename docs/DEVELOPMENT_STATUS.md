@@ -11,7 +11,7 @@ Stand: 25.12.2026. Den Stand je Lernbereich zeigt die erzeugte [CURRICULUM_MATRI
 - Interaktive Modelle in 2D und 3D, jedes wird im Test bedient
 - BLF-Bereich: Teil-A-Training mit unbegrenzt vielen Aufgaben, Probeprüfungen mit Zeitmessung und Auswertung in Mathematik, Deutsch und Englisch
 - Englische Hörtexte als Audiodateien, auch offline
-- Hören: gesprochene Erklärung zu jeder Lektion mit Mitlesen, Tempo und gemerkter Stelle, dazu „Seite vorlesen“ (im Test mit nachgebildeter Gerätestimme)
+- Hören: gesprochene Erklärung zu jeder Lektion mit Mitlesen, Tempo und gemerkter Stelle, dazu „Seite vorlesen“, beides mit KI-Stimme
 - Offline-Betrieb nach dem ersten Besuch
 
 Umfang und Ergebnisse der Tests stehen in [TESTING](TESTING.md).
@@ -31,7 +31,7 @@ Umfang und Ergebnisse der Tests stehen in [TESTING](TESTING.md).
 ## Nicht getestet
 
 - Echte iPhones und iPads, Safari, Installation auf dem Home-Bildschirm. Getestet wurde in Chromium mit deren Bildschirmgrößen.
-- Vorlesen mit den echten Stimmen von iPhone und iPad, auch bei gesperrtem Bildschirm
+- Wiedergabe auf iPhone und iPad bei gesperrtem Bildschirm
 - VoiceOver
 - Nicht amtliche Links in der Quellenliste (Museen, Behörden, Lexika) wurden nicht einzeln aufgerufen.
 

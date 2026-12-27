@@ -1,0 +1,98 @@
+h2	Wie viel Säure in einer Flasche Essig steckt.
+p	Auf einer Essigflasche steht 5 % Säure. Ein Labor, das diese Angabe prüft, sieht der klaren Flüssigkeit nichts an. Es lässt die Säure mit einer Lauge reagieren, deren Gehalt genau bekannt ist, und misst, wie viel davon nötig ist. Dieses Verfahren heißt Titration. Es gehört zur quantitativen Analyse und beantwortet die Frage: Wie viel ist enthalten?
+p	Am Ende kannst du.
+li	Stoffmengenkonzentrationen berechnen und zwischen Masse, Stoffmenge und Volumen umrechnen.
+li	Aufbau und Ablauf einer Säure-Base-Titration beschreiben.
+li	aus dem Verbrauch an Maßlösung die unbekannte Konzentration berechnen.
+li	den Verlauf einer Leitfähigkeitstitration mit den Ionen in der Lösung erklären.
+li	typische Messfehler erkennen und ihre Wirkung einschätzen.
+h2	Stoffmengenkonzentration.
+p	Reaktionen laufen zwischen Teilchen ab. Deshalb ist es sinnvoll, die gelösten Teilchen zu zählen, statt die Masse anzugeben. Teilchenmengen misst man als Stoffmenge n in der Einheit Mol. Die Stoffmengenkonzentration c gibt an, wie viel Mol eines Stoffs in einem Liter der Lösung enthalten sind.
+p	Stoffmengenkonzentration.
+p	c gleich n durch V.
+p	c: Stoffmengenkonzentration in Mol pro Liter, n: Stoffmenge des gelösten Stoffs in mol, V: Volumen der fertigen Lösung in l.
+p	Die Stoffmenge erhält man aus der Masse und der molaren Masse M.
+p	n gleich m durch M.
+p	Von der Masse zur Konzentration.
+p	2,0 Gramm Natriumhydroxid (M gleich 40 Gramm pro Mol) werden gelöst und mit Wasser auf 250 Milliliter aufgefüllt.
+p	n gleich 2,0 Gramm durch 40 Gramm pro Mol gleich 0,050 Mol.
+p	c gleich 0,050 Mol durch 0,250 Liter gleich 0,20 Mol pro Liter.
+p	Von der Konzentration zur Masse.
+p	Wie viel Gramm Natriumchlorid (M gleich 58,5 Gramm pro Mol) stecken in 200 Milliliter Lösung mit c gleich 0,15 Mol pro Liter?
+p	n gleich c mal V gleich 0,15 Mol pro Liter mal 0,200 Liter gleich 0,030 Mol.
+p	m gleich n mal M gleich 0,030 Mol mal 58,5 Gramm pro Mol ungefähr 1,8 Gramm.
+p	Praktisch beim Rechnen mit kleinen Mengen: 1 Mol pro Liter ist dasselbe wie 1 Millimol pro Milliliter. Setzt man Volumina in Milliliter ein, erhält man die Stoffmenge direkt in Millimol.
+h3	Verdünnen.
+p	Gibt man Wasser zu, bleibt die Stoffmenge des gelösten Stoffs gleich, nur das Volumen wächst. Daraus folgt.
+p	c 1 mal V 1 gleich c 2 mal V 2.
+p	Werden 10 Milliliter einer Lösung auf 100 Milliliter aufgefüllt, sinkt die Konzentration auf ein Zehntel.
+p	Volumen des Wassers eingesetzt.
+p	In die Formel gehört das Volumen der fertigen Lösung, nicht das des zugegebenen Wassers. Deshalb löst man den Stoff zuerst in wenig Wasser und füllt erst dann im Messkolben bis zur Marke auf.
+h2	Das Prinzip der Titration.
+p	Eine saure Lösung mit unbekannter Konzentration reagiert mit Natronlauge bekannter Konzentration. Diese heißt Maßlösung. Bei Salzsäure lautet die Gleichung.
+p	HCl plus NaOH reagiert zu NaCl plus H 2 O.
+p	Die eigentliche Reaktion ist die Neutralisation.
+p	H 3 O positiv plus OH negativ reagiert zu 2 H 2 O.
+p	Ein Oxonium-Ion reagiert mit genau einem Hydroxid-Ion. Ist so viel Lauge zugegeben, dass die Stoffmenge des Natriumhydroxids gleich der Stoffmenge der Säure ist, ist der Äquivalenzpunkt erreicht. Dort gilt für eine Säure, deren Moleküle je ein Proton abgeben (einwertige Säure).
+p	n(Säure) gleich n(NaOH).
+p	Auswertung der Titration.
+p	c(Säure) gleich Bruch mit dem Zähler c(NaOH) mal V(NaOH) durch V(Säure) Ende des Bruchs.
+p	V(NaOH): Verbrauch bis zum Äquivalenzpunkt, V(Säure): Volumen der vorgelegten Probe. Gilt nur, wenn Säure und Hydroxid im Verhältnis 1 zu 1 reagieren.
+h3	So wird titriert.
+li	Bürette mit Maßlösung spülen, füllen und den Stand ablesen.
+li	Probe mit der Pipette in den Kolben geben und zwei bis drei Tropfen Indikator zusetzen.
+li	Maßlösung unter ständigem Umschwenken zugeben, gegen Ende nur noch tropfenweise.
+li	Sobald die Farbe nach dem Umschwenken bestehen bleibt, das Volumen ablesen.
+li	Eine grobe Vortitration und mindestens zwei genaue Titrationen durchführen und die genauen Werte mitteln.
+p	Das destillierte Wasser im Kolben verfälscht nichts. Es verdünnt zwar die Probe, ändert aber die Stoffmenge der Säure nicht.
+p	Sicher im Labor.
+p	Natronlauge ist ätzend und besonders für die Augen gefährlich. Schutzbrille tragen, die Bürette nicht über Augenhöhe füllen, Spritzer sofort mit viel Wasser abspülen. Titriert wird im Chemieraum.
+h2	Den Umschlag mit einem Indikator erkennen.
+p	Bearbeite mit dem Modell diese Aufträge. In der Bürette ist Natronlauge mit 0,1 Mol pro Liter, im Kolben sind 20 Milliliter Säure mit Phenolphthalein.
+li	Wähle Salzsäure und pH-Wert. Gib zuerst große, dann kleine Mengen zu, bis die Lösung rosa wird. Notiere das Volumen und berechne c. Kontrolliere mit Äquivalenzpunkt und Lösung.
+li	Wie stark ändert sich der pH-Wert bei den ersten 10 Milliliter, wie stark in der Umgebung des Umschlags?
+li	Wechsle zu Essigsäure. Vergleiche den pH-Wert am Anfang und am Äquivalenzpunkt.
+p	Zu 1: Bei der Starteinstellung schlägt der Indikator bei 16 Milliliter um. Es folgt.
+p	c gleich Bruch mit dem Zähler 0,1 Mol pro Liter mal 16 Milliliter durch 20 Milliliter Ende des Bruchs gleich 0,08 Mol pro Liter.
+p	Zu 2: Bis 10 Milliliter ändert sich der pH-Wert wenig. Um den Äquivalenzpunkt springt er dagegen innerhalb von 0,2 Milliliter von etwa 3,6 auf 10,4. Ein pH-Schritt von 1 bedeutet, dass sich die Konzentration der Oxonium-Ionen auf ein Zehntel verringert. Sind fast alle verbraucht, senkt schon ein Tropfen Lauge ihre Konzentration um mehrere Zehnerpotenzen.
+p	Zu 3: Die Essigsäurelösung beginnt bei einem höheren pH-Wert, weil nur ein kleiner Teil der Moleküle Protonen abgegeben hat. Der Verbrauch ist trotzdem gleich. Während der Titration geben weitere Moleküle ihre Protonen ab, sodass am Ende alle erfasst werden. Am Äquivalenzpunkt liegt der pH-Wert bei etwa 8,7 und nicht bei 7. Die Lösung enthält dann Ethanoat-Ionen, die Wassermolekülen in geringem Maß Protonen entziehen.
+p	Der Indikator muss dort umschlagen, wo der pH-Wert springt. Phenolphthalein mit einem Umschlagsbereich von etwa 8,2 bis 10 passt für beide Säuren. Methylorange schlägt schon bei 3,1 bis 4,4 um. Bei Essigsäure wäre das weit vor dem Äquivalenzpunkt.
+p	Äquivalenzpunkt.
+p	Am Äquivalenzpunkt ist die Stoffmenge der zugegebenen Hydroxid-Ionen gleich der Stoffmenge der Protonen, die die Säure insgesamt abgeben kann. Nur bei starken Säuren und starken Laugen ist der pH-Wert dort gleich 7.
+h2	Leitfähigkeitstitration.
+p	Manche Proben sind trüb oder farbig, ein Umschlag ist dann nicht zu erkennen. Stattdessen kann man die elektrische Leitfähigkeit verfolgen. Ein Sensor taucht in die Lösung, der Rechner zeichnet die Werte zum zugegebenen Volumen auf.
+p	Die Leitfähigkeit hängt davon ab, wie viele Ionen vorhanden sind und wie beweglich sie sind. Oxonium- und Hydroxid-Ionen leiten besonders gut, die übrigen Ionen deutlich schlechter.
+p	Stelle im Modell Salzsäure und Leitfähigkeit ein und gib Natronlauge zu. Achte darauf, bei welchem Volumen die Leitfähigkeit am kleinsten ist.
+p	Die Kurve bei Salzsäure hat zwei Äste.
+li	Vor dem Äquivalenzpunkt sinkt die Leitfähigkeit. Hydroxid-Ionen verbinden sich mit Oxonium-Ionen zu ungeladenem Wasser. An die Stelle der sehr gut leitenden Oxonium-Ionen treten schlechter leitende Natrium-Ionen. Die Gesamtzahl der Ionen bleibt dabei gleich.
+li	Nach dem Äquivalenzpunkt steigt sie wieder. Es sind keine Oxonium-Ionen mehr da, die reagieren könnten. Jede weitere Zugabe bringt Natrium- und gut leitende Hydroxid-Ionen in die Lösung.
+p	Der tiefste Punkt liegt am Äquivalenzpunkt. Bei Messwerten legt man durch jeden Ast eine Ausgleichsgerade. Der Schnittpunkt der Geraden liefert das gesuchte Volumen. Damit die Äste möglichst gerade werden, verdünnt man die Probe vorher mit Wasser. Im Modell geschieht das nicht, deshalb ist der fallende Ast dort leicht gekrümmt.
+p	Bei Essigsäure sieht die Kurve anders aus. Sie beginnt niedrig, weil kaum Ionen vorhanden sind. Durch die Lauge entstehen Ethanoat- und Natrium-Ionen, die Leitfähigkeit steigt also schon vor dem Äquivalenzpunkt. Danach steigt sie steiler, da nun Hydroxid-Ionen übrig bleiben. Der Knick zeigt auch hier das gesuchte Volumen.
+p	Warum die Leitfähigkeit nicht null wird.
+p	Am Äquivalenzpunkt sind zwar fast alle Oxonium- und Hydroxid-Ionen verbraucht, aber Natrium- und Chlorid-Ionen sind noch gelöst. Die Lösung ist eine Kochsalzlösung und leitet den Strom weiterhin.
+h2	Anwendung: Speiseessig untersuchen.
+p	Essig ist für eine Maßlösung mit 0,1 Mol pro Liter zu konzentriert. Deshalb wird er zuerst verdünnt.
+p	Vom Verbrauch zur Angabe auf dem Etikett.
+p	10 Milliliter Speiseessig werden mit destilliertem Wasser auf 100 Milliliter aufgefüllt. Davon werden jeweils 20 Milliliter mit Natronlauge (c gleich 0,10 Mol pro Liter) gegen Phenolphthalein titriert. Verbrauch: 16,7 Milliliter, 16,8 Milliliter und 16,9 Milliliter.
+p	1. Mittelwert: V(NaOH) gleich 16,8 Milliliter.
+p	2. Konzentration der verdünnten Lösung.
+p	c gleich Bruch mit dem Zähler 0,10 Mol pro Liter mal 16,8 Milliliter durch 20 Milliliter Ende des Bruchs gleich 0,084 Mol pro Liter.
+p	3. Zurückrechnen auf den Essig: Er wurde auf das Zehnfache verdünnt, also ist c gleich 0,84 Mol pro Liter.
+p	4. Masse der Essigsäure in einem Liter (M gleich 60 Gramm pro Mol).
+p	m gleich 0,84 Mol mal 60 Gramm pro Mol ungefähr 50 Gramm.
+p	Das sind 5,0 Gramm in 100 Milliliter. Die Angabe 5 % Säure stimmt.
+h3	Wie sich Messfehler auswirken.
+p	Systematische Fehler verschieben alle Werte in eine Richtung. Mehrfaches Messen gleicht nur zufällige Abweichungen aus.
+p	Säuren mit zwei Protonen.
+p	Schwefelsäure oder Oxalsäure können je Molekül zwei Protonen abgeben. Bei vollständiger Neutralisation ist dann n(NaOH) gleich 2 mal n(Säure). Der Verbrauch ist bei gleicher Konzentration doppelt so groß. Der Lehrplan nennt nur einwertige Säuren.
+h2	Das Wichtigste.
+p	Stoffmengenkonzentration: Stoffmenge des gelösten Stoffs pro Volumen der Lösung, Einheit Mol pro Liter.
+p	Titration: Verfahren, bei dem eine Lösung bekannter Konzentration zugegeben wird, bis die Probe vollständig reagiert hat.
+p	Maßlösung: Lösung mit genau bekannter Konzentration.
+p	Äquivalenzpunkt: Punkt, an dem Säure und Lauge im Verhältnis der Reaktionsgleichung vorliegen.
+p	Einwertige Säure: Säure, deren Moleküle je ein Proton abgeben können.
+p	Bürette: Glasrohr mit Skala und Hahn zum genauen Zugeben der Maßlösung.
+p	Leitfähigkeitstitration: Titration, bei der man den Äquivalenzpunkt am Verlauf der Leitfähigkeit erkennt.
+p	Rechenweg der Titration.
+p	Aus dem Verbrauch die Stoffmenge der Lauge berechnen, über die Reaktionsgleichung auf die Stoffmenge der Säure schließen, durch das Probenvolumen teilen. Eine Verdünnung am Ende zurückrechnen.
+h2	Aufgaben.

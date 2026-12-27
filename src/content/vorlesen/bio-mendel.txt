@@ -1,0 +1,103 @@
+h2	Gleiche Eltern, verschiedene Nachkommen.
+p	Zwei Erbsenpflanzen mit roten Blüten werden gekreuzt, und unter den Nachkommen sind plötzlich weiß blühende. Woher kommt das Weiß, wenn es bei keinem Elternteil zu sehen war?
+p	Gregor Mendel fand die Antwort, ohne etwas von DNA oder Chromosomen zu wissen: durch Zählen. Seine Regeln sind bis heute die Grundlage, wenn Pflanzen gezüchtet oder Erbkrankheiten in Familien verfolgt werden. Aber nicht jeder Unterschied zwischen Lebewesen ist erblich. Deshalb geht es in dieser Lektion auch darum, was die Umwelt bewirkt.
+p	Am Ende kannst du.
+li	Genotyp und Phänotyp unterscheiden und die Fachbegriffe sicher verwenden.
+li	die drei Mendelschen Regeln nennen und mit Kreuzungsschemata begründen.
+li	dominant-rezessive und intermediäre Erbgänge an ihren Zahlenverhältnissen erkennen.
+li	mit einer Rückkreuzung einen unbekannten Genotyp ermitteln.
+li	Mutation und Modifikation unterscheiden.
+h2	Die Sprache der Genetik.
+p	Ein Gen ist ein DNA-Abschnitt, der ein Merkmal beeinflusst, zum Beispiel die Blütenfarbe. Von einem Gen kann es verschiedene Varianten geben, die Allele: hier eines für rote und eines für weiße Blüten.
+p	Körperzellen vieler Lebewesen enthalten jedes Chromosom doppelt, einmal von der Mutter und einmal vom Vater. Sie sind diploid. Darum besitzen sie von jedem Gen auf diesen Chromosomen zwei Allele. Keimzellen, also Eizellen, Spermien oder die Zellen im Pollen, enthalten nur eines davon. Sie sind haploid.
+li	Genotyp: die Allele, die ein Lebewesen besitzt, zum Beispiel Aa.
+li	Phänotyp: das tatsächlich ausgeprägte Merkmal, zum Beispiel rote Blüte.
+li	Homozygot (reinerbig): beide Allele sind gleich, AA oder aa.
+li	Heterozygot (mischerbig): die Allele sind verschieden, Aa.
+p	Bei heterozygoten Lebewesen entscheidet das Zusammenspiel der Allele.
+li	Im dominant-rezessiven Erbgang bestimmt das dominante Allel allein den Phänotyp. Das rezessive Allel ist vorhanden, zeigt sich aber nicht. Dominante Allele schreibt man groß (A), rezessive klein (a).
+li	Im intermediären Erbgang liegt der Phänotyp zwischen beiden Formen. Aus Rot und Weiß wird Rosa.
+p	Dominant heißt nicht häufig oder stark.
+p	Dominant bedeutet nur: Ein einziges Allel genügt, damit sich das Merkmal zeigt. Es sagt nichts darüber, ob ein Allel häufig, nützlich oder gesund ist. Blutgruppe 0 zum Beispiel wird rezessiv vererbt und ist trotzdem sehr verbreitet.
+h2	Was Mendel anders machte als seine Vorgänger.
+p	Gregor Mendel (1822 bis 1884) lebte als Mönch im Augustinerkloster in Brünn. Ab 1856 kreuzte er dort über mehrere Jahre Erbsen. Viele vor ihm hatten Pflanzen gekreuzt, aber nur beschrieben, was herauskam. Mendels Vorgehen war aus vier Gründen erfolgreich.
+li	Geeignetes Objekt: Erbsen bestäuben sich normalerweise selbst. Dadurch gab es reinerbige Sorten, und Kreuzungen ließen sich von Hand gezielt steuern.
+li	Klare Merkmale: Er untersuchte Merkmale mit zwei eindeutig unterscheidbaren Formen, etwa runde oder runzlige Samen.
+li	Ein Merkmal zuerst: Er verfolgte einzelne Merkmale, bevor er mehrere kombinierte.
+li	Große Zahlen: Er zählte Tausende Nachkommen und wertete sie mathematisch aus.
+p	Seine Ergebnisse erschienen 1866, wurden aber kaum beachtet. Erst um 1900 stießen andere Forscher wieder auf dieselben Verhältnisse und erkannten, was Mendel geleistet hatte. Seine Leistung liegt nicht nur in den Regeln, sondern auch in der Methode: eine Frage, ein kontrolliertes Experiment, eine Auswertung mit Zahlen. Und in einer kühnen Schlussfolgerung: Erbanlagen sind einzelne Einheiten, die sich nicht vermischen, auch wenn sie äußerlich verschwinden.
+h2	Erste und zweite Regel: Uniformität und Spaltung.
+p	Mendel begann mit reinerbigen Eltern. Diese Parentalgeneration heißt P. Ihre Nachkommen sind die erste Filialgeneration F 1, deren Nachkommen die F 2.
+p	Schritt 1: P-Generation AA mal aa. Der eine Elternteil kann nur Keimzellen mit A bilden, der andere nur mit a. Jede Befruchtung ergibt deshalb Aa. Alle F 1 -Pflanzen blühen rot.
+p	1. Mendelsche Regel (Uniformitätsregel).
+p	Kreuzt man zwei reinerbige Lebewesen einer Art, die sich in einem Merkmal unterscheiden, dann sind die Nachkommen der F 1 -Generation in diesem Merkmal untereinander gleich.
+p	Schritt 2: F 1 untereinander, Aa mal Aa. Jede Pflanze bildet zur Hälfte Keimzellen mit A und zur Hälfte mit a. Im Kreuzungsschema trägt man die Keimzellen an den Rand und kombiniert sie in den Feldern.
+p	Alle vier Felder sind gleich wahrscheinlich. Der Genotyp verteilt sich im Verhältnis AA: Aa: aa gleich 1 zu 2 zu 1. Weil AA und Aa gleich aussehen, ergibt sich für den Phänotyp rot: weiß gleich 3 zu 1.
+p	Das Weiß war also nie weg. Es war in der F 1 verdeckt und wird wieder sichtbar, sobald zwei a zusammentreffen.
+p	2. Mendelsche Regel (Spaltungsregel).
+p	Kreuzt man die F 1 -Nachkommen untereinander, spaltet sich die F 2 -Generation in festen Zahlenverhältnissen auf: beim dominant-rezessiven Erbgang 3 zu 1, beim intermediären 1 zu 2 zu 1.
+h3	Der Unterschied beim intermediären Erbgang.
+p	Bei der Wunderblume gibt es rote und weiße Sorten. Hier ist die F 1 einheitlich rosa, denn ein Allel für Rot liefert nur halb so viel Farbstoff wie zwei. In der F 2 hat jeder Genotyp ein eigenes Aussehen: 1 rot: 2 rosa: 1 weiß. Deshalb stimmt hier das Verhältnis der Phänotypen mit dem der Genotypen überein.
+p	Teste das im Modell in drei Schritten.
+li	Stelle Aa mal Aa ein und vergleiche die Tabelle für dominant-rezessiv und intermediär. Welche Felder ändern ihre Farbe?
+li	Erzeuge zuerst 10, danach 1000 Nachkommen. Wie weit weicht die Zählung jeweils von der Erwartung ab?
+li	Kreuze Aa mal aa. Welches Verhältnis entsteht?
+p	Du siehst: Nur das Feld Aa ändert die Farbe. Die Genotypen bleiben gleich, denn der Erbgang verändert nicht die Verteilung der Allele, sondern nur ihre Ausprägung. Bei 10 Nachkommen weicht das Ergebnis oft stark ab, bei 1000 liegt es nahe an 75 % und 25 %. Die Regeln geben Wahrscheinlichkeiten an, keine Garantie für den Einzelfall. Darum brauchte Mendel so viele Erbsen.
+p	Mendels Zahlen prüfen.
+p	Bei einem Versuch zählte Mendel in der F 2 5474 runde und 1850 runzlige Samen. Passt das zu 3 zu 1?
+p	5474 durch 1850 ungefähr 2,96.
+p	Das Verhältnis beträgt 2,96 zu 1 und liegt damit sehr nahe an 3 zu 1. Erwartet hätte man bei 7324 Samen genau 5493 runde und 1831 runzlige.
+h2	Rückkreuzung: Welchen Genotyp hat die rote Blüte?
+p	Einer rot blühenden Erbse sieht man nicht an, ob sie AA oder Aa ist. Eine Züchterin will aber genau das wissen, denn nur AA ergibt sicher rote Nachkommen.
+p	Die Lösung ist die Rückkreuzung (auch Testkreuzung) mit einem Partner, der homozygot rezessiv ist, also aa. Dieser liefert immer nur a. Damit bestimmt allein die Keimzelle der fraglichen Pflanze, wie der Nachkomme aussieht.
+p	Schon ein einziger weißer Nachkomme beweist, dass die Pflanze Aa ist. Sind alle rot, wird AA mit jedem weiteren Nachkommen wahrscheinlicher. Bei Aa läge die Wahrscheinlichkeit für zehn rote Nachkommen in Folge nur bei (ein halb) hoch 10 ungefähr 0,1 %.
+h2	Dritte Regel: Zwei Merkmale gleichzeitig.
+p	Mendel kreuzte Erbsen mit gelben, runden Samen (GGRR) und solche mit grünen, runzligen (ggrr). Gelb und rund sind dominant.
+li	F 1: Alle Samen sind GgRr, also gelb und rund. Die 1. Regel gilt auch hier.
+li	F 2: Es treten vier Formen auf, darunter zwei neue: gelb-runzlig und grün-rund.
+p	Der Grund liegt in den Keimzellen. Eine Pflanze GgRr verteilt die Allele beider Gene unabhängig voneinander. So entstehen vier Sorten von Keimzellen gleich häufig: GR, Gr, gR, gr. Im Kreuzungsschema gibt es 4 mal 4 gleich 16 Felder.
+p	Auszählen ergibt: 9 gelb-rund, 3 gelb-runzlig, 3 grün-rund, 1 grün-runzlig.
+p	Schneller geht es mit Wahrscheinlichkeiten. Unabhängige Ereignisse darf man multiplizieren: gelb hat 3 durch 4, runzlig 1 durch 4, also gelb-runzlig 3 durch 4 mal 1 durch 4 gleich 3 durch 16.
+p	3. Mendelsche Regel (Unabhängigkeitsregel).
+p	Kreuzt man Lebewesen, die sich in mehreren Merkmalen reinerbig unterscheiden, werden die Allele der verschiedenen Gene unabhängig voneinander verteilt und neu kombiniert. In der F 2 entsteht beim dominant-rezessiven Erbgang zweier Merkmale das Verhältnis 9 zu 3 zu 3 zu 1.
+p	Wann die dritte Regel nicht gilt.
+p	Gene, die auf demselben Chromosom nahe beieinander liegen, werden meist gemeinsam vererbt. Man nennt sie gekoppelt. Die Unabhängigkeitsregel gilt nur für Gene auf verschiedenen Chromosomen oder für Gene, die auf einem Chromosom weit auseinander liegen. Warum das so ist, versteht man mit der Meiose.
+h2	Mutation und Modifikation: erblich oder umweltbedingt.
+p	Lebewesen einer Art gleichen sich in den Grundzügen. Aus einer Bohne wächst immer eine Bohne. Diese relative Konstanz kommt daher, dass die DNA sehr genau kopiert wird. Relativ heißt sie, weil es trotzdem Unterschiede gibt. Sie haben zwei grundverschiedene Ursachen.
+li	Mutation: eine Veränderung der Erbinformation. Tritt sie in Keimzellen auf, kann sie an die Nachkommen weitergegeben werden. Durch Mutationen entstehen neue Allele.
+li	Modifikation: eine Veränderung des Phänotyps durch die Umwelt. Der Genotyp bleibt gleich. Modifikationen werden nicht vererbt.
+p	Löwenzahn im Tal und im Gebirge.
+p	Man teilt eine Löwenzahnpflanze und setzt eine Hälfte im Tal ein, die andere im Hochgebirge. Beide Hälften haben denselben Genotyp. Im Tal wächst eine große Pflanze mit langen Blättern, im Gebirge eine kleine, flach am Boden liegende mit kräftiger Wurzel.
+p	Pflanzt man die Gebirgspflanze zurück ins Tal, wachsen neue, große Blätter. Auch ihre Samen ergeben im Tal große Pflanzen. Die Umwelt hat also nur die Ausprägung verändert, nicht die Erbanlagen.
+p	Weitere Modifikationen: Haut wird durch UV-Strahlung dunkler, Muskeln wachsen durch Training. Beim Russenkaninchen werden nur die kühleren Körperstellen wie Ohren, Nase und Pfoten dunkel, weil ein Enzym der Farbstoffbildung bei höherer Temperatur nicht arbeitet.
+p	Die Gene legen also oft kein festes Merkmal fest, sondern einen Spielraum, die Reaktionsnorm. Wo ein Lebewesen darin landet, bestimmt die Umwelt. Eine Pflanze mit Anlagen für großen Wuchs bleibt auf magerem Boden klein. Umgekehrt macht auch bester Boden aus einer Zwergsorte keinen Riesen.
+p	Phänotyp.
+p	Der Phänotyp entsteht aus dem Zusammenwirken von Genotyp und Umwelt. Vererbt wird nur der Genotyp.
+p	Zwillingsforschung.
+p	Eineiige Zwillinge haben nahezu den gleichen Genotyp. Unterscheiden sie sich in Gewicht oder Fitness, liegt das vor allem an der Umwelt. Deshalb vergleicht man eineiige und zweieiige Zwillinge, um abzuschätzen, wie stark Gene und Umwelt zu Unterschieden in einem Merkmal beitragen.
+h2	Kreuzungsaufgaben sicher lösen.
+p	Dieser Weg funktioniert bei jeder Aufgabe.
+li	Allele festlegen: Welcher Buchstabe steht wofür? Was ist dominant?
+li	Genotypen der Eltern bestimmen: Wer das rezessive Merkmal zeigt, ist sicher aa. Bei dominantem Merkmal zunächst A schreiben und den zweiten Platz aus Verwandten erschließen.
+li	Keimzellen aufschreiben: Jede Keimzelle enthält von jedem Gen genau ein Allel.
+li	Schema ausfüllen und Genotypen zählen.
+li	Phänotypen zuordnen und die Frage beantworten.
+p	Von den Nachkommen auf die Eltern schließen.
+p	Zwei schwarze Meerschweinchen bekommen mehrere Junge, darunter ein weißes. Schwarz (S) ist dominant über Weiß (s). Welche Genotypen haben die Eltern?
+p	Das weiße Junge muss ss sein. Ein s stammt von der Mutter, eines vom Vater. Beide Eltern tragen also s. Weil beide schwarz sind, besitzen sie auch S. Damit sind beide Ss. Die Wahrscheinlichkeit für ein weißes Junges beträgt bei jeder Geburt 1 durch 4, also 25 %.
+h2	Das Wichtigste.
+p	Allel: Variante eines Gens.
+p	Genotyp: Kombination der Allele eines Lebewesens.
+p	Phänotyp: ausgeprägtes, beobachtbares Merkmal.
+p	Homozygot: reinerbig, beide Allele eines Gens sind gleich.
+p	Heterozygot: mischerbig, die Allele eines Gens sind verschieden.
+p	Dominant: ein Allel dieser Art genügt für die Ausprägung des Merkmals.
+p	Rezessiv: das Merkmal zeigt sich nur, wenn kein dominantes Allel vorhanden ist.
+p	Intermediärer Erbgang: heterozygote Lebewesen zeigen eine Mischform.
+p	Rückkreuzung: Kreuzung mit einem homozygot rezessiven Partner, um den Genotyp zu bestimmen.
+p	Mutation: Veränderung der Erbinformation.
+p	Modifikation: umweltbedingte, nicht erbliche Veränderung des Phänotyps.
+p	Reaktionsnorm: genetisch festgelegter Spielraum für die Ausprägung eines Merkmals.
+p	3 zu 1 heißt, von vier Kindern ist genau eines betroffen.
+p	Jede Befruchtung ist ein neues, unabhängiges Zufallsereignis. Bei vier Nachkommen von Aa mal Aa tritt genau das Verhältnis 3 zu 1 nur in rund 42 % der Fälle auf. Erst bei großen Zahlen nähert sich das Ergebnis dem Verhältnis an.
+h2	Aufgaben.

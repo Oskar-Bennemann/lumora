@@ -1,0 +1,85 @@
+h2	Was auf der Packung steht.
+p	Auf einer Packung Margarine liest du Emulgator: Mono- und Diglyceride von Speisefettsäuren, auf einer Packung Brot Konservierungsstoff: Calciumpropionat. Manche halten jede E-Nummer für ein Warnzeichen. Andere sagen, alles Zugelassene sei unbedenklich. Beides ist zu einfach.
+p	Mit deinem Wissen über Carbonsäuren, Ester und hydrophile Gruppen kannst du verstehen, was diese Stoffe tun. Damit lässt sich besser beurteilen, wann sie sinnvoll sind.
+p	Am Ende kannst du.
+li	erklären, was ein Lebensmittelzusatzstoff ist und was eine E-Nummer aussagt.
+li	die Wirkung von Emulgatoren und Konservierungsstoffen mit ihrem Bau begründen.
+li	eine Zutatenliste auswerten.
+li	eine Dokumentation zu einem Lebensmittel sinnvoll gliedern.
+li	Aussagen der Ernährungsforschung kritisch prüfen und dich dazu positionieren.
+h2	Was eine E-Nummer bedeutet.
+p	Lebensmittelzusatzstoffe werden einem Lebensmittel absichtlich zugesetzt, um eine technische Wirkung zu erzielen. Sie sollen es zum Beispiel haltbar machen, färben oder eine Mischung stabil halten. In der Europäischen Union dürfen nur zugelassene Zusatzstoffe verwendet werden. Jeder erhält eine E-Nummer. Das E steht für Europa.
+p	Die Einteilung ist nur eine Orientierung. Der Emulgator Lecithin hat zum Beispiel die Nummer E 322.
+p	Die Nummer sagt nichts darüber, ob ein Stoff natürlich oder künstlich ist. Vitamin C, Pektin aus Äpfeln und Essigsäure (E 260) haben ebenfalls E-Nummern. Auf der Packung steht immer die Aufgabe des Zusatzstoffs, dazu sein Name oder seine Nummer. Wer nur nach E sucht, übersieht deshalb vieles.
+p	E-Nummer.
+p	Eine E-Nummer zeigt, dass ein Zusatzstoff in der EU geprüft und für bestimmte Zwecke zugelassen ist. Sie sagt nichts darüber aus, ob er natürlicher Herkunft ist.
+h3	Wie die Sicherheit bewertet wird.
+p	Ob ein Stoff schadet, hängt von der Menge ab. Fachleute leiten deshalb aus Studien einen ADI-Wert ab (englisch acceptable daily intake). Er gibt an, wie viel Milligramm eines Stoffs je Kilogramm Körpermasse ein Mensch täglich ein Leben lang aufnehmen kann, ohne dass ein Gesundheitsrisiko zu erwarten ist. Darin ist ein Sicherheitsabstand enthalten, meist der Faktor 100 gegenüber der Dosis, die im Tierversuch noch keine schädliche Wirkung zeigte.
+p	Einen ADI-Wert anwenden.
+p	Für Benzoesäure wird ein ADI von 5 Milligramm je kg Körpermasse angesetzt. Eine Person wiegt 60 Kilogramm.
+p	m max gleich 5 Milligramm durch kg mal 60 Kilogramm gleich 300 Milligramm pro Tag.
+p	Enthält ein Getränk 150 Milligramm Benzoesäure je Liter, wäre diese Menge bei 2 Liter täglich erreicht. Bei einem Kind mit 20 Kilogramm genügten dafür schon rund 0,67 Liter. Deshalb gibt es zusätzlich Höchstmengen für einzelne Lebensmittel.
+p	Bewertungen können sich ändern, wenn neue Erkenntnisse vorliegen. Der weiße Farbstoff Titandioxid (E 171) war lange erlaubt. 2022 wurde er in der EU für Lebensmittel verboten, weil sich eine Schädigung des Erbguts nicht ausschließen ließ.
+h2	Emulgatoren verbinden Öl und Wasser.
+p	Schüttelt man Öl und Wasser, entstehen kleine Tröpfchen. Nach kurzer Zeit trennen sich die Schichten wieder. Fettmoleküle sind hydrophob und bleiben unter sich.
+p	Ein Emulgator verhindert das. Seine Moleküle haben zwei verschiedene Enden.
+li	einen hydrophilen Teil mit polaren Gruppen, der sich zum Wasser ausrichtet.
+li	einen hydrophoben Teil, meist lange Kohlenwasserstoffketten, der in das Fett ragt.
+p	Die Moleküle sammeln sich an der Grenze zwischen Öl und Wasser und umhüllen die Tröpfchen. Weil jedes Tröpfchen außen hydrophil ist, fließen sie nicht so leicht zusammen. Es entsteht eine haltbare Emulsion.
+p	Gut zu sehen ist das am Monoglycerid. Bei ihm ist nur eine der drei Hydroxygruppen des Glycerins mit einer Fettsäure verestert, hier mit Stearinsäure.
+p	C 17 H 35 Bindung COO Bindung CH 2 Bindung CH(OH) Bindung CH 2 OH.
+p	Die beiden freien Hydroxygruppen sind hydrophil, die Kette mit 17 Kohlenstoffatomen ist hydrophob. Ein vollständiges Fettmolekül hat keine freien Hydroxygruppen mehr und wirkt deshalb kaum als Emulgator.
+p	Mayonnaise.
+p	Mayonnaise besteht größtenteils aus Öl und enthält dazu Essig oder Zitronensaft. Das Eigelb liefert den Emulgator Lecithin. Ohne Eigelb trennen sich Öl und Essig, wie in jeder Salatsoße aus nur diesen beiden Zutaten. Als Bestandteil des Eigelbs muss Lecithin nicht als Zusatzstoff genannt werden, wird es einzeln zugegeben, schon.
+h2	Konservierungsstoffe hemmen Mikroorganismen.
+p	Lebensmittel verderben vor allem, weil Bakterien, Hefen und Schimmelpilze darin wachsen. Konservierungsstoffe hemmen dieses Wachstum. Viele davon sind schwache Carbonsäuren oder deren Salze.
+p	Warum hilft eine schwache Säure gegen Schimmel? In einer Lösung stehen Säuremoleküle und ihre Ionen im Gleichgewicht.
+p	C 2 H 5 COOH plus H 2 O rightleftharpoons C 2 H 5 COO negativ plus H 3 O positiv.
+p	Die ungeladenen Moleküle können die Zellmembran der Mikroorganismen durchdringen, die geladenen Ionen kaum. In der Zelle geben sie ihr Proton ab und stören den Stoffwechsel. In saurer Umgebung liegen mehr ungeladene Moleküle vor. Deshalb wirken diese Stoffe in sauren Lebensmitteln am besten.
+p	Antioxidationsmittel haben eine andere Aufgabe. Sie reagieren selbst mit Sauerstoff oder fangen reaktionsfreudige Teilchen ab und schützen so zum Beispiel Fette davor, ranzig zu werden. Ascorbinsäure verhindert auf diese Weise auch das Braunwerden von Apfelstücken.
+p	Ohne Konservierungsstoffe heißt nicht ohne alles.
+p	Ohne Zusatz von Konservierungsstoffen sagt nur etwas über diese eine Gruppe aus. Farbstoffe, Emulgatoren oder Säuerungsmittel können trotzdem enthalten sein. Manche Zutaten wie Essig oder Salz konservieren außerdem, ohne als Konservierungsstoff zu gelten.
+h2	Aromastoffe.
+p	Aromastoffe geben Geruch und Geschmack. Viele davon sind Ester. Sie zählen in der EU nicht zu den Zusatzstoffen und haben keine E-Nummern, für sie gelten eigene Vorschriften. In der Zutatenliste steht meist nur Aroma.
+p	Ein Molekül Ethansäureethylester aus dem Labor unterscheidet sich nicht von einem aus einer Frucht. Unterschiedlich sind Herstellung, Begleitstoffe und Preis.
+h2	Ein Lebensmittel dokumentieren.
+p	Der Lehrplan verlangt, dass du zu einem selbst gewählten Lebensmittel eine Dokumentation gestaltest und es auch experimentell untersuchst. Vier Punkte gehören hinein.
+p	Der chemische Kern: Joghurt.
+p	Milchsäurebakterien spalten Milchzucker und wandeln die Bausteine in Milchsäure um. Zusammengefasst.
+p	C 12 H 22 O 11 plus H 2 O reagiert zu 4 CH 3 Bindung CH(OH) Bindung COOH.
+p	Der pH-Wert sinkt von etwa 6,7 auf etwa 4,5. Durch die Säure gerinnt das Milcheiweiß Casein, und der Joghurt wird fest. So hängen Herstellung, Geschmack, Haltbarkeit und Konsistenz über eine einzige Reaktion zusammen.
+p	Für die Untersuchung legst du zuerst eine Frage fest, zum Beispiel: Enthält Fruchtjoghurt zugesetzte Stärke? Dazu passt der Nachweis mit Iod-Kaliumiodid-Lösung. Untersuche immer auch eine Vergleichsprobe, hier Naturjoghurt und eine Stärkelösung. Nur so weißt du, wie ein negatives und ein positives Ergebnis aussehen. Untersucht wird im Chemieraum. Proben aus dem Labor isst man nicht.
+p	Gute Quellen nennen Verfasser, Datum und Herkunft der Zahlen. Die Nährwerttabelle und die Zutatenliste auf der Packung sind Primärquellen. Zutaten stehen dort in absteigender Reihenfolge ihres Gewichts, Allergene sind hervorgehoben.
+h2	Ernährungsforschung kritisch lesen.
+p	Kaffee verlängert das Leben, Studie warnt vor Kaffee: Solche Schlagzeilen widersprechen sich oft. Das liegt häufig an der Art der Studien und daran, wie sie wiedergegeben werden.
+p	Beobachtungsstudien vergleichen Menschen, die sich ohnehin verschieden ernähren. Sie können einen Zusammenhang zeigen (Korrelation), aber allein keine Ursache beweisen. Wer viel Gemüse isst, treibt vielleicht auch mehr Sport.
+p	Interventionsstudien teilen die Teilnehmenden zufällig in Gruppen ein, die sich unterschiedlich ernähren. Damit lassen sich Ursachen besser belegen. Sie sind aufwendig und dauern meist nicht lange genug, um seltene Krankheiten zu erfassen.
+p	Am zuverlässigsten sind Auswertungen, die viele Studien zusammenfassen. Fünf Fragen helfen beim Prüfen.
+li	Was wurde untersucht: Menschen, Tiere oder Zellen?
+li	Wie viele nahmen teil, und wie lange?
+li	Zeigt die Studie eine Ursache oder nur einen Zusammenhang?
+li	Wie groß ist der Effekt in absoluten Zahlen?
+li	Wer hat die Studie bezahlt, und wird die Quelle genannt?
+p	Relatives und absolutes Risiko.
+p	In einer erfundenen Studie erkranken von 1000 Personen ohne Produkt X fünf, mit Produkt X sechs. Beide Aussagen sind rechnerisch richtig.
+li	Das relative Risiko steigt um Bruch mit dem Zähler 6 minus 5 durch 5 Ende des Bruchs gleich 20 %.
+li	Das absolute Risiko steigt von 0,5 % auf 0,6 %, also um 0,1 Prozentpunkte. Auf 1000 Personen kommt ein zusätzlicher Fall.
+p	Eine Schlagzeile mit 20 % mehr Risiko klingt viel dramatischer, obwohl sie dasselbe beschreibt.
+h3	Was als gut gesichert gilt.
+p	Über einige Grundsätze besteht in der Fachwelt breite Einigkeit: viel Gemüse, Obst, Vollkorn und Hülsenfrüchte, wenig stark gesalzene und gezuckerte Lebensmittel, pflanzliche Öle mit ungesättigten Fettsäuren statt vieler gesättigter Fette. Die Weltgesundheitsorganisation empfiehlt Erwachsenen weniger als 5 Gramm Salz am Tag und weniger als ein Zehntel der Energie aus freien Zuckern. Umstrittener sind Einzelfragen, etwa die langfristige Wirkung bestimmter Süßstoffe.
+p	Eine einzelne Mahlzeit entscheidet wenig. Für die Gesundheit zählt, was jemand über lange Zeit isst. Auch Bewegung, Schlaf, Geschmack, Kultur, Geld und Umweltfolgen spielen eine Rolle. Bei Krankheiten oder Allergien ist ärztlicher Rat nötig.
+p	Aussagen prüfen.
+p	Eine Korrelation beweist keine Ursache. Entscheidend sind Art und Umfang der Studie, die absolute Größe des Effekts und eine nachvollziehbare Quelle.
+h2	Das Wichtigste.
+p	Lebensmittelzusatzstoff: Stoff, der einem Lebensmittel absichtlich zugesetzt wird, um eine technische Wirkung zu erzielen.
+p	E-Nummer: Kennzeichnung eines in der EU zugelassenen Zusatzstoffs.
+p	ADI-Wert: Menge je kg Körpermasse, die täglich lebenslang ohne erwartbares Risiko aufgenommen werden kann.
+p	Emulgator: Stoff mit hydrophilem und hydrophobem Molekülteil, der Gemische aus Öl und Wasser stabilisiert.
+p	Emulsion: fein verteiltes Gemisch zweier Flüssigkeiten, die sich nicht ineinander lösen.
+p	Konservierungsstoff: Stoff, der das Wachstum von Mikroorganismen hemmt.
+p	Antioxidationsmittel: Stoff, der andere Stoffe vor der Oxidation schützt.
+p	Aromastoff: Stoff, der Geruch oder Geschmack verleiht, trägt keine E-Nummer.
+p	Korrelation: gemeinsames Auftreten zweier Merkmale, ohne dass eine Ursache bewiesen ist.
+p	Emulgatoren.
+p	Emulgatormoleküle ragen mit dem hydrophoben Ende ins Fett und mit dem hydrophilen Ende ins Wasser. So halten sie Tröpfchen getrennt.
+h2	Aufgaben.

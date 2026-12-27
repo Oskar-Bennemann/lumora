@@ -1,0 +1,133 @@
+h2	Warum sich Bewegungen ändern.
+p	Ein Puck gleitet über Eis fast ohne langsamer zu werden. Eine Kiste auf Asphalt bleibt sofort stehen, wenn du nicht mehr schiebst. Lange schloss man aus solchen Kisten: Damit sich etwas bewegt, muss ständig eine Kraft wirken. Das ist falsch. Die Kiste bleibt stehen, weil eine Kraft wirkt, nämlich die Reibung.
+p	Isaac Newton (1643 bis 1727) hat daraus eine Theorie gemacht. In seinem Hauptwerk von 1687, den Principia, stellte er drei Grundgesetze der Bewegung auf. Zusammen mit seinem Gravitationsgesetz erklärten sie erstmals fallende Äpfel und kreisende Monde mit denselben Regeln. Bis dahin galten Himmel und Erde als zwei Welten mit eigenen Gesetzen. Auch heute rechnet man mit Newtons Gesetzen, wenn man Autos, Brücken oder Raketenbahnen plant.
+p	Am Ende kannst du.
+li	die drei Newton’schen Gesetze nennen und an Beispielen erklären.
+li	mit F gleich m mal a rechnen, auch wenn mehrere Kräfte wirken.
+li	Kräfte zeichnerisch und rechnerisch zusammensetzen und zerlegen.
+li	die Hangabtriebskraft herleiten und Bewegungen am Hang berechnen.
+li	beschreiben, wie man eine Beschleunigung misst.
+h2	Vorwissen: Kraft und Beschleunigung.
+p	Eine Kraft erkennt man an ihrer Wirkung: Sie verändert die Bewegung oder die Form eines Körpers. Sie hat einen Betrag (in Newton), eine Richtung und einen Angriffspunkt. Deshalb zeichnet man sie als Pfeil.
+p	Die Beschleunigung gibt an, wie schnell sich die Geschwindigkeit ändert.
+p	a gleich Delta v durch Delta t.
+p	Eine Beschleunigung von 2 Meter pro Sekunde Quadrat heißt: In jeder Sekunde ändert sich die Geschwindigkeit um 2 Meter pro Sekunde. Bei gleichmäßiger Beschleunigung aus dem Stand gelten v gleich a mal t und s gleich a durch 2 t Quadrat. Setzt man t gleich v/a in die zweite Gleichung ein, fällt die Zeit heraus.
+p	s gleich a durch 2 mal v Quadrat durch a Quadrat gleich v Quadrat durch 2a daraus folgt v gleich Wurzel aus 2 a s.
+h2	Erstes Gesetz: Ohne Kraft keine Änderung.
+p	Alle Körper sind träge. Trägheit bedeutet: Ein Körper behält seine Geschwindigkeit nach Betrag und Richtung bei, solange ihn keine Kraft daran hindert.
+p	Trägheitsgesetz (1. Newton’sches Gesetz).
+p	Ein Körper bleibt in Ruhe oder bewegt sich geradlinig mit konstanter Geschwindigkeit, solange die Summe aller auf ihn wirkenden Kräfte null ist.
+p	Zwei Dinge sind daran wichtig. Erstens sind Ruhe und gleichförmige Bewegung gleichwertig, keine von beiden braucht eine Kraft. Zweitens kommt es auf die Summe der Kräfte an. Ein Auto mit konstant 100 Kilometer pro Stunde auf gerader Straße ist im Kräftegleichgewicht: Die Antriebskraft ist genauso groß wie Roll- und Luftwiderstand zusammen.
+p	Bremsen im Bus.
+p	Bremst der Bus, scheint es dich nach vorn zu ziehen. Von der Straße aus sieht man, was wirklich geschieht: Der Bus wird langsamer, dein Körper behält seine Geschwindigkeit bei. Erst Haltestange, Sitz oder Gurt üben eine Kraft auf dich aus, die auch dich abbremst.
+p	In welchem Bezugssystem das gilt.
+p	Das Trägheitsgesetz gilt in Bezugssystemen, die selbst nicht beschleunigt werden (Inertialsysteme). Der Erdboden ist für unsere Zwecke gut genug ein solches System, ein bremsender Bus nicht.
+h2	Zweites Gesetz: F gleich m mal a.
+p	Wirkt eine Kraft, ändert sich die Geschwindigkeit. Wie stark, zeigen zwei Versuche mit einem Wagen auf einer fast reibungsfreien Bahn.
+li	Gleiche Masse, doppelte Kraft: Die Beschleunigung verdoppelt sich, also a proportional zu F.
+li	Gleiche Kraft, doppelte Masse: Die Beschleunigung halbiert sich, also a proportional zu 1 durch m.
+p	Beides zusammen ergibt a proportional zu F durch m. Die Einheit Newton ist gerade so festgelegt, dass der Proportionalitätsfaktor 1 ist: 1 Newton beschleunigt 1 Kilogramm mit 1 Meter pro Sekunde Quadrat.
+p	Grundgesetz der Mechanik (2. Newton’sches Gesetz).
+p	F gleich m mal a.
+li	F: resultierende Kraft, also die Summe aller Kräfte auf den Körper, in N gleich kg mal Meter pro Sekunde Quadrat.
+li	m: Masse des beschleunigten Körpers in kg.
+li	a: Beschleunigung in Meter pro Sekunde Quadrat, sie hat dieselbe Richtung wie F.
+p	Gilt, wenn die Masse konstant ist und die Geschwindigkeit klein gegen die Lichtgeschwindigkeit bleibt.
+p	Schlitten anziehen.
+p	Ein Schlitten mit Kind (zusammen 40 Kilogramm) wird waagerecht mit 60 Newton gezogen. Die Reibungskraft beträgt 20 Newton.
+p	Zuerst die Kräfte in Bewegungsrichtung zusammenfassen: Zug nach vorn, Reibung nach hinten.
+p	F gleich 60 Newton minus 20 Newton gleich 40 Newton.
+p	a gleich F durch m gleich 40 Newton durch 40 Kilogramm gleich 1,0 Meter pro Sekunde Quadrat.
+p	Wer nur mit den 60 Newton rechnet, erhält 1,5 Meter pro Sekunde Quadrat und hat die Reibung vergessen.
+h3	Masse: träge und schwer.
+p	Die Masse zeigt sich auf zwei Arten. Sie ist träge: Je größer die Masse, desto schwerer lässt sich die Bewegung ändern. Und sie ist schwer: Sie wird von der Erde angezogen, mit der Gewichtskraft.
+p	F G gleich m mal g g gleich 9,81 Meter pro Sekunde Quadrat gleich 9,81 N/kg.
+p	Der Wert von g gilt nahe der Erdoberfläche in Mitteleuropa. Warum fallen dann alle Körper im Vakuum gleich schnell? Ein doppelt so schwerer Körper wird doppelt so stark angezogen, ist aber auch doppelt so träge. Die Masse kürzt sich heraus.
+p	a gleich F G durch m gleich Bruch mit dem Zähler m mal g durch m Ende des Bruchs gleich g.
+h3	Schwerelos trotz Schwerkraft.
+p	In der Raumstation ISS schweben Astronauten. In rund 400 Kilometer Höhe ist die Anziehung der Erde aber nur etwa ein Zehntel kleiner als am Boden. Die Gewichtskraft fehlt dort also keineswegs.
+p	Eine Waage zeigt an, wie stark du auf sie drückst. In der ISS fallen Astronaut, Waage und Station gemeinsam um die Erde herum. Weil alles gleich beschleunigt wird, drückt nichts aufeinander. Diesen Zustand nennt man Schwerelosigkeit. Dasselbe erlebst du für einen Moment beim Sprung vom Dreimeterbrett.
+h2	Drittes Gesetz: Kräfte treten paarweise auf.
+p	Drückst du auf Rollschuhen gegen eine Wand, rollst du rückwärts. Du übst eine Kraft auf die Wand aus, und die Wand übt eine gleich große Kraft auf dich aus.
+p	Wechselwirkungsgesetz (3. Newton’sches Gesetz).
+p	Übt Körper A auf Körper B eine Kraft aus, so übt B auf A eine gleich große, entgegengesetzt gerichtete Kraft aus: F A nach B gleich F B nach A (Beträge).
+p	Rückstoßantrieb: Eine Rakete stößt heißes Gas nach hinten aus. Das Gas übt eine gleich große Kraft nach vorn auf die Rakete aus. Dafür braucht sie keine Luft, von der sie sich abstoßen könnte. Deshalb funktioniert der Antrieb auch im Weltall.
+p	Wechselwirkung und Gleichgewicht verwechselt.
+p	Ein Buch liegt auf dem Tisch. Oft heißt es: Gewichtskraft und Stützkraft des Tisches sind Kraft und Gegenkraft. Das stimmt nicht. Beide wirken auf denselben Körper, das Buch. Sie bilden ein Kräftegleichgewicht.
+p	Wechselwirkungskräfte wirken immer auf zwei verschiedene Körper und sind von gleicher Art. Zur Gewichtskraft (Erde zieht Buch) gehört die Kraft, mit der das Buch die Erde anzieht. Zur Stützkraft (Tisch drückt Buch nach oben) gehört die Kraft, mit der das Buch den Tisch nach unten drückt.
+p	Weil die Kräfte auf verschiedene Körper wirken, heben sie sich auch nicht gegenseitig auf. Zieht ein Pferd einen Wagen, zieht der Wagen gleich stark am Pferd. Der Wagen wird trotzdem schneller, denn für ihn zählen nur Kräfte, die an ihm angreifen: der Zug des Pferdes nach vorn und die kleinere Reibung nach hinten.
+h2	Kräfte überlagern und zerlegen.
+p	Greifen mehrere Kräfte an einem Körper an, wirken sie so, als gäbe es nur eine einzige, die resultierende Kraft. Dieses Superpositionsprinzip nennt man auch das vierte Newton’sche Gesetz (lex quarta).
+li	Gleiche Richtung: Beträge addieren.
+li	Entgegengesetzte Richtung: Beträge subtrahieren.
+li	Beliebiger Winkel: Kräfteparallelogramm zeichnen. Die Diagonale vom gemeinsamen Angriffspunkt aus ist die Resultierende.
+li	Rechter Winkel: Das Parallelogramm wird zum Rechteck, der Satz des Pythagoras liefert F gleich Wurzel aus F 1 Quadrat plus F 2 Quadrat Ende der Wurzel.
+p	Zwei Schlepper.
+p	Zwei Schlepper ziehen ein Schiff mit 30 Kilonewton nach Norden und 40 Kilonewton nach Osten. Die Kräfte stehen senkrecht aufeinander.
+p	F gleich Wurzel aus (30 Kilonewton) Quadrat plus (40 Kilonewton) Quadrat Ende der Wurzel gleich 50 Kilonewton.
+p	Die Resultierende ist kleiner als die Summe 70 Kilonewton, weil die Schlepper nicht in dieselbe Richtung ziehen.
+p	Das Verfahren funktioniert auch rückwärts. Man darf eine Kraft durch zwei Komponenten ersetzen, wenn deren Parallelogramm wieder die ursprüngliche Kraft ergibt. Genau das hilft am Hang.
+h2	Die geneigte Ebene.
+p	Eine Kiste steht auf einem Hang mit dem Neigungswinkel Alpha. Die Gewichtskraft zeigt senkrecht nach unten. Die Kiste kann aber nicht in den Hang hinein, sie kann sich nur parallel zu ihm bewegen. Deshalb zerlegt man F G in zwei Komponenten.
+li	die Hangabtriebskraft F H parallel zum Hang, sie beschleunigt.
+li	die Normalkraft F N senkrecht zum Hang, sie presst die Kiste auf die Unterlage. Der Hang gleicht sie durch eine gleich große Stützkraft aus.
+h3	Herleitung der Formeln.
+p	Schritt 1: Ein rechtwinkliges Dreieck finden. F H und F N stehen senkrecht aufeinander, ihr Kräfteparallelogramm ist also ein Rechteck mit der Diagonalen F G. Die Diagonale teilt es in zwei gleiche rechtwinklige Dreiecke. In jedem ist F G die Hypotenuse, denn sie liegt dem rechten Winkel gegenüber.
+p	Schritt 2: Den Neigungswinkel wiederfinden. Der Hang bildet mit der Waagerechten den Winkel Alpha. F G steht senkrecht auf der Waagerechten, F N steht senkrecht auf dem Hang. Dreht man Waagerechte und Hang beide um 90°, bleibt der Winkel zwischen ihnen gleich. Also schließen auch F G und F N den Winkel Alpha ein.
+p	Schritt 3: Seiten zuordnen. Von Alpha aus gesehen ist F N die Ankathete und F H die Gegenkathete.
+p	Sinus Alpha gleich F H durch F G daraus folgt F H gleich F G mal Sinus Alpha gleich m g Sinus Alpha.
+p	Kosinus Alpha gleich F N durch F G daraus folgt F N gleich F G mal Kosinus Alpha gleich m g Kosinus Alpha.
+p	Schritt 4: Mit Grenzfällen prüfen. Bei Alpha gleich 0° ist Sinus Alpha gleich 0 und Kosinus Alpha gleich 1: kein Hangabtrieb, die volle Gewichtskraft drückt auf den Boden. Bei Alpha gleich 90° ist es umgekehrt: Der Körper fällt frei. Beides passt.
+h3	Reibung am Hang.
+p	Die Reibungskraft hängt von der Normalkraft und von den Oberflächen ab. Die Oberflächen beschreibt die Reibungszahl My (sprich mü, ohne Einheit): F R gleich My mal F N. Gleitet der Körper abwärts, wirkt die Reibung hangaufwärts. In Bewegungsrichtung bleibt.
+p	F gleich F H minus F R gleich m g Sinus Alpha minus My m g Kosinus Alpha.
+p	Nach F gleich m mal a teilt man durch m, und die Masse kürzt sich heraus.
+p	a gleich g (Sinus Alpha minus My Kosinus Alpha).
+p	Bewegung auf der geneigten Ebene.
+p	F H gleich m g Sinus Alpha F N gleich m g Kosinus Alpha a gleich g (Sinus Alpha minus My Kosinus Alpha).
+li	Alpha: Neigungswinkel gegen die Waagerechte.
+li	My: Gleitreibungszahl, ohne Reibung ist My gleich 0 und a gleich g Sinus Alpha.
+p	Gilt für einen Körper, der hangabwärts gleitet, ohne Antrieb und ohne Luftwiderstand. F H und F N gelten auch für ruhende Körper.
+p	Stelle im Modell m gleich 2 Kilogramm, Alpha gleich 25° und My gleich 0,2 ein. Beobachte dann.
+li	Verändere nur den Winkel. Welche Komponente wächst, welche schrumpft?
+li	Verkleinere den Winkel langsam, bis der Körper liegen bleibt. Bei welchem Winkel passiert das?
+li	Verändere nur die Masse. Was geschieht mit den Kräften, was mit der Beschleunigung?
+p	Auswertung: Mit dem Winkel wächst F H, während F N kleiner wird. Ab Alpha gleich 11° und darunter bleibt der Körper bei My gleich 0,2 liegen. Die Masse vergrößert alle Kräfte im gleichen Verhältnis, die Beschleunigung ändert sich nicht.
+p	Werte im Modell nachrechnen.
+p	F G gleich 2 Kilogramm mal 9,81 N/kg gleich 19,6 Newton.
+p	F H gleich 19,62 Newton mal Sinus 25° gleich 8,3 Newton und F N gleich 19,62 Newton mal Kosinus 25° gleich 17,8 Newton.
+p	F R gleich 0,2 mal 17,78 Newton gleich 3,6 Newton.
+p	a gleich Bruch mit dem Zähler 8,29 Newton minus 3,56 Newton durch 2 Kilogramm Ende des Bruchs gleich 2,37 Meter pro Sekunde Quadrat.
+p	Der Grenzwinkel.
+p	Der Körper beginnt zu rutschen, wenn F H die größte mögliche Haftreibung erreicht: m g Sinus Alpha gleich My m g Kosinus Alpha. Teilt man durch m g Kosinus Alpha, folgt Tangens Alpha gleich My. Für My gleich 0,2 ergibt das 11,3°. Hier ist My streng genommen die Haftreibungszahl. Sie ist meist etwas größer als die Gleitreibungszahl. Das Modell setzt beide gleich.
+h2	Beschleunigungen im Experiment ermitteln.
+p	Aus Weg und Zeit. Ein Körper startet aus der Ruhe und wird gleichmäßig beschleunigt. Du misst die Strecke s und die Zeit t. Aus s gleich a durch 2 t Quadrat folgt a gleich 2s durch t Quadrat.
+p	Mit dem Mobiltelefon. Eine Mess-App liest den eingebauten Beschleunigungssensor aus. Lege das Telefon flach in einen Aufzug und zeichne auf. Viele Apps bieten zwei Anzeigen an: mit g zeigt in Ruhe etwa 9,8 Meter pro Sekunde Quadrat, ohne g etwa 0. Beim Anfahren nach oben ist der Wert mit g größer, beim Abbremsen kleiner.
+p	Mit der Atwood’schen Fallmaschine. Über eine leichte Rolle läuft ein Faden mit zwei Körpern der Massen m 1 größer als m 2. Die Gewichtskräfte ziehen den Faden in entgegengesetzte Richtungen. Es beschleunigt nur ihre Differenz, beschleunigt werden aber beide Massen.
+p	(m 1 minus m 2) g gleich (m 1 plus m 2) a daraus folgt a gleich Bruch mit dem Zähler m 1 minus m 2 durch m 1 plus m 2 Ende des Bruchs mal g.
+p	Das gilt, wenn Faden und Rolle eine vernachlässigbare Masse haben und keine Reibung wirkt. Der Vorteil: Sind die Massen fast gleich, läuft der Vorgang so langsam ab, dass man ihn mit der Stoppuhr messen kann.
+h2	So löst du Kraftaufgaben.
+li	Körper auswählen und nur Kräfte einzeichnen, die an ihm angreifen.
+li	Richtung festlegen, meist die Bewegungsrichtung als positiv.
+li	Zerlegen: Schräge Kräfte in Komponenten längs und quer zur Bewegung aufteilen.
+li	Resultierende Kraft in Bewegungsrichtung bilden.
+li	F gleich m mal a ansetzen und umstellen, erst danach Zahlen einsetzen.
+li	Prüfen: Stimmt die Einheit? Ist das Ergebnis plausibel, zum Beispiel kleiner als g beim Rutschen?
+p	Im Aufzug auf der Waage.
+p	Eine Person mit 60 Kilogramm steht im Aufzug auf einer Waage. Der Aufzug fährt mit a gleich 1,5 Meter pro Sekunde Quadrat nach oben an. An der Person greifen zwei Kräfte an: die Stützkraft F S der Waage nach oben und F G nach unten.
+p	F S minus m g gleich m a daraus folgt F S gleich m (g plus a) gleich 60 Kilogramm mal 11,31 Meter pro Sekunde Quadrat ungefähr 679 Newton.
+p	In Ruhe wären es 589 Newton. Bei Fahrt mit konstanter Geschwindigkeit ist a gleich 0, und die Waage zeigt wieder den normalen Wert.
+h2	Das Wichtigste.
+p	Trägheit: Eigenschaft jedes Körpers, seine Geschwindigkeit nach Betrag und Richtung beizubehalten.
+p	Kräftegleichgewicht: Zustand, in dem sich alle Kräfte auf einen Körper aufheben, die resultierende Kraft ist null.
+p	Resultierende Kraft: eine gedachte Kraft, die dieselbe Wirkung hat wie alle angreifenden Kräfte zusammen.
+p	Superpositionsprinzip: Kräfte auf einen Körper überlagern sich ungestört und lassen sich mit dem Kräfteparallelogramm addieren.
+p	Hangabtriebskraft: Komponente der Gewichtskraft parallel zur geneigten Ebene.
+p	Normalkraft: Komponente der Gewichtskraft senkrecht zur geneigten Ebene.
+p	Rückstoß: Antrieb durch Ausstoßen von Masse nach dem Wechselwirkungsgesetz.
+p	Schwerelosigkeit: Zustand ohne Stützkraft, zum Beispiel beim gemeinsamen freien Fall.
+p	Die drei Gesetze in Kurzform.
+li	Ohne resultierende Kraft keine Änderung der Geschwindigkeit.
+li	Mit resultierender Kraft gilt F gleich m mal a.
+li	Kräfte treten immer paarweise auf und wirken auf zwei verschiedene Körper.
+h2	Aufgaben.

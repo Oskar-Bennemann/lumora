@@ -1,0 +1,60 @@
+h2	Warum Hören anders ist als Lesen.
+p	Beim Lesen bestimmst du das Tempo. Beim Hören bestimmt es jemand anders. Du kannst nicht zurückspringen, Wörter verschmelzen miteinander, und wer an einem unbekannten Wort hängen bleibt, verpasst den nächsten Satz. Gutes Hörverstehen heißt deshalb nicht, jedes Wort zu verstehen. Es heißt, vorher zu wissen, worauf du achtest, und beim Hören weiterzugehen, auch wenn etwas fehlt.
+p	Hörverstehen ist einer der drei Bereiche der BLF Englisch. Wie viele Texte es gibt, wie oft sie abgespielt werden und welche Aufgabentypen vorkommen, legt die Vorschrift nicht öffentlich fest. Hier übst du deshalb mit den gängigen Formaten. Höre jeden Text zuerst zweimal, bevor du das Transkript öffnest.
+p	Am Ende kannst du.
+li	aus den Aufgaben ableiten, was im Hörtext kommen wird.
+li	den Hauptgedanken und gezielte Einzelheiten heraushören.
+li	multiple choice, matching, note-taking und short answers sicher bearbeiten.
+li	typische Fallen erkennen.
+li	britische und amerikanische Aussprache einordnen.
+h2	Drei Phasen: vor, während und nach dem Hören.
+h3	Before listening: Erwartungen aufbauen.
+p	Die Zeit vor dem Hören ist die wertvollste. Lies die Aufgaben und stelle eine Vermutung auf (Hypothese): Wer spricht mit wem? Worüber? Welche Art von Antwort brauche ich?
+li	Unterstreiche in jeder Frage ein oder zwei key words.
+li	Überlege, mit welchen anderen Wörtern der Text das sagen könnte. Hörtexte wiederholen die Wörter der Aufgabe selten. Aus He was tired of school in der Aufgabe wird im Text I'd had enough of sitting in classrooms.
+li	Notiere bei Lücken die erwartete Art der Antwort: Zahl, Ort, Person, Grund, Verb.
+h3	While listening: mitgehen, nicht hängen bleiben.
+li	Erstes Hören: Gesamteindruck gewinnen (listening for gist) und sichere Antworten markieren.
+li	Zweites Hören: Lücken schließen (listening for detail) und Unsicheres prüfen.
+li	Schreibe Stichwörter, keine Sätze. Während du einen Satz ausformulierst, läuft der Text weiter.
+li	Antworten kommen meistens in der Reihenfolge der Fragen. Verpasst du eine, gehe zur nächsten.
+h3	After listening: prüfen.
+p	Lies deine Antworten durch. Passen sie grammatisch in die Lücke? Beantworten sie wirklich die Frage? Lass keine Frage offen. Bei multiple choice kann auch eine begründete Vermutung richtig sein.
+p	Hören mit Plan.
+p	Erst die Fragen lesen, dann eine Vermutung bilden, dann hören. Beim ersten Hören zählt der Gesamteindruck, beim zweiten das Detail.
+h2	Signalwörter zeigen, was gleich kommt.
+p	Sprecher kündigen ihre Gedanken an. Wer diese Signale kennt, weiß, wann er besonders aufpassen muss.
+p	Das Lockwort.
+p	In Multiple-Choice-Aufgaben kommen Wörter aus den falschen Antworten oft wörtlich im Hörtext vor. Wer nur auf bekannte Wörter wartet, kreuzt sie an. Beispiel: Im Text heißt es Everybody thinks I took the job for the money. But honestly, I was a really shy kid. Das Wort money fällt, ist aber gerade nicht der Grund. Entscheide erst, wenn der Gedanke zu Ende gesprochen ist.
+h2	British or American?
+p	Beide Varietäten sind Standard. Diese Unterschiede hörst du am häufigsten.
+p	In Schottland und Irland wird das r am Silbenende ebenfalls gesprochen, in Schottland oft leicht gerollt. In Wales klingt die Satzmelodie für viele Hörer auffallend bewegt. Im australischen Englisch hört man day mit einem Laut, der sich dem Vokal in die nähert.
+p	Woher die Stimmen kommen.
+p	Die Hörtexte sind für diese App geschrieben und mit Computerstimmen gesprochen. Die Personen sind erfunden. Echte Sprecher sind weniger gleichmäßig: Sie zögern, brechen ab und reden durcheinander. Höre deshalb zusätzlich regelmäßig echte Interviews, Nachrichten und Podcasts.
+h2	Hörtext 1: A gap year.
+p	Format: multiple choice und short answers. Ruhiges Tempo, zwei britische Stimmen. Lies zuerst die Aufgaben 1 bis 4.
+h2	Hörtext 2: Four young people and their jobs.
+p	Format: matching. Vier kurze Aussagen in normalem Tempo, zwei amerikanische und zwei britische Stimmen. Ordne jeder Person eine Aussage zu. Zwei Aussagen bleiben übrig.
+p	So gehst du beim Matching vor.
+p	Formuliere jede Aussage vor dem Hören in ein Stichwort um: A Schule leidet, B Geld, C früher schüchtern, D strenger Chef, E eigene Firma, F Berufswunsch weg. Beim Hören vergleichst du nur noch mit diesen Stichwörtern. Trage beim ersten Hören nur sichere Zuordnungen ein. Prüfe beim zweiten Hören, ob eine übrig gebliebene Aussage besser passt.
+h2	Hörtext 3: Welcome to Boston.
+p	Format: note-taking. Eine Ansage in amerikanischem Englisch mit vielen Einzelheiten. Übertrage zuerst das Raster auf Papier und überlege, was in jede Lücke gehört.
+p	Notizen, die man später noch versteht.
+p	Nutze Abkürzungen und Zeichen: w durch with), b/c (because), dann (führt zu), ungleich (nicht), min (mindestens), Ziffern statt Zahlwörtern. Lass die Artikel weg. Schreibe jede Information in eine neue Zeile.
+h2	Hörtext 4: Should phones be banned?
+p	Format: Meinungen zuordnen und short answers. Drei Stimmen, höheres Tempo, britisches und amerikanisches Englisch. Bei Diskussionen lohnt es sich, eine Tabelle mit einer Spalte je Person anzulegen und Argumente als Stichwort einzutragen.
+h2	So trainierst du weiter.
+p	Ein Hörtext ist nach den Aufgaben nicht verbraucht. Diese drei Schritte bringen am meisten.
+li	Mitlesen: Höre den Text mit Transkript. Markiere Stellen, die du kennst, aber nicht erkannt hast. Genau dort hat die Verbindung der Wörter dich getäuscht, zum Beispiel kept in oder would have.
+li	Nachsprechen (shadowing): Sprich einen Abschnitt mit kurzer Verzögerung mit. Was du selbst aussprechen kannst, hörst du auch leichter.
+li	Zusammenfassen: Schließe das Transkript und fasse den Text in drei englischen Sätzen zusammen.
+h2	Das Wichtigste.
+p	listening for gist: Hören auf den Gesamtsinn: Wer, was, wo, mit welcher Haltung?
+p	listening for detail: Hören auf bestimmte Einzelheiten wie Zahlen, Gründe oder Namen.
+p	key word: Schlüsselwort der Aufgabe, das dir zeigt, worauf du achten musst.
+p	distractor: falsche Antwortmöglichkeit, die durch bekannte Wörter richtig wirkt.
+p	paraphrase: gleiche Bedeutung mit anderen Wörtern.
+p	transcript: schriftliche Fassung des Hörtextes.
+p	Falsche Antworten entlarven.
+p	Eine Antwort ist nicht richtig, weil ihre Wörter im Text vorkommen. Sie ist richtig, wenn ihre Aussage mit dem Text übereinstimmt. Achte besonders auf not, but, used to und actually.
+h2	Aufgaben zum Nachdenken.

@@ -1,0 +1,59 @@
+h2	Talking about things that change the world.
+p	Über Technik und Geschichte zu sprechen ist in einer Fremdsprache aus zwei Gründen schwierig: Du brauchst Fachwörter, und du musst Zusammenhänge erklären, nicht nur Dinge benennen. Diese Lektion gibt dir beides an zwei wissenschaftlichen Themen und einem historischen Überblick.
+p	Am Ende kannst du.
+li	erklären, wie lernende Computerprogramme grob funktionieren und wo ihre Grenzen liegen.
+li	Verfahren und Ziele der Gentechnik auf Englisch beschreiben.
+li	Chancen und Risiken abwägen und Stellung nehmen.
+li	wichtige Stationen der Geschichte der englischsprachigen Welt einordnen.
+li	Ursachen und Folgen sprachlich verknüpfen.
+h2	Explaining science: useful language.
+p	Fachtexte klingen sachlich, weil sie bestimmte Mittel nutzen. Das wichtigste ist das Passiv: Entscheidend ist, was geschieht, nicht wer es tut.
+p	Forscher beweisen selten.
+p	Scientists have proved that … ist fast immer zu stark. Vorsichtiger und meist richtiger: Studies suggest that …, There is strong evidence that … Und Vorsicht bei research: Es ist nicht zählbar. Richtig sind some research oder a study, nicht a research.
+h2	Artificial intelligence.
+p	How a machine learns to answer. For a long time, computers only did what programmers had told them step by step. If you wanted a program to recognise cats, you had to describe what a cat looks like. That sounds easy until you try it. Cats can be black or white, asleep or jumping, and half of the cat may be hidden behind a sofa. Modern artificial intelligence, or AI, usually works differently. The program is not given rules but examples, often millions of them. While it is being trained, it changes its internal settings again and again until its answers get better. This is called machine learning. In the end the program can recognise a cat it has never seen before, although nobody has ever told it what a cat is. Chatbots are based on large language models. These have been trained with huge amounts of text. Put simply, they calculate which word is likely to come next, one small piece at a time. This is surprisingly powerful, because in order to continue a text well, a model has to pick up a great deal about grammar, facts and typical arguments. But there are limits. A sentence can sound perfect and still be wrong. When a chatbot invents facts or sources, experts speak of hallucinations. Besides, a model repeats what it has found in its examples, including mistakes and prejudices. If a company has mostly hired men in the past, a program trained with its old data may prefer men, too. This is known as bias. So is the machine intelligent? People disagree about that. What is certain is that it cannot take responsibility. If it gives bad advice to a patient, a pilot or a student, a human being has to answer for the consequences.
+h2	Genetic engineering.
+p	Zur Erinnerung aus dem Biologieunterricht: Die Erbinformation steckt in der Reihenfolge der Basen der DNA. Drehe das Modell und beschreibe auf Englisch, was du siehst. Diese Wörter helfen: double helix, strand, base pair, backbone, to be twisted, to match.
+p	Das Modell beschreiben.
+p	The model shows a section of DNA. Two strands are twisted around each other and form a double helix. The backbones are on the outside, and the bases are on the inside. Adenine always matches thymine, and guanine always matches cytosine.
+p	Genetic engineering means that the DNA of a living thing is changed on purpose in the laboratory. If a gene is added, removed or altered, the organism may gain a new characteristic. Organisms changed in this way are called genetically modified organisms (GMOs).
+li	Medicine: Since the early 1980s, human insulin for people with diabetes has been produced by genetically modified bacteria. Before that, it was taken from the organs of pigs and cattle.
+li	Farming: Some modified crops are protected against certain insects or survive certain weedkillers.
+li	Gene therapy: Doctors try to treat diseases by changing or replacing genes in the cells of a patient.
+p	A newer tool is CRISPR. Bacteria use a similar system to defend themselves against viruses. In the laboratory, a guide molecule leads a protein to a chosen place in the DNA, and the protein cuts there. When the cell repairs the cut, the gene can be switched off or changed. In 2020 Emmanuelle Charpentier and Jennifer Doudna received the Nobel Prize in Chemistry for this method. In 2023 the first treatment based on CRISPR was approved. It is used against sickle cell disease and another serious blood disorder.
+p	Body cells or germ line?
+p	Werden Körperzellen verändert (somatic cells), betrifft das nur diesen Menschen. Eine Veränderung der Keimbahn (germ line: Eizellen, Spermien, frühe Embryonen) wird an die Nachkommen vererbt. Deshalb gilt sie ethisch als besonders umstritten.
+p	gene, genetic: Gen, genetisch.
+p	to insert, to remove, to replace: einfügen, entfernen, ersetzen.
+p	to modify, to alter: verändern.
+p	crop: Nutzpflanze, Ernte.
+p	hereditary disease: Erbkrankheit.
+p	cure, treatment: Heilmittel oder Heilung, Behandlung.
+p	side effect: Nebenwirkung.
+p	ethical concerns: ethische Bedenken.
+h2	A short history of the English-speaking world.
+p	Die Schwerpunkte in Geschichte kann deine Klasse selbst wählen. Dieser Überblick zeigt, wie die Ereignisse zusammenhängen.
+h3	The British Empire: two sides of a story.
+p	Around 1920 the British Empire ruled roughly a quarter of the world's land and people. Railways, schools and courts were built, but above all to serve British interests. Raw materials went to Britain, and finished goods came back. Resistance was often put down with violence. In Australia and Canada, Indigenous children were taken away from their families and placed in institutions where they were not allowed to speak their languages. Both governments apologised for this in 2008.
+p	Today many former colonies belong to the Commonwealth of Nations, a voluntary association of 56 countries.
+h3	Two leaders, one idea.
+p	Mohandas Gandhi led millions of Indians in peaceful protest. In 1930 he walked almost 400 kilometres to the sea and picked up salt there, because the British did not allow Indians to make their own. His idea of nonviolent resistance later influenced Martin Luther King.
+p	Nelson Mandela fought against apartheid in South Africa. He spent 27 years in prison and became the country's first Black president in 1994. Instead of taking revenge, he called for reconciliation. Unlike Gandhi, he had supported armed resistance for a time, after peaceful protest had been answered with shootings.
+p	Ursache und Folge verknüpfen.
+p	In the 1840s, most poor families in Ireland lived almost entirely on potatoes. When a disease destroyed the harvest several years in a row, they had nothing left to eat. At the same time, other food was still exported to Britain, and the government did too little to help. As a result, about a million people died. Many others emigrated, above all to the United States. This is one reason why so many Americans have Irish ancestors today.
+p	Der Text nennt nicht nur Ereignisse. Er erklärt, warum aus einer Pflanzenkrankheit eine Katastrophe wurde.
+p	Weitere Vertiefung.
+p	Mehr zur Bürgerrechtsbewegung und zur Verbreitung des Englischen steht in der Lektion The USA, civil rights and English as a world language.
+h2	Das Wichtigste.
+p	artificial intelligence (AI): künstliche Intelligenz.
+p	machine learning: maschinelles Lernen aus Beispielen statt festen Regeln.
+p	bias: Voreingenommenheit oder Schieflage, auch in Daten.
+p	genetic engineering: Gentechnik.
+p	gene therapy: Behandlung von Krankheiten durch Eingriffe in Gene.
+p	colony, colonial rule: Kolonie, Kolonialherrschaft.
+p	independence: Unabhängigkeit.
+p	reconciliation: Versöhnung.
+p	AI in one sentence.
+p	An AI language model produces text that is likely, not text that is guaranteed to be true. Deshalb musst du wichtige Aussagen immer mit einer zweiten Quelle prüfen.
+p	Sachlich schreiben.
+p	Passiv für Abläufe, may und suggest für Unsicheres, lead to und as a result für Folgen.

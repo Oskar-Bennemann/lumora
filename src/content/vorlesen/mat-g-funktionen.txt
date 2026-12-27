@@ -1,0 +1,79 @@
+h2	Funktionen beschreiben Abhängigkeiten.
+p	Der Preis hängt von der Fahrzeit ab, die Höhe eines Balls von der Zeit, die Fläche eines Quadrats von der Seitenlänge. Funktionen fassen solche Abhängigkeiten in einer Gleichung zusammen. Damit kannst du Werte vorhersagen, Tarife vergleichen und den höchsten Punkt einer Flugbahn finden.
+p	Am Ende kannst du.
+li	erkennen, ob eine Zuordnung eine Funktion ist, und Definitions- und Wertebereich angeben.
+li	aus zwei Punkten die Gleichung einer Geraden bestimmen.
+li	Scheitelpunkt, Nullstellen und Öffnung einer Parabel ermitteln.
+li	Potenzfunktionen an Symmetrie, Asymptoten und Definitionsbereich unterscheiden.
+li	begründen, wie die Parameter in c mal f(x), f(x) plus c und f(x plus c) den Graphen verändern.
+h2	Was eine Funktion ausmacht.
+p	Eine Funktion ordnet jedem x aus dem Definitionsbereich genau ein y zu. Umgekehrt darf ein y zu mehreren x gehören. Am Graphen erkennt man das so: Jede senkrechte Gerade trifft ihn höchstens einmal. Ein Kreis ist deshalb kein Funktionsgraph.
+li	Definitionsbereich D: alle x, die eingesetzt werden dürfen. Ausgeschlossen sind Nullen im Nenner und negative Zahlen unter einer Quadratwurzel.
+li	Wertebereich W: alle y, die herauskommen.
+li	Nullstelle: ein x mit f(x) gleich 0. Dort trifft der Graph die x-Achse.
+li	Schnittpunkt mit der y-Achse: (0; f(0)), falls 0 zum Definitionsbereich gehört.
+li	Monotonie: Steigt der Graph von links nach rechts, ist f monoton wachsend. Fällt er, ist f monoton fallend.
+p	Ob ein Punkt auf dem Graphen liegt, prüfst du durch Einsetzen. P(2; 7) liegt auf dem Graphen von f(x) gleich x Quadrat plus 3, denn f(2) gleich 4 plus 3 gleich 7.
+p	Nullstelle und y-Achsenabschnitt verwechselt.
+p	Für die Nullstelle wird y gleich 0 gesetzt und x gesucht. Für den Schnittpunkt mit der y-Achse wird x gleich 0 gesetzt. Merkhilfe: Auf der x-Achse haben alle Punkte die y-Koordinate 0.
+h2	Lineare Funktionen.
+p	Bei f(x) gleich m mal x plus n ändert sich y gleichmäßig. Mit jedem Schritt um 1 nach rechts kommt m dazu.
+li	m ist der Anstieg. Für m größer als 0 steigt die Gerade, für m kleiner als 0 fällt sie.
+li	n ist der Schnittpunkt mit der y-Achse, denn f(0) gleich n.
+p	Anstieg aus zwei Punkten.
+p	m gleich Bruch mit dem Zähler y 2 minus y 1 durch x 2 minus x 1 Ende des Bruchs.
+p	für zwei verschiedene Punkte P 1 (x 1; y 1) und P 2 (x 2; y 2) mit x 1 ungleich x 2. Der Bruch heißt Differenzenquotient: Änderung in y-Richtung durch Änderung in x-Richtung.
+p	Gerade durch zwei Punkte.
+p	Gegeben sind A(1; 5) und B(4; minus 1).
+p	m gleich Bruch mit dem Zähler minus 1 minus 5 durch 4 minus 1 Ende des Bruchs gleich minus 6 durch 3 gleich minus 2.
+p	Setze A in y gleich minus 2x plus n ein: 5 gleich minus 2 plus n, also n gleich 7. Die Gleichung lautet y gleich minus 2x plus 7.
+p	Probe mit B: minus 2 mal 4 plus 7 gleich minus 1. Nullstelle: minus 2x plus 7 gleich 0 ergibt x gleich 3,5.
+p	In Sachaufgaben hat m die Bedeutung pro (Euro pro Kilometer, Zentimeter pro Stunde) und n die Bedeutung am Anfang oder fest.
+p	Messwerte liegen selten genau auf einer Geraden. Das MMS bestimmt mit der linearen Regression die Gerade, die am besten durch die Punktwolke passt. Zwei Vorsichtsregeln gehören dazu: Weit außerhalb des gemessenen Bereichs ist die Vorhersage unsicher. Und ein Zusammenhang der Form je größer, desto größer beweist noch keine Ursache.
+p	Reihenfolge der Punkte im Bruch.
+p	Zähler und Nenner müssen in derselben Reihenfolge gebildet werden. Bruch mit dem Zähler minus 1 minus 5 durch 1 minus 4 Ende des Bruchs ergibt plus 2, obwohl die Gerade fällt. Eine kurze Skizze zeigt sofort, welches Vorzeichen stimmen muss.
+h2	Quadratische Funktionen.
+p	Der Graph von f(x) gleich x Quadrat ist die Normalparabel mit dem tiefsten Punkt (0; 0). Jede quadratische Funktion lässt sich auf drei Arten schreiben, und jede zeigt etwas anderes sofort.
+p	Warum liegt der Scheitelpunkt bei x gleich d? Das Quadrat (x minus d) Quadrat ist nie negativ und wird nur für x gleich d zu 0. Bei a größer als 0 ist dort der kleinste Wert, bei a kleiner als 0 der größte.
+p	Der Faktor a bestimmt Öffnung und Breite: a größer als 0 öffnet nach oben, a kleiner als 0 nach unten. Für a größer als 1 ist die Parabel schmaler als die Normalparabel, für a kleiner als 1 breiter.
+p	Vom Term zum Scheitelpunkt: Eine Parabel ist achsensymmetrisch. Hat sie zwei Nullstellen, liegt der Scheitelpunkt genau in der Mitte dazwischen. Oder du ergänzt zum Quadrat.
+p	Quadratische Ergänzung.
+p	x Quadrat plus 6x plus 5 gleich (x Quadrat plus 6x plus 9) minus 9 plus 5 gleich (x plus 3) Quadrat minus 4.
+p	Die Hälfte von 6 ist 3, ihr Quadrat ist 9. Man addiert 9, um ein Binom zu erhalten, und zieht 9 wieder ab, damit der Wert gleich bleibt. Der Scheitelpunkt ist S(minus 3; minus 4).
+p	Kontrolle über die Nullstellen: x Quadrat plus 6x plus 5 gleich (x plus 1)(x plus 5), also minus 1 und minus 5. Die Mitte ist minus 3, und f(minus 3) gleich 9 minus 18 plus 5 gleich minus 4.
+p	Vorzeichen im Scheitelpunkt.
+p	f(x) gleich (x plus 3) Quadrat minus 4 hat den Scheitelpunkt (minus 3; minus 4), nicht (3; minus 4). Die Klammer wird bei x gleich minus 3 zu 0. Die Zahl außerhalb der Klammer behält ihr Vorzeichen.
+h2	Potenzfunktionen.
+p	Bei f(x) gleich x hoch n entscheidet der Exponent über das Aussehen des Graphen.
+p	Die Symmetrie folgt aus den Vorzeichenregeln: Bei geradem Exponenten ist (minus x) hoch n gleich x hoch n, links und rechts der y-Achse stehen also gleiche Werte. Bei ungeradem Exponenten ist (minus x) hoch n gleich minus x hoch n.
+p	Bei negativen Exponenten steht x im Nenner. An der Stelle x gleich 0 liegt eine Polstelle: Nähert sich x der 0, werden die Werte dem Betrag nach beliebig groß. Für sehr große x nähern sich die Werte der 0. Beide Koordinatenachsen sind Asymptoten, also Geraden, denen sich der Graph beliebig nähert.
+p	Der Graph von 1 durch x ist nicht überall fallend.
+p	Auf jedem Ast fällt der Graph. Aber f(minus 1) gleich minus 1 ist kleiner als f(1) gleich 1. Über die Polstelle hinweg darf man die Monotonie nicht zusammenfassen.
+h2	Verschieben und Strecken.
+p	Kennt man einen Grundgraphen, kennt man auch alle seine verschobenen und gestreckten Verwandten.
+li	f(x) plus c: Zu jedem Funktionswert kommt c dazu. Der Graph verschiebt sich um c nach oben (bei negativem c nach unten).
+li	c mal f(x): Jeder Funktionswert wird mit c multipliziert. Der Graph wird in y-Richtung gestreckt (c größer als 1) oder gestaucht (c kleiner als 1). Bei negativem c kommt eine Spiegelung an der x-Achse dazu.
+li	f(x plus c): Der Graph verschiebt sich um c nach links (bei negativem c nach rechts).
+p	Die dritte Regel wirkt verkehrt herum. Der Grund: Bei f(x plus 2) wird der Wert, den f an der Stelle 5 hat, schon bei x gleich 3 erreicht, denn 3 plus 2 gleich 5. Alles passiert zwei Einheiten früher, also weiter links.
+p	Wähle im Modell die Quadratfunktion. Stelle e gleich minus 2 und g gleich minus 1 ein und lies Scheitelpunkt und Nullstellen ab. Verändere dann nur c und beobachte: Welche der drei Angaben bleibt gleich? Wechsle danach zu x hoch drei, 1 durch x und zur Wurzel und prüfe, ob dieselben Verschiebungsregeln gelten.
+p	Der Scheitelpunkt (2; minus 1) bleibt bei jeder Wahl von c ungleich 0 an seinem Platz. Die Nullstellen wandern oder verschwinden, weil die Parabel breiter, schmaler oder umgeklappt wird. Die Verschiebungsregeln gelten für jede Funktion, denn die Begründung hat die spezielle Funktion nie benutzt.
+p	Klammer oder keine Klammer.
+p	(x plus 2) Quadrat und x Quadrat plus 2 sind verschiedene Funktionen. Steht die Zahl beim x, verschiebt sie waagerecht. Steht sie außerhalb, verschiebt sie senkrecht.
+p	Exponentialfunktion und Sinusfunktion.
+p	Aus Klasse 10 gehören auch Wachstumsvorgänge und die Sinusfunktion zum Prüfungsstoff. Die Regeln für c mal f(x), f(x) plus c und f(x plus c) gelten dort genauso. Neu ist f(c mal x), also das Stauchen und Strecken in x-Richtung.
+h2	Das Wichtigste.
+p	Funktion.
+p	Jedem x aus dem Definitionsbereich wird genau ein y zugeordnet.
+p	Lineare Funktion.
+p	In y gleich mx plus n ist m der Anstieg und n der Funktionswert an der Stelle 0.
+p	Scheitelpunktform.
+p	Der Graph von f(x) gleich a(x minus d) Quadrat plus e hat den Scheitelpunkt S(d; e). Für a größer als 0 ist er der tiefste, für a kleiner als 0 der höchste Punkt.
+p	Verschieben.
+p	f(x) plus c verschiebt um c nach oben, f(x plus c) um c nach links.
+p	Nullstelle: Stelle x mit f(x) gleich 0.
+p	Anstieg: Änderung des Funktionswerts, wenn x um 1 wächst (bei linearen Funktionen überall gleich).
+p	Scheitelpunkt: höchster oder tiefster Punkt einer Parabel.
+p	Polstelle: nicht definierte Stelle, in deren Nähe die Beträge der Funktionswerte beliebig groß werden.
+p	Asymptote: Gerade, der sich ein Graph beliebig nähert.
+p	Regression: Bestimmen einer Funktion, die Messwerte möglichst gut beschreibt.
+h2	Gemischte Aufgaben auf Prüfungsniveau.

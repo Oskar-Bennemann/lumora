@@ -38,6 +38,7 @@ jobs:
     timeout-minutes: 355
     strategy:
       fail-fast: false
+      max-parallel: 18 # Platz für die Veröffentlichung
       matrix: { teil: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20] }
     env: { TEIL: '${{ matrix.teil }}', MINUTEN: '320', WHISPER: '${{ github.workspace }}/studio/ohr', ART: '${{ inputs.art }}', NUR: '${{ inputs.lektionen }}' }
     steps:
@@ -63,7 +64,7 @@ jobs:
         with: { name: 'teil-${{ matrix.teil }}', path: fertig, retention-days: 3, if-no-files-found: ignore }
   sammeln:
     needs: aufnehmen
-    if: ${{ always() && needs.werkzeug.result != 'skipped' }}
+    if: ${{ always() && needs.aufnehmen.result != 'skipped' }}
     runs-on: ubuntu-latest
     permissions: { contents: write }
     steps:

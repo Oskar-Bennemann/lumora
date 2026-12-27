@@ -1,0 +1,110 @@
+h2	Messen, was man nicht erreichen kann.
+p	Wie breit ist ein Fluss, wenn du nur auf einer Seite stehst? Wie hoch ist ein Turm, dessen Fuß hinter einem Zaun liegt? Vermesserinnen und Vermesser lösen solche Aufgaben mit Dreiecken: Sie messen eine Strecke und einige Winkel, den Rest berechnen sie.
+p	Im rechtwinkligen Dreieck kannst du das schon mit Pythagoras, Sinus, Kosinus und Tangens. In den meisten Dreiecken gibt es aber keinen rechten Winkel. Der Trick ist immer derselbe: Eine Höhe zerlegt jedes Dreieck in rechtwinklige Teile. Daraus entstehen zwei Sätze, die in jedem Dreieck gelten.
+p	Am Ende kannst du.
+li	Flächeninhaltsformel, Sinussatz und Kosinussatz herleiten, auch für stumpfwinklige Dreiecke.
+li	zu gegebenen Stücken den passenden Satz auswählen.
+li	erkennen, wann es keine, eine oder zwei Lösungen gibt.
+li	Strecken und Winkel in Sachaufgaben, Pyramiden und Kegeln berechnen.
+h2	Was du schon kennst und was dazukommt.
+p	Bezeichnungen: Die Seite a liegt der Ecke A mit dem Winkel Alpha gegenüber, ebenso b dem Winkel Beta und c dem Winkel Gamma. Die Winkelsumme ist 180°. Der größeren Seite liegt immer der größere Winkel gegenüber.
+p	Im rechtwinkligen Dreieck gilt: Sinus Alpha gleich Gegenkathete durch Hypotenuse, Kosinus Alpha gleich Ankathete durch Hypotenuse, Tangens Alpha gleich Gegenkathete durch Ankathete. Zum Wiederholen: Geometrie und Trigonometrie.
+p	Neu: Im allgemeinen Dreieck kommen Winkel über 90° vor. Am Einheitskreis (siehe Sinusfunktion) sieht man, wie Sinus und Kosinus dort definiert sind. Spiegelt man den Punkt an der y-Achse, bleibt seine Höhe gleich, und die x-Koordinate wechselt das Vorzeichen.
+p	Sinus (180° minus Alpha) gleich Sinus Alpha Kosinus (180° minus Alpha) gleich minus Kosinus Alpha.
+p	Für stumpfe Winkel ist der Sinus also positiv und der Kosinus negativ. Zum Beispiel ist Sinus 120° gleich Sinus 60° gleich Wurzel aus 3 durch 2 und Kosinus 120° gleich minus Kosinus 60° gleich minus ein halb. Diese beiden Beziehungen sorgen dafür, dass die folgenden Sätze ohne Ausnahme gelten.
+h2	Der Flächeninhalt aus zwei Seiten und dem Winkel dazwischen.
+p	Der Flächeninhalt ist A gleich ein halb mal c mal h c, wobei h c die Höhe von C auf die Gerade durch A und B ist. Die Höhe ist meist nicht gegeben. Wir drücken sie durch b und Alpha aus.
+p	Fall 1: Alpha ist spitz. Der Fußpunkt F der Höhe liegt von A aus in Richtung B. Im rechtwinkligen Dreieck AFC ist b die Hypotenuse und h c liegt Alpha gegenüber. Also ist Sinus Alpha gleich h c durch b und damit h c gleich b mal Sinus Alpha.
+p	Fall 2: Alpha ist stumpf. Jetzt liegt F außerhalb des Dreiecks auf der Verlängerung von BA über A hinaus. Das rechtwinklige Dreieck AFC hat bei A den Nebenwinkel 180° minus Alpha. Also ist h c gleich b mal Sinus (180° minus Alpha), und das ist wieder b mal Sinus Alpha.
+p	Fall 3: Alpha gleich 90°. Dann ist h c gleich b, und wegen Sinus 90° gleich 1 stimmt die Formel ebenfalls.
+p	In jedem Fall ist h c gleich b mal Sinus Alpha. Eingesetzt ergibt sich A gleich ein halb mal b mal c mal Sinus Alpha. Weil man die Ecken beliebig umbenennen kann, gilt das für jedes Paar von Seiten.
+p	Flächeninhalt eines Dreiecks.
+p	A gleich ein halb mal b mal c mal Sinus Alpha gleich ein halb mal a mal c mal Sinus Beta gleich ein halb mal a mal b mal Sinus Gamma.
+p	Der Winkel muss zwischen den beiden Seiten liegen. Gilt in jedem Dreieck.
+h2	Der Sinussatz.
+p	Alle drei Terme der Flächenformel beschreiben denselben Flächeninhalt, also sind sie gleich groß.
+p	ein halb bc Sinus Alpha gleich ein halb ac Sinus Beta gleich ein halb ab Sinus Gamma.
+p	Teilt man alles durch ein halb abc, kürzen sich jeweils zwei Seiten heraus, und es bleibt.
+p	Sinus Alpha durch a gleich Sinus Beta durch b gleich Sinus Gamma durch c.
+p	Mit den Kehrwerten steht der Satz in der üblichen Form da. Da die Flächenformel auch für stumpfe Winkel hergeleitet ist, gilt der Sinussatz ebenfalls in jedem Dreieck.
+p	Sinussatz.
+p	a durch Sinus Alpha gleich b durch Sinus Beta gleich c durch Sinus Gamma.
+p	In jedem Dreieck ist das Verhältnis aus einer Seite und dem Sinus des gegenüberliegenden Winkels gleich. Anwendbar, sobald eine Seite und ihr Gegenwinkel bekannt sind und dazu ein weiteres Stück.
+p	Eine Seite und zwei Winkel.
+p	Gegeben: c gleich 12 Zentimeter, Alpha gleich 65°, Beta gleich 48°. Gesucht: a und b.
+p	Dritter Winkel: Gamma gleich 180° minus 65° minus 48° gleich 67°. Jetzt kennen wir mit c und Gamma ein Paar.
+p	Es ist a ungefähr 11,8 Zentimeter und b ungefähr 9,7 Zentimeter. Kontrolle: Zum größten Winkel (67°) gehört die größte Seite (12 Zentimeter), zum kleinsten (48°) die kleinste.
+h2	Der Kosinussatz.
+p	Sind zwei Seiten und der Winkel dazwischen gegeben, hilft der Sinussatz nicht weiter, weil kein vollständiges Paar bekannt ist. Dafür braucht man eine Verallgemeinerung des Satzes von Pythagoras.
+p	Gegeben sind b, c und Alpha, gesucht ist a. Wieder sei F der Fußpunkt der Höhe h c.
+p	Fall 1: Alpha ist spitz. Die Strecke AF hat die Länge q gleich b mal Kosinus Alpha. Für die Strecke FB gibt es zwei Möglichkeiten: Liegt F zwischen A und B, ist sie c minus q lang. Ist Beta stumpf, liegt F jenseits von B, dann ist sie q minus c lang. Quadriert ist beides dasselbe, denn (q minus c) Quadrat gleich (c minus q) Quadrat. Liegt F genau auf B, ist die Länge null, und auch das passt.
+p	Pythagoras im Dreieck FBC und im Dreieck AFC liefert.
+p	Im letzten Schritt wurden h c Quadrat plus q Quadrat gleich b Quadrat und q gleich b mal Kosinus Alpha eingesetzt.
+p	Fall 2: Alpha ist stumpf. Nun liegt F jenseits von A. Die Strecke FA hat die Länge q gleich b mal Kosinus (180° minus Alpha) gleich minus b mal Kosinus Alpha, das ist eine positive Zahl. Die Strecke FB ist c plus q lang.
+p	Fall 3: Alpha gleich 90°. Dann ist Kosinus Alpha gleich 0, und es bleibt der Satz des Pythagoras a Quadrat gleich b Quadrat plus c Quadrat.
+p	In allen Fällen entsteht dieselbe Gleichung.
+p	Kosinussatz.
+p	a Quadrat gleich b Quadrat plus c Quadrat minus 2bc mal Kosinus Alpha.
+p	Entsprechend gilt b Quadrat gleich a Quadrat plus c Quadrat minus 2ac mal Kosinus Beta und c Quadrat gleich a Quadrat plus b Quadrat minus 2ab mal Kosinus Gamma. Links steht die Seite, die dem Winkel gegenüberliegt. Umgestellt nach dem Winkel: Kosinus Alpha gleich Bruch mit dem Zähler b Quadrat plus c Quadrat minus a Quadrat durch 2bc Ende des Bruchs. Gilt in jedem Dreieck.
+p	Ziehe im Modell die Ecken und beobachte drei Dinge. Erstens: Bleiben die drei Quotienten des Sinussatzes gleich? Zweitens: Mache Alpha größer als 90° und achte auf das Vorzeichen von 2bc mal Kosinus Alpha. Ist a Quadrat dann größer oder kleiner als b Quadrat plus c Quadrat? Drittens: Suche eine Lage mit Alpha ungefähr 90°.
+p	Bei stumpfem Alpha ist der Kosinus negativ. Man zieht also etwas Negatives ab, und a Quadrat wird größer als b Quadrat plus c Quadrat. Bei spitzem Alpha ist a Quadrat kleiner. So erkennt man schon an den Seitenlängen, ob ein Winkel spitz, recht oder stumpf ist.
+p	Zwei Seiten und der Winkel dazwischen.
+p	Gegeben: b gleich 7 Zentimeter, c gleich 9 Zentimeter, Alpha gleich 110°. Gesucht: a, Beta, Gamma und der Flächeninhalt.
+p	a Quadrat gleich 49 plus 81 minus 2 mal 7 mal 9 mal Kosinus 110° ungefähr 173,09 daraus folgt a ungefähr 13,2 (cm).
+p	Für Beta nutzen wir noch einmal den Kosinussatz mit dem ungerundeten a.
+p	A gleich ein halb mal 7 mal 9 mal Sinus 110° ungefähr 29,6 (cm Quadrat).
+p	Punkt vor Strich vergessen.
+p	Bei 7 Quadrat plus 9 Quadrat minus 2 mal 7 mal 9 mal Kosinus 110° darf man nicht zuerst 130 minus 126 rechnen und dann mit dem Kosinus multiplizieren. Der Kosinus gehört nur zum Produkt 126 mal Kosinus 110°.
+h2	Welcher Satz passt?
+p	Skizziere das Dreieck, markiere die gegebenen Stücke farbig und ordne es einem Fall zu. S steht für Seite, W für Winkel, in der Reihenfolge, wie sie am Dreieck liegen.
+p	Drei Winkel allein legen nur die Form fest, nicht die Größe.
+p	Warum beginnt man bei SSS mit dem größten Winkel? Der Kosinus unterscheidet spitze (positiv) und stumpfe Winkel (negativ) eindeutig. Der Sinus tut das nicht: Sinus 60° gleich Sinus 120°. Hat man den größten Winkel bestimmt, sind die beiden anderen auf jeden Fall spitz, und der Sinussatz liefert sie ohne Zweifel.
+h2	Der Fall mit zwei Lösungen.
+p	Gegeben sind a, b und Alpha. Zeichne Alpha an der Ecke A und trage auf einem Schenkel b bis C ab. Um C schlägst du einen Kreis mit dem Radius a. Wo er den anderen Schenkel trifft, liegt B. Je nach Radius trifft er gar nicht, einmal oder zweimal.
+p	Entscheidend ist der Abstand von C zum anderen Schenkel, also h gleich b mal Sinus Alpha. Für spitzes Alpha gilt.
+p	Ist Alpha recht oder stumpf, muss a die größte Seite sein. Für a größer als b gibt es dann genau eine Lösung, sonst keine.
+p	In der Rechnung zeigt sich der Doppelfall so: Aus Sinus Beta gleich Bruch mit dem Zähler b mal Sinus Alpha durch a Ende des Bruchs liefert das MMS mit Sinus hoch minus 1 nur den spitzen Winkel Beta 1. Der stumpfe Winkel Beta 2 gleich 180° minus Beta 1 hat denselben Sinus. Ob er möglich ist, entscheidet die Winkelsumme: Es muss Alpha plus Beta 2 kleiner als 180° sein.
+p	Zwei verschiedene Dreiecke.
+p	Gegeben: a gleich 6 Zentimeter, b gleich 8 Zentimeter, Alpha gleich 40°.
+p	Anzahl: h gleich 8 mal Sinus 40° ungefähr 5,14. Wegen 5,14 kleiner als 6 kleiner als 8 gibt es zwei Lösungen.
+p	Sinus Beta gleich Bruch mit dem Zähler 8 mal Sinus 40° durch 6 Ende des Bruchs ungefähr 0,857.
+p	Beide Dreiecke erfüllen alle Angaben. In einer Sachaufgabe entscheidet der Zusammenhang, welches gemeint ist.
+p	Vorsicht bei SSW.
+p	Liegt der gegebene Winkel der kleineren der beiden gegebenen Seiten gegenüber, kann es zwei Dreiecke geben. Prüfe neben Beta immer auch 180° minus Beta.
+h2	Dreiecke in Pyramiden und Kegeln.
+p	Bei Körpern suchst du zuerst ein Dreieck, in dem die gesuchte Größe liegt. Das kann eine Seitenfläche, eine Schnittfläche oder die Grundfläche sein. Dann zeichnest du dieses Dreieck einzeln heraus, in wahrer Größe, und wendest die Sätze an.
+p	Stelle im Modell a gleich 2 Zentimeter und h gleich 3 Zentimeter ein. Lies die Seitenhöhe h s ab und prüfe sie mit Pythagoras: Die Kathete am Boden ist die halbe Grundkante.
+p	Winkel an der Pyramidenspitze.
+p	Eine gerade quadratische Pyramide hat die Grundkante a gleich 2 Zentimeter und die Höhe h gleich 3 Zentimeter. Wie groß ist der Winkel Phi, den zwei benachbarte Seitenkanten an der Spitze einschließen?
+p	Seitenkante s: Die halbe Diagonale der Grundfläche ist a Wurzel aus 2 durch 2 gleich Wurzel aus 2. Pythagoras: s Quadrat gleich 3 Quadrat plus (Wurzel aus 2) Quadrat gleich 11, also s gleich Wurzel aus 11.
+p	Dreieck: Die Seitenfläche hat die Seiten s, s und a. Gesucht ist der Winkel gegenüber von a.
+p	Beim Kegel liefert ein Schnitt durch die Spitze und den Mittelpunkt der Grundfläche ein gleichschenkliges Dreieck mit den Seiten s, s und 2r. Für r gleich 2 Zentimeter und h gleich 3 Zentimeter ist s Quadrat gleich 13, und der Öffnungswinkel folgt aus Kosinus Phi gleich Bruch mit dem Zähler 13 plus 13 minus 16 durch 26 Ende des Bruchs gleich 10 durch 26, also Phi ungefähr 67,4°.
+p	Auch Grundflächen, die allgemeine Dreiecke sind, bereiten jetzt keine Mühe mehr.
+p	Pyramide mit dreieckiger Grundfläche.
+p	Zwei Kanten der Grundfläche sind 8 Zentimeter und 6 Zentimeter lang und schließen 50° ein. Die Pyramide ist 9 Zentimeter hoch.
+p	A G gleich ein halb mal 8 mal 6 mal Sinus 50° ungefähr 18,39 Volt gleich 1 durch 3 mal A G mal h ungefähr 1 durch 3 mal 18,39 mal 9 ungefähr 55,2.
+p	Das Volumen beträgt rund 55,2 Kubikzentimeter. Die dritte Grundkante ist Wurzel aus 64 plus 36 minus 96 mal Kosinus 50° Ende der Wurzel ungefähr 6,2 Zentimeter lang.
+h2	Eine Vermessungsaufgabe Schritt für Schritt.
+p	Ein Lösungsplan hilft, bei Sachaufgaben den Überblick zu behalten: Skizze, gegebene Stücke eintragen, Fall bestimmen, rechnen, Ergebnis prüfen und in einem Satz antworten.
+p	Turmhöhe ohne Zugang zum Fuß.
+p	Von einem Punkt A aus erscheint die Spitze S eines Turms unter dem Erhebungswinkel 28°. Geht man 40 Meter geradeaus auf den Turm zu bis zum Punkt B, sind es 41°. Der Boden ist eben, die Augenhöhe wird vernachlässigt.
+p	Dreieck ABS: Bei A liegt der Winkel 28°. Bei B liegt im Dreieck der Nebenwinkel von 41°, also 139°. An der Spitze bleiben 180° minus 28° minus 139° gleich 13°.
+p	Sinussatz: Gesucht ist zuerst BS quer, das liegt 28° gegenüber.
+p	BS quer gleich Bruch mit dem Zähler 40 mal Sinus 28° durch Sinus 13° Ende des Bruchs ungefähr 83,5.
+p	Rechtwinkliges Dreieck am Turm: Die Höhe liegt 41° gegenüber, BS quer ist die Hypotenuse.
+p	h gleich BS quer mal Sinus 41° ungefähr 54,8.
+p	Der Turm ist rund 55 Meter hoch.
+p	Was der Quotient im Sinussatz bedeutet.
+p	Der gemeinsame Wert a durch Sinus Alpha ist genau der Durchmesser 2R des Umkreises. Ist Alpha gleich 90°, folgt daraus a gleich 2R: Die Hypotenuse ist ein Durchmesser. Das ist der Satz des Thales.
+h2	Das Wichtigste.
+p	Eingeschlossener Winkel: Winkel, der zwischen den beiden betrachteten Seiten liegt.
+p	Gegenwinkel: Winkel, der einer Seite gegenüberliegt.
+p	Stumpfer Winkel: Winkel zwischen 90° und 180°; sein Kosinus ist negativ, sein Sinus positiv.
+p	SSW-Fall: zwei Seiten und ein Winkel, der einer davon gegenüberliegt; hier sind null, eine oder zwei Lösungen möglich.
+p	Erhebungswinkel: Winkel zwischen der Waagerechten und dem Blick nach oben.
+p	Wann welcher Satz.
+p	Seite und Gegenwinkel bekannt: Sinussatz. Drei Seiten oder zwei Seiten mit eingeschlossenem Winkel: Kosinussatz.
+p	Kosinussatz und Pythagoras.
+p	Der Kosinussatz ist der Satz des Pythagoras mit dem Korrekturglied minus 2bc mal Kosinus Alpha. Bei Alpha gleich 90° wird es null.
+h2	Aufgaben.
+p	Aufgaben mit dem Zusatz ohne Hilfsmittel entsprechen dem Stil von Teil A der BLF.

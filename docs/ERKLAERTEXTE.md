@@ -1,6 +1,6 @@
 # Gesprochene Erklärungen
 
-Zu jeder Lektion gehört `src/content/erklaert/<lektion>.txt`. `scripts/erklaert.py` macht daraus eine Audiodatei. Der Text ist zum **Hören** geschrieben, nicht zum Lesen: So würde eine gute Nachhilfelehrerin das Thema frei erklären.
+Zu jeder Lektion gehört `src/content/erklaert/<lektion>.txt`. `scripts/sprache.py` macht daraus eine Audiodatei. Der Text ist zum **Hören** geschrieben, nicht zum Lesen: So würde eine gute Nachhilfelehrerin das Thema frei erklären.
 
 ## Inhalt
 

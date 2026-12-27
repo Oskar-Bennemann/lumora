@@ -1,0 +1,121 @@
+h2	Was sich bewegt, wenn eine Welle läuft.
+p	Wirf einen Stein in einen See, auf dem ein Blatt schwimmt. Die Wellenringe laufen nach außen und unter dem Blatt hindurch. Das Blatt schaukelt auf und ab, bleibt aber ungefähr an seinem Platz. Etwas breitet sich also aus, ohne dass das Wasser mitwandert. Was da wandert, ist die Schwingung und mit ihr Energie.
+p	So erreicht dich auch Musik: Vom Lautsprecher bis zu deinem Ohr läuft eine Welle durch die Luft, die Luft selbst bleibt im Zimmer verteilt, wo sie war.
+p	Am Ende kannst du.
+li	erklären, wie eine mechanische Welle entsteht und was sie transportiert.
+li	y(t) - und y(s) -Diagramme unterscheiden und auswerten.
+li	v gleich Lambda mal f herleiten und anwenden.
+li	Tonhöhe und Lautstärke physikalisch deuten.
+li	Reflexion, Beugung, Brechung und Interferenz beschreiben.
+h2	Wie eine Welle entsteht.
+p	Viele Körper hängen nebeneinander und sind durch Federn verbunden. Bringt man den ersten zum Schwingen, zieht er über die Feder den zweiten mit, der zweite den dritten und so weiter. Diese Verbindung heißt Kopplung. Weil jeder Körper träge ist, beginnt er etwas später als sein Nachbar. Durch diese Verzögerung wandern Berge und Täler durch die Reihe.
+p	Mechanische Welle.
+p	Eine mechanische Welle ist die Ausbreitung einer Schwingung in einem Stoff aus gekoppelten Teilchen. Sie überträgt Energie, aber keinen Stoff.
+p	Daraus folgt: Ohne Stoff keine mechanische Welle. Im luftleeren Raum gibt es keinen Schall.
+p	Nach der Richtung der Schwingung unterscheidet man zwei Arten.
+h2	Wellen beschreiben.
+p	Amplitude y max, Periodendauer T und Frequenz f kennst du aus der Lektion Schwingungen. Sie beschreiben, wie ein Teilchen schwingt. Für die Welle als Ganzes kommen zwei Größen dazu.
+li	Die Wellenlänge Lambda (Lambda) ist der Abstand zweier benachbarter Teilchen, die im gleichen Takt schwingen, zum Beispiel von Berg zu Berg. Einheit: m.
+li	Die Ausbreitungsgeschwindigkeit v gibt an, wie schnell ein Wellenberg vorankommt. Einheit: Meter pro Sekunde.
+h3	Zwei Diagramme, zwei Fragen.
+p	Diagramme verwechselt.
+p	Beide Kurven sehen gleich aus. Lies deshalb immer zuerst die Beschriftung der waagerechten Achse. Steht dort eine Zeit, liest du T ab. Steht dort ein Ort, liest du Lambda ab.
+h3	Herleitung der Wellengleichung v gleich Lambda mal f.
+p	Schritt 1: Beobachte ein Teilchen, an dem gerade ein Berg ist. Es schwingt nach unten und wieder hoch. Nach genau einer Periodendauer T ist es wieder oben, dort ist also wieder ein Berg.
+p	Schritt 2: Dieser Berg ist nicht der alte. Der alte ist weitergelaufen, und der nächste ist nachgerückt. Weil benachbarte Berge den Abstand Lambda haben, ist in der Zeit T jeder Berg um genau Lambda weitergewandert.
+p	Schritt 3: Die Welle läuft gleichförmig, Geschwindigkeit ist also Weg durch Zeit.
+p	v gleich Lambda durch T.
+p	Schritt 4: Mit f gleich 1 durch T wird daraus v gleich Lambda mal f.
+p	Ausbreitungsgeschwindigkeit.
+p	v gleich Lambda mal f gleich Lambda durch T.
+li	v: Ausbreitungsgeschwindigkeit in Meter pro Sekunde.
+li	Lambda: Wellenlänge in m.
+li	f: Frequenz in Hz.
+p	Gilt für jede periodische Welle, solange sie sich in einem einheitlichen Stoff ausbreitet.
+p	Wer bestimmt was? Der Erreger legt die Frequenz fest. Der Stoff legt die Ausbreitungsgeschwindigkeit fest. Die Wellenlänge ergibt sich dann von selbst: höhere Frequenz, kürzere Wellenlänge.
+p	Wellenlänge des Kammertons.
+p	Der Kammerton a Strich hat 440 Hertz. In Luft bei 20 Grad Celsius beträgt die Schallgeschwindigkeit 343 Meter pro Sekunde.
+p	Lambda gleich v durch f gleich 343 Meter pro Sekunde durch 440 Hertz ungefähr 0,78 Meter.
+h2	Akustik: hörbare Wellen.
+p	Schall entsteht, wenn ein Körper schwingt und die umgebende Luft abwechselnd verdichtet und verdünnt. Zwei Eigenschaften nehmen wir getrennt wahr.
+p	Tonhöhe und Lautstärke.
+p	Je größer die Frequenz, desto höher der Ton. Je größer die Amplitude, desto lauter der Ton.
+p	Verdoppelt sich die Frequenz, hören wir einen Ton, der eine Oktave höher liegt: 440 Hertz und 880 Hertz heißen beide a.
+p	Junge Menschen hören ungefähr von 16 Hertz bis 20 000 Hertz (20 Kilohertz). Mit dem Alter sinkt die obere Grenze. Darunter liegt der Infraschall, darüber der Ultraschall. Elefanten verständigen sich auch mit Infraschall. Hunde und besonders Fledermäuse hören Ultraschall.
+p	Laut ist nicht nur Amplitude.
+p	Das Ohr ist im Bereich von etwa 2 bis 5 Kilohertz am empfindlichsten. Ein tiefer Ton muss eine viel größere Amplitude haben, um gleich laut zu wirken. Den Schallpegel gibt man in Dezibel (dB) an. 10 dB mehr empfinden wir als etwa doppelt so laut.
+h3	Schallgeschwindigkeit.
+p	In Festkörpern und Flüssigkeiten sind die Teilchen viel stärker gekoppelt als in Gasen. Eine Störung wird dadurch schneller weitergegeben, obwohl diese Stoffe eine größere Dichte haben. In Luft steigt die Schallgeschwindigkeit mit der Temperatur.
+p	Schallgeschwindigkeit mit zwei Handys.
+p	Zwei Handys liegen 5,0 Meter voneinander entfernt, beide mit einer akustischen Stoppuhr. Diese startet beim ersten lauten Geräusch und stoppt beim zweiten. Person A klatscht bei Handy 1, danach klatscht Person B bei Handy 2.
+p	Handy 1 startet beim Klatschen von A sofort, Handy 2 erst nach der Laufzeit d durch v. Beim Klatschen von B stoppt Handy 2 sofort, Handy 1 erst nach d durch v. Handy 1 zeigt deshalb insgesamt 2d durch v mehr an.
+p	Gemessener Unterschied: 0,0292 Sekunden.
+p	v gleich 2 d durch Delta t gleich 10,0 Meter durch 0,0292 Sekunden ungefähr 342 Meter pro Sekunde.
+p	Der Vorteil: Wie lange B mit dem Klatschen wartet, spielt keine Rolle.
+p	Gewitter und Lärm.
+p	Der Blitz ist praktisch sofort zu sehen, der Donner braucht für einen Kilometer rund 3 Sekunden. Zähle die Sekunden und teile durch 3, dann hast du die Entfernung in Kilometern.
+p	Dauernder Lärm schädigt die Sinneszellen im Innenohr. Sie wachsen beim Menschen nicht nach. In der Arbeitswelt ist ab einem Tagesmittel von 85 dB(A) Gehörschutz Pflicht. Lärm stört außerdem den Schlaf. Im Meer kann Schiffslärm die Verständigung von Walen überdecken.
+h2	Reflexion, Brechung und Beugung.
+p	Wellen in der Ebene zeichnet man als Wellenfronten, das sind Linien durch alle Punkte eines Wellenbergs. Die Ausbreitungsrichtung steht senkrecht darauf.
+h3	Reflexion.
+p	Trifft eine Welle auf ein Hindernis, das groß gegen ihre Wellenlänge ist, wird sie zurückgeworfen. Dabei gilt: Einfallswinkel gleich Reflexionswinkel, beide zum Lot gemessen. Bekannt ist das Echo.
+p	Schiffe messen mit dem Echolot die Wassertiefe: Der Schall läuft zum Grund und zurück, deshalb gilt s gleich Bruch mit dem Zähler v mal t durch 2 Ende des Bruchs. Auf dieselbe Weise entstehen Ultraschallbilder in der Medizin. An jeder Grenze zwischen Geweben wird ein Teil des Schalls reflektiert.
+h3	Brechung.
+p	Wird eine Welle in einem anderen Bereich langsamer und trifft sie schräg auf die Grenze, ändert sie ihre Richtung. Grund: Das Ende der Wellenfront, das zuerst ankommt, wird zuerst langsamer, während das andere Ende noch schnell weiterläuft. Die Front schwenkt herum. Deshalb drehen Meereswellen im flachen Wasser zum Strand hin.
+p	Übergang in einen anderen Stoff.
+p	Beim Übergang in einen anderen Stoff bleibt die Frequenz gleich. Ausbreitungsgeschwindigkeit und Wellenlänge ändern sich im gleichen Verhältnis.
+p	Die Frequenz muss gleich bleiben, denn an der Grenze können nicht mehr Berge ankommen als weiterlaufen.
+h3	Beugung.
+p	Hinter der Kante einer Mauer hörst du jemanden sprechen, den du nicht siehst. Schall läuft teilweise um die Kante herum. Dieses Eindringen in den Schattenraum heißt Beugung. Sie ist besonders deutlich, wenn die Öffnung oder das Hindernis etwa so groß wie die Wellenlänge oder kleiner ist.
+p	Eine Türöffnung ist rund 1 Meter breit. Sprache hat Wellenlängen von einigen Zentimetern bis über einen Meter und wird stark gebeugt. Licht hat Wellenlängen unter einem Tausendstel Millimeter. Seine Beugung an der Tür bemerkt man nicht.
+p	Schalldämpfer.
+p	Schaumstoff mit vielen Poren und zerklüfteter Oberfläche wirft den Schall in viele Richtungen und wandelt durch Reibung der schwingenden Luft einen Teil der Energie in thermische Energie um. Ein Flüstergewölbe macht das Gegenteil: Seine gewölbten Wände reflektieren leise Geräusche so, dass sie an einer entfernten Stelle wieder zusammenlaufen.
+h2	Interferenz: Wellen überlagern sich.
+p	Treffen sich zwei Wellen, stoßen sie nicht zusammen. Sie laufen ungestört durcheinander hindurch. Dort, wo sie sich gerade überlagern, addieren sich ihre Auslenkungen mit Vorzeichen. Diese Überlagerung heißt Interferenz.
+li	Berg trifft Berg: Die Auslenkungen addieren sich zu einer größeren. Das ist Verstärkung.
+li	Berg trifft Tal: Die Auslenkungen haben verschiedene Vorzeichen. Bei gleicher Amplitude ergibt sich null, das ist Auslöschung.
+p	Um die resultierende Welle zu zeichnen, trägst du beide Wellen in ein Diagramm ein. An mehreren Orten addierst du die Auslenkungen und verbindest die neuen Punkte.
+p	Punktweise addieren.
+p	Welle 1 hat 2 Zentimeter Amplitude und 8 Zentimeter Wellenlänge, Welle 2 hat 1 Zentimeter Amplitude und 4 Zentimeter Wellenlänge.
+p	Das Ergebnis ist keine Sinuskurve mehr, wiederholt sich aber alle 8 Zentimeter. So setzt sich auch der Klang eines Instruments aus Grundton und Obertönen zusammen.
+p	Untersuche im Modell nacheinander.
+li	Gleiche Richtung, beide Wellenlängen 4 Meter, beide Amplituden 1 Zentimeter. Schiebe die Phasenverschiebung von 0° bis 180°. Wann ist die Summe am größten, wann null?
+li	Lass die Phase bei 180° und verkleinere die Amplitude von Welle 2. Löschen sich die Wellen noch aus?
+li	Schalte auf Gegeneinander, mit gleichen Wellenlängen und Amplituden. Gibt es Orte, die immer in Ruhe bleiben?
+p	Auswertung: Bei 0° hat die Summe die doppelte Amplitude, bei 180° ist sie überall null. Eine Verschiebung um 180° entspricht einer halben Wellenlänge. Vollständig auslöschen können sich nur Wellen gleicher Amplitude. Laufen gleiche Wellen gegeneinander, entsteht eine stehende Welle mit ruhenden Knoten, wie auf einer Gitarrensaite.
+p	Kopfhörer, die Lärm auslöschen.
+p	Geräuschunterdrückende Kopfhörer nehmen den Umgebungslärm mit einem Mikrofon auf und erzeugen dazu Schall mit umgekehrter Auslenkung. Lärm und Gegenschall löschen sich am Ohr weitgehend aus. Bei gleichmäßigem Brummen klappt das am besten.
+h2	Zwei Kreiswellen.
+p	Zwei Stifte tippen im gleichen Takt auf eine Wasseroberfläche. Jeder erzeugt Kreiswellen. Wo sie sich überlagern, entsteht ein festes Muster aus Streifen starker Bewegung und Streifen fast ruhigen Wassers. Ob an einem Punkt P Verstärkung oder Auslöschung herrscht, lässt sich berechnen.
+p	Schritt 1: Wege vergleichen. P ist vom ersten Erreger s 1, vom zweiten s 2 entfernt. Die Differenz Delta s gleich s 1 minus s 2 heißt Gangunterschied.
+p	Schritt 2: Verstärkung. Beide Erreger senden gleichzeitig Berge aus. Ist Delta s gleich 0, kommen Berge gleichzeitig in P an. Ist ein Weg um genau eine Wellenlänge länger, trifft der Berg der einen Welle auf den vorherigen Berg der anderen. Wieder trifft Berg auf Berg. Das gilt für jede ganze Zahl von Wellenlängen.
+p	Schritt 3: Auslöschung. Ist ein Weg um eine halbe Wellenlänge länger, kommt Berg auf Tal an. Dasselbe gilt für 3 durch 2 Lambda, 5 durch 2 Lambda und so weiter.
+p	Interferenz zweier Kreiswellen.
+p	Verstärkung (Maximum).
+p	Delta s gleich k mal Lambda k gleich 0, 1, 2, und so weiter.
+p	Auslöschung (Minimum).
+p	Delta s gleich (2k plus 1) mal Lambda durch 2 k gleich 0, 1, 2, und so weiter.
+li	Delta s: Gangunterschied, Differenz der Wege von beiden Erregern.
+li	Lambda: Wellenlänge.
+p	Gilt, wenn beide Erreger mit gleicher Frequenz und im gleichen Takt schwingen. Vollständig ist die Auslöschung nur bei gleichen Amplituden.
+p	Stelle im Modell einen Erregerabstand von 3 Zentimeter und eine Wellenlänge von 1 Zentimeter ein.
+li	Zähle die weißen Linien der Verstärkung.
+li	Was passiert mit ihrer Zahl, wenn du die Wellenlänge vergrößerst?
+li	Lass die Erreger gegenphasig schwingen. Was geschieht jetzt auf der Mittellinie?
+p	Auswertung: Es sind fünf Linien, für Delta s gleich 0 sowie 1 Lambda und 2 Lambda auf jeder Seite. Der Gangunterschied kann nie größer als der Erregerabstand werden. Bei größerer Wellenlänge passen deshalb weniger Maxima hinein, und sie liegen weiter auseinander. Schwingen die Erreger gegenphasig, trifft auf der Mittellinie Berg auf Tal. Maxima und Minima tauschen die Plätze, und du siehst sechs Linien.
+p	Mit zwei Lautsprechern, die denselben Ton abspielen, kannst du das hören: Gehst du langsam durch den Raum, wechseln lautere und leisere Stellen ab. Das gleiche Muster zeigt sogar Licht. Damit wies man nach, dass Licht Welleneigenschaften hat, siehe Licht als Strahl und Welle.
+h2	Das Wichtigste.
+p	Kopplung: Verbindung zwischen Teilchen, durch die eine Schwingung weitergegeben wird.
+p	Wellenlänge: Abstand zweier benachbarter Teilchen im gleichen Schwingungszustand.
+p	Ausbreitungsgeschwindigkeit: Geschwindigkeit, mit der sich ein Wellenberg bewegt.
+p	Transversalwelle: Welle, deren Teilchen quer zur Ausbreitungsrichtung schwingen.
+p	Longitudinalwelle: Welle, deren Teilchen längs der Ausbreitungsrichtung schwingen.
+p	Ultraschall: Schall mit Frequenzen über 20 Kilohertz.
+p	Infraschall: Schall mit Frequenzen unter 16 Hertz.
+p	Beugung: Ausbreitung einer Welle in den Schattenraum hinter Kanten und Öffnungen.
+p	Brechung: Richtungsänderung beim schrägen Übergang in einen Bereich mit anderer Ausbreitungsgeschwindigkeit.
+p	Interferenz: Überlagerung von Wellen mit Verstärkung und Auslöschung.
+p	Gangunterschied: Differenz der Wege von zwei Erregern zu einem Punkt.
+p	Bedingungen für Interferenz.
+p	Gangunterschied gleich ganzes Vielfaches der Wellenlänge: Verstärkung. Gangunterschied gleich ungerades Vielfaches der halben Wellenlänge: Auslöschung. Beides gilt für Erreger, die im gleichen Takt schwingen.
+h2	Aufgaben.

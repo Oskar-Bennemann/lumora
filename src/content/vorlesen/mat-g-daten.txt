@@ -1,0 +1,99 @@
+h2	Daten beschreiben, Zufall einschätzen.
+p	Statistik fasst zusammen, was beobachtet wurde. Wahrscheinlichkeitsrechnung sagt, womit zu rechnen ist. Beides begegnet dir täglich: Durchschnittsnoten, Wetterberichte, Umfragen, Testergebnisse. Und beides lässt sich leicht falsch verstehen oder absichtlich verzerren.
+p	Was davon in der BLF 2027 vorkommen kann.
+p	Prüfungsstoff ist der Stoff bis Klasse 9, also diese Lektion. Der Lernbereich Diskrete Zufallsgrößen aus Klasse 10 mit Erwartungswert und Verteilung ist ausgenommen.
+p	Am Ende kannst du.
+li	Modalwert, Median und arithmetisches Mittel bestimmen und begründet auswählen.
+li	Spannweite, Varianz und Standardabweichung berechnen und deuten.
+li	Diagramme lesen und Manipulationen erkennen.
+li	Wahrscheinlichkeiten mit der Laplace-Regel und dem Gegenereignis bestimmen.
+li	mehrstufige Zufallsversuche mit Baumdiagramm und Pfadregeln lösen.
+h2	Häufigkeiten und Mittelwerte.
+p	Die absolute Häufigkeit zählt, wie oft ein Wert vorkommt. Die relative Häufigkeit ist ihr Anteil an der Gesamtzahl. Nur mit relativen Häufigkeiten kann man verschieden große Gruppen vergleichen.
+p	Drei Kennwerte beschreiben die Mitte einer Datenreihe.
+li	Modalwert: der häufigste Wert. Es kann mehrere geben. Er funktioniert auch bei Daten ohne Reihenfolge, etwa Lieblingsfächern.
+li	Median: der mittlere Wert der geordneten Liste. Bei gerader Anzahl nimmt man den Mittelwert der beiden mittleren Werte. Er braucht Daten, die sich ordnen lassen.
+li	Arithmetisches Mittel: Summe aller Werte geteilt durch ihre Anzahl. Es braucht echte Zahlenwerte.
+p	Alle drei Kennwerte.
+p	Taschengeld in Euro pro Woche: 5, 8, 5, 10, 32. Geordnet: 5, 5, 8, 10, 32.
+li	Modalwert: 5.
+li	Median: 8 (dritter von fünf Werten).
+li	Mittel: Bruch mit dem Zähler 5 plus 5 plus 8 plus 10 plus 32 durch 5 Ende des Bruchs gleich 60 durch 5 gleich 12.
+p	Vier von fünf Personen liegen unter dem Mittelwert. Der Ausreißer 32 zieht das Mittel nach oben. Den Median verändert er nicht, denn dort zählt nur die Position. Der Median beschreibt die Gruppe hier besser.
+p	Bei einer Häufigkeitstabelle multiplizierst du jeden Wert mit seiner Häufigkeit und teilst durch die Summe der Häufigkeiten.
+p	Median ohne Sortieren.
+p	In der Liste 4, 9, 2 steht 9 in der Mitte, der Median ist aber 4. Zuerst ordnen, dann abzählen.
+h2	Wie stark die Werte streuen.
+p	Zwei Klassen können beide den Durchschnitt 3,0 haben. In der einen schreiben fast alle eine 3, in der anderen gibt es viele Einsen und viele Fünfen. Der Unterschied liegt in der Streuung.
+li	Spannweite: größter minus kleinster Wert. Schnell berechnet, hängt aber nur von zwei Werten ab.
+li	Varianz s Quadrat: Mittelwert der quadrierten Abweichungen vom arithmetischen Mittel.
+li	Standardabweichung s: Wurzel aus der Varianz. Sie hat wieder dieselbe Einheit wie die Daten.
+p	Warum wird quadriert? Die einfachen Abweichungen ergeben zusammen immer 0, weil sich Werte über und unter dem Mittel genau ausgleichen. Quadrate sind nie negativ und heben sich nicht auf.
+p	Varianz und Standardabweichung.
+p	x quer ist das arithmetische Mittel, n die Anzahl der Werte.
+p	Zwei Tasten auf dem Rechner.
+p	Viele Rechner bieten zwei Standardabweichungen an. Eine teilt durch n, die andere durch n minus 1. Die zweite schätzt aus einer Stichprobe die Streuung einer größeren Gesamtheit. Hier wird durch n geteilt. Gib in der Lösung an, welche du benutzt hast.
+p	Zwei Laufgruppen.
+p	Zeiten in Sekunden, Gruppe A: 14, 15, 16. Gruppe B: 12, 15, 18. Beide Mittelwerte sind 15.
+p	A: Bruch mit dem Zähler 1 plus 0 plus 1 durch 3 Ende des Bruchs ungefähr 0,67, also s ungefähr 0,82 Sekunden. B: Bruch mit dem Zähler 9 plus 0 plus 9 durch 3 Ende des Bruchs gleich 6, also s ungefähr 2,45 Sekunden.
+p	Beide Gruppen sind im Mittel gleich schnell. Gruppe A ist aber viel gleichmäßiger.
+p	Kleine Streuung heißt nicht gut.
+p	Eine kleine Standardabweichung sagt nur, dass die Werte dicht beieinander liegen. Eine Klasse, in der alle eine 5 schreiben, hat die Standardabweichung 0.
+h2	Klassen, Histogramme und Diagramme.
+p	Bei vielen verschiedenen Messwerten fasst man benachbarte Werte zu Klassen zusammen, zum Beispiel 0 kleiner gleich t kleiner als 10 und 10 kleiner gleich t kleiner als 20. Die Grenzen müssen so gewählt sein, dass jeder Wert in genau eine Klasse fällt. Im Histogramm steht über jeder Klasse ein Rechteck, dessen Fläche der Häufigkeit entspricht. Bei gleich breiten Klassen genügt der Vergleich der Höhen.
+p	Wenige breite Klassen verdecken Unterschiede, sehr viele schmale zeigen nur noch Zufallsschwankungen.
+p	So wird mit Statistik getäuscht, absichtlich oder aus Versehen.
+li	Abgeschnittene Achse: Beginnt die y-Achse bei 95 statt bei 0, wirken kleine Unterschiede riesig.
+li	Verzerrte Bilder: Ein doppelt so hohes Symbol ist auch doppelt so breit und hat die vierfache Fläche.
+li	Verschiedene Bezugsgrößen: 50 % mehr Unfälle klingt dramatisch, kann aber 3 statt 2 bedeuten.
+li	Einseitige Stichprobe: Wer im Fitnessstudio nach Sportgewohnheiten fragt, erfährt nichts über alle Menschen.
+li	Fortgeschriebener Trend: Ein Wachstum der letzten drei Jahre muss nicht so weitergehen.
+li	Übertriebene Genauigkeit: 33,33 % der Befragten bei drei befragten Personen.
+p	Prozent ohne Grundwert.
+p	Unser Test ergab 80 % Zustimmung sagt wenig, solange nicht dasteht, wie viele Personen befragt wurden und wie sie ausgewählt wurden. Bei fünf Befragten sind es vier Personen.
+h2	Wahrscheinlichkeit: vom Häufigen zum Berechneten.
+p	Bei einem Zufallsversuch stehen alle möglichen Ergebnisse fest, aber nicht, welches eintritt. Alle Ergebnisse bilden die Ergebnismenge Omega. Ein Ereignis ist eine Teilmenge davon. Gerade Zahl beim Würfeln ist 2, 4, 6.
+p	Wiederholt man einen Versuch sehr oft, schwankt die relative Häufigkeit immer weniger. Sie stabilisiert sich bei einem Wert, der Wahrscheinlichkeit.
+p	Laplace-Regel.
+p	Sind alle Ergebnisse gleich wahrscheinlich, gilt.
+p	P(E) gleich Anzahl der günstigen Ergebnisse durch Anzahl aller möglichen Ergebnisse.
+p	Prüfe immer die Voraussetzung. Bei der Augensumme von zwei Würfeln sind die Summen 2 bis 12 nicht gleich wahrscheinlich. Gleich wahrscheinlich sind die 36 Zahlenpaare.
+p	Das Gegenereignis E quer tritt genau dann ein, wenn E nicht eintritt: P(E quer) gleich 1 minus P(E). Das hilft besonders bei mindestens ein.
+p	ODER bedeutet in der Mathematik: das eine oder das andere oder beides. Für die Vereinigung gilt P(A vereinigt mit B) gleich P(A) plus P(B) minus P(A geschnitten mit B). Der gemeinsame Teil wird abgezogen, weil er sonst doppelt gezählt wäre.
+p	Stelle im Modell zwei Würfel ein. Wirf erst zehnmal, dann mehrfach 1000-mal. Beobachte die Punkte (gewürfelte Häufigkeit) und die Balken (berechnete Wahrscheinlichkeit). Welche Summe ist am wahrscheinlichsten, und warum?
+p	Nach zehn Würfen liegen die Punkte weit neben den Balken, nach mehreren Tausend fast darauf. Am häufigsten ist die 7. Für sie gibt es sechs Paare: (1, 6), (2, 5), (3, 4), (4, 3), (5, 2), (6, 1). Ihre Wahrscheinlichkeit ist 6 durch 36 gleich 1 durch 6. (Erwartungswert und Standardabweichung in der Anzeige gehören zum ausgenommenen Lernbereich.).
+p	Der Würfel hat kein Gedächtnis.
+p	Nach fünfmal Kopf ist Zahl nicht fällig. Die Münze weiß nichts von früheren Würfen. Die Stabilisierung entsteht nicht durch Ausgleich, sondern dadurch, dass einzelne Abweichungen bei vielen Würfen kaum noch ins Gewicht fallen.
+h2	Mehrstufige Zufallsversuche.
+p	Laufen mehrere Zufallsversuche nacheinander ab, hilft ein Baumdiagramm. Jede Stufe hat eigene Äste, an jedem Ast steht die Wahrscheinlichkeit. An jeder Verzweigung ergeben die Äste zusammen 1.
+p	Pfadregeln.
+p	Produktregel: Die Wahrscheinlichkeit eines Pfads ist das Produkt der Wahrscheinlichkeiten entlang des Pfads.
+p	Summenregel: Gehören mehrere Pfade zu einem Ereignis, werden ihre Wahrscheinlichkeiten addiert.
+p	Die Produktregel folgt aus dem Anteil vom Anteil: Führt die Hälfte aller Versuche auf den ersten Ast und davon ein Drittel weiter, sind das 1 durch 3 von ein halb, also 1 durch 6 aller Versuche.
+p	Entscheidend ist, ob die Stufen voneinander abhängen.
+li	Mit Zurücklegen: Der Inhalt der Urne ist bei jedem Zug gleich. Die Stufen sind unabhängig.
+li	Ohne Zurücklegen: Nach jedem Zug fehlt eine Kugel. Die Wahrscheinlichkeiten des zweiten Zugs hängen vom ersten ab.
+p	Ohne Zurücklegen.
+p	In einer Urne sind 3 rote und 5 blaue Kugeln. Zwei werden ohne Zurücklegen gezogen. Wie wahrscheinlich sind zwei gleichfarbige?
+p	P(rr) gleich 3 durch 8 mal 2 durch 7 gleich 6 durch 56 P(bb) gleich 5 durch 8 mal 4 durch 7 gleich 20 durch 56.
+p	Zwei Pfade gehören zum Ereignis, also P gleich 6 durch 56 plus 20 durch 56 gleich 26 durch 56 gleich 13 durch 28 ungefähr 0,46.
+p	Mindestens ein: Statt viele Pfade zu addieren, berechnest du das Gegenteil kein einziges und ziehst es von 1 ab.
+p	Abzählen: Hat man für eine Entscheidung a und für die nächste b Möglichkeiten, gibt es zusammen a mal b Möglichkeiten. Kommt es auf die Reihenfolge nicht an, muss man Mehrfachzählungen herausteilen.
+p	Eine Reihenfolge vergessen.
+p	Eine rote und eine blaue Kugel kann als rot–blau oder als blau–rot kommen. Beide Pfade zählen. Wer nur einen nimmt, erhält die halbe Wahrscheinlichkeit.
+h2	Das Wichtigste.
+p	Median und Mittelwert.
+p	Ausreißer verändern das arithmetische Mittel stark, den Median kaum. Für den Median müssen die Werte geordnet sein.
+p	Standardabweichung.
+p	Sie misst, wie weit die Werte typischerweise vom arithmetischen Mittel entfernt liegen.
+p	Pfadregeln.
+p	Entlang eines Pfads multiplizieren, verschiedene Pfade addieren.
+p	Mindestens ein.
+p	P(mindestens ein) gleich 1 minus P(kein).
+p	Relative Häufigkeit: Anteil eines Werts an der Gesamtzahl der Daten.
+p	Modalwert: häufigster Wert.
+p	Spannweite: Differenz aus größtem und kleinstem Wert.
+p	Laplace-Versuch: Zufallsversuch, bei dem alle Ergebnisse gleich wahrscheinlich sind.
+p	Gegenereignis: tritt genau dann ein, wenn das Ereignis nicht eintritt.
+p	Unabhängig: das Ergebnis der einen Stufe ändert die Wahrscheinlichkeiten der anderen nicht.
+h2	Gemischte Aufgaben auf Prüfungsniveau.

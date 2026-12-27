@@ -1,0 +1,122 @@
+h2	Ein Kind, 13 Meter voraus.
+p	Ein Kind läuft 13 Meter vor einem Auto auf die Straße. Fährt das Auto 30 Kilometer pro Stunde, kommt es auf trockener Straße gerade noch zum Stehen. Bei 50 Kilometer pro Stunde hat der Fahrer an derselben Stelle noch nicht einmal begonnen zu bremsen. Das Auto trifft das Kind mit voller Geschwindigkeit.
+p	Solche Aussagen kann man nachrechnen. Man braucht dafür nur die Bewegungsgesetze aus Klasse 9 und F gleich m mal a aus der Lektion Newton’sche Gesetze.
+p	Am Ende kannst du.
+li	Reaktionsweg, Bremsweg und Anhalteweg unterscheiden und berechnen.
+li	die Formel für den Bremsweg herleiten.
+li	Bremsverzögerung und Bremskraft bestimmen.
+li	die Faustregeln der Fahrschule anwenden und beurteilen.
+li	physikalisch erklären, wie Gurt, Helm und Knautschzone schützen.
+h2	Der Anhalteweg hat zwei Teile.
+p	Zwischen dem Erkennen der Gefahr und dem Stillstand liegen zwei Phasen.
+li	Reaktionsphase: Man muss die Gefahr erkennen, sich entscheiden und den Fuß umsetzen. Dafür vergeht die Reaktionszeit t R. Das Auto fährt währenddessen ungebremst weiter und legt den Reaktionsweg zurück.
+li	Bremsphase: Das Auto wird langsamer und legt bis zum Stillstand den Bremsweg zurück.
+p	Anhalteweg.
+p	Anhalteweg gleich Reaktionsweg plus Bremsweg. Der Reaktionsweg wächst proportional zur Geschwindigkeit, der Bremsweg mit ihrem Quadrat.
+h3	Reaktionsweg.
+p	In der Reaktionsphase ist die Bewegung gleichförmig. Also gilt.
+p	s R gleich v mal t R.
+p	Im Straßenverkehr rechnet man oft mit t R gleich 1 Sekunde. Bei 50 Kilometer pro Stunde sind das knapp 14 Meter, auf denen noch gar nichts passiert. Müdigkeit, Alkohol und Ablenkung verlängern die Reaktionszeit deutlich.
+p	Kilometer pro Stunde nicht umgerechnet.
+p	In alle Formeln gehört die Geschwindigkeit in Meter pro Sekunde. Eine Stunde hat 3600 Sekunden, ein Kilometer 1000 Meter, deshalb gilt: Kilometer pro Stunde geteilt durch 3,6 ergibt Meter pro Sekunde. 50 Kilometer pro Stunde sind 13,9 Meter pro Sekunde. Setzt man 50 ein, wird der Bremsweg fast 13-mal zu lang.
+h2	Bremsweg herleiten.
+p	Beim Bremsen nimmt die Geschwindigkeit ab. Wie stark, gibt die Bremsverzögerung a an. 8 Meter pro Sekunde Quadrat bedeutet: In jeder Sekunde sinkt die Geschwindigkeit um 8 Meter pro Sekunde. Wir nehmen an, dass a während des Bremsens konstant bleibt, und rechnen mit dem Betrag.
+p	Schritt 1: Bremszeit. Die Geschwindigkeit muss von v auf 0 sinken. Pro Sekunde schafft das Auto a, also dauert es.
+p	t B gleich v durch a.
+p	Schritt 2: Weg aus dem v(t)-Diagramm. Der zurückgelegte Weg ist die Fläche unter dem Graphen im v(t) -Diagramm. Beim gleichmäßigen Bremsen ist der Graph eine fallende Gerade von v bis 0. Die Fläche ist ein rechtwinkliges Dreieck mit der Höhe v und der Grundseite t B.
+p	s B gleich ein halb mal v mal t B.
+p	Anschaulich heißt das: Das Auto fährt im Mittel mit halber Anfangsgeschwindigkeit.
+p	Schritt 3: Einsetzen. Mit t B gleich v durch a fällt die Zeit heraus.
+p	s B gleich ein halb mal v mal v durch a gleich v Quadrat durch 2a.
+p	Reaktionsweg, Bremsweg, Anhalteweg.
+p	s R gleich v mal t R s B gleich v Quadrat durch 2a s A gleich v mal t R plus v Quadrat durch 2a.
+li	v: Geschwindigkeit zu Beginn in Meter pro Sekunde.
+li	t R: Reaktionszeit in s.
+li	a: Betrag der Bremsverzögerung in Meter pro Sekunde Quadrat.
+p	Gilt bei konstanter Verzögerung, konstanter Geschwindigkeit während der Reaktion und Bremsen bis zum Stillstand.
+p	Im Bremsweg steht v Quadrat. Deshalb bewirkt doppelte Geschwindigkeit den vierfachen Bremsweg, dreifache Geschwindigkeit den neunfachen.
+p	Anhalteweg bei 50 Kilometer pro Stunde.
+p	Trockene Straße mit a gleich 8 Meter pro Sekunde Quadrat, Reaktionszeit 1 Sekunde. Umrechnen: v gleich 50 zu 3,6 gleich 13,89 Meter pro Sekunde.
+p	s R gleich 13,89 Meter pro Sekunde mal 1 Sekunde ungefähr 13,9 Meter.
+p	s B gleich Bruch mit dem Zähler (13,89 Meter pro Sekunde) Quadrat durch 2 mal 8 Meter pro Sekunde Quadrat Ende des Bruchs ungefähr 12,1 Meter.
+p	s A ungefähr 25,9 Meter.
+p	Bei 30 Kilometer pro Stunde ergeben sich 8,3 Meter und 4,3 Meter, zusammen 12,7 Meter. Das ist weniger als der Reaktionsweg bei 50 Kilometer pro Stunde.
+p	Untersuche am Modell drei Fragen und notiere die Werte.
+li	Trocken, 1 Sekunde Reaktionszeit: Wie ändern sich Reaktionsweg und Bremsweg von 50 auf 100 Kilometer pro Stunde?
+li	50 Kilometer pro Stunde, trocken: Was kostet eine Reaktionszeit von 2 Sekunden statt 1 Sekunde?
+li	50 Kilometer pro Stunde, 1 Sekunde: Wie lang wird der Anhalteweg auf Schnee?
+p	Auswertung: Der Reaktionsweg verdoppelt sich von 13,9 Meter auf 27,8 Meter. Der Bremsweg vervierfacht sich von 12,1 Meter auf 48,2 Meter. Eine Sekunde Ablenkung kostet bei 50 Kilometer pro Stunde weitere 13,9 Meter. Auf Schnee (a gleich 2 Meter pro Sekunde Quadrat) wächst der Anhalteweg auf gut 62 Meter.
+p	Das Diagramm im Modell zeigt v über dem Weg, nicht über der Zeit. Die Kurve fällt zuerst flach und am Ende steil. Das Auto verliert also auf den ersten Metern des Bremswegs wenig Tempo und auf den letzten viel. Wer den Bremsweg nicht ganz schafft, prallt deshalb noch erstaunlich schnell auf.
+h2	Bremskraft: Was das Auto wirklich bremst.
+p	Die Bremse hält die Räder zurück. Verzögert wird das Auto aber durch die Kraft zwischen Reifen und Straße, die Bremskraft. Nach dem zweiten Newton’schen Gesetz gilt.
+p	F B gleich m mal a.
+p	Ein Auto mit 1400 Kilogramm braucht für a gleich 8 Meter pro Sekunde Quadrat also F B gleich 11 200 Newton. Diese Kraft ist begrenzt: Auf waagerechter Straße kann sie höchstens so groß werden wie die Haftreibung My mal m mal g. Setzt man das gleich, folgt für die größte mögliche Verzögerung.
+p	m mal a max gleich My mal m mal g daraus folgt a max gleich My mal g.
+p	Die Masse kürzt sich heraus. Entscheidend ist die Reibungszahl, also der Zustand von Straße und Reifen. Nässe, Schnee, Eis und abgefahrene Reifen verkleinern sie.
+p	Die Verzögerungen sind Richtwerte. Reifen, Temperatur und Belag verändern sie.
+p	Beladung und ABS.
+p	Die Rechnung a max gleich My g gilt nur, solange die Bremsanlage genug Kraft aufbringt. Bei einem überladenen Fahrzeug oder heißen Bremsen ist das nicht sicher, dann verlängert sich der Bremsweg doch.
+p	Blockieren die Räder, rutscht der Reifen. Die Gleitreibung ist meist kleiner als die Haftreibung, und ein rutschendes Rad lässt sich nicht mehr lenken. Das Antiblockiersystem (ABS) löst die Bremse in schneller Folge kurz und verhindert so das Blockieren. Der wichtigste Gewinn ist, dass man beim Vollbremsen noch ausweichen kann.
+h2	Reaktionszeit selbst messen.
+p	Du brauchst ein Lineal und eine zweite Person. Sie hält das Lineal senkrecht, die Null zwischen deinen geöffneten Fingern. Ohne Ankündigung lässt sie los, du greifst zu und liest den Fallweg s ab.
+p	Das Lineal fällt frei, also gilt s gleich g durch 2 t Quadrat. Umstellen nach der Zeit.
+p	t gleich Wurzel aus 2s durch g.
+p	Bei 20 Zentimeter Fallweg ergibt das t gleich Wurzel aus 0,40 Meter durch 9,81 Meter pro Sekunde Quadrat ungefähr 0,20 Sekunden. Miss mindestens zehnmal und bilde den Mittelwert aus den Zeiten.
+p	Im Straßenverkehr ist die Reaktionszeit viel länger. Beim Lineal weißt du, was kommt, und deine Finger sind bereit. Auf der Straße musst du die Gefahr erst erkennen und dann den Fuß vom Gas auf die Bremse setzen, außerdem spricht die Bremse nicht sofort an.
+h2	Faustregeln der Fahrschule.
+p	In der Fahrschule rechnet man im Kopf, mit der Geschwindigkeit in Kilometer pro Stunde und dem Ergebnis in Metern.
+p	Faustregeln (v in Kilometer pro Stunde, Weg in m).
+li	Reaktionsweg: v durch 10 mal 3.
+li	Bremsweg: v durch 10 mal v durch 10.
+li	Bremsweg bei einer Gefahrenbremsung: die Hälfte davon.
+p	Grobe Näherung für trockene, ebene Straße und etwa 1 Sekunde Reaktionszeit.
+p	Bei 50 Kilometer pro Stunde liefert das 15 Meter Reaktionsweg und 25 Meter Bremsweg, zusammen 40 Meter. Bei einer Gefahrenbremsung sind es 15 Meter plus 12,5 Meter gleich 27,5 Meter, was gut zur Rechnung oben passt.
+p	Welche Physik in der Faustregel steckt.
+p	Ist v die Geschwindigkeit in Meter pro Sekunde, dann ist die Tachozahl 3,6 v. Für die Faustregeln heißt das.
+li	Reaktionsweg: 0,3 mal 3,6 v gleich 1,08 v. Das entspricht einer Reaktionszeit von 1,08 Sekunden.
+li	Bremsweg: (0,36 v) Quadrat gleich 0,1296 v Quadrat. Vergleicht man mit v Quadrat durch 2a, folgt a gleich Bruch mit dem Zähler 1 durch 2 mal 0,1296 Ende des Bruchs ungefähr 3,9 Meter pro Sekunde Quadrat. Das ist eine normale, kräftige Bremsung.
+li	Gefahrenbremsung: halber Weg, also doppelte Verzögerung von etwa 7,7 Meter pro Sekunde Quadrat. Das schaffen Autos auf trockener Straße, auf nasser oder glatter nicht.
+p	Abstand halten.
+p	Fährt ein Auto vor dir und bremst voll, legt es ebenfalls einen Bremsweg zurück. Du brauchst deshalb mindestens den Reaktionsweg als Abstand. Außerorts gilt die Regel halber Tacho in Metern: bei 100 Kilometer pro Stunde also 50 Meter. Der Reaktionsweg beträgt dort 27,8 Meter, es bleibt eine Reserve.
+h2	Wenn der Weg nicht reicht: Aufprall und Schutz.
+p	Bei einem Unfall ist der Bremsweg vorgegeben, und zwar sehr kurz. Aus s B gleich v Quadrat durch 2a folgt durch Umstellen a gleich v Quadrat durch 2s und mit F gleich m mal a.
+p	F gleich Bruch mit dem Zähler m mal v Quadrat durch 2 Sekunden Ende des Bruchs.
+p	Masse und Geschwindigkeit stehen im Moment des Unfalls fest. Verkleinern lässt sich die Kraft nur, indem man den Bremsweg des Körpers verlängert. Genau das tun die Schutzsysteme.
+p	Aufprall mit 50 Kilometer pro Stunde, mit und ohne Gurt.
+p	Ein Auto fährt mit 13,9 Meter pro Sekunde gegen eine Wand. Die Zahlen sind Modellannahmen: Der Insasse (70 Kilogramm) wird gleichmäßig abgebremst.
+p	Mit Gurt: Er macht den Bremsweg der Knautschzone mit, dazu gibt der Gurt etwas nach. Angenommen werden 0,60 Meter.
+p	a gleich Bruch mit dem Zähler (13,89 Meter pro Sekunde) Quadrat durch 2 mal 0,60 Meter Ende des Bruchs ungefähr 161 Meter pro Sekunde Quadrat F gleich 70 Kilogramm mal 161 Meter pro Sekunde Quadrat ungefähr 11 Kilonewton.
+p	Ohne Gurt: Nach dem Trägheitsgesetz fliegt er mit 13,9 Meter pro Sekunde weiter, während das Auto schon steht. Erst Lenkrad oder Scheibe bremsen ihn, auf vielleicht 0,05 Meter.
+p	a ungefähr 1900 Meter pro Sekunde Quadrat F ungefähr 135 Kilonewton.
+p	Der zwölfte Teil des Weges bedeutet die zwölffache Kraft. 11 Kilonewton sind schwer, aber meist überlebbar, 135 Kilonewton nicht.
+li	Knautschzone: Vorn und hinten verformt sich das Auto planmäßig. Dadurch wird der Bremsweg der stabilen Fahrgastzelle länger, und kinetische Energie wird in Verformung umgewandelt.
+li	Sicherheitsgurt: Er verbindet den Körper früh mit dem Auto, sodass er dessen Bremsweg mitmacht. Er verteilt die Kraft außerdem auf Becken und Brustkorb.
+li	Airbag: Er ergänzt den Gurt, verlängert den Bremsweg des Kopfes und verteilt die Kraft auf eine größere Fläche.
+li	Helm: Der Hartschaum im Inneren wird zusammengedrückt. So wird der Kopf auf wenigen Zentimetern statt auf wenigen Millimetern abgebremst. Nach einem Sturz ist der Schaum verbraucht, der Helm muss ersetzt werden.
+p	In Crashtests misst man mit Sensoren in Puppen, welche Beschleunigungen Kopf und Brust erfahren.
+p	Vergleich mit einem Sturz.
+p	Ein Körper erreicht beim freien Fall aus der Höhe h gleich v Quadrat durch 2g die Geschwindigkeit v. Für 50 Kilometer pro Stunde sind das Bruch mit dem Zähler (13,89 Meter pro Sekunde) Quadrat durch 2 mal 9,81 Meter pro Sekunde Quadrat Ende des Bruchs ungefähr 9,8 Meter. Ein Aufprall mit 50 Kilometer pro Stunde entspricht also einem Sturz aus etwa dem dritten Stock. Niemand kann sich dabei mit den Armen abstützen.
+h2	Gefahren beurteilen.
+p	Bei Beurteilungsaufgaben reicht eine Zahl nicht. Gehe so vor.
+li	Größe berechnen, die zur Frage gehört, etwa den Anhalteweg oder die Restgeschwindigkeit.
+li	Mit der Situation vergleichen: Wie weit ist das Hindernis entfernt?
+li	Annahmen prüfen: Reaktionszeit, Fahrbahn, Gefälle. Was ändert sich, wenn sie ungünstiger sind?
+li	Urteil formulieren und eine Folgerung nennen, zum Beispiel ein angepasstes Tempo.
+p	Restgeschwindigkeit.
+p	v Rest gleich Wurzel aus v Quadrat minus 2 a s Ende der Wurzel.
+li	s: Weg, auf dem schon gebremst wurde, ohne Reaktionsweg.
+p	Gilt bei konstanter Verzögerung und nur, solange s kleiner als der Bremsweg ist.
+p	Die Formel folgt aus der Energiebilanz: ein halb mv Rest Quadrat gleich ein halb mv Quadrat minus m a s. Teilt man durch ein halb m und zieht die Wurzel, steht sie da.
+h2	Das Wichtigste.
+p	Reaktionszeit: Zeit vom Erkennen einer Gefahr bis zum Beginn des Bremsens.
+p	Reaktionsweg: Strecke, die während der Reaktionszeit ungebremst zurückgelegt wird.
+p	Bremsverzögerung: Betrag der Beschleunigung beim Bremsen, Abnahme der Geschwindigkeit je Sekunde.
+p	Bremsweg: Strecke vom Beginn des Bremsens bis zum Stillstand.
+p	Anhalteweg: Summe aus Reaktionsweg und Bremsweg.
+p	Bremskraft: Kraft zwischen Reifen und Straße, die das Fahrzeug verzögert.
+p	Knautschzone: Fahrzeugteil, der sich beim Aufprall verformt und den Bremsweg der Insassen verlängert.
+p	Tempo und Bremsweg.
+p	Doppelte Geschwindigkeit bedeutet doppelten Reaktionsweg, aber vierfachen Bremsweg.
+p	Schutz beim Aufprall.
+p	Je länger der Weg ist, auf dem ein Körper abgebremst wird, desto kleiner ist die Kraft auf ihn.
+h2	Aufgaben.
